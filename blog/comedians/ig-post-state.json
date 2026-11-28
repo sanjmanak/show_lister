@@ -32,15 +32,6 @@
   "manifest_version": 1793661143860,
   "cleanup_queue": [
     {
-      "slug": "ali-siddiq-houston-improv-2026-11-25",
-      "comedianName": "Ali Siddiq",
-      "igFeedMediaId": "18648260743043174",
-      "igStoryMediaId": "18136927735749334",
-      "fbFeedPostId": "1469835971907810",
-      "fbStoryPostId": "1114785348034896",
-      "postedAt": "2026-11-23T15:06:17.290Z"
-    },
-    {
       "slug": "ron-taylor-punch-line-houston-2026-11-27",
       "comedianName": "Ron Taylor",
       "igFeedMediaId": "18119044613603585",
