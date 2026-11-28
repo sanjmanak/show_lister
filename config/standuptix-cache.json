@@ -1,7 +1,7 @@
 {
   "pages": {
     "https://www.theriothtx.com/events/the-riot-presents-saturday-night-standup-comedy-showcase-26": {
-      "lastmod": "2026-11-25T02:17:00-06:00",
+      "lastmod": "2026-11-28T12:41:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -70,7 +70,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-comedy-club-presents-saturday-night-standup-comedy-late-show-30": {
-      "lastmod": "2026-11-25T02:17:00-06:00",
+      "lastmod": "2026-11-28T12:41:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -354,7 +354,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-tuesday-night-standup-comedy-showcase-12-01-26-07-00-pm": {
-      "lastmod": "2026-11-17T04:40:00-06:00",
+      "lastmod": "2026-11-28T10:34:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -390,7 +390,12 @@
           "name": "The Riot Houston",
           "url": "https://www.theriothtx.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Andy Huggins"
+          }
+        ]
       }
     },
     "https://www.theriothtx.com/events/riot-comedy-club-presents-tuesday-night-standup-comedy-open-mic-2026-12-01210000": {
@@ -439,7 +444,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-wednesday-night-standup-comedy-showcase-hump-day-31": {
-      "lastmod": "2026-11-17T04:41:00-06:00",
+      "lastmod": "2026-11-28T10:40:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -475,7 +480,12 @@
           "name": "The Riot Houston",
           "url": "https://www.theriothtx.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Andy Huggins"
+          }
+        ]
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-the-one-minute-comedy-showdown-with-jeff-joe-29": {
@@ -564,7 +574,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-jeff-dean-headlines-the-riot-comedy-club": {
-      "lastmod": "2026-11-25T09:02:00-06:00",
+      "lastmod": "2026-11-28T10:43:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -609,7 +619,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-friday-night-standup-comedy-showcase-31": {
-      "lastmod": "2026-11-25T09:02:00-06:00",
+      "lastmod": "2026-11-28T10:43:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -645,11 +655,20 @@
           "name": "The Riot Houston",
           "url": "https://www.theriothtx.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Ebad Jann"
+          },
+          {
+            "@type": "Person",
+            "name": "Andy Huggins"
+          }
+        ]
       }
     },
     "https://www.theriothtx.com/events/the-riot-comedy-club-presents-friday-night-standup-comedy-late-showcase-27": {
-      "lastmod": "2026-11-25T09:02:00-06:00",
+      "lastmod": "2026-11-28T10:43:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -685,7 +704,12 @@
           "name": "The Riot Houston",
           "url": "https://www.theriothtx.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "David Vas"
+          }
+        ]
       }
     },
     "https://www.theriothtx.com/events/jeremiah-watkins-amazon-prime-hbo-headlines-the-riot-comedy-club": {
@@ -5527,7 +5551,7 @@
       }
     },
     "https://www.riotconroe.com/events/riot-comedy-club-presents-saturday-night-early-standup-comedy-in-conroe-2026-11-28190000": {
-      "lastmod": "2026-11-26T10:28:00-06:00",
+      "lastmod": "2026-11-28T10:43:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -5588,7 +5612,7 @@
       }
     },
     "https://www.riotconroe.com/events/riot-comedy-club-presents-saturday-night-standup-comedy-in-conroe-2026-11-28210000": {
-      "lastmod": "2026-11-26T10:28:00-06:00",
+      "lastmod": "2026-11-28T10:55:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -5643,7 +5667,7 @@
           },
           {
             "@type": "Person",
-            "name": "Netra Netra Netra"
+            "name": "Jeremy Lawrence"
           }
         ]
       }
@@ -6176,111 +6200,6 @@
             "name": "Vincent Bryant"
           }
         ]
-      }
-    },
-    "https://www.theriothtx.com/events/yokes-jokes-saturday-brunch-comedy-show-2026-11-28130000": {
-      "lastmod": "2026-11-27T07:57:00-06:00",
-      "node": {
-        "@context": "https://schema.org",
-        "@type": "ComedyEvent",
-        "name": "Yolks & Jokes - Saturday Brunch Comedy Show! ",
-        "startDate": "2026-11-28T13:00:00-06:00",
-        "location": {
-          "@type": "Place",
-          "name": "The Riot Houston",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "1925 Washington Ave",
-            "addressLocality": "Houston",
-            "postalCode": "77007",
-            "addressRegion": "TX",
-            "addressCountry": "US"
-          }
-        },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.theriothtx.com/events/yokes-jokes-saturday-brunch-comedy-show-2026-11-28130000",
-          "priceCurrency": "USD",
-          "price": "0.00",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-10-11T13:53:44-05:00"
-        },
-        "url": "https://www.theriothtx.com/events/yokes-jokes-saturday-brunch-comedy-show-2026-11-28130000",
-        "image": "/img/shows/Yolks-Jokes-Comedy-Brunch-6eba0f05-large-thumb.png",
-        "description": "Hot Breakfast. Cold Drinks. Big Laughs.Start your Saturday sunny side up with Yolks &amp; Jokes, The Riot&#39;s weekly comedy brunch! We&#39;re serving up a hilarious lineup of stand-up comedians alongside delicious hot breakfast, boozy brunch favorites, and plenty of laughs.Whether you&#39;re recovering from Friday night or kicking off your Saturday in style, we&#39;ve got everything you need for the perfect weekend brunch!Hot Breakfast Menu &ndash; Freshly prepared egg dishes, delicious paninis, hot pizzas, and more!Bloody Mary Menu &ndash; Spice up your morning with our lineup of Bloody Marys.Frozen Bellinis &amp; Mimosas &ndash; Because brunch deserves bubbles!Fresh Coffee &ndash; For those who need a little caffeine with their comedy.Cocktails &amp; Draft Beer &ndash; Full bar available for whatever your Saturday calls for.LIVE STAND-UP COMEDY &ndash; A rotating lineup of hilarious comedians bringing the laughs while you brunch!Bring your friends, grab a drink, order some breakfast, and enjoy a Saturday that&#39;s anything but ordinary.The Riot Comedy Club | 1925 Washington Ave, Houston, TXCome hungry. Leave laughing.All shows Ages 21 &amp; Up. Photo ID Required for Entry. Free Parking!--Looking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 6000 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
-        "organizer": {
-          "@type": "Organization",
-          "name": "The Riot Houston",
-          "url": "https://www.theriothtx.com"
-        },
-        "performer": [
-          {
-            "@type": "Person",
-            "name": "Andy Huggins"
-          },
-          {
-            "@type": "Person",
-            "name": "Kevin Iso"
-          },
-          {
-            "@type": "Person",
-            "name": "Tyler Groce"
-          },
-          {
-            "@type": "Person",
-            "name": "T. Sean Shannon"
-          },
-          {
-            "@type": "Person",
-            "name": "Mason James"
-          },
-          {
-            "@type": "Person",
-            "name": "Natia Simon"
-          }
-        ]
-      }
-    },
-    "https://www.theriothtx.com/events/yolks-jokes-sunday-funday-brunch-comedy-show-2026-11-29130000": {
-      "lastmod": "2026-11-27T08:29:00-06:00",
-      "node": {
-        "@context": "https://schema.org",
-        "@type": "ComedyEvent",
-        "name": "Yolks & Jokes - Sunday Funday Brunch Comedy Show! ",
-        "startDate": "2026-11-29T13:00:00-06:00",
-        "location": {
-          "@type": "Place",
-          "name": "The Riot Houston",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "1925 Washington Ave",
-            "addressLocality": "Houston",
-            "postalCode": "77007",
-            "addressRegion": "TX",
-            "addressCountry": "US"
-          }
-        },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.theriothtx.com/events/yolks-jokes-sunday-funday-brunch-comedy-show-2026-11-29130000",
-          "priceCurrency": "USD",
-          "price": "0.00",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-10-11T14:07:08-05:00"
-        },
-        "url": "https://www.theriothtx.com/events/yolks-jokes-sunday-funday-brunch-comedy-show-2026-11-29130000",
-        "image": "/img/shows/Yolks-Jokes-Sunday-Brunch-6ff50f17-large-thumb.png",
-        "description": "Start your Sunday sunny side up with Yolks &amp; Jokes, The Riot&#39;s weekly Sunday comedy brunch! We&#39;re serving up a hilarious lineup of stand-up comedians alongside delicious hot breakfast, boozy brunch favorites, and plenty of laughs.Whether you&#39;re recovering from Saturday night or wrapping up your weekend in style, we&#39;ve got everything you need for the perfect Sunday Funday!Hot Breakfast Menu &ndash; Freshly prepared egg dishes, delicious paninis, hot pizzas, and more!Bloody Mary Menu &ndash; Spice up your morning with our lineup of Bloody Marys.Frozen Bellinis &amp; Mimosas &ndash; Because brunch deserves bubbles!Fresh Coffee &ndash; For those who need a little caffeine with their comedy.Cocktails &amp; Draft Beer &ndash; Full bar available for whatever your Saturday calls for.LIVE STAND-UP COMEDY &ndash; A rotating lineup of hilarious comedians bringing the laughs while you brunch!Bring your friends, grab a drink, order some breakfast, and enjoy a Saturday that&#39;s anything but ordinary.The Riot Comedy Club | 1925 Washington Ave, Houston, TXCome hungry. Leave laughing.All shows Ages 21 &amp; Up. Photo ID Required for Entry. Free Parking!--Looking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 6000 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
-        "organizer": {
-          "@type": "Organization",
-          "name": "The Riot Houston",
-          "url": "https://www.theriothtx.com"
-        },
-        "performer": []
       }
     },
     "https://www.theriothtx.com/events/yokes-jokes-saturday-brunch-comedy-show-2026-12-05130000": {
@@ -7174,7 +7093,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-chinedu-hulu-fox-headlines-the-riot-comedy-club-2026-11-28160000": {
-      "lastmod": "2026-11-25T02:17:00-06:00",
+      "lastmod": "2026-11-28T12:41:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -7747,7 +7666,7 @@
       }
     },
     "https://www.theriothtx.com/events/secret-headliner-netflix-don-t-tell-comedy-headlines-the-riot-comedy-club": {
-      "lastmod": "2026-11-25T02:17:00-06:00",
+      "lastmod": "2026-11-28T01:03:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -7787,10 +7706,6 @@
           {
             "@type": "Person",
             "name": "Mason James"
-          },
-          {
-            "@type": "Person",
-            "name": "Brian Gendron"
           },
           {
             "@type": "Person",

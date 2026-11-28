@@ -3260,6 +3260,18 @@
       "model": "gpt-5.6-luna",
       "taxonomy": 2,
       "classified_at": "2026-11-27"
+    },
+    "c u next thursday comedy whow hosted by corlis & tess": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-11-28"
+    },
+    "janan & friends comedy showcase: saturday 8pm": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-11-28"
     }
   }
 }
