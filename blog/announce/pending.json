@@ -1,3 +1,20 @@
 {
-  "items": []
+  "generated_at": "2026-11-29T22:15:37.315Z",
+  "dry_run": false,
+  "items": [
+    {
+      "id": "cb7bd391d1414dc3",
+      "name": "Armando Anto (HULU, Amazon, Dry Bar, CBS) Headlines The Riot Comedy Club",
+      "performer_name": "Armando Anto",
+      "venue": "The Riot Comedy Club",
+      "date": "2027-02-27",
+      "ticket_url": "https://www.theriothtx.com/events/armando-anto-hulu-amazon-dry-bar-cbs-headlines-the-riot-comedy-club",
+      "files": {
+        "portrait": "2027-02-27-armando-anto-portrait.png",
+        "story": "2027-02-27-armando-anto-story.png"
+      },
+      "caption": "Dry Bar Comedy credits and appearances across Hulu, Amazon and CBS.\nArmando Anto performs at The Riot Comedy Club on February 27, 2027. His credits include Dry Bar Comedy, Hulu, Amazon and CBS. Tickets on sale now. Link in bio.\n\n#houstoncomedy #comedyhouston #standupcomedy #houston",
+      "confidence": 0.78
+    }
+  ]
 }
