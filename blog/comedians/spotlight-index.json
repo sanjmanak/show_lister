@@ -1,33 +1,11 @@
 {
-  "generated_at": "2026-11-24T02:22:51.206Z",
+  "generated_at": "2026-11-29T21:26:00.254Z",
   "source_manifests": [
-    "manifest-2026-11-23.json",
     "manifest-2026-11-30.json",
     "manifest-2026-12-07.json",
     "manifest-2026-12-14.json"
   ],
   "posts": [
-    {
-      "date": "2026-11-25",
-      "comedianName": "Ali Siddiq",
-      "slug": "ali-siddiq-houston-improv-2026-11-25",
-      "wpLink": "https://comedyhouston.com/comedians/ali-siddiq/",
-      "venue": "Houston Improv"
-    },
-    {
-      "date": "2026-11-27",
-      "comedianName": "Michael Blackson",
-      "slug": "michael-blackson-houston-improv-2026-11-27",
-      "wpLink": "https://comedyhouston.com/comedians/michael-blackson/",
-      "venue": "Houston Improv"
-    },
-    {
-      "date": "2026-11-27",
-      "comedianName": "Ron Taylor",
-      "slug": "ron-taylor-punch-line-houston-2026-11-27",
-      "wpLink": "https://comedyhouston.com/comedians/ron-taylor/",
-      "venue": "Punch Line Houston"
-    },
     {
       "date": "2026-12-02",
       "comedianName": "Boyacoman",

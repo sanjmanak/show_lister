@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-24T02:22:51.208Z",
+  "generated_at": "2026-11-29T21:26:00.260Z",
   "comedians": [
     {
       "slug": "abby-govindan",
@@ -21,7 +21,7 @@
       ],
       "wpLink": "https://comedyhouston.com/comedians/ali-siddiq/",
       "legacy_slugs": [],
-      "next_show": "2026-11-25"
+      "next_show": null
     },
     {
       "slug": "alonzo-bodden",
@@ -383,7 +383,7 @@
       ],
       "wpLink": "https://comedyhouston.com/comedians/michael-blackson/",
       "legacy_slugs": [],
-      "next_show": "2026-11-27"
+      "next_show": "2026-11-29"
     },
     {
       "slug": "michael-rowland",
@@ -507,7 +507,7 @@
       ],
       "wpLink": "https://comedyhouston.com/comedians/ron-taylor/",
       "legacy_slugs": [],
-      "next_show": "2026-11-27"
+      "next_show": "2026-11-29"
     },
     {
       "slug": "sarper-guven",
