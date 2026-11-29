@@ -1,22 +1,6 @@
 {
- "updated": "2026-11-28T20:58:16.356Z",
+ "updated": "2026-11-29T04:00:21.556Z",
  "announcements": [
-  {
-   "id": "a18605679c540229",
-   "name": "$2 BILL Two Dollar Comedy Show every Wednesday!",
-   "venue": "The Secret Group",
-   "date": "2026-12-23",
-   "time": "8:00 PM",
-   "price_min": 5.36,
-   "price_max": 5.36,
-   "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1192637134%2F3558237521%2F1%2Foriginal.20260903-234123?auto=format%2Ccompress&q=75&sharp=10&s=93f8262e1563e28c879354e3f44335de",
-   "ticket_url": "https://www.eventbrite.com/e/2-bill-two-dollar-comedy-show-every-wednesday-tickets-2005245143203",
-   "source": "eventbrite",
-   "notable": false,
-   "tier": null,
-   "notable_reason": "title pattern",
-   "first_seen": "2026-11-24T00:52:57.073Z"
-  },
   {
    "id": "de58c01da97c6883",
    "name": "Master Debaters",
@@ -238,7 +222,7 @@
    "source": "ticketmaster",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 4d out (min 14)",
+   "notable_reason": "only 3d out (min 14)",
    "first_seen": "2026-11-24T23:13:45.348Z"
   },
   {
@@ -254,7 +238,7 @@
    "source": "donttellcomedy",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 13d out (min 14)",
+   "notable_reason": "only 12d out (min 14)",
    "first_seen": "2026-11-24T23:13:45.348Z"
   },
   {
@@ -2574,7 +2558,7 @@
    "source": "standuptix",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 4d out (min 14)",
+   "notable_reason": "only 3d out (min 14)",
    "first_seen": "2026-11-25T22:35:29.871Z"
   },
   {
@@ -2590,7 +2574,7 @@
    "source": "standuptix",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 11d out (min 14)",
+   "notable_reason": "only 10d out (min 14)",
    "first_seen": "2026-11-25T22:35:29.871Z"
   },
   {
@@ -2862,7 +2846,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 4d out (min 14)",
+   "notable_reason": "only 3d out (min 14)",
    "first_seen": "2026-11-27T22:01:43.124Z"
   },
   {
@@ -2878,7 +2862,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 11d out (min 14)",
+   "notable_reason": "only 10d out (min 14)",
    "first_seen": "2026-11-27T22:01:43.124Z"
   },
   {
@@ -3102,7 +3086,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "title pattern",
+   "notable_reason": "only 13d out (min 14)",
    "first_seen": "2026-11-28T20:58:16.356Z"
   },
   {
@@ -3200,6 +3184,22 @@
    "tier": null,
    "notable_reason": "title pattern",
    "first_seen": "2026-11-28T20:58:16.356Z"
+  },
+  {
+   "id": "e99926c2e77beb48",
+   "name": "Denny Love",
+   "venue": "Punch Line Houston",
+   "date": "2027-02-26",
+   "time": "7:00 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://s1.ticketm.net/dam/a/f92/e1c2e781-7d2e-4630-ab16-df685704af92_SOURCE",
+   "ticket_url": "https://www.ticketmaster.com/denny-love-houston-texas-02-26-2027/event/3A00656AC7AC55DA",
+   "source": "ticketmaster",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2026-11-29T04:00:21.556Z"
   }
  ]
 }
