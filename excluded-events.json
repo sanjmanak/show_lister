@@ -1,6 +1,6 @@
 {
   "_readme": "Events removed by config/filters.json at the last fetch. Review for false positives; edit the config to adjust.",
-  "last_updated": "2026-11-29T21:18:20.863Z",
+  "last_updated": "2026-11-30T04:32:59.186Z",
   "total_excluded": 19,
   "events": [
     {

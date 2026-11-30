@@ -1,22 +1,6 @@
 {
- "updated": "2026-11-29T21:20:49.246Z",
+ "updated": "2026-11-30T04:35:24.333Z",
  "announcements": [
-  {
-   "id": "69a8b89662d14cae",
-   "name": "The Best of the Secret Group Comedy Showcase 7pm",
-   "venue": "The Secret Group",
-   "date": "2026-12-26",
-   "time": "7:00 PM",
-   "price_min": 18.06,
-   "price_max": 21.51,
-   "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198513717%2F284483032458%2F1%2Foriginal.20230724-165709?auto=format%2Ccompress&q=75&sharp=10&s=4a94cfbde7e79e79f6bc8756c821f95d",
-   "ticket_url": "https://www.eventbrite.com/e/the-best-of-the-secret-group-comedy-showcase-7pm-tickets-2005246621625",
-   "source": "eventbrite",
-   "notable": false,
-   "tier": null,
-   "notable_reason": "title pattern",
-   "first_seen": "2026-11-24T00:52:57.073Z"
-  },
   {
    "id": "a9e3a9f4ab3213ee",
    "name": "The Best of the Secret Group Comedy Showcase 9pm",
@@ -126,7 +110,7 @@
    "source": "ticketmaster",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 3d out (min 14)",
+   "notable_reason": "only 2d out (min 14)",
    "first_seen": "2026-11-24T23:13:45.348Z"
   },
   {
@@ -142,7 +126,7 @@
    "source": "donttellcomedy",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 12d out (min 14)",
+   "notable_reason": "only 11d out (min 14)",
    "first_seen": "2026-11-24T23:13:45.348Z"
   },
   {
@@ -2462,7 +2446,7 @@
    "source": "standuptix",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 3d out (min 14)",
+   "notable_reason": "only 2d out (min 14)",
    "first_seen": "2026-11-25T22:35:29.871Z"
   },
   {
@@ -2478,7 +2462,7 @@
    "source": "standuptix",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 10d out (min 14)",
+   "notable_reason": "only 9d out (min 14)",
    "first_seen": "2026-11-25T22:35:29.871Z"
   },
   {
@@ -2750,7 +2734,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 3d out (min 14)",
+   "notable_reason": "only 2d out (min 14)",
    "first_seen": "2026-11-27T22:01:43.124Z"
   },
   {
@@ -2766,7 +2750,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 10d out (min 14)",
+   "notable_reason": "only 9d out (min 14)",
    "first_seen": "2026-11-27T22:01:43.124Z"
   },
   {
@@ -2990,7 +2974,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 13d out (min 14)",
+   "notable_reason": "only 12d out (min 14)",
    "first_seen": "2026-11-28T20:58:16.356Z"
   },
   {
@@ -3200,6 +3184,22 @@
    "tier": null,
    "notable_reason": "title pattern",
    "first_seen": "2026-11-29T21:20:49.246Z"
+  },
+  {
+   "id": "771a274e854ce589",
+   "name": "Denny Love",
+   "venue": "Punch Line Houston",
+   "date": "2027-02-27",
+   "time": "7:00 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://s1.ticketm.net/dam/a/f92/e1c2e781-7d2e-4630-ab16-df685704af92_SOURCE",
+   "ticket_url": "https://www.ticketmaster.com/denny-love-houston-texas-02-27-2027/event/3A00656AC7BE5619",
+   "source": "ticketmaster",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2026-11-30T04:35:24.333Z"
   }
  ]
 }
