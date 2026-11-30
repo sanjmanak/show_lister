@@ -1,34 +1,26 @@
 {
   "posted": [
     {
-      "slug": "ali-siddiq-houston-improv-2026-11-25",
-      "comedianName": "Ali Siddiq",
-      "igFeedMediaId": "18648260743043174",
-      "igStoryMediaId": "18136927735749334",
-      "fbFeedPostId": "1469835971907810",
-      "fbStoryPostId": "1114785348034896",
-      "postedAt": "2026-11-23T15:06:17.290Z"
-    },
-    {
-      "slug": "ron-taylor-punch-line-houston-2026-11-27",
-      "comedianName": "Ron Taylor",
-      "igFeedMediaId": "18119044613603585",
-      "igStoryMediaId": "17993595695867763",
-      "fbFeedPostId": "1470339965190744",
-      "fbStoryPostId": "1791066415307536",
-      "postedAt": "2026-11-24T03:01:12.677Z"
-    },
-    {
-      "slug": "michael-blackson-houston-improv-2026-11-27",
-      "comedianName": "Michael Blackson",
-      "igFeedMediaId": "18389157220229761",
-      "igStoryMediaId": "18186110806423899",
-      "fbFeedPostId": "1470915588466515",
-      "fbStoryPostId": "1100699722955265",
-      "postedAt": "2026-11-24T15:03:08.423Z"
+      "slug": "keropi-snchez-punch-line-houston-2026-12-02",
+      "comedianName": "Keropi Sánchez",
+      "igFeedMediaId": "18476664985186245",
+      "igStoryMediaId": "18078607778782450",
+      "fbFeedPostId": "1477279644496776",
+      "fbStoryPostId": "1177068761950513",
+      "postedAt": "2026-11-30T15:56:09.912Z"
     }
   ],
-  "week_range": "November 23 – November 29, 2026",
-  "manifest_version": 1793661143860,
-  "cleanup_queue": []
+  "week_range": "November 30 – December 6, 2026",
+  "manifest_version": 1794268468867,
+  "cleanup_queue": [
+    {
+      "slug": "keropi-snchez-punch-line-houston-2026-12-02",
+      "comedianName": "Keropi Sánchez",
+      "igFeedMediaId": "18476664985186245",
+      "igStoryMediaId": "18078607778782450",
+      "fbFeedPostId": "1477279644496776",
+      "fbStoryPostId": "1177068761950513",
+      "postedAt": "2026-11-30T15:56:09.912Z"
+    }
+  ]
 }
