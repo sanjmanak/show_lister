@@ -1,3 +1,20 @@
 {
-  "items": []
+  "generated_at": "2026-12-01T06:03:01.370Z",
+  "dry_run": false,
+  "items": [
+    {
+      "id": "b1bba9d0e82cfed0",
+      "name": "Comedian Caleb Synan (Conan, Comedy Central) Headlines The Riot Houston",
+      "performer_name": "Caleb Synan",
+      "venue": "The Riot Comedy Club",
+      "date": "2027-01-03",
+      "ticket_url": "https://www.theriothtx.com/events/comedian-caleb-synan-conan-comedy-central-headlines-the-riot-houston",
+      "files": {
+        "portrait": "2027-01-03-caleb-synan-portrait.png",
+        "story": "2027-01-03-caleb-synan-story.png"
+      },
+      "caption": "The Conan and Comedy Central stand-up is working out new material on the road.\nCaleb Synan performs at The Riot Comedy Club on January 3, 2027, at 8 PM. Tickets on sale now. Link in bio.\n\n#houstoncomedy #comedyhouston #standupcomedy #houston",
+      "confidence": 0.94
+    }
+  ]
 }
