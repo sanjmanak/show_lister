@@ -3284,6 +3284,82 @@
       "model": "gpt-5.6-luna",
       "taxonomy": 2,
       "classified_at": "2026-11-29"
+    },
+    "kerwin claiborne": {
+      "tags": [
+        "black-comedy"
+      ],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-01"
+    },
+    "clownvis presley": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-01"
+    },
+    "the capricorn birthday comedy bash": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-01"
+    },
+    "the best of tsg headliner series - lotto marie": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-01"
+    },
+    "the best of tsg headliner series - ben jackson": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-01"
+    },
+    "the best of tsg headliner series - ruben medina": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-01"
+    },
+    "new years eve comedy showcase - 7pm": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-01"
+    },
+    "new years eve comedy showcase - 9pm": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-01"
+    },
+    "2027 comedy countdown: new years eve comedy showcase": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-01"
+    },
+    "the end of the world: new year's eve bash at the secret group!": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-01"
+    },
+    "comedian caleb synan (conan, comedy central) headlines the riot houston": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-01"
+    },
+    "ify nwadiwe (comedy central) headlines the riot comedy club": {
+      "tags": [
+        "black-comedy"
+      ],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-01"
     }
   }
 }
