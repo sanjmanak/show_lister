@@ -1,75 +1,117 @@
 {
-  "generated_at": "2026-11-24T02:09:25.931Z",
-  "week_range": "November 23 – November 29, 2026",
+  "generated_at": "2026-12-01T05:44:40.067Z",
+  "week_range": "November 30 – December 6, 2026",
   "comedians": [
     {
-      "name": "Michael Blackson",
-      "displayName": "Michael Blackson",
+      "name": "Chris Tucker",
+      "displayName": "Chris Tucker",
       "names": [
-        "Michael Blackson"
+        "Chris Tucker"
       ],
-      "show": "Michael Blackson",
+      "show": "Chris Tucker",
+      "venue": "Smart Financial Centre at Sugar Land",
+      "date": "2026-12-05",
+      "eventKey": "christucker@smartfinancialcentreatsugarland",
+      "imageUrl": "https://s1.ticketm.net/dam/a/26b/11dd5cf7-5af4-44a6-992b-94a613c7b26b_SOURCE",
+      "displayImage": "https://s1.ticketm.net/dam/a/26b/11dd5cf7-5af4-44a6-992b-94a613c7b26b_SOURCE",
+      "imageSource": "event"
+    },
+    {
+      "name": "Bruce Bruce",
+      "displayName": "Bruce Bruce",
+      "names": [
+        "Bruce Bruce"
+      ],
+      "show": "Bruce Bruce *New Material*",
       "venue": "Houston Improv",
-      "date": "2026-11-27",
-      "eventKey": "michaelblackson@houstonimprov",
-      "imageUrl": "https://s1.ticketm.net/dam/a/2d8/9d31340e-beb9-4944-b62f-707ff186d2d8_SOURCE",
-      "displayImage": "https://s1.ticketm.net/dam/a/2d8/9d31340e-beb9-4944-b62f-707ff186d2d8_SOURCE",
+      "date": "2026-12-04",
+      "eventKey": "brucebrucenewmaterial@houstonimprov",
+      "imageUrl": "https://s1.ticketm.net/dam/a/535/38a2e26c-ef49-4bf9-98cf-855fb164b535_SOURCE",
+      "displayImage": "https://s1.ticketm.net/dam/a/535/38a2e26c-ef49-4bf9-98cf-855fb164b535_SOURCE",
       "imageSource": "event"
     },
     {
-      "name": "Ali Siddiq",
-      "displayName": "Ali Siddiq",
+      "name": "Boyacoman",
+      "displayName": "Boyacoman",
       "names": [
-        "Ali Siddiq"
+        "Boyacoman"
       ],
-      "show": "Ali Siddiq",
+      "show": "Boyacoman (En Espa¢±Ol)",
       "venue": "Houston Improv",
-      "date": "2026-11-25",
-      "eventKey": "alisiddiqpresentsthejiveturkeys@houstonimprov",
-      "imageUrl": "https://s1.ticketm.net/dam/a/8b9/0a83a81b-0da6-4434-9b7d-4e59027c58b9_SOURCE",
-      "displayImage": "https://s1.ticketm.net/dam/a/8b9/0a83a81b-0da6-4434-9b7d-4e59027c58b9_SOURCE",
-      "imageSource": "event"
+      "date": "2026-12-02",
+      "eventKey": "boyacomanenespaol@houstonimprov",
+      "imageUrl": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "displayImage": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20200%20200%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237c5cff%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ff4d6a%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22200%22%20height%3D%22200%22%20fill%3D%22url(%23g)%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2280%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%3EB%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "imageSource": "initials"
     },
     {
-      "name": "Ron Taylor",
-      "displayName": "Ron Taylor",
+      "name": "Dale Elliott Jr.",
+      "displayName": "Dale Elliott Jr.",
       "names": [
-        "Ron Taylor"
+        "Dale Elliott Jr."
       ],
-      "show": "Ron Taylor",
+      "show": "Dale Elliott Jr.",
+      "venue": "Houston Improv",
+      "date": "2026-12-03",
+      "eventKey": "daleelliottjr@houstonimprov",
+      "imageUrl": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "displayImage": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20200%20200%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237c5cff%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ff4d6a%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22200%22%20height%3D%22200%22%20fill%3D%22url(%23g)%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2280%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%3EDE%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "imageSource": "initials"
+    },
+    {
+      "name": "Keropi Sánchez",
+      "displayName": "Keropi Sánchez",
+      "names": [
+        "Keropi Sánchez"
+      ],
+      "show": "Keropi Sánchez: Remastered (En Español)",
       "venue": "Punch Line Houston",
-      "date": "2026-11-27",
-      "eventKey": "rontaylor@punchlinehouston",
-      "imageUrl": "https://s1.ticketm.net/dam/a/2a8/a0820ae5-7051-4f46-99d4-8cdc1a85e2a8_SOURCE",
-      "displayImage": "https://s1.ticketm.net/dam/a/2a8/a0820ae5-7051-4f46-99d4-8cdc1a85e2a8_SOURCE",
+      "date": "2026-12-02",
+      "eventKey": "keropisnchezremasteredenespaol@punchlinehouston",
+      "imageUrl": "https://s1.ticketm.net/dam/a/01b/b75866c2-2fa2-4848-a408-5b75385ee01b_SOURCE",
+      "displayImage": "https://s1.ticketm.net/dam/a/01b/b75866c2-2fa2-4848-a408-5b75385ee01b_SOURCE",
       "imageSource": "event"
     },
     {
-      "name": "Lotto Marie",
-      "displayName": "Lotto Marie",
+      "name": "Calimar White",
+      "displayName": "Calimar White",
       "names": [
-        "Lotto Marie"
+        "Calimar White"
       ],
-      "show": "Lotto Marie & Friends",
+      "show": "Calimar White: The Separation Tour ",
       "venue": "Punch Line Houston",
-      "date": "2026-11-25",
-      "eventKey": "lottomariefriends@punchlinehouston",
-      "imageUrl": "https://s1.ticketm.net/dam/a/17e/96f709dc-16d2-4942-b1fa-bf263613317e_SOURCE",
-      "displayImage": "https://s1.ticketm.net/dam/a/17e/96f709dc-16d2-4942-b1fa-bf263613317e_SOURCE",
+      "date": "2026-12-06",
+      "eventKey": "calimarwhitetheseparationtour@punchlinehouston",
+      "imageUrl": "https://s1.ticketm.net/dam/a/565/5eb4dc18-f424-44b1-9f03-8bdc560f5565_SOURCE",
+      "displayImage": "https://s1.ticketm.net/dam/a/565/5eb4dc18-f424-44b1-9f03-8bdc560f5565_SOURCE",
       "imageSource": "event"
     },
     {
-      "name": "Chinedu Unaka",
-      "displayName": "Chinedu Unaka",
+      "name": "Michael Yo",
+      "displayName": "Michael Yo",
       "names": [
-        "Chinedu Unaka"
+        "Michael Yo"
       ],
-      "show": "Comedian Chinedu (Hulu, FOX) Headlines The Riot Comedy Club",
-      "venue": "The Riot Comedy Club",
-      "date": "2026-11-28",
-      "eventKey": "comedianchineduhulufoxheadlinestheriotcomedyclub@theriotcomedyclub",
-      "imageUrl": "https://www.theriothtx.com/img/events/IMG-0500-7d7a0775-large-thumb.png",
-      "displayImage": "https://www.theriothtx.com/img/events/IMG-0500-7d7a0775-large-thumb.png",
+      "show": "Michael Yo",
+      "venue": "Punch Line Houston",
+      "date": "2026-12-04",
+      "eventKey": "michaelyo@punchlinehouston",
+      "imageUrl": "https://s1.ticketm.net/dam/a/730/0089dec7-eae1-4324-81bf-9f50edde7730_SOURCE",
+      "displayImage": "https://s1.ticketm.net/dam/a/730/0089dec7-eae1-4324-81bf-9f50edde7730_SOURCE",
+      "imageSource": "event"
+    },
+    {
+      "name": "Raambo2funny",
+      "displayName": "Raambo2funny",
+      "names": [
+        "Raambo2funny"
+      ],
+      "show": "The Best of TSG Headliner Series - Raambo2funny",
+      "venue": "The Secret Group",
+      "date": "2026-12-03",
+      "eventKey": "thebestoftsgheadlinerseriesraambo2funny@thesecretgroup",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1176743871%2F3558237521%2F1%2Foriginal.20260205-024409?auto=format%2Ccompress&q=75&sharp=10&s=70e5049026424875ceb7fb9cbafc7ae9",
+      "displayImage": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1176743871%2F3558237521%2F1%2Foriginal.20260205-024409?auto=format%2Ccompress&q=75&sharp=10&s=70e5049026424875ceb7fb9cbafc7ae9",
       "imageSource": "event"
     }
   ]
