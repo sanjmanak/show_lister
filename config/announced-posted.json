@@ -658,9 +658,10 @@
       "date": "2027-01-08",
       "posted_at": "2026-11-24T02:33:06.294Z",
       "mode": "reel",
-      "ig_media_id": "18103573733678570",
-      "ig_story_id": "18030001109860423",
-      "fb_post_id": "1470322321859175"
+      "ig_media_id": null,
+      "ig_story_id": null,
+      "fb_post_id": null,
+      "pruned_at": "2026-12-01T06:03:39.082Z"
     },
     {
       "id": "6606061ae695239a",
@@ -685,6 +686,18 @@
       "ig_media_id": "17881516776566785",
       "ig_story_id": "18493926163128465",
       "fb_post_id": "1476530231238384"
+    },
+    {
+      "id": "b1bba9d0e82cfed0",
+      "name": "Comedian Caleb Synan (Conan, Comedy Central) Headlines The Riot Houston",
+      "performer_name": "Caleb Synan",
+      "venue": "The Riot Comedy Club",
+      "date": "2027-01-03",
+      "posted_at": "2026-12-01T06:03:06.242Z",
+      "mode": "image",
+      "ig_media_id": "18079853645741882",
+      "ig_story_id": "18112618016279842",
+      "fb_post_id": "1477855147772559"
     }
   ],
   "skipped": [
