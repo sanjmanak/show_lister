@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T21:26:00.244Z",
+  "updated_at": "2026-12-01T05:53:32.098Z",
   "comedians": [
     {
       "slug": "abby-govindan",
@@ -1248,6 +1248,42 @@
       "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/11/leanne-morgan-houston.jpg"
     },
     {
+      "slug": "lemaire-lee",
+      "name": "LeMaire Lee",
+      "match": [
+        "lemaire lee"
+      ],
+      "status": "live",
+      "created_at": "2026-12-01T05:50:56.147Z",
+      "profile_written_at": "2026-12-01T05:51:53.048Z",
+      "profile_html": "<p>LeMaire Lee was born in Detroit, worked the Philadelphia comedy scene, and later based himself in Austin, according to his <a href=\"https://www.ticketmaster.ca/lemaire-lee-tickets/artist/4345544?tt_scene=anchor_view\">Ticketmaster biography</a>.</p>\n\n<p>Lee produces <em>Matt and Shane’s Secret Podcast</em> and appeared on its 2026 Episode 618, “Officer LeMaire,” with Charles Blyzniuk. He has also appeared on <a href=\"https://art19.com/shows/real-ass-podcast-2/episodes/220442d4-e589-42a9-9fdb-a18f0e0e7ba7\"><em>RAP</em></a>, <em>Big Natural Podcast</em>, and <em>Bucked Up With Sam Buck</em>.</p>\n\n<p>IMDb credits Lee in two 2021 episodes of <a href=\"https://www.imdb.com/name/nm7122751/\"><em>Gilly and Keeves</em></a> as Fat Matrix and Guest. He is also credited in the 2020 series <em>WoW, It’s Live!</em>.</p>\n\n<p>He hosts PITM with Andy Malafarina and Nate Marshall.</p>",
+      "research_json": "{\n  \"full_name\": \"LeMaire Lee\",\n  \"hometown\": \"Detroit, Michigan\",\n  \"career_start_year\": null,\n  \"specials\": [],\n  \"podcast_appearances\": [\n    {\n      \"show\": \"Matt and Shane's Secret Podcast\",\n      \"year_approx\": 2026\n    },\n    {\n      \"show\": \"RAP\",\n      \"year_approx\": 2026\n    },\n    {\n      \"show\": \"Big Natural Podcast\",\n      \"year_approx\": 2026\n    },\n    {\n      \"show\": \"Bucked Up With Sam Buck\",\n      \"year_approx\": 2024\n    }\n  ],\n  \"tv_appearances\": [\n    {\n      \"show\": \"Gilly and Keeves\",\n      \"context\": \"IMDb credits Lee as an actor in two 2021 episodes, including roles listed as Fat Matrix and Guest.\"\n    },\n    {\n      \"show\": \"WoW, It's Live!\",\n      \"context\": \"IMDb credits Lee as an actor in the 2020 TV series.\"\n    }\n  ],\n  \"comedy_style\": {\n    \"tone\": \"\",\n    \"structure\": \"\",\n    \"recurring_themes\": [],\n    \"comparable_to\": \"\"\n  },\n  \"live_reputation\": \"\",\n  \"recent_activity_2025_2026\": \"Lee's official site listed him on the December 1, 2026 Optimum Noctis bill at The Creek & The Cave in Austin. The site also listed December 2026 headlining dates at Punch Line Houston and Punch Line Irving. In 2026, he appeared on Matt and Shane's Secret Podcast, RAP, and Big Natural Podcast.\",\n  \"recent_hook\": {\n    \"summary\": \"Lee's official website listed a December 1, 2026 appearance at Optimum Noctis at The Creek & The Cave in Austin, Texas, with additional December dates at Punch Line Houston and Punch Line Irving.\",\n    \"quote\": \"\",\n    \"source_publication\": \"LeMaire Lee official website\",\n    \"source_url\": \"https://lemairelee.fun/\",\n    \"date\": \"2026-12-01\"\n  },\n  \"instagram_handle\": \"@lemairelee\",\n  \"notable_bits_or_quotes\": [],\n  \"unverifiable_claims_to_avoid\": [\n    \"A specific year in which Lee began performing stand-up.\",\n    \"Claims that he has released a full-length comedy special; no verified special title was located.\",\n    \"Claims that he is a regular performer at Comedy Mothership; this appeared in a secondary local-comedy listing but was not independently verified through an official Mothership source.\",\n    \"Claims that he attended the Art Institute of Philadelphia; this appeared on a Backstage profile but was not independently verified.\",\n    \"Claims that he co-hosts Alt Black Podcast; this appeared on a venue profile but was not independently verified.\",\n    \"Claims assigning a definitive comedy style, influences, or direct comedian comparisons.\"\n  ],\n  \"background_story\": \"Ticketmaster's artist biography says Lee was born in Detroit, Michigan, worked his way up through the Philadelphia comedy scene, and is based in Austin, Texas. The same biography identifies him as host of PITM (Panties in the Mouth) with Andy Malafarina and Nate Marshall and as a producer on Matt and Shane's Secret Podcast.\",\n  \"source_urls\": [\n    {\n      \"label\": \"LeMaire Lee official website\",\n      \"url\": \"https://lemairelee.fun/\"\n    },\n    {\n      \"label\": \"Ticketmaster artist page\",\n      \"url\": \"https://www.ticketmaster.ca/lemaire-lee-tickets/artist/4345544?tt_scene=anchor_view\"\n    },\n    {\n      \"label\": \"IMDb\",\n      \"url\": \"https://www.imdb.com/name/nm7122751/\"\n    },\n    {\n      \"label\": \"Matt and Shane's Secret Podcast — Ep. 618\",\n      \"url\": \"https://podcasts.apple.com/us/podcast/ep-618-officer-lemaire-feat-charles-blyzniuk-lemaire-lee/id1177068388?i=1000771395030\"\n    },\n    {\n      \"label\": \"RAP — Episode 1251\",\n      \"url\": \"https://art19.com/shows/real-ass-podcast-2/episodes/220442d4-e589-42a9-9fdb-a18f0e0e7ba7\"\n    },\n    {\n      \"label\": \"Big Natural Podcast — Episode 50\",\n      \"url\": \"https://www.youtube.com/watch?v=soEyYkt3EyY\"\n    }\n  ]\n}",
+      "sameAs": [
+        "https://www.imdb.com/name/nm7122751/",
+        "https://www.youtube.com/watch?v=soEyYkt3EyY",
+        "https://www.instagram.com/lemairelee/"
+      ],
+      "instagramHandle": "@lemairelee",
+      "imageUrl": "https://s1.ticketm.net/dam/a/f2f/44e51e76-cdfc-43d2-a33d-18f648b58f2f_SOURCE",
+      "wpPageId": 2371,
+      "wpLink": "https://comedyhouston.com/comedians/lemaire-lee/",
+      "wpImageMediaId": 2370,
+      "legacy_slugs": [],
+      "shows": [
+        {
+          "date": "2026-12-23",
+          "venue": "Punch Line Houston",
+          "time": "7:30 PM",
+          "name": "LeMaire Lee",
+          "ticket_url": "https://www.ticketmaster.com/lemaire-lee-houston-texas-12-23-2026/event/3A00651FC275FA9F",
+          "event_id": "c8f67fb80244a583",
+          "image_url": "https://s1.ticketm.net/dam/a/f2f/44e51e76-cdfc-43d2-a33d-18f648b58f2f_SOURCE"
+        }
+      ],
+      "archived_at": null,
+      "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/12/lemaire-lee-houston.png"
+    },
+    {
       "slug": "liz-faublas-wallace",
       "name": "Liz Faublas-Wallace",
       "match": [
@@ -2081,6 +2117,52 @@
       ],
       "archived_at": null,
       "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/10/tony-hinchcliffe-houston.jpg"
+    },
+    {
+      "slug": "usama-siddiquee",
+      "name": "Usama Siddiquee",
+      "match": [
+        "usama siddiquee"
+      ],
+      "status": "live",
+      "created_at": "2026-12-01T05:52:15.108Z",
+      "profile_written_at": "2026-12-01T05:53:26.016Z",
+      "profile_html": "<p><a href=\"https://variety.com/lists/variety-10-comics-to-watch-2026/\">Variety named Usama Siddiquee one of its 10 Comics to Watch</a>, calling him “undeniable” and “here to stay.” His act runs on personal stories, quick act-outs, and densely packed punchlines.</p>\n\n<p>His <a href=\"https://www.youtube.com/watch?v=H3NH-WEGUGI\">Don’t Tell Comedy half-hour, <em>Usama Bin Laughin’</em></a>, covers growing up Muslim in Texas, dating, condoms, and getting kicked off <em>America’s Got Talent</em>. Plano is his hometown.</p>\n\n<p>Siddiquee made his late-night debut on <a href=\"https://www.youtube.com/watch?v=zSccgGIVDlc\"><em>The Late Show with Stephen Colbert</em></a> with “Here’s The Issue With Brown Sex Symbols In America.” He was also a top-two finalist on Netflix’s <a href=\"https://www.netflix.com/tudum/articles/funny-af-season-1-cast-instagrams-finalists\"><em>Funny AF with Kevin Hart</em></a> and appeared on <em>America’s Got Talent</em>.</p>",
+      "research_json": "{\n  \"full_name\": \"Usama Siddiquee\",\n  \"hometown\": \"Plano, Texas\",\n  \"career_start_year\": null,\n  \"specials\": [\n    {\n      \"title\": \"Usama Bin Laughin'\",\n      \"platform\": \"Don't Tell Comedy on YouTube\",\n      \"year\": 2025\n    }\n  ],\n  \"podcast_appearances\": [\n    {\n      \"show\": \"Eating While Broke\",\n      \"year_approx\": 2026\n    },\n    {\n      \"show\": \"The Wayback with Ryan Sickler\",\n      \"year_approx\": 2026\n    },\n    {\n      \"show\": \"The Martin Amini Show / Room 808\",\n      \"year_approx\": 2026\n    }\n  ],\n  \"tv_appearances\": [\n    {\n      \"show\": \"The Late Show with Stephen Colbert\",\n      \"context\": \"Performed stand-up in his late-night debut in 2024.\"\n    },\n    {\n      \"show\": \"America's Got Talent\",\n      \"context\": \"Competitor on the 2020 season.\"\n    },\n    {\n      \"show\": \"Funny AF with Kevin Hart\",\n      \"context\": \"Netflix comedy-competition finalist; his official bio describes him as a top-two finalist.\"\n    },\n    {\n      \"show\": \"Inventing Anna\",\n      \"context\": \"Actor; credited as Ron Wheaton.\"\n    },\n    {\n      \"show\": \"And Just Like That...\",\n      \"context\": \"Actor appearance.\"\n    },\n    {\n      \"show\": \"Awkwafina Is Nora from Queens\",\n      \"context\": \"Actor appearance.\"\n    },\n    {\n      \"show\": \"Better Things\",\n      \"context\": \"Actor; credited as TaskRabbit in one episode.\"\n    },\n    {\n      \"show\": \"BET's 50 Central\",\n      \"context\": \"Official bio identifies it as his stand-up television debut.\"\n    }\n  ],\n  \"comedy_style\": {\n    \"tone\": \"High-energy, rapid-fire, and personal.\",\n    \"structure\": \"Stand-up built from autobiographical stories and observations, with act-outs and densely paced punchlines.\",\n    \"recurring_themes\": [\n      \"Growing up Muslim in Texas\",\n      \"Family and immigrant-family expectations\",\n      \"Religion\",\n      \"Dating and sex\",\n      \"Cultural identity\",\n      \"His America’s Got Talent experience\"\n    ],\n    \"comparable_to\": \"\"\n  },\n  \"live_reputation\": \"His official bio describes the act as energetic, intelligent, and delivered with rapid-fire charisma. In Variety's 2026 Comics to Watch package, Hasan Minhaj called him a \\\"true comic's comic\\\" and praised his stage charisma and act-outs.\",\n  \"recent_activity_2025_2026\": \"He released the half-hour Don't Tell Comedy special Usama Bin Laughin' on YouTube on March 21, 2025; was a top-two finalist on Netflix's Funny AF with Kevin Hart; appeared on several 2026 podcasts; and was named to Variety's 10 Comics to Watch for 2026, with a related New York Comedy Festival showcase on November 12, 2026.\",\n  \"recent_hook\": {\n    \"summary\": \"Variety named Siddiquee one of its 10 Comics to Watch for 2026. The recognition was paired with a November 12, 2026 New York Comedy Festival showcase.\",\n    \"quote\": \"Usama is undeniable, and he's here to stay.\",\n    \"source_publication\": \"Variety\",\n    \"source_url\": \"https://variety.com/lists/variety-10-comics-to-watch-2026/\",\n    \"date\": \"2026-11-04\"\n  },\n  \"instagram_handle\": \"@UsamaStandsUp\",\n  \"notable_bits_or_quotes\": [\n    {\n      \"title\": \"Here's The Issue With Brown Sex Symbols In America\",\n      \"context\": \"Title of his February 6, 2024 Late Show with Stephen Colbert stand-up performance.\"\n    },\n    {\n      \"title\": \"Usama Bin Laughin'\",\n      \"context\": \"His 2025 Don't Tell Comedy half-hour special includes material about growing up Muslim in Texas, dating, condoms, and being kicked off America's Got Talent.\"\n    }\n  ],\n  \"unverifiable_claims_to_avoid\": [\n    \"That he was born in Canada to Bangladeshi parents; this appeared in secondary coverage but was not independently verified from a primary or authoritative biographical source.\",\n    \"That his first-ever open-mic set was specifically in August 2011 and that Nimesh Patel persuaded him to perform; this was reported by a secondary outlet citing an unavailable student-newspaper source.\",\n    \"That he has completed a supporting role in the unreleased Netflix comedy Best of the Best; this appears in promotional biographies but could not be independently confirmed from Netflix or an on-record production source.\",\n    \"Additional filmography claims from fan wikis, including appearances in Critically Ashamed, New Heights, Work Related, and The New Yorker: Shorts & Murmurs, should not be used without direct credit verification.\"\n  ],\n  \"background_story\": \"Siddiquee is a Bengali-American comedian and actor based in New York. Netflix identifies Plano, Texas, as his hometown. In a 2026 interview, he said he began doing comedy at Hyena's Comedy Club in Dallas after taking the MCAT and deferring medical school; he then moved to New York to pursue comedy.\",\n  \"source_urls\": [\n    {\n      \"label\": \"Official biography\",\n      \"url\": \"https://www.usamastandsup.com/bio-encore\"\n    },\n    {\n      \"label\": \"Don't Tell Comedy special\",\n      \"url\": \"https://www.youtube.com/watch?v=H3NH-WEGUGI\"\n    },\n    {\n      \"label\": \"Netflix Tudum: Funny AF finalists\",\n      \"url\": \"https://www.netflix.com/tudum/articles/funny-af-season-1-cast-instagrams-finalists\"\n    },\n    {\n      \"label\": \"The Late Show with Stephen Colbert performance\",\n      \"url\": \"https://www.youtube.com/watch?v=zSccgGIVDlc\"\n    },\n    {\n      \"label\": \"Eating While Broke podcast episode\",\n      \"url\": \"https://www.iheart.com/podcast/1119-eating-while-broke-91316400/episode/usama-siddiquee-bagels-grit-and-329563364/\"\n    },\n    {\n      \"label\": \"Variety: 10 Comics to Watch for 2026\",\n      \"url\": \"https://variety.com/lists/variety-10-comics-to-watch-2026/\"\n    }\n  ]\n}",
+      "sameAs": [
+        "https://www.youtube.com/watch?v=H3NH-WEGUGI",
+        "https://www.netflix.com/tudum/articles/funny-af-season-1-cast-instagrams-finalists",
+        "https://www.youtube.com/watch?v=zSccgGIVDlc",
+        "https://www.instagram.com/UsamaStandsUp/"
+      ],
+      "instagramHandle": "@UsamaStandsUp",
+      "imageUrl": "https://s1.ticketm.net/dam/a/a12/f6c544db-b3a3-4d88-b839-922713136a12_EVENT_DETAIL_PAGE_16_9.jpg",
+      "wpPageId": 2374,
+      "wpLink": "https://comedyhouston.com/comedians/usama-siddiquee/",
+      "wpImageMediaId": 2373,
+      "legacy_slugs": [],
+      "shows": [
+        {
+          "date": "2026-12-26",
+          "venue": "Houston Improv",
+          "time": "7:00 PM",
+          "name": "Usama Siddiquee",
+          "ticket_url": "https://www.ticketweb.com/event/usama-siddiquee-houston-improv-tickets/14926113?REFERRAL_ID=tmfeed",
+          "event_id": "b2012134ba35273c",
+          "image_url": "https://s1.ticketm.net/dam/a/a12/f6c544db-b3a3-4d88-b839-922713136a12_EVENT_DETAIL_PAGE_16_9.jpg"
+        },
+        {
+          "date": "2026-12-27",
+          "venue": "Houston Improv",
+          "time": "6:00 PM",
+          "name": "Usama Siddiquee",
+          "ticket_url": "https://www.ticketweb.com/event/usama-siddiquee-houston-improv-tickets/14926133?REFERRAL_ID=tmfeed",
+          "event_id": "4c78b3a3ce98ad7b",
+          "image_url": "https://s1.ticketm.net/dam/a/a12/f6c544db-b3a3-4d88-b839-922713136a12_EVENT_DETAIL_PAGE_16_9.jpg"
+        }
+      ],
+      "archived_at": null,
+      "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/12/usama-siddiquee-houston.jpg"
     }
   ]
 }

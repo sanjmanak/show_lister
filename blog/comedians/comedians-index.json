@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T21:26:00.260Z",
+  "generated_at": "2026-12-01T05:53:32.107Z",
   "comedians": [
     {
       "slug": "abby-govindan",
@@ -334,6 +334,16 @@
       "next_show": null
     },
     {
+      "slug": "lemaire-lee",
+      "name": "LeMaire Lee",
+      "match": [
+        "lemaire lee"
+      ],
+      "wpLink": "https://comedyhouston.com/comedians/lemaire-lee/",
+      "legacy_slugs": [],
+      "next_show": "2026-12-23"
+    },
+    {
       "slug": "liz-faublas-wallace",
       "name": "Liz Faublas-Wallace",
       "match": [
@@ -383,7 +393,7 @@
       ],
       "wpLink": "https://comedyhouston.com/comedians/michael-blackson/",
       "legacy_slugs": [],
-      "next_show": "2026-11-29"
+      "next_show": null
     },
     {
       "slug": "michael-rowland",
@@ -507,7 +517,7 @@
       ],
       "wpLink": "https://comedyhouston.com/comedians/ron-taylor/",
       "legacy_slugs": [],
-      "next_show": "2026-11-29"
+      "next_show": null
     },
     {
       "slug": "sarper-guven",
@@ -541,6 +551,16 @@
       "wpLink": "https://comedyhouston.com/comedians/tony-hinchcliffe/",
       "legacy_slugs": [],
       "next_show": null
+    },
+    {
+      "slug": "usama-siddiquee",
+      "name": "Usama Siddiquee",
+      "match": [
+        "usama siddiquee"
+      ],
+      "wpLink": "https://comedyhouston.com/comedians/usama-siddiquee/",
+      "legacy_slugs": [],
+      "next_show": "2026-12-26"
     }
   ],
   "archived_legacy_slugs": []
