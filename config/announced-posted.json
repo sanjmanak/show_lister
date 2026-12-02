@@ -671,9 +671,10 @@
       "date": "2027-02-25",
       "posted_at": "2026-11-27T23:42:01.669Z",
       "mode": "image",
-      "ig_media_id": "18116647430143537",
-      "ig_story_id": "18170823244471555",
-      "fb_post_id": "1474488681442539"
+      "ig_media_id": null,
+      "ig_story_id": null,
+      "fb_post_id": null,
+      "pruned_at": "2026-12-02T13:15:35.759Z"
     },
     {
       "id": "cb7bd391d1414dc3",
@@ -698,6 +699,18 @@
       "ig_media_id": "18079853645741882",
       "ig_story_id": "18112618016279842",
       "fb_post_id": "1477855147772559"
+    },
+    {
+      "id": "61220d830470c20b",
+      "name": "Ify Nwadiwe (Comedy Central) Headlines The Riot Comedy Club",
+      "performer_name": "Ify Nwadiwe",
+      "venue": "The Riot Comedy Club",
+      "date": "2027-01-13",
+      "posted_at": "2026-12-02T13:14:53.756Z",
+      "mode": "image",
+      "ig_media_id": "17912955822656908",
+      "ig_story_id": "18173033110480689",
+      "fb_post_id": "1479189290972478"
     }
   ],
   "skipped": [

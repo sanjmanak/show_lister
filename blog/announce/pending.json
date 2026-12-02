@@ -1,20 +1,3 @@
 {
-  "generated_at": "2026-12-02T13:14:47.790Z",
-  "dry_run": false,
-  "items": [
-    {
-      "id": "61220d830470c20b",
-      "name": "Ify Nwadiwe (Comedy Central) Headlines The Riot Comedy Club",
-      "performer_name": "Ify Nwadiwe",
-      "venue": "The Riot Comedy Club",
-      "date": "2027-01-13",
-      "ticket_url": "https://www.theriothtx.com/events/ify-nwadiwe-comedy-central-headlines-the-riot-comedy-club",
-      "files": {
-        "portrait": "2027-01-13-ify-nwadiwe-portrait.png",
-        "story": "2027-01-13-ify-nwadiwe-story.png"
-      },
-      "caption": "Comedy Central stand-up and Grand Crew regular Ify Nwadiwe is back with new material.\nIfy Nwadiwe performs at The Riot Comedy Club on January 13, 2027. He is also known for his work on NBC's Grand Crew. Tickets on sale now. Link in bio.\n\n#houstoncomedy #comedyhouston #standupcomedy #houston",
-      "confidence": 0.93
-    }
-  ]
+  "items": []
 }
