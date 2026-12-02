@@ -1,22 +1,6 @@
 {
- "updated": "2026-12-01T12:19:35.932Z",
+ "updated": "2026-12-02T11:50:50.273Z",
  "announcements": [
-  {
-   "id": "b58663e271007889",
-   "name": "Yolks & Jokes - Saturday Brunch Comedy Show!",
-   "venue": "The Riot Comedy Club",
-   "date": "2027-01-09",
-   "time": "1:00 PM",
-   "price_min": null,
-   "price_max": null,
-   "image_url": "https://www.theriothtx.com/img/shows/Yolks-Jokes-Comedy-Brunch-6eba0f05-large-thumb.png",
-   "ticket_url": "https://www.theriothtx.com/events/yolks-jokes-saturday-brunch-comedy-show-2027-01-09130000",
-   "source": "standuptix",
-   "notable": false,
-   "tier": null,
-   "notable_reason": "title pattern",
-   "first_seen": "2026-11-24T23:13:45.348Z"
-  },
   {
    "id": "b7d5b4a0c871c180",
    "name": "The Riot Presents Saturday Night Standup Comedy Showcase",
@@ -1886,7 +1870,7 @@
    "source": "standuptix",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 1d out (min 14)",
+   "notable_reason": "only 0d out (min 14)",
    "first_seen": "2026-11-25T22:35:29.871Z"
   },
   {
@@ -1902,7 +1886,7 @@
    "source": "standuptix",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 8d out (min 14)",
+   "notable_reason": "only 7d out (min 14)",
    "first_seen": "2026-11-25T22:35:29.871Z"
   },
   {
@@ -2174,7 +2158,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 1d out (min 14)",
+   "notable_reason": "only 0d out (min 14)",
    "first_seen": "2026-11-27T22:01:43.124Z"
   },
   {
@@ -2190,7 +2174,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 8d out (min 14)",
+   "notable_reason": "only 7d out (min 14)",
    "first_seen": "2026-11-27T22:01:43.124Z"
   },
   {
@@ -2414,7 +2398,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 11d out (min 14)",
+   "notable_reason": "only 10d out (min 14)",
    "first_seen": "2026-11-28T20:58:16.356Z"
   },
   {
@@ -2654,7 +2638,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 9d out (min 14)",
+   "notable_reason": "only 8d out (min 14)",
    "first_seen": "2026-12-01T03:55:14.019Z"
   },
   {
@@ -3200,6 +3184,22 @@
    "tier": null,
    "notable_reason": "title pattern",
    "first_seen": "2026-12-01T03:55:14.019Z"
+  },
+  {
+   "id": "4bace151ace0892a",
+   "name": "Social Comedy Nite",
+   "venue": "Notsuoh",
+   "date": "2027-03-02",
+   "time": "10:30 PM",
+   "price_min": 0,
+   "price_max": 0,
+   "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1177329624%2F2986074715451%2F1%2Foriginal.20260211-230247?auto=format%2Ccompress&q=75&sharp=10&s=9520d1a7668651771ff71d5f1bcd6333",
+   "ticket_url": "https://www.eventbrite.com/e/social-comedy-nite-tickets-2005222703084",
+   "source": "eventbrite",
+   "notable": false,
+   "tier": null,
+   "notable_reason": "recurring series (13 weeks)",
+   "first_seen": "2026-12-02T11:50:50.273Z"
   }
  ]
 }
