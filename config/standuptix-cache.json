@@ -7065,51 +7065,6 @@
         "performer": []
       }
     },
-    "https://www.theriothtx.com/events/the-riot-presents-friday-night-early-standup-comedy-showcase-2026-12-11190000": {
-      "lastmod": "2026-11-25T02:35:00-06:00",
-      "node": {
-        "@context": "https://schema.org",
-        "@type": "ComedyEvent",
-        "name": "The Riot Presents Friday Night Early Standup Comedy Showcase ",
-        "startDate": "2026-12-11T19:00:00-06:00",
-        "location": {
-          "@type": "Place",
-          "name": "The Riot Houston",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "1925 Washington Ave",
-            "addressLocality": "Houston",
-            "postalCode": "77007",
-            "addressRegion": "TX",
-            "addressCountry": "US"
-          }
-        },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.theriothtx.com/events/the-riot-presents-friday-night-early-standup-comedy-showcase-2026-12-11190000",
-          "priceCurrency": "USD",
-          "price": "25.00",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-11-16T09:17:01-06:00"
-        },
-        "url": "https://www.theriothtx.com/events/the-riot-presents-friday-night-early-standup-comedy-showcase-2026-12-11190000",
-        "image": "/img/shows/friday-7-8bbb088f-large-thumb.jpg",
-        "description": "Come join us for a hilarious evening of laughter at The Riot presents Friday Night Comedy Showcase! Get ready to have your funny bone tickled and your spirits lifted as talented comedians take the stage to entertain you.This event promises to be a riotous night filled with side-splitting jokes and unforgettable moments. Whether you&#39;re a comedy aficionado or just looking for a fun night out, this showcase is perfect for everyone. You can expect a diverse lineup with 5-7 comedians from Houston and around the country.Find information about the lineup on our instagram page: https://instagram.com/theriothtxAll shows Ages 21 &amp; Up. Photo ID Required for Entry.&nbsp;Complimentary Valet--Looking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 5500 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
-        "organizer": {
-          "@type": "Organization",
-          "name": "The Riot Houston",
-          "url": "https://www.theriothtx.com"
-        },
-        "performer": [
-          {
-            "@type": "Person",
-            "name": "Will Hunsinger"
-          }
-        ]
-      }
-    },
     "https://www.theriothtx.com/events/the-riot-presents-saturday-night-early-standup-comedy-showcase-2026-12-12190000": {
       "lastmod": "2026-12-01T07:12:00-06:00",
       "node": {
@@ -13640,6 +13595,51 @@
           {
             "@type": "Person",
             "name": "Erica Rhodes"
+          }
+        ]
+      }
+    },
+    "https://www.theriothtx.com/events/comedian-zahid-dewji-don-t-tell-comedy-tonight-show-jimmy-fallon-headlines-the-riot-comedy-club": {
+      "lastmod": "2026-12-02T10:38:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Comedian Zahid Dewji (Don't Tell Comedy, Tonight Show Jimmy Fallon) Headlines The Riot Comedy Club",
+        "startDate": "2026-12-11T19:00:00-06:00",
+        "location": {
+          "@type": "Place",
+          "name": "The Riot Houston",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1925 Washington Ave",
+            "addressLocality": "Houston",
+            "postalCode": "77007",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.theriothtx.com/events/comedian-zahid-dewji-don-t-tell-comedy-tonight-show-jimmy-fallon-headlines-the-riot-comedy-club",
+          "priceCurrency": "USD",
+          "price": "0.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2026-12-02T10:08:54-06:00"
+        },
+        "url": "https://www.theriothtx.com/events/comedian-zahid-dewji-don-t-tell-comedy-tonight-show-jimmy-fallon-headlines-the-riot-comedy-club",
+        "image": "/img/comedians/2024-03-03-Steve-Martin-Presents-Union-Hall-CR3-1625-364315af-large-thumb.jpg",
+        "description": "Zahid Dewji is an NYC based comedian and former staff writer on NBC&rsquo;s The Tonight Show Starring Jimmy Fallon. He was previously the head writer of OFTV&rsquo;s Roast of Bert Kreischer &amp; The Roast of Whitney Cummings.Born in Queens, NY to East African Indian immigrants, the Z-man was raised in Houston, where he began his comedy career and quickly became a Texas favorite. Zahid has toured the country with comedy icon Whitney Cummings as well as viral sensation Noel Miller and has been featured on countless comedy festivals including Oddball Comedy Fest, Laughing Skull and Moontower Comedy Festival.&nbsp;His debut special &ldquo;Where is God?&rdquo; was released in 2023 with Don&rsquo;t Tell Comedy. He also has a set filmed with OFTV available to stream exclusively on Only Fans (yes, really).All shows Ages 21 &amp; Up. Photo ID Required for Entry. Two(2) Drink Minimum Per Person. Complimentary Valet--Looking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 5500 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Houston",
+          "url": "https://www.theriothtx.com"
+        },
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Zahid Dewji"
           }
         ]
       }
