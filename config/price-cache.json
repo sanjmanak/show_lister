@@ -1,15 +1,7 @@
 {
   "_readme": "Prices recovered by scripts/fetch-events.js price enrichment (API detail endpoint or ticket-page JSON-LD), keyed by event id. source:'page' prices include fees. Safe to delete — it will be rebuilt over the next runs.",
-  "last_updated": "2026-11-22T20:24:01.962Z",
+  "last_updated": "2026-12-03T15:55:23.625Z",
   "entries": {
-    "eaf93bbe2b4e4f9f": {
-      "price_min": 27,
-      "price_max": 27,
-      "currency": "USD",
-      "source": "page",
-      "url": "https://www.donttellcomedy.com/shows/houston-21883/",
-      "fetched_at": "2026-11-06T20:00:50.446Z"
-    },
     "f325467380c84972": {
       "price_min": 27,
       "price_max": 27,
