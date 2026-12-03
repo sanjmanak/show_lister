@@ -21,7 +21,11 @@
     "     tables and bottle service inflate it, which is how The Den's $19",
     "     showcases got flagged at $227).",
     "",
-    "exclude wins over everything (Conroe contains 'the riot comedy club')."
+    "exclude wins over everything (Conroe contains 'the riot comedy club').",
+    "",
+    "Listings failing rule 2 or 3 never enter config/just-announced.json at",
+    "all (they are marked seen and skipped), so a club publishing its whole",
+    "season of house shows cannot push notable detections out of the window."
   ],
   "min_days_out": 14,
   "unlisted_venue_min_price": 45,

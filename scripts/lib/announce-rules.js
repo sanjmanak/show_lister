@@ -128,6 +128,28 @@ function venueTier(venue, config) {
 }
 
 /**
+ * Why a listing can never be an announcement, regardless of lead time or
+ * venue tier: a showcase / open mic / themed-night title, or the same title
+ * repeating at the same venue across series_weeks or more weeks. These are
+ * house shows, not announcements, and they stay that way (lead time only
+ * shrinks, and a club's weekly calendar only grows), so the feed flagger
+ * does not keep them in the rolling window at all. Returns a reason string
+ * or null.
+ *
+ * Background: on 2026-11-24 one StandUpTix refresh added the Riot's whole
+ * January and February 2027 house-show calendar (about 140 listings) and the
+ * 200-entry window evicted every earlier detection, including 24 notable
+ * names the autoposter had not reached yet.
+ */
+function perennialReason(ev, ctx) {
+  if (!ev) return null;
+  if (isJunkTitle(ev.name)) return "title pattern";
+  const weeks = ctx.series.get(seriesKey(ev));
+  if (weeks && weeks.size >= ctx.config.seriesWeeks) return `recurring series (${weeks.size} weeks)`;
+  return null;
+}
+
+/**
  * Decide whether one listing is announcement-worthy.
  * Returns { notable: boolean, tier: string|null, reason: string }.
  */
@@ -146,10 +168,8 @@ function classify(ev, ctx) {
 
   const tier = venueTier(ev.venue, config);
   if (tier === "excluded") return no("venue excluded");
-  if (isJunkTitle(ev.name)) return no("title pattern");
-
-  const weeks = ctx.series.get(seriesKey(ev));
-  if (weeks && weeks.size >= config.seriesWeeks) return no(`recurring series (${weeks.size} weeks)`);
+  const perennial = perennialReason(ev, ctx);
+  if (perennial) return no(perennial);
 
   if (tier === "big_room") return { notable: true, tier, reason: "big room" };
   if (tier === "headliner_room") return { notable: true, tier, reason: "headliner room" };
@@ -161,4 +181,4 @@ function classify(ev, ctx) {
   return no("small room");
 }
 
-module.exports = { loadConfig, isJunkTitle, seriesTitle, seriesKey, isoWeek, buildSeriesIndex, buildContext, classify, venueTier };
+module.exports = { loadConfig, isJunkTitle, seriesTitle, seriesKey, isoWeek, buildSeriesIndex, buildContext, classify, perennialReason, venueTier };
