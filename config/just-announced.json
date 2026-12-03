@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:55:23.733Z",
+ "updated": "2026-12-03T22:23:12.690Z",
  "announcements": [
   {
    "id": "e436f420d332ecf4",
@@ -400,6 +400,22 @@
    "tier": null,
    "notable_reason": "small room",
    "first_seen": "2026-12-03T15:55:23.733Z"
+  },
+  {
+   "id": "ff2dea49e604001d",
+   "name": "Teachers Gone Bad Comedy",
+   "venue": "Punch Line Houston",
+   "date": "2026-12-06",
+   "time": "3:30 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://s1.ticketm.net/dam/e/414/8610a96c-e99c-4308-aed8-dac02db96414_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "ticket_url": "https://www.ticketmaster.com/teachers-gone-bad-comedy-houston-texas-12-06-2026/event/3A006528AFC791B7",
+   "source": "ticketmaster",
+   "notable": false,
+   "tier": null,
+   "notable_reason": "only 3d out (min 14)",
+   "first_seen": "2026-12-03T22:23:12.690Z"
   }
  ]
 }

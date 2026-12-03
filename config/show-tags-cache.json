@@ -3384,6 +3384,12 @@
       "model": "gpt-5.6-luna",
       "taxonomy": 2,
       "classified_at": "2026-12-02"
+    },
+    "teachers gone bad comedy": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-03"
     }
   }
 }
