@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:23:12.690Z",
+ "updated": "2026-12-04T11:44:54.177Z",
  "announcements": [
   {
    "id": "e436f420d332ecf4",
@@ -206,7 +206,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 7d out (min 14)",
+   "notable_reason": "only 6d out (min 14)",
    "first_seen": "2026-12-01T03:55:14.019Z"
   },
   {
@@ -222,7 +222,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "small room",
+   "notable_reason": "only 13d out (min 14)",
    "first_seen": "2026-12-01T03:55:14.019Z"
   },
   {
@@ -350,7 +350,7 @@
    "source": "standuptix",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 8d out (min 14)",
+   "notable_reason": "only 7d out (min 14)",
    "first_seen": "2026-12-02T18:36:19.203Z"
   },
   {
@@ -414,8 +414,40 @@
    "source": "ticketmaster",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 3d out (min 14)",
+   "notable_reason": "only 2d out (min 14)",
    "first_seen": "2026-12-03T22:23:12.690Z"
+  },
+  {
+   "id": "b4d487bba1a9e57d",
+   "name": "Christmas Eve Show at The Secret Group",
+   "venue": "The Secret Group",
+   "date": "2026-12-24",
+   "time": "8:00 PM",
+   "price_min": 14.59,
+   "price_max": 16.9,
+   "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199183133%2F3558237521%2F1%2Foriginal.20261204-055548?auto=format%2Ccompress&q=75&sharp=10&s=514a99a04480f3ca0df8e232d20f33b4",
+   "ticket_url": "https://www.eventbrite.com/e/christmas-eve-show-at-the-secret-group-tickets-2005668282825",
+   "source": "eventbrite",
+   "notable": false,
+   "tier": null,
+   "notable_reason": "small room",
+   "first_seen": "2026-12-04T11:44:54.177Z"
+  },
+  {
+   "id": "045b528e53626cae",
+   "name": "Eagle Witt",
+   "venue": "Punch Line Houston",
+   "date": "2027-03-03",
+   "time": "7:30 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://s1.ticketm.net/dam/a/86e/0663ce25-5787-4dc0-813b-b1e31445086e_SOURCE",
+   "ticket_url": "https://www.ticketmaster.com/eagle-witt-houston-texas-03-03-2027/event/3A00656AC88458C6",
+   "source": "ticketmaster",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2026-12-04T11:44:54.177Z"
   }
  ]
 }
