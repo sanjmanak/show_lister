@@ -1,7 +1,7 @@
 {
   "pages": {
     "https://www.theriothtx.com/events/comedian-jeff-dean-headlines-the-riot-comedy-club": {
-      "lastmod": "2026-12-03T08:36:00-06:00",
+      "lastmod": "2026-12-04T02:51:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -40,17 +40,21 @@
         "performer": [
           {
             "@type": "Person",
-            "name": "Zahid Dewji"
+            "name": "Matt B.C."
           },
           {
             "@type": "Person",
-            "name": "Dylan Kendrick"
+            "name": "Danny Guerrero"
+          },
+          {
+            "@type": "Person",
+            "name": "Jeff Dean"
           }
         ]
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-friday-night-standup-comedy-showcase-31": {
-      "lastmod": "2026-11-30T09:07:00-06:00",
+      "lastmod": "2026-12-04T03:03:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -97,25 +101,25 @@
           },
           {
             "@type": "Person",
-            "name": "TBD"
-          },
-          {
-            "@type": "Person",
             "name": "Keisha Hunt"
           },
           {
             "@type": "Person",
-            "name": "Francisco Rincon"
+            "name": "Stacy Anderson"
           },
           {
             "@type": "Person",
-            "name": "Stacy Anderson"
+            "name": "Jeff Dean"
+          },
+          {
+            "@type": "Person",
+            "name": "Ku Egenti"
           }
         ]
       }
     },
     "https://www.theriothtx.com/events/the-riot-comedy-club-presents-friday-night-standup-comedy-late-showcase-27": {
-      "lastmod": "2026-11-30T09:07:00-06:00",
+      "lastmod": "2026-12-04T02:51:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -166,25 +170,21 @@
           },
           {
             "@type": "Person",
-            "name": "Francisco Rincon"
-          },
-          {
-            "@type": "Person",
             "name": "Jordan Cavarrubio"
           },
           {
             "@type": "Person",
-            "name": "Scott Wharton"
+            "name": "Jeremiah Watkins"
           },
           {
             "@type": "Person",
-            "name": "TBD"
+            "name": "Kat Kourakis"
           }
         ]
       }
     },
     "https://www.theriothtx.com/events/jeremiah-watkins-amazon-prime-hbo-headlines-the-riot-comedy-club": {
-      "lastmod": "2026-12-03T06:57:00-06:00",
+      "lastmod": "2026-12-04T10:19:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -237,7 +237,7 @@
       }
     },
     "https://www.theriothtx.com/events/jeremiah-watkins-amazon-prime-hbo-headlines-the-riot-comedy-club-the-riot-houston": {
-      "lastmod": "2026-12-03T08:24:00-06:00",
+      "lastmod": "2026-12-04T10:19:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -294,7 +294,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-comedy-club-presents-saturday-night-standup-comedy-late-show-31": {
-      "lastmod": "2026-12-03T06:57:00-06:00",
+      "lastmod": "2026-12-04T10:19:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -363,7 +363,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-houstons-funniest-sunday-comedy-showcase-48": {
-      "lastmod": "2026-12-03T07:26:00-06:00",
+      "lastmod": "2026-12-04T10:49:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -428,7 +428,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-comedy-club-presents-sunday-night-standup-comedy-showcase-31": {
-      "lastmod": "2026-12-03T07:26:00-06:00",
+      "lastmod": "2026-12-04T10:49:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -493,7 +493,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-monday-night-standup-comedy-showcase-16": {
-      "lastmod": "2026-12-03T09:54:00-06:00",
+      "lastmod": "2026-12-04T01:43:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -537,12 +537,28 @@
           {
             "@type": "Person",
             "name": "Andy Huggins"
+          },
+          {
+            "@type": "Person",
+            "name": "Mason James"
+          },
+          {
+            "@type": "Person",
+            "name": "Bob Morrissey"
+          },
+          {
+            "@type": "Person",
+            "name": "Victor Ramos"
+          },
+          {
+            "@type": "Person",
+            "name": "Allison Wojtowecz"
           }
         ]
       }
     },
     "https://www.theriothtx.com/events/riot-comedy-club-presents-monday-night-standup-comedy-open-mic-2026-12-07210000": {
-      "lastmod": "2026-12-03T09:54:00-06:00",
+      "lastmod": "2026-12-04T01:43:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -5085,7 +5101,7 @@
       }
     },
     "https://www.riotconroe.com/events/riot-comedy-club-presents-saturday-night-standup-comedy-in-conroe-2026-12-05210000": {
-      "lastmod": "2026-12-02T11:32:00-06:00",
+      "lastmod": "2026-12-04T10:26:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -5133,6 +5149,14 @@
           {
             "@type": "Person",
             "name": "A.D. Hodge"
+          },
+          {
+            "@type": "Person",
+            "name": "Will Mosley"
+          },
+          {
+            "@type": "Person",
+            "name": "Donna Lee"
           }
         ]
       }
@@ -5588,7 +5612,7 @@
       }
     },
     "https://www.theriothtx.com/events/yokes-jokes-saturday-brunch-comedy-show-2026-12-05130000": {
-      "lastmod": "2026-12-03T06:57:00-06:00",
+      "lastmod": "2026-12-04T10:19:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -5653,7 +5677,7 @@
       }
     },
     "https://www.theriothtx.com/events/yolks-jokes-sunday-funday-brunch-comedy-show-2026-12-06130000": {
-      "lastmod": "2026-12-03T07:26:00-06:00",
+      "lastmod": "2026-12-04T10:49:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -5689,7 +5713,32 @@
           "name": "The Riot Houston",
           "url": "https://www.theriothtx.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Waldo Rodas"
+          },
+          {
+            "@type": "Person",
+            "name": "Marz Pimentel"
+          },
+          {
+            "@type": "Person",
+            "name": "George Brito"
+          },
+          {
+            "@type": "Person",
+            "name": "Cody Walker"
+          },
+          {
+            "@type": "Person",
+            "name": "Ku Egenti"
+          },
+          {
+            "@type": "Person",
+            "name": "Grady Pruitt"
+          }
+        ]
       }
     },
     "https://www.theriothtx.com/events/yokes-jokes-saturday-brunch-comedy-show-2026-12-12130000": {
@@ -6148,7 +6197,7 @@
       }
     },
     "https://www.riotconroe.com/events/comedian-donna-lee-kill-tony-the-cw-live-in-conroe": {
-      "lastmod": "2026-12-02T11:32:00-06:00",
+      "lastmod": "2026-12-04T10:26:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -6188,6 +6237,14 @@
           {
             "@type": "Person",
             "name": "Donna Lee"
+          },
+          {
+            "@type": "Person",
+            "name": "Grady Pruitt"
+          },
+          {
+            "@type": "Person",
+            "name": "Bob Biggerstaff"
           }
         ]
       }
@@ -13275,7 +13332,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-swipe-right-valentine-s-day-comedy-dating-game-for-singles-couples": {
-      "lastmod": "2026-12-03T10:41:00-06:00",
+      "lastmod": "2026-12-04T09:32:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -13324,7 +13381,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-swipe-right-valentine-s-day-comedy-dating-game-for-singles-couples-1": {
-      "lastmod": "2026-12-03T10:43:00-06:00",
+      "lastmod": "2026-12-04T09:33:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -13373,7 +13430,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-swipe-right-valentine-s-day-comedy-dating-game-for-singles-couples-2": {
-      "lastmod": "2026-12-03T10:45:00-06:00",
+      "lastmod": "2026-12-04T09:34:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -13422,7 +13479,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-swipe-right-valentine-s-day-comedy-dating-game-for-singles-couples-2027-02-14120000": {
-      "lastmod": "2026-12-03T10:48:00-06:00",
+      "lastmod": "2026-12-04T09:34:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -13471,7 +13528,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-swipe-right-valentine-s-day-comedy-dating-game-for-singles-couples-2027-02-14140000": {
-      "lastmod": "2026-12-03T10:48:00-06:00",
+      "lastmod": "2026-12-04T09:34:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
