@@ -684,9 +684,10 @@
       "date": "2027-02-27",
       "posted_at": "2026-11-29T22:15:41.619Z",
       "mode": "image",
-      "ig_media_id": "17881516776566785",
-      "ig_story_id": "18493926163128465",
-      "fb_post_id": "1476530231238384"
+      "ig_media_id": null,
+      "ig_story_id": null,
+      "fb_post_id": null,
+      "pruned_at": "2026-12-04T22:43:38.939Z"
     },
     {
       "id": "b1bba9d0e82cfed0",
@@ -711,6 +712,18 @@
       "ig_media_id": "17912955822656908",
       "ig_story_id": "18173033110480689",
       "fb_post_id": "1479189290972478"
+    },
+    {
+      "id": "045b528e53626cae",
+      "name": "Eagle Witt",
+      "performer_name": "Eagle Witt",
+      "venue": "Punch Line Houston",
+      "date": "2027-03-03",
+      "posted_at": "2026-12-04T22:43:01.850Z",
+      "mode": "image",
+      "ig_media_id": "18407936161200926",
+      "ig_story_id": "18134584951850972",
+      "fb_post_id": "1481728444051896"
     }
   ],
   "skipped": [
