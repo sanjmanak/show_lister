@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:32:54.104Z",
+ "updated": "2026-12-05T04:48:17.599Z",
  "announcements": [
   {
    "id": "e436f420d332ecf4",
@@ -206,7 +206,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 6d out (min 14)",
+   "notable_reason": "only 5d out (min 14)",
    "first_seen": "2026-12-01T03:55:14.019Z"
   },
   {
@@ -222,7 +222,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 13d out (min 14)",
+   "notable_reason": "only 12d out (min 14)",
    "first_seen": "2026-12-01T03:55:14.019Z"
   },
   {
@@ -350,7 +350,7 @@
    "source": "standuptix",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 7d out (min 14)",
+   "notable_reason": "only 6d out (min 14)",
    "first_seen": "2026-12-02T18:36:19.203Z"
   },
   {
@@ -414,7 +414,7 @@
    "source": "ticketmaster",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 2d out (min 14)",
+   "notable_reason": "only 1d out (min 14)",
    "first_seen": "2026-12-03T22:23:12.690Z"
   },
   {
@@ -448,6 +448,38 @@
    "tier": "headliner_room",
    "notable_reason": "headliner room",
    "first_seen": "2026-12-04T11:44:54.177Z"
+  },
+  {
+   "id": "5f3943be65c6a58d",
+   "name": "As Cities Burn",
+   "venue": "The Secret Group",
+   "date": "2027-01-15",
+   "time": "6:00 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199225346%2F3558237521%2F1%2Foriginal.20261204-215422?auto=format%2Ccompress&q=75&sharp=10&s=8fcbb4bbdefadf674b9de8736451939e",
+   "ticket_url": "https://www.eventbrite.com/e/as-cities-burn-tickets-2005991954937",
+   "source": "eventbrite",
+   "notable": false,
+   "tier": null,
+   "notable_reason": "small room",
+   "first_seen": "2026-12-05T04:48:17.599Z"
+  },
+  {
+   "id": "b9efab729ceb5229",
+   "name": "Will Burkart",
+   "venue": "Houston Improv",
+   "date": "2027-03-04",
+   "time": "7:30 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://s1.ticketm.net/dam/a/d8c/dce0b94c-719e-4edc-a958-d7edabd5ed8c_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "ticket_url": "https://www.ticketweb.com/event/will-burkart-houston-improv-tickets/14342954?REFERRAL_ID=tmfeed",
+   "source": "ticketmaster",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2026-12-05T04:48:17.599Z"
   }
  ]
 }
