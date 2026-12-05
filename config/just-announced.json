@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T04:48:17.599Z",
+ "updated": "2026-12-05T21:20:19.697Z",
  "announcements": [
   {
    "id": "e436f420d332ecf4",
@@ -480,6 +480,38 @@
    "tier": "headliner_room",
    "notable_reason": "headliner room",
    "first_seen": "2026-12-05T04:48:17.599Z"
+  },
+  {
+   "id": "27d3e95ac2f1e55f",
+   "name": "Comedian Alvin Kuai (Sirius XM, Amazon Prime) Headlines The Riot Houston",
+   "venue": "The Riot Comedy Club",
+   "date": "2027-03-05",
+   "time": "7:00 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://www.theriothtx.com/img/events/unnamed-85d70893-large-thumb.jpg",
+   "ticket_url": "https://www.theriothtx.com/events/comedian-alvin-kuai-sirius-xm-amazon-prime-headlines-the-riot-houston",
+   "source": "standuptix",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2026-12-05T21:20:19.697Z"
+  },
+  {
+   "id": "4b48ee1f863fea26",
+   "name": "Joey Reilly aka JoeyDaDad- Live in Houston!",
+   "venue": "The Pink Flamingo Comedy Club",
+   "date": "2027-03-05",
+   "time": "8:00 PM",
+   "price_min": 25.09,
+   "price_max": 163.71,
+   "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199212542%2F2996872667695%2F1%2Foriginal.20261204-180837?auto=format%2Ccompress&q=75&sharp=10&s=125f4aca72289246f23f5602c735b941",
+   "ticket_url": "https://www.eventbrite.com/e/joey-reilly-aka-joeydadad-live-in-houston-tickets-2005980480617",
+   "source": "eventbrite",
+   "notable": false,
+   "tier": null,
+   "notable_reason": "small room",
+   "first_seen": "2026-12-05T21:20:19.697Z"
   }
  ]
 }

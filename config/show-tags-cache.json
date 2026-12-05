@@ -3422,6 +3422,18 @@
       "model": "gpt-5.6-luna",
       "taxonomy": 2,
       "classified_at": "2026-12-05"
+    },
+    "joey reilly aka joeydadad- live in houston!": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-05"
+    },
+    "comedian alvin kuai (sirius xm, amazon prime) headlines the riot houston": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-05"
     }
   }
 }
