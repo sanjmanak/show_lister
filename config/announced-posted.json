@@ -697,9 +697,10 @@
       "date": "2027-01-03",
       "posted_at": "2026-12-01T06:03:06.242Z",
       "mode": "image",
-      "ig_media_id": "18079853645741882",
-      "ig_story_id": "18112618016279842",
-      "fb_post_id": "1477855147772559"
+      "ig_media_id": null,
+      "ig_story_id": null,
+      "fb_post_id": null,
+      "pruned_at": "2026-12-05T22:28:30.544Z"
     },
     {
       "id": "61220d830470c20b",
@@ -724,6 +725,18 @@
       "ig_media_id": "18407936161200926",
       "ig_story_id": "18134584951850972",
       "fb_post_id": "1481728444051896"
+    },
+    {
+      "id": "b9efab729ceb5229",
+      "name": "Will Burkart",
+      "performer_name": "Will Burkart",
+      "venue": "Houston Improv",
+      "date": "2027-03-04",
+      "posted_at": "2026-12-05T22:27:54.690Z",
+      "mode": "image",
+      "ig_media_id": "17949562884369200",
+      "ig_story_id": "17967053667255167",
+      "fb_post_id": "1482818573942883"
     }
   ],
   "skipped": [
