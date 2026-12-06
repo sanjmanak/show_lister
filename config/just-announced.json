@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:20:19.697Z",
+ "updated": "2026-12-06T04:22:06.195Z",
  "announcements": [
   {
    "id": "e436f420d332ecf4",
@@ -30,7 +30,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "small room",
+   "notable_reason": "only 13d out (min 14)",
    "first_seen": "2026-11-25T05:45:27.077Z"
   },
   {
@@ -206,7 +206,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 5d out (min 14)",
+   "notable_reason": "only 4d out (min 14)",
    "first_seen": "2026-12-01T03:55:14.019Z"
   },
   {
@@ -222,7 +222,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 12d out (min 14)",
+   "notable_reason": "only 11d out (min 14)",
    "first_seen": "2026-12-01T03:55:14.019Z"
   },
   {
@@ -350,7 +350,7 @@
    "source": "standuptix",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 6d out (min 14)",
+   "notable_reason": "only 5d out (min 14)",
    "first_seen": "2026-12-02T18:36:19.203Z"
   },
   {
@@ -414,7 +414,7 @@
    "source": "ticketmaster",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 1d out (min 14)",
+   "notable_reason": "only 0d out (min 14)",
    "first_seen": "2026-12-03T22:23:12.690Z"
   },
   {
@@ -512,6 +512,38 @@
    "tier": null,
    "notable_reason": "small room",
    "first_seen": "2026-12-05T21:20:19.697Z"
+  },
+  {
+   "id": "1df7832a31c9ce21",
+   "name": "Will Burkart",
+   "venue": "Houston Improv",
+   "date": "2027-03-05",
+   "time": "7:30 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://s1.ticketm.net/dam/a/d8c/dce0b94c-719e-4edc-a958-d7edabd5ed8c_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "ticket_url": "https://www.ticketweb.com/event/will-burkart-houston-improv-tickets/14342964?REFERRAL_ID=tmfeed",
+   "source": "ticketmaster",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2026-12-06T04:22:06.195Z"
+  },
+  {
+   "id": "d689f89e2f42e2bb",
+   "name": "Tatiana Frank",
+   "venue": "Punch Line Houston",
+   "date": "2027-03-05",
+   "time": "9:45 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://s1.ticketm.net/dam/a/711/e6a1c754-bbfb-47e3-8b38-baaa2565e711_SOURCE",
+   "ticket_url": "https://www.ticketmaster.com/tatiana-frank-houston-texas-03-05-2027/event/3A006569C04C98DA",
+   "source": "ticketmaster",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2026-12-06T04:22:06.195Z"
   }
  ]
 }
