@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T05:53:32.107Z",
+  "generated_at": "2026-12-06T21:26:40.416Z",
   "comedians": [
     {
       "slug": "abby-govindan",
@@ -55,7 +55,7 @@
       ],
       "wpLink": "https://comedyhouston.com/comedians/boyacoman/",
       "legacy_slugs": [],
-      "next_show": "2026-12-02"
+      "next_show": null
     },
     {
       "slug": "chloe-radcliffe",
@@ -115,7 +115,7 @@
       ],
       "wpLink": "https://comedyhouston.com/comedians/dale-elliott-jr/",
       "legacy_slugs": [],
-      "next_show": "2026-12-03"
+      "next_show": null
     },
     {
       "slug": "daniel-sloss",
@@ -301,7 +301,7 @@
       ],
       "wpLink": "https://comedyhouston.com/comedians/keropi-sanchez/",
       "legacy_slugs": [],
-      "next_show": "2026-12-02"
+      "next_show": null
     },
     {
       "slug": "kev-adams",
@@ -413,7 +413,7 @@
       ],
       "wpLink": "https://comedyhouston.com/comedians/michael-yo/",
       "legacy_slugs": [],
-      "next_show": "2026-12-04"
+      "next_show": null
     },
     {
       "slug": "mo-amer",
@@ -497,7 +497,7 @@
       ],
       "wpLink": "https://comedyhouston.com/comedians/raambo2funny/",
       "legacy_slugs": [],
-      "next_show": "2026-12-03"
+      "next_show": null
     },
     {
       "slug": "reem-edan",

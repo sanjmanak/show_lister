@@ -1,47 +1,11 @@
 {
-  "generated_at": "2026-12-01T05:53:32.103Z",
+  "generated_at": "2026-12-06T21:26:40.411Z",
   "source_manifests": [
-    "manifest-2026-11-30.json",
     "manifest-2026-12-07.json",
     "manifest-2026-12-14.json",
     "manifest-2026-12-21.json"
   ],
   "posts": [
-    {
-      "date": "2026-12-02",
-      "comedianName": "Boyacoman",
-      "slug": "boyacoman-houston-improv-2026-12-02",
-      "wpLink": "https://comedyhouston.com/comedians/boyacoman/",
-      "venue": "Houston Improv"
-    },
-    {
-      "date": "2026-12-02",
-      "comedianName": "Keropi Sánchez",
-      "slug": "keropi-snchez-punch-line-houston-2026-12-02",
-      "wpLink": "https://comedyhouston.com/comedians/keropi-sanchez/",
-      "venue": "Punch Line Houston"
-    },
-    {
-      "date": "2026-12-03",
-      "comedianName": "Dale Elliott Jr.",
-      "slug": "dale-elliott-jr-houston-improv-2026-12-03",
-      "wpLink": "https://comedyhouston.com/comedians/dale-elliott-jr/",
-      "venue": "Houston Improv"
-    },
-    {
-      "date": "2026-12-03",
-      "comedianName": "Raambo2funny",
-      "slug": "raambo2funny-the-secret-group-2026-12-03",
-      "wpLink": "https://comedyhouston.com/comedians/raambo2funny/",
-      "venue": "The Secret Group"
-    },
-    {
-      "date": "2026-12-04",
-      "comedianName": "Michael Yo",
-      "slug": "michael-yo-punch-line-houston-2026-12-04",
-      "wpLink": "https://comedyhouston.com/comedians/michael-yo/",
-      "venue": "Punch Line Houston"
-    },
     {
       "date": "2026-12-09",
       "comedianName": "Liz Faublas-Wallace",
