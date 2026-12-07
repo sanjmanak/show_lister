@@ -1,53 +1,17 @@
 {
   "posted": [
     {
-      "slug": "keropi-snchez-punch-line-houston-2026-12-02",
-      "comedianName": "Keropi Sánchez",
-      "igFeedMediaId": "18476664985186245",
-      "igStoryMediaId": "18078607778782450",
-      "fbFeedPostId": "1477279644496776",
-      "fbStoryPostId": "1177068761950513",
-      "postedAt": "2026-11-30T15:56:09.912Z"
-    },
-    {
-      "slug": "boyacoman-houston-improv-2026-12-02",
-      "comedianName": "Boyacoman",
-      "igFeedMediaId": "18475945696142221",
-      "igStoryMediaId": "18498463381128275",
-      "fbFeedPostId": "1477897214435019",
-      "fbStoryPostId": "1457770459263675",
-      "postedAt": "2026-12-01T07:07:41.574Z"
-    },
-    {
-      "slug": "dale-elliott-jr-houston-improv-2026-12-03",
-      "comedianName": "Dale Elliott Jr.",
-      "igFeedMediaId": "18103984562430232",
-      "igStoryMediaId": "18040371740847816",
-      "fbFeedPostId": "1478954294329311",
-      "fbStoryPostId": "2184198142191327",
-      "postedAt": "2026-12-02T08:08:35.054Z"
-    },
-    {
-      "slug": "raambo2funny-the-secret-group-2026-12-03",
-      "comedianName": "Raambo2funny",
-      "igFeedMediaId": "18147476347729082",
-      "igStoryMediaId": "18158882371542128",
-      "fbFeedPostId": "1480212937536780",
-      "fbStoryPostId": "2127148224836892",
-      "postedAt": "2026-12-03T12:45:39.144Z"
-    },
-    {
-      "slug": "michael-yo-punch-line-houston-2026-12-04",
-      "comedianName": "Michael Yo",
-      "igFeedMediaId": "18140945992655013",
-      "igStoryMediaId": "18112611335263112",
-      "fbFeedPostId": "1481071517450922",
-      "fbStoryPostId": "2051720402667465",
-      "postedAt": "2026-12-04T08:58:49.285Z"
+      "slug": "ola-dada-punch-line-houston-2026-12-09",
+      "comedianName": "Ola Dada",
+      "igFeedMediaId": "17892078753687644",
+      "igStoryMediaId": "18193747693417479",
+      "fbFeedPostId": "1484763590415048",
+      "fbStoryPostId": "1831887514531174",
+      "postedAt": "2026-12-07T15:55:40.285Z"
     }
   ],
-  "week_range": "November 30 – December 6, 2026",
-  "manifest_version": 1794268468867,
+  "week_range": "December 7 – December 13, 2026",
+  "manifest_version": 1794873153633,
   "cleanup_queue": [
     {
       "slug": "dale-elliott-jr-houston-improv-2026-12-03",
@@ -75,6 +39,15 @@
       "fbFeedPostId": "1481071517450922",
       "fbStoryPostId": "2051720402667465",
       "postedAt": "2026-12-04T08:58:49.285Z"
+    },
+    {
+      "slug": "ola-dada-punch-line-houston-2026-12-09",
+      "comedianName": "Ola Dada",
+      "igFeedMediaId": "17892078753687644",
+      "igStoryMediaId": "18193747693417479",
+      "fbFeedPostId": "1484763590415048",
+      "fbStoryPostId": "1831887514531174",
+      "postedAt": "2026-12-07T15:55:40.285Z"
     }
   ]
 }
