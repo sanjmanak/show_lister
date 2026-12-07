@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:20:04.217Z",
+ "updated": "2026-12-07T04:43:06.722Z",
  "announcements": [
   {
    "id": "e436f420d332ecf4",
@@ -30,7 +30,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 13d out (min 14)",
+   "notable_reason": "only 12d out (min 14)",
    "first_seen": "2026-11-25T05:45:27.077Z"
   },
   {
@@ -206,7 +206,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 4d out (min 14)",
+   "notable_reason": "only 3d out (min 14)",
    "first_seen": "2026-12-01T03:55:14.019Z"
   },
   {
@@ -222,7 +222,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 11d out (min 14)",
+   "notable_reason": "only 10d out (min 14)",
    "first_seen": "2026-12-01T03:55:14.019Z"
   },
   {
@@ -350,7 +350,7 @@
    "source": "standuptix",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 5d out (min 14)",
+   "notable_reason": "only 4d out (min 14)",
    "first_seen": "2026-12-02T18:36:19.203Z"
   },
   {
@@ -400,22 +400,6 @@
    "tier": null,
    "notable_reason": "small room",
    "first_seen": "2026-12-03T15:55:23.733Z"
-  },
-  {
-   "id": "ff2dea49e604001d",
-   "name": "Teachers Gone Bad Comedy",
-   "venue": "Punch Line Houston",
-   "date": "2026-12-06",
-   "time": "3:30 PM",
-   "price_min": null,
-   "price_max": null,
-   "image_url": "https://s1.ticketm.net/dam/e/414/8610a96c-e99c-4308-aed8-dac02db96414_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-   "ticket_url": "https://www.ticketmaster.com/teachers-gone-bad-comedy-houston-texas-12-06-2026/event/3A006528AFC791B7",
-   "source": "ticketmaster",
-   "notable": false,
-   "tier": null,
-   "notable_reason": "only 0d out (min 14)",
-   "first_seen": "2026-12-03T22:23:12.690Z"
   },
   {
    "id": "b4d487bba1a9e57d",
@@ -560,6 +544,54 @@
    "tier": "headliner_room",
    "notable_reason": "headliner room",
    "first_seen": "2026-12-06T21:20:04.217Z"
+  },
+  {
+   "id": "42b1625a5b65068c",
+   "name": "Neisser (En Español)",
+   "venue": "Houston Improv",
+   "date": "2027-03-06",
+   "time": "4:00 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "ticket_url": "https://www.ticketweb.com/event/neisser-en-espaol-houston-improv-tickets/15062703?REFERRAL_ID=tmfeed",
+   "source": "ticketmaster",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2026-12-07T04:43:06.722Z"
+  },
+  {
+   "id": "a103f161fd30b949",
+   "name": "Will Burkart",
+   "venue": "Houston Improv",
+   "date": "2027-03-06",
+   "time": "7:00 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://s1.ticketm.net/dam/a/d8c/dce0b94c-719e-4edc-a958-d7edabd5ed8c_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "ticket_url": "https://www.ticketweb.com/event/will-burkart-houston-improv-tickets/14342994?REFERRAL_ID=tmfeed",
+   "source": "ticketmaster",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2026-12-07T04:43:06.722Z"
+  },
+  {
+   "id": "65cbf3377d18e13b",
+   "name": "Stephan Dyer (En Español)",
+   "venue": "Punch Line Houston",
+   "date": "2027-03-06",
+   "time": "9:45 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://s1.ticketm.net/dam/a/398/d5909984-497f-4e4e-8df8-c082d4713398_SOURCE",
+   "ticket_url": "https://www.ticketmaster.com/stephan-dyer-en-espanol-houston-texas-03-06-2027/event/3A006569C2EE9D82",
+   "source": "ticketmaster",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2026-12-07T04:43:06.722Z"
   }
  ]
 }
