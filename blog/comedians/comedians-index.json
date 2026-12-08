@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T21:26:40.416Z",
+  "generated_at": "2026-12-08T04:33:03.538Z",
   "comedians": [
     {
       "slug": "abby-govindan",
@@ -21,7 +21,7 @@
       ],
       "wpLink": "https://comedyhouston.com/comedians/ali-siddiq/",
       "legacy_slugs": [],
-      "next_show": null
+      "next_show": "2026-12-31"
     },
     {
       "slug": "alonzo-bodden",
@@ -204,6 +204,16 @@
       "wpLink": "https://comedyhouston.com/comedians/gabby-bryan/",
       "legacy_slugs": [],
       "next_show": "2026-12-17"
+    },
+    {
+      "slug": "ismo",
+      "name": "ISMO",
+      "match": [
+        "ismo"
+      ],
+      "wpLink": "https://comedyhouston.com/comedians/ismo/",
+      "legacy_slugs": [],
+      "next_show": "2026-12-31"
     },
     {
       "slug": "ivan-fematt-la-mole",
@@ -416,6 +426,16 @@
       "next_show": null
     },
     {
+      "slug": "michelle-collins",
+      "name": "Michelle Collins",
+      "match": [
+        "michelle collins"
+      ],
+      "wpLink": "https://comedyhouston.com/comedians/michelle-collins/",
+      "legacy_slugs": [],
+      "next_show": "2026-12-29"
+    },
+    {
       "slug": "mo-amer",
       "name": "Mo Amer",
       "match": [
@@ -542,6 +562,16 @@
       "next_show": "2026-12-18"
     },
     {
+      "slug": "steve-hofstetter",
+      "name": "Steve Hofstetter",
+      "match": [
+        "steve hofstetter"
+      ],
+      "wpLink": "https://comedyhouston.com/comedians/steve-hofstetter/",
+      "legacy_slugs": [],
+      "next_show": "2026-12-31"
+    },
+    {
       "slug": "tony-hinchcliffe",
       "name": "Tony Hinchcliffe",
       "match": [
@@ -551,6 +581,16 @@
       "wpLink": "https://comedyhouston.com/comedians/tony-hinchcliffe/",
       "legacy_slugs": [],
       "next_show": null
+    },
+    {
+      "slug": "tre-tutson",
+      "name": "Tre Tutson",
+      "match": [
+        "tre tutson"
+      ],
+      "wpLink": "https://comedyhouston.com/comedians/tre-tutson/",
+      "legacy_slugs": [],
+      "next_show": "2026-12-30"
     },
     {
       "slug": "usama-siddiquee",

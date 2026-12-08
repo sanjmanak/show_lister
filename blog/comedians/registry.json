@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T21:26:40.324Z",
+  "updated_at": "2026-12-08T04:33:03.528Z",
   "comedians": [
     {
       "slug": "abby-govindan",
@@ -68,6 +68,15 @@
           "name": "Ali Siddiq",
           "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7FvI",
           "event_id": "69b9df2f89b6af0e",
+          "image_url": "https://s1.ticketm.net/dam/a/8b9/0a83a81b-0da6-4434-9b7d-4e59027c58b9_SOURCE"
+        },
+        {
+          "date": "2026-12-31",
+          "venue": "Smart Financial Centre at Sugar Land",
+          "time": "7:30 PM",
+          "name": "Ali Siddiq",
+          "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvx-P",
+          "event_id": "32e6de2572dd88f1",
           "image_url": "https://s1.ticketm.net/dam/a/8b9/0a83a81b-0da6-4434-9b7d-4e59027c58b9_SOURCE"
         }
       ],
@@ -787,6 +796,43 @@
       ],
       "archived_at": null,
       "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/11/gabby-bryan-houston.png"
+    },
+    {
+      "slug": "ismo",
+      "name": "ISMO",
+      "match": [
+        "ismo"
+      ],
+      "status": "live",
+      "created_at": "2026-12-08T04:30:02.565Z",
+      "profile_written_at": "2026-12-08T04:31:02.135Z",
+      "profile_html": "<p>In December 2026, <a href=\"https://www.youtube.com/watch?v=Cky1DaM2_R8\"><i>ISMO: Good Evening</i></a> arrived on YouTube, filmed at Helsinki’s Kulttuuritalo on the final night of the Perseverance Tour. It was ISMO’s third special that year, following January’s <a href=\"https://www.youtube.com/watch?v=MSQ8p5CrvcM\"><i>ISMO: Hello</i></a> and September’s <a href=\"https://www.youtube.com/watch?v=I3uDKqy4gFM\"><i>ISMO: The Funniest Songs in the World</i></a>.</p>\n\n<p>ISMO began doing comedy in Finland in 2002, started performing in English in 2005, and made his U.S. debut at the Laugh Factory in Hollywood in 2014. His official <a href=\"https://www.ismo.fun/about/\">biography</a> traces the route from Jyväskylä to Los Angeles, where he relocated in December 2015. The material worries at English-language logic, pronunciation and cultural differences. A 2018 <i>Conan</i> set took on the multiple meanings of “ass”; <i>Good Evening</i> includes “The Hardest Letter in English,” “The Perfect Way to Pronounce R,” and “The American Accent.”</p>\n\n<p>The delivery is pensive and unhurried. ISMO has appeared on <i>Last Call with Carson Daly</i>, <i>The Late Late Show with James Corden</i>, and NBC’s <i>Bring the Funny</i>, and made two seasons of the Finnish sitcom <i>ISMO</i>. In 2026, he also appeared on <a href=\"https://podcasts.apple.com/us/podcast/ismo-leikola/id73802620?i=1000743752779\"><i>The Documentary Podcast</i></a>.</p>",
+      "research_json": "{\n  \"full_name\": \"Ismo Mikael Leikola\",\n  \"hometown\": \"Jyväskylä, Finland\",\n  \"career_start_year\": 2002,\n  \"specials\": [\n    {\n      \"title\": \"ISMO: Hello\",\n      \"platform\": \"YouTube\",\n      \"year\": 2026\n    },\n    {\n      \"title\": \"ISMO: The Funniest Songs in the World\",\n      \"platform\": \"YouTube\",\n      \"year\": 2026\n    },\n    {\n      \"title\": \"ISMO: Good Evening\",\n      \"platform\": \"YouTube\",\n      \"year\": 2026\n    }\n  ],\n  \"podcast_appearances\": [\n    {\n      \"show\": \"The Documentary Podcast\",\n      \"year_approx\": 2026\n    }\n  ],\n  \"tv_appearances\": [\n    {\n      \"show\": \"Last Call with Carson Daly\",\n      \"context\": \"National television appearance.\"\n    },\n    {\n      \"show\": \"Conan\",\n      \"context\": \"Performed stand-up in 2018.\"\n    },\n    {\n      \"show\": \"The Late Late Show with James Corden\",\n      \"context\": \"National television appearance.\"\n    },\n    {\n      \"show\": \"Bring the Funny\",\n      \"context\": \"Appeared on NBC's comedy competition series.\"\n    },\n    {\n      \"show\": \"ISMO\",\n      \"context\": \"Wrote and starred in two seasons of his own Finnish television sitcom.\"\n    }\n  ],\n  \"comedy_style\": {\n    \"tone\": \"Pensive, clear and unhurried.\",\n    \"structure\": \"Observational stand-up built around close analysis of words, pronunciation and everyday assumptions; he also incorporates original comedy songs.\",\n    \"recurring_themes\": [\n      \"English language and pronunciation\",\n      \"Cultural differences between Finland and the United States\",\n      \"Everyday life\",\n      \"Dating and relationships\"\n    ],\n    \"comparable_to\": \"\"\n  },\n  \"live_reputation\": \"An internationally touring Finnish stand-up comedian known for making language-based observations accessible to both native and non-native English speakers.\",\n  \"recent_activity_2025_2026\": \"In 2026, ISMO released three YouTube specials: ISMO: Hello (January 13), ISMO: The Funniest Songs in the World (September 9), and ISMO: Good Evening (December 4). Good Evening was filmed on June 28, 2026, at Kulttuuritalo in Helsinki on the final night of his Perseverance Tour.\",\n  \"recent_hook\": {\n    \"summary\": \"ISMO released his third 2026 special, ISMO: Good Evening, on YouTube. The special was filmed in Helsinki on the final night of his Perseverance Tour.\",\n    \"quote\": \"GOOD EVENING is ISMO's third comedy special of 2026 following HELLO and THE FUNNIEST SONGS IN THE WORLD!\",\n    \"source_publication\": \"ISMO on YouTube\",\n    \"source_url\": \"https://www.youtube.com/watch?v=Cky1DaM2_R8\",\n    \"date\": \"2026-12-04\"\n  },\n  \"instagram_handle\": \"@ismocomedy\",\n  \"notable_bits_or_quotes\": [\n    \"His 2018 Conan set included a wordplay routine about the multiple meanings of the English word \\\"ass.\\\"\",\n    \"ISMO: Good Evening includes routines titled \\\"The Hardest Letter in English,\\\" \\\"The Perfect Way to Pronounce R,\\\" and \\\"The American Accent.\\\"\"\n  ],\n  \"unverifiable_claims_to_avoid\": [\n    \"Specific claims that ISMO filmed either three or four DVD specials between 2008 and 2016; sources reviewed gave conflicting totals and did not consistently identify the titles.\",\n    \"Specific current view-count claims for his Conan performance; venue biographies reviewed reported materially different totals.\",\n    \"Claims that he appeared on Top Gear Finland, unless independently sourced to a program credit.\",\n    \"Claims that he opened for Gabriel Iglesias at Dodger Stadium, unless independently sourced to an event record or primary source.\",\n    \"Claims about the precise cause or medical details of his 2025 back injury, unless independently sourced.\"\n  ],\n  \"background_story\": \"Leikola was born in Jyväskylä, Finland, and began his comedy career in Finland in 2002. He began performing stand-up in English in 2005, made his U.S. debut at the Laugh Factory in Hollywood in 2014, and relocated from Finland to Los Angeles in December 2015. His work commonly uses an outsider's perspective to examine English-language logic, pronunciation and cultural differences.\",\n  \"source_urls\": [\n    {\n      \"label\": \"National Library of Finland authority record\",\n      \"url\": \"https://www.finna.fi/AuthorityRecord/melinda.%28FI-ASTERI-N%29000145917\"\n    },\n    {\n      \"label\": \"ISMO official biography\",\n      \"url\": \"https://www.ismo.fun/about/\"\n    },\n    {\n      \"label\": \"ISMO: Hello on YouTube\",\n      \"url\": \"https://www.youtube.com/watch?v=MSQ8p5CrvcM\"\n    },\n    {\n      \"label\": \"ISMO: The Funniest Songs in the World on YouTube\",\n      \"url\": \"https://www.youtube.com/watch?v=I3uDKqy4gFM\"\n    },\n    {\n      \"label\": \"ISMO: Good Evening on YouTube\",\n      \"url\": \"https://www.youtube.com/watch?v=Cky1DaM2_R8\"\n    },\n    {\n      \"label\": \"The Documentary Podcast episode page\",\n      \"url\": \"https://podcasts.apple.com/us/podcast/ismo-leikola/id73802620?i=1000743752779\"\n    }\n  ]\n}",
+      "sameAs": [
+        "https://www.youtube.com/watch?v=Cky1DaM2_R8",
+        "https://www.youtube.com/watch?v=MSQ8p5CrvcM",
+        "https://www.youtube.com/watch?v=I3uDKqy4gFM",
+        "https://www.instagram.com/ismocomedy/"
+      ],
+      "instagramHandle": "@ismocomedy",
+      "imageUrl": "https://s1.ticketm.net/dam/a/a60/1672e171-572d-470a-bd18-3efe2454fa60_SOURCE",
+      "wpPageId": 2386,
+      "wpLink": "https://comedyhouston.com/comedians/ismo/",
+      "wpImageMediaId": 2385,
+      "legacy_slugs": [],
+      "shows": [
+        {
+          "date": "2026-12-31",
+          "venue": "Houston Improv",
+          "time": "7:00 PM",
+          "name": "ISMO: Live!",
+          "ticket_url": "https://www.ticketweb.com/event/ismo-live-houston-improv-tickets/14297954?REFERRAL_ID=tmfeed",
+          "event_id": "aa178567b293fed8",
+          "image_url": "https://s1.ticketm.net/dam/a/a60/1672e171-572d-470a-bd18-3efe2454fa60_SOURCE"
+        }
+      ],
+      "archived_at": null,
+      "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/12/ismo-houston.jpg"
     },
     {
       "slug": "ivan-fematt-la-mole",
@@ -1587,6 +1633,41 @@
       "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/11/michael-yo-houston.jpg"
     },
     {
+      "slug": "michelle-collins",
+      "name": "Michelle Collins",
+      "match": [
+        "michelle collins"
+      ],
+      "status": "live",
+      "created_at": "2026-12-08T04:27:25.064Z",
+      "profile_written_at": "2026-12-08T04:28:23.165Z",
+      "profile_html": "<p>Michelle Collins started in comedy in 2004. She spent six years as managing editor of VH1’s <em>Best Week Ever</em> website, which received two Webby Awards. Her pop-culture résumé includes writing for and appearing on Kathy Griffin’s Bravo talk show <em>Kathy</em>, followed by a 2015 to 2016 stint as a co-host during season 19 of <em>The View</em>.</p>\n\n<p>Her stand-up is conversational, built to move with a room. “I've been doing standup for a long time and I really love it,” Collins has said. “It's probably where I am my most authentic self, I would say--in front of people, the immediate feedback.” In a March 2026 <a href=\"https://www.theatrely.com/post/michelle-collins-really-wants-you-to-know-who-she-is\">Theatrely interview</a>, she discussed childhood bullying and the identity of the “Formerly Bullied Child.”</p>\n\n<p>Her material covers celebrity and reality-TV commentary, shopping culture, and South Florida memories. Her <a href=\"https://podcasts.apple.com/us/podcast/the-michelle-collins-show/id1242084389\"><em>Michelle Collins Show</em></a> podcast was active in 2026, with the same off-the-cuff approach.</p>",
+      "research_json": "{\n  \"full_name\": \"Michelle Elizabeth Collins (née Cikk)\",\n  \"hometown\": \"Miami Beach, Florida\",\n  \"career_start_year\": 2004,\n  \"specials\": [],\n  \"podcast_appearances\": [\n    {\n      \"show\": \"Be There in Five\",\n      \"year_approx\": 2026\n    },\n    {\n      \"show\": \"Obsessed: The Podcast\",\n      \"year_approx\": 2026\n    },\n    {\n      \"show\": \"Bad Purchases and Zero Refunds\",\n      \"year_approx\": 2025\n    }\n  ],\n  \"tv_appearances\": [\n    {\n      \"show\": \"The View\",\n      \"context\": \"Co-host during the show's 19th season, from July 2015 to June 2016.\"\n    },\n    {\n      \"show\": \"Kathy\",\n      \"context\": \"Appeared on Kathy Griffin's Bravo talk show and worked as a writer.\"\n    },\n    {\n      \"show\": \"Chelsea Lately\",\n      \"context\": \"Guest/panel appearance listed by CAA Speakers.\"\n    },\n    {\n      \"show\": \"The Wendy Williams Show\",\n      \"context\": \"Guest appearance listed by CAA Speakers.\"\n    },\n    {\n      \"show\": \"Bethenny\",\n      \"context\": \"Guest appearance listed by CAA Speakers.\"\n    },\n    {\n      \"show\": \"The Joy Behar Show\",\n      \"context\": \"Guest appearance listed by CAA Speakers.\"\n    },\n    {\n      \"show\": \"The Tyra Banks Show\",\n      \"context\": \"Guest appearance listed by CAA Speakers.\"\n    }\n  ],\n  \"comedy_style\": {\n    \"tone\": \"Funny, fearless and candid; her public podcast description characterizes her takes as off the cuff.\",\n    \"structure\": \"Conversational and improvisational rather than tightly scripted; Collins has described her stand-up as the place where she feels most authentic because of the audience's immediate feedback.\",\n    \"recurring_themes\": [\n      \"Pop culture\",\n      \"Celebrity and reality-TV commentary\",\n      \"Shopping and discount-store culture\",\n      \"Personal stories\",\n      \"Childhood bullying\",\n      \"South Florida roots\"\n    ],\n    \"comparable_to\": \"\"\n  },\n  \"live_reputation\": \"Theatrely described Collins as \\\"in top form\\\" in a March 2026 feature about her Joe's Pub show.\",\n  \"recent_activity_2025_2026\": \"In 2026, Collins has been touring her stand-up show In Big Letters, appeared on The Daily Beast's Obsessed: The Podcast, and guested on Be There in Five. Her Michelle Collins Show podcast remained active in 2026.\",\n  \"recent_hook\": {\n    \"summary\": \"On December 7, 2026, Collins announced via her Patreon that she was preparing to host Modi's Big Deal Comedy Fest at Los Angeles' Wiltern while promoting her newly released Be There in Five guest appearance.\",\n    \"quote\": \"As I prepare to host the Big Deal Comedy Fest starring the one and only Modi today at The Wiltern, some exciting news: My Be There In Five episode with the unmatchable Kate Kennedy is finally here.\",\n    \"source_publication\": \"The Michelle Collins Show on Patreon\",\n    \"source_url\": \"https://www.patreon.com/michcoll/posts/be-there-in-five-177444859\",\n    \"date\": \"2026-12-07\"\n  },\n  \"instagram_handle\": \"@michcoll\",\n  \"notable_bits_or_quotes\": [\n    \"“I've been doing standup for a long time and I really love it. It's probably where I am my most authentic self, I would say--in front of people, the immediate feedback.”\",\n    \"“As an FBC, Formerly Bullied Child, I wanted to figure out why I'm a comedian, who I was, who I am now and have it be used as an opportunity to be funny and random.”\",\n    \"“It’s riveting TV for many people. It stresses me out, to be honest with you.”\"\n  ],\n  \"unverifiable_claims_to_avoid\": [\n    \"That Michelle Collins has released a stand-up special. In a March 2026 interview, she said she had not had a major special yet.\",\n    \"Claims that she was fired from SiriusXM for attendance issues; this appeared in Reddit commentary and was not independently verified.\",\n    \"Claims that she was a regular cast member of television programs credited to the English actress Michelle Collins, including EastEnders, Doctor Who, and Coronation Street.\",\n    \"Unverified fan claims about the reasons for her departure from The View beyond contemporaneous reporting and Collins' own public comments.\"\n  ],\n  \"background_story\": \"Collins is an American comedian, writer and talk-show host from Miami Beach, Florida. She worked as managing editor of VH1's Best Week Ever website for six years, receiving two Webby Awards associated with the site. She later became known for stand-up, pop-culture commentary, her work on Kathy, and co-hosting season 19 of The View. She has hosted The Michelle Collins Show in radio and podcast formats.\",\n  \"source_urls\": [\n    {\n      \"label\": \"Wikipedia\",\n      \"url\": \"https://en.wikipedia.org/wiki/Michelle_Collins_(comedian)\"\n    },\n    {\n      \"label\": \"CAA Speakers biography\",\n      \"url\": \"https://www.caa.com/caaspeakers/michelle-collins/\"\n    },\n    {\n      \"label\": \"Theatrely interview\",\n      \"url\": \"https://www.theatrely.com/post/michelle-collins-really-wants-you-to-know-who-she-is\"\n    },\n    {\n      \"label\": \"The Michelle Collins Show on Apple Podcasts\",\n      \"url\": \"https://podcasts.apple.com/us/podcast/the-michelle-collins-show/id1242084389\"\n    },\n    {\n      \"label\": \"Be There in Five episode\",\n      \"url\": \"https://podcasts.apple.com/gb/podcast/women-in-stuff-feat-michelle-collins/id1350320411?i=1000805986935\"\n    },\n    {\n      \"label\": \"The Michelle Collins Show on Patreon\",\n      \"url\": \"https://www.patreon.com/michcoll/posts/be-there-in-five-177444859\"\n    }\n  ]\n}",
+      "sameAs": [
+        "https://en.wikipedia.org/wiki/Michelle_Collins_(comedian)",
+        "https://www.instagram.com/michcoll/"
+      ],
+      "instagramHandle": "@michcoll",
+      "imageUrl": "https://s1.ticketm.net/dam/a/7c3/9a11bd0e-d12d-4ac2-8c0c-47f733b937c3_SOURCE",
+      "wpPageId": 2380,
+      "wpLink": "https://comedyhouston.com/comedians/michelle-collins/",
+      "wpImageMediaId": 2379,
+      "legacy_slugs": [],
+      "shows": [
+        {
+          "date": "2026-12-29",
+          "venue": "Punch Line Houston",
+          "time": "7:30 PM",
+          "name": "Michelle Collins",
+          "ticket_url": "https://www.ticketmaster.com/michelle-collins-houston-texas-12-29-2026/event/3A0065369B7CD105",
+          "event_id": "31a78c4edced5bdb",
+          "image_url": "https://s1.ticketm.net/dam/a/7c3/9a11bd0e-d12d-4ac2-8c0c-47f733b937c3_SOURCE"
+        }
+      ],
+      "archived_at": null,
+      "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/12/michelle-collins-houston.jpg"
+    },
+    {
       "slug": "mo-amer",
       "name": "Mo Amer",
       "match": [
@@ -2080,6 +2161,43 @@
       "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/11/sophie-buddle-houston.png"
     },
     {
+      "slug": "steve-hofstetter",
+      "name": "Steve Hofstetter",
+      "match": [
+        "steve hofstetter"
+      ],
+      "status": "live",
+      "created_at": "2026-12-08T04:31:21.476Z",
+      "profile_written_at": "2026-12-08T04:32:46.341Z",
+      "profile_html": "<p>In November 2026, on <a href=\"https://radar.particle.pro/podcasts/the-god-pod/episodes/steve-hofstetter-talks-blue-wave-aftermath-and-sudden-outages-with-god-and\">The God Pod</a>, Steve Hofstetter discussed politics, technology, AI-related outages, and comedy dates. “We have no idea why all these outages a day after we change the system to ai are happening,” he said. His YouTube channel mixes prepared stand-up, ad-libbing, and exchanges with hecklers.</p>\n\n<p>His 2025 YouTube special <a href=\"https://www.youtube.com/watch?v=FJoZlfjHUSY\"><em>Kill the Butterflies</em></a> centers on anxiety and mental health. The 2023 hour <em>The Recipe</em> covers grief, growth, love, and loss. <em>Secret Optimist</em> arrived on YouTube in 2018; <em>Me, Myself, and ID</em> followed in 2024. His material draws on personal stories, observation, and social commentary, returning to progressive politics, Jewish identity, and prejudice. Hofstetter grew up in Queens in a Conservative Jewish home, studied at Columbia University, and took classes at the Jewish Theological Seminary, as he told the <a href=\"https://jewishchronicle.timesofisrael.com/getting-to-know-comedian-steve-hofstetter/\">Pittsburgh Jewish Chronicle</a>.</p>\n\n<p>Hofstetter has hosted and executive-produced Fox’s stand-up series <em>Laughs</em>, appeared on <em>The Late Late Show with Craig Ferguson</em>, and served as a panelist on MLB Network’s <em>MLB Now</em>.</p>",
+      "research_json": "{\n  \"full_name\": \"Steve Hofstetter\",\n  \"hometown\": \"Queens, New York City, New York\",\n  \"career_start_year\": null,\n  \"specials\": [\n    {\n      \"title\": \"Secret Optimist\",\n      \"platform\": \"YouTube\",\n      \"year\": 2018\n    },\n    {\n      \"title\": \"The Recipe\",\n      \"platform\": \"YouTube\",\n      \"year\": 2023\n    },\n    {\n      \"title\": \"Me, Myself, and ID\",\n      \"platform\": \"YouTube\",\n      \"year\": 2024\n    },\n    {\n      \"title\": \"Kill the Butterflies\",\n      \"platform\": \"YouTube\",\n      \"year\": 2025\n    }\n  ],\n  \"podcast_appearances\": [\n    {\n      \"show\": \"The Joe Rogan Experience, episode #805\",\n      \"year_approx\": 2016\n    },\n    {\n      \"show\": \"The Rick Strom Show, episode 1\",\n      \"year_approx\": 2025\n    },\n    {\n      \"show\": \"The God Pod\",\n      \"year_approx\": 2026\n    },\n    {\n      \"show\": \"A Conversation With Carl, season 2 episode 61\",\n      \"year_approx\": 2026\n    }\n  ],\n  \"tv_appearances\": [\n    {\n      \"show\": \"Laughs\",\n      \"context\": \"Host and executive producer of the Fox stand-up-comedy series.\"\n    },\n    {\n      \"show\": \"Finding Babe Ruth\",\n      \"context\": \"Appeared in the FS1 special.\"\n    },\n    {\n      \"show\": \"The Late Late Show with Craig Ferguson\",\n      \"context\": \"Appeared as a guest.\"\n    },\n    {\n      \"show\": \"MLB Now\",\n      \"context\": \"Appeared as a panelist on MLB Network.\"\n    },\n    {\n      \"show\": \"Quite Frankly\",\n      \"context\": \"Appeared on ESPN's program.\"\n    },\n    {\n      \"show\": \"White Boyz in the Hood\",\n      \"context\": \"Appeared on Showtime's program.\"\n    }\n  ],\n  \"comedy_style\": {\n    \"tone\": \"Progressive, conversational, and confrontational toward hecklers.\",\n    \"structure\": \"Prepared stand-up built from personal stories, observational material, and social commentary, with improvised audience interactions when interruptions occur.\",\n    \"recurring_themes\": [\n      \"Hecklers and audience behavior\",\n      \"Progressive politics and social issues\",\n      \"Personal growth and identity\",\n      \"Anxiety and mental health\",\n      \"Grief, love, and loss\",\n      \"Jewish identity and prejudice\"\n    ],\n    \"comparable_to\": \"\"\n  },\n  \"live_reputation\": \"He is widely known for posting videos of onstage responses to hecklers; his official YouTube channel describes its content as stand-up, ad-lib, and heckler interactions.\",\n  \"recent_activity_2025_2026\": \"Hofstetter released the YouTube stand-up special \\\"Kill the Butterflies\\\" on September 24, 2025. As of December 8, 2026, his official site listed 138 scheduled shows across 122 upcoming cities, including U.S. dates in December 2026 and international dates in 2027.\",\n  \"recent_hook\": {\n    \"summary\": \"Hofstetter appeared as a guest on The God Pod on November 18, 2026, in an episode discussing politics, technology, AI-related outages, and upcoming comedy dates.\",\n    \"quote\": \"we have no idea why all these outages a day after we change the system to ai are happening\",\n    \"source_publication\": \"The God Pod via Radar\",\n    \"source_url\": \"https://radar.particle.pro/podcasts/the-god-pod/episodes/steve-hofstetter-talks-blue-wave-aftermath-and-sudden-outages-with-god-and\",\n    \"date\": \"2026-11-18\"\n  },\n  \"instagram_handle\": \"@stevehofstetter\",\n  \"notable_bits_or_quotes\": [\n    \"His official YouTube channel prominently features videos of heckler interactions alongside stand-up and ad-lib material.\",\n    \"\\\"Kill the Butterflies\\\" centers on anxiety and mental health.\",\n    \"\\\"The Recipe\\\" is described by its official YouTube listing as an hour-long special about grief, growth, love, and loss.\"\n  ],\n  \"unverifiable_claims_to_avoid\": [\n    \"Claims that Hofstetter uses planted or paid hecklers; these allegations appeared in discussion threads but were not independently verified.\",\n    \"The claim that he is a Nobel Prize nominee; it appeared in a podcast-episode title but could not be independently verified.\",\n    \"The promotional claim that \\\"Secret Optimist\\\" was the number-one comedy special on YouTube; no independent ranking evidence was verified.\",\n    \"Claims assigning a precise professional stand-up career start year; sources verified early comedy writing and live work but not a definitive career-start year.\",\n    \"Any claim that he appeared on \\\"Scrubs\\\"; search results identified a different performer, Dutch Hofstetter, in connection with that credit.\"\n  ],\n  \"background_story\": \"Hofstetter grew up in Queens in a Conservative Jewish home. While studying at Columbia University, he also took classes at the Jewish Theological Seminary. He later became known online through videos of his responses to audience hecklers. In 2021, he told the Pittsburgh Jewish Chronicle that he had moved to Pittsburgh and was developing the Steel City Arts Foundation and a comedy-performance space there.\",\n  \"source_urls\": [\n    {\n      \"label\": \"Wikipedia\",\n      \"url\": \"https://en.wikipedia.org/wiki/Steve_Hofstetter\"\n    },\n    {\n      \"label\": \"IMDb\",\n      \"url\": \"https://www.imdb.com/name/nm2322257/\"\n    },\n    {\n      \"label\": \"YouTube: Kill the Butterflies\",\n      \"url\": \"https://www.youtube.com/watch?v=FJoZlfjHUSY\"\n    },\n    {\n      \"label\": \"Podcast episode: The Joe Rogan Experience #805\",\n      \"url\": \"https://podcasts.apple.com/us/podcast/805-steve-hofstetter/id360084272?i=1000644539937\"\n    },\n    {\n      \"label\": \"Notable interview: Pittsburgh Jewish Chronicle\",\n      \"url\": \"https://jewishchronicle.timesofisrael.com/getting-to-know-comedian-steve-hofstetter/\"\n    },\n    {\n      \"label\": \"Official tour dates\",\n      \"url\": \"https://www.stevehofstetter.com/tourdates\"\n    }\n  ]\n}",
+      "sameAs": [
+        "https://en.wikipedia.org/wiki/Steve_Hofstetter",
+        "https://www.imdb.com/name/nm2322257/",
+        "https://www.youtube.com/watch?v=FJoZlfjHUSY",
+        "https://www.instagram.com/stevehofstetter/"
+      ],
+      "instagramHandle": "@stevehofstetter",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F843007909%2F68532713233%2F1%2Foriginal.20240905-211132?auto=format%2Ccompress&q=75&sharp=10&s=2b55fb6db06543f58e8a9268e878bc5d",
+      "wpPageId": 2390,
+      "wpLink": "https://comedyhouston.com/comedians/steve-hofstetter/",
+      "wpImageMediaId": 2389,
+      "legacy_slugs": [],
+      "shows": [
+        {
+          "date": "2026-12-31",
+          "venue": "The Secret Group",
+          "time": "8:00 PM",
+          "name": "Steve Hofstetter",
+          "ticket_url": "https://www.eventbrite.com/e/steve-hofstetter-tickets-1982468455517",
+          "event_id": "13dfe51e8ec83975",
+          "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F843007909%2F68532713233%2F1%2Foriginal.20240905-211132?auto=format%2Ccompress&q=75&sharp=10&s=2b55fb6db06543f58e8a9268e878bc5d"
+        }
+      ],
+      "archived_at": null,
+      "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/12/steve-hofstetter-houston-scaled.jpg"
+    },
+    {
       "slug": "tony-hinchcliffe",
       "name": "Tony Hinchcliffe",
       "match": [
@@ -2117,6 +2235,42 @@
       ],
       "archived_at": null,
       "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/10/tony-hinchcliffe-houston.jpg"
+    },
+    {
+      "slug": "tre-tutson",
+      "name": "Tre Tutson",
+      "match": [
+        "tre tutson"
+      ],
+      "status": "live",
+      "created_at": "2026-12-08T04:28:30.661Z",
+      "profile_written_at": "2026-12-08T04:29:38.155Z",
+      "profile_html": "<p>Tre Tutson is a Houston comedian whose material covers church, mental stability, personal shortcomings, and growing up in a racist neighborhood. Venue biographies also recount his father’s move from pimp to pulpit. Tutson works with prepared material and an interactive Q&amp;A format, improvising from audience prompts.</p>\n\n<p>Tutson placed third in the 2021 Seattle International Comedy Competition and has performed with Armed Forces Entertainment’s Operation Punchline in Europe. He has opened for Jim Norton, Ali Siddiq, Andy Kindler, and Ms. Pat.</p>\n\n<p><a href=\"https://music.apple.com/us/album/blissfool/1688067134\"><em>BlissFool</em></a> is listed by Apple Music as a 2023 stand-up comedy album. <a href=\"https://www.youtube.com/watch?v=7tX2z2kUcxo\">“We Don’t Need All 50 States”</a> is among his listed bits.</p>",
+      "research_json": "{\n  \"full_name\": \"Tre Tutson\",\n  \"hometown\": \"Houston, Texas\",\n  \"career_start_year\": null,\n  \"specials\": [],\n  \"podcast_appearances\": [\n    {\n      \"show\": \"The Secret Group Podcast\",\n      \"year_approx\": 2025\n    },\n    {\n      \"show\": \"Unapologetic Podcast\",\n      \"year_approx\": 2024\n    }\n  ],\n  \"tv_appearances\": [\n    {\n      \"show\": \"Mo\",\n      \"context\": \"Credited as Diner #2; TVmaze lists the appearance in Season 2, Episode 6, \\\"Bandido De Tacos\\\" (2025).\"\n    }\n  ],\n  \"comedy_style\": {\n    \"tone\": \"Opinionated, unfiltered, and quick-witted.\",\n    \"structure\": \"Stand-up built from personal material; he also performs an interactive Q&A format and is described by venue bios as able to improvise material.\",\n    \"recurring_themes\": [\n      \"Personal insecurities and shortcomings\",\n      \"Upbringing\",\n      \"Church and religion\",\n      \"Growing up in a racist neighborhood\",\n      \"Mental stability\"\n    ],\n    \"comparable_to\": null\n  },\n  \"live_reputation\": \"A Houston-based stand-up comedian who placed third in the 2021 Seattle International Comedy Competition and has performed for Armed Forces Entertainment's Operation Punchline in Europe. Venue biographies also credit him with opening for Jim Norton, Ali Siddiq, Andy Kindler, Ms. Pat, and others.\",\n  \"recent_activity_2025_2026\": \"Tutson performed his show \\\"Develop-Mental\\\" at Punch Line Houston on January 4, 2026. He is also listed for \\\"Tre Tutson & Friends\\\" at Punch Line Comedy Club Houston on December 30, 2026.\",\n  \"recent_hook\": {\n    \"summary\": \"Tre Tutson is scheduled to headline \\\"Tre Tutson & Friends\\\" at Punch Line Comedy Club Houston on December 30, 2026, at 7:30 p.m.\",\n    \"quote\": \"Tre Tutson & Friends\",\n    \"source_publication\": \"Live Nation\",\n    \"source_url\": \"https://www.livenation.com/event/G5dIZ_KQq2X2n/tre-tutson-friends\",\n    \"date\": \"2026-12-30\"\n  },\n  \"instagram_handle\": \"@tretutson\",\n  \"notable_bits_or_quotes\": [\n    \"We Don't Need All 50 States\",\n    \"Tre Tutson Answers Gay Son or Thot Daughter\"\n  ],\n  \"unverifiable_claims_to_avoid\": [\n    \"That Tre Tutson won the 2026 Don't Tell Comedy Competition; this appeared in syndicated venue biographies, but no official Don't Tell Comedy result was located.\",\n    \"That \\\"BlissFool\\\" is definitively a video comedy special; Apple Music verifies it as a 2023 stand-up comedy album, while venue bios refer generically to a special without independently identifying a title or video release.\",\n    \"That he is currently the sole weekly host of a podcast called \\\"The Tutson Interruption\\\"; an older venue biography makes this claim, but a current independently verifiable show feed was not located.\",\n    \"That Unapologetic Podcast permanently retained him as a host after its June 21, 2024 episode announcement.\"\n  ],\n  \"background_story\": \"Tutson is a comedian from Houston. His venue biographies describe material drawn from his upbringing, including church, a racist neighborhood, and his father's transition from pimp to pulpit. He began running the monthly live show \\\"The Tutson Interruption\\\" in 2018; one venue bio says he retired that version of the show in 2021. Apple Music lists his stand-up comedy album \\\"BlissFool,\\\" released June 9, 2023.\",\n  \"source_urls\": [\n    {\n      \"label\": \"IMDb\",\n      \"url\": \"https://www.imdb.com/name/nm16968005/\"\n    },\n    {\n      \"label\": \"Apple Music — BlissFool\",\n      \"url\": \"https://music.apple.com/us/album/blissfool/1688067134\"\n    },\n    {\n      \"label\": \"Improv Texas — Tre Tutson bio\",\n      \"url\": \"https://improvtx.com/comic/tre%20tutson/\"\n    },\n    {\n      \"label\": \"Live Nation — Tre Tutson & Friends\",\n      \"url\": \"https://www.livenation.com/event/G5dIZ_KQq2X2n/tre-tutson-friends\"\n    },\n    {\n      \"label\": \"Apple Podcasts — The Secret Group Podcast\",\n      \"url\": \"https://podcasts.apple.com/us/podcast/the-secret-group-podcast/id1744436807\"\n    },\n    {\n      \"label\": \"YouTube — We Don't Need All 50 States\",\n      \"url\": \"https://www.youtube.com/watch?v=7tX2z2kUcxo\"\n    }\n  ]\n}",
+      "sameAs": [
+        "https://www.imdb.com/name/nm16968005/",
+        "https://www.youtube.com/watch?v=7tX2z2kUcxo",
+        "https://www.instagram.com/tretutson/"
+      ],
+      "instagramHandle": "@tretutson",
+      "imageUrl": "https://s1.ticketm.net/dam/a/7b1/e24e3006-221f-476d-99d6-523c578897b1_SOURCE",
+      "wpPageId": 2383,
+      "wpLink": "https://comedyhouston.com/comedians/tre-tutson/",
+      "wpImageMediaId": 2382,
+      "legacy_slugs": [],
+      "shows": [
+        {
+          "date": "2026-12-30",
+          "venue": "Punch Line Houston",
+          "time": "7:30 PM",
+          "name": "Tre Tutson & Friends",
+          "ticket_url": "https://www.ticketmaster.com/tre-tutson-friends-houston-texas-12-30-2026/event/3A0065369D3FE3EA",
+          "event_id": "ee3bd5d5612563dd",
+          "image_url": "https://s1.ticketm.net/dam/a/7b1/e24e3006-221f-476d-99d6-523c578897b1_SOURCE"
+        }
+      ],
+      "archived_at": null,
+      "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/12/tre-tutson-houston.png"
     },
     {
       "slug": "usama-siddiquee",
