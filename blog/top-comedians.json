@@ -1,117 +1,117 @@
 {
-  "generated_at": "2026-12-01T05:44:40.067Z",
-  "week_range": "November 30 – December 6, 2026",
+  "generated_at": "2026-12-08T04:17:47.793Z",
+  "week_range": "December 7 – December 13, 2026",
   "comedians": [
     {
-      "name": "Chris Tucker",
-      "displayName": "Chris Tucker",
+      "name": "Joey Diaz",
+      "displayName": "Joey Diaz",
       "names": [
-        "Chris Tucker"
+        "Joey Diaz"
       ],
-      "show": "Chris Tucker",
+      "show": "Joey Diaz",
       "venue": "Smart Financial Centre at Sugar Land",
-      "date": "2026-12-05",
-      "eventKey": "christucker@smartfinancialcentreatsugarland",
-      "imageUrl": "https://s1.ticketm.net/dam/a/26b/11dd5cf7-5af4-44a6-992b-94a613c7b26b_SOURCE",
-      "displayImage": "https://s1.ticketm.net/dam/a/26b/11dd5cf7-5af4-44a6-992b-94a613c7b26b_SOURCE",
+      "date": "2026-12-12",
+      "eventKey": "joeydiaz@smartfinancialcentreatsugarland",
+      "imageUrl": "https://s1.ticketm.net/dam/a/488/69d90d6c-2681-4629-a407-37948c1ef488_SOURCE",
+      "displayImage": "https://s1.ticketm.net/dam/a/488/69d90d6c-2681-4629-a407-37948c1ef488_SOURCE",
       "imageSource": "event"
     },
     {
-      "name": "Bruce Bruce",
-      "displayName": "Bruce Bruce",
+      "name": "Chris Redd",
+      "displayName": "Chris Redd",
       "names": [
-        "Bruce Bruce"
+        "Chris Redd"
       ],
-      "show": "Bruce Bruce *New Material*",
-      "venue": "Houston Improv",
-      "date": "2026-12-04",
-      "eventKey": "brucebrucenewmaterial@houstonimprov",
-      "imageUrl": "https://s1.ticketm.net/dam/a/535/38a2e26c-ef49-4bf9-98cf-855fb164b535_SOURCE",
-      "displayImage": "https://s1.ticketm.net/dam/a/535/38a2e26c-ef49-4bf9-98cf-855fb164b535_SOURCE",
-      "imageSource": "event"
-    },
-    {
-      "name": "Boyacoman",
-      "displayName": "Boyacoman",
-      "names": [
-        "Boyacoman"
-      ],
-      "show": "Boyacoman (En Espa¢±Ol)",
-      "venue": "Houston Improv",
-      "date": "2026-12-02",
-      "eventKey": "boyacomanenespaol@houstonimprov",
-      "imageUrl": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-      "displayImage": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20200%20200%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237c5cff%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ff4d6a%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22200%22%20height%3D%22200%22%20fill%3D%22url(%23g)%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2280%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%3EB%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "imageSource": "initials"
-    },
-    {
-      "name": "Dale Elliott Jr.",
-      "displayName": "Dale Elliott Jr.",
-      "names": [
-        "Dale Elliott Jr."
-      ],
-      "show": "Dale Elliott Jr.",
-      "venue": "Houston Improv",
-      "date": "2026-12-03",
-      "eventKey": "daleelliottjr@houstonimprov",
-      "imageUrl": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-      "displayImage": "data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20200%20200%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%237c5cff%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23ff4d6a%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22200%22%20height%3D%22200%22%20fill%3D%22url(%23g)%22%2F%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2254%25%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Inter%2CArial%2Csans-serif%22%20font-size%3D%2280%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%3EDE%3C%2Ftext%3E%3C%2Fsvg%3E",
-      "imageSource": "initials"
-    },
-    {
-      "name": "Keropi Sánchez",
-      "displayName": "Keropi Sánchez",
-      "names": [
-        "Keropi Sánchez"
-      ],
-      "show": "Keropi Sánchez: Remastered (En Español)",
+      "show": "Chris Redd",
       "venue": "Punch Line Houston",
-      "date": "2026-12-02",
-      "eventKey": "keropisnchezremasteredenespaol@punchlinehouston",
-      "imageUrl": "https://s1.ticketm.net/dam/a/01b/b75866c2-2fa2-4848-a408-5b75385ee01b_SOURCE",
-      "displayImage": "https://s1.ticketm.net/dam/a/01b/b75866c2-2fa2-4848-a408-5b75385ee01b_SOURCE",
+      "date": "2026-12-11",
+      "eventKey": "chrisredd@punchlinehouston",
+      "imageUrl": "https://s1.ticketm.net/dam/a/694/2b909bdc-f113-4ea4-b2c9-7ea10d4e1694_SOURCE",
+      "displayImage": "https://s1.ticketm.net/dam/a/694/2b909bdc-f113-4ea4-b2c9-7ea10d4e1694_SOURCE",
       "imageSource": "event"
     },
     {
-      "name": "Calimar White",
-      "displayName": "Calimar White",
+      "name": "Nasser Al-Rayess",
+      "displayName": "Nasser Al-Rayess",
       "names": [
-        "Calimar White"
+        "Nasser Al-Rayess"
       ],
-      "show": "Calimar White: The Separation Tour ",
+      "show": "Nasser Al-Rayess",
+      "venue": "Houston Improv",
+      "date": "2026-12-10",
+      "eventKey": "nasseralrayess@houstonimprov",
+      "imageUrl": "https://s1.ticketm.net/dam/a/c62/07c4d381-2d68-4131-a0e4-8ab076046c62_EVENT_DETAIL_PAGE_16_9.jpg",
+      "displayImage": "https://s1.ticketm.net/dam/a/c62/07c4d381-2d68-4131-a0e4-8ab076046c62_EVENT_DETAIL_PAGE_16_9.jpg",
+      "imageSource": "event"
+    },
+    {
+      "name": "Ola Dada",
+      "displayName": "Ola Dada",
+      "names": [
+        "Ola Dada"
+      ],
+      "show": "Ola Dada",
       "venue": "Punch Line Houston",
-      "date": "2026-12-06",
-      "eventKey": "calimarwhitetheseparationtour@punchlinehouston",
-      "imageUrl": "https://s1.ticketm.net/dam/a/565/5eb4dc18-f424-44b1-9f03-8bdc560f5565_SOURCE",
-      "displayImage": "https://s1.ticketm.net/dam/a/565/5eb4dc18-f424-44b1-9f03-8bdc560f5565_SOURCE",
+      "date": "2026-12-09",
+      "eventKey": "oladada@punchlinehouston",
+      "imageUrl": "https://s1.ticketm.net/dam/a/fc6/2a89fdfa-506a-476c-9bdd-e52a679a3fc6_SOURCE",
+      "displayImage": "https://s1.ticketm.net/dam/a/fc6/2a89fdfa-506a-476c-9bdd-e52a679a3fc6_SOURCE",
       "imageSource": "event"
     },
     {
-      "name": "Michael Yo",
-      "displayName": "Michael Yo",
+      "name": "T. Murph",
+      "displayName": "T. Murph",
       "names": [
-        "Michael Yo"
+        "T. Murph"
       ],
-      "show": "Michael Yo",
-      "venue": "Punch Line Houston",
-      "date": "2026-12-04",
-      "eventKey": "michaelyo@punchlinehouston",
-      "imageUrl": "https://s1.ticketm.net/dam/a/730/0089dec7-eae1-4324-81bf-9f50edde7730_SOURCE",
-      "displayImage": "https://s1.ticketm.net/dam/a/730/0089dec7-eae1-4324-81bf-9f50edde7730_SOURCE",
+      "show": "T. Murph",
+      "venue": "Houston Improv",
+      "date": "2026-12-13",
+      "eventKey": "tmurph@houstonimprov",
+      "imageUrl": "https://s1.ticketm.net/dam/a/606/78092880-cd94-49bc-b15d-58adfc027606_EVENT_DETAIL_PAGE_16_9.jpg",
+      "displayImage": "https://s1.ticketm.net/dam/a/606/78092880-cd94-49bc-b15d-58adfc027606_EVENT_DETAIL_PAGE_16_9.jpg",
       "imageSource": "event"
     },
     {
-      "name": "Raambo2funny",
-      "displayName": "Raambo2funny",
+      "name": "Tomek Kołecki",
+      "displayName": "Tomek Kołecki",
       "names": [
-        "Raambo2funny"
+        "Tomek Kołecki"
       ],
-      "show": "The Best of TSG Headliner Series - Raambo2funny",
-      "venue": "The Secret Group",
-      "date": "2026-12-03",
-      "eventKey": "thebestoftsgheadlinerseriesraambo2funny@thesecretgroup",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1176743871%2F3558237521%2F1%2Foriginal.20260205-024409?auto=format%2Ccompress&q=75&sharp=10&s=70e5049026424875ceb7fb9cbafc7ae9",
-      "displayImage": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1176743871%2F3558237521%2F1%2Foriginal.20260205-024409?auto=format%2Ccompress&q=75&sharp=10&s=70e5049026424875ceb7fb9cbafc7ae9",
+      "show": "Tomek Kołecki Live in Houston!",
+      "venue": "The Pink Flamingo Comedy Club",
+      "date": "2026-12-12",
+      "eventKey": "tomekkoeckiliveinhouston@thepinkflamingocomedyclub",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198209809%2F2996872667695%2F1%2Foriginal.20261118-012005?auto=format%2Ccompress&q=75&sharp=10&s=bac66dce0c632fe4aaf2286445bdafb5",
+      "displayImage": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198209809%2F2996872667695%2F1%2Foriginal.20261118-012005?auto=format%2Ccompress&q=75&sharp=10&s=bac66dce0c632fe4aaf2286445bdafb5",
+      "imageSource": "event"
+    },
+    {
+      "name": "Zahid Dewji",
+      "displayName": "Zahid Dewji",
+      "names": [
+        "Zahid Dewji"
+      ],
+      "show": "Comedian Zahid Dewji (Don't Tell Comedy, Tonight Show Jimmy Fallon) Headlines The Riot Comedy Club",
+      "venue": "The Riot Comedy Club",
+      "date": "2026-12-11",
+      "eventKey": "comedianzahiddewjidonttellcomedytonightshowjimmyfallonheadlinestheriotcomedyclub@theriotcomedyclub",
+      "imageUrl": "https://www.theriothtx.com/img/events/Screenshot-174-cfe20a99-large-thumb.png",
+      "displayImage": "https://www.theriothtx.com/img/events/Screenshot-174-cfe20a99-large-thumb.png",
+      "imageSource": "event"
+    },
+    {
+      "name": "Maggie Hughes DePalo",
+      "displayName": "Maggie Hughes DePalo",
+      "names": [
+        "Maggie Hughes DePalo"
+      ],
+      "show": "Comedian Maggie Hughes DePalo Live in Conroe",
+      "venue": "The Riot Comedy Club — Conroe",
+      "date": "2026-12-11",
+      "eventKey": "comedianmaggiehughesdepaloliveinconroe@theriotcomedyclubconroe",
+      "imageUrl": "https://www.riotconroe.com/img/shows/data-1-77f807cc-large-thumb.png",
+      "displayImage": "https://www.riotconroe.com/img/shows/data-1-77f807cc-large-thumb.png",
       "imageSource": "event"
     }
   ]
