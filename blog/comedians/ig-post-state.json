@@ -14,15 +14,6 @@
   "manifest_version": 1794873153633,
   "cleanup_queue": [
     {
-      "slug": "dale-elliott-jr-houston-improv-2026-12-03",
-      "comedianName": "Dale Elliott Jr.",
-      "igFeedMediaId": "18103984562430232",
-      "igStoryMediaId": "18040371740847816",
-      "fbFeedPostId": "1478954294329311",
-      "fbStoryPostId": "2184198142191327",
-      "postedAt": "2026-12-02T08:08:35.054Z"
-    },
-    {
       "slug": "raambo2funny-the-secret-group-2026-12-03",
       "comedianName": "Raambo2funny",
       "igFeedMediaId": "18147476347729082",
