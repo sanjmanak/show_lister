@@ -710,9 +710,10 @@
       "date": "2027-01-13",
       "posted_at": "2026-12-02T13:14:53.756Z",
       "mode": "image",
-      "ig_media_id": "17912955822656908",
-      "ig_story_id": "18173033110480689",
-      "fb_post_id": "1479189290972478"
+      "ig_media_id": null,
+      "ig_story_id": null,
+      "fb_post_id": null,
+      "pruned_at": "2026-12-08T04:36:28.525Z"
     },
     {
       "id": "045b528e53626cae",
@@ -737,6 +738,18 @@
       "ig_media_id": "17949562884369200",
       "ig_story_id": "17967053667255167",
       "fb_post_id": "1482818573942883"
+    },
+    {
+      "id": "65cbf3377d18e13b",
+      "name": "Stephan Dyer (En Español)",
+      "performer_name": "Stephan Dyer",
+      "venue": "Punch Line Houston",
+      "date": "2027-03-06",
+      "posted_at": "2026-12-08T04:35:48.806Z",
+      "mode": "image",
+      "ig_media_id": "18510441097100741",
+      "ig_story_id": "17908133361606995",
+      "fb_post_id": "1485333807024693"
     }
   ],
   "skipped": [
