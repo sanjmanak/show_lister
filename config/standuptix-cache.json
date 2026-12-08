@@ -1,72 +1,7 @@
 {
   "pages": {
-    "https://www.theriothtx.com/events/the-riot-presents-monday-night-standup-comedy-showcase-16": {
-      "lastmod": "2026-12-06T07:23:00-06:00",
-      "node": {
-        "@context": "https://schema.org",
-        "@type": "ComedyEvent",
-        "name": "The Riot Presents Monday Night Standup Comedy Showcase!",
-        "startDate": "2026-12-07T19:00:00-06:00",
-        "location": {
-          "@type": "Place",
-          "name": "The Riot Houston",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "1925 Washington Ave",
-            "addressLocality": "Houston",
-            "postalCode": "77007",
-            "addressRegion": "TX",
-            "addressCountry": "US"
-          }
-        },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.theriothtx.com/events/the-riot-presents-monday-night-standup-comedy-showcase-16",
-          "priceCurrency": "USD",
-          "price": "12.00",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-08-09T09:59:59-05:00"
-        },
-        "url": "https://www.theriothtx.com/events/the-riot-presents-monday-night-standup-comedy-showcase-16",
-        "image": "/img/shows/HTX-Houston-s-Funniest-Showcase-2-1-1afe120b-large-thumb.png",
-        "description": "Start your week with a night of standup comedy and plenty of laughs at The Riot Comedy Club!Join us Monday night at The Riot on Washington&nbsp; for a hilarious lineup featuring some of the best comedy talent in the city. With an intimate atmosphere, great drinks, and live standup, it&rsquo;s the perfect way to shake off the Monday blues and start the week on a high note.Tickets are limited, so grab yours in advance and make Monday night something to look forward to. Come hang out, have a drink, and kick off your week with a night of great comedy at The Riot.All shows Ages 21 &amp; Up. Photo ID Required for Entry.&nbsp;Looking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 5500 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
-        "organizer": {
-          "@type": "Organization",
-          "name": "The Riot Houston",
-          "url": "https://www.theriothtx.com"
-        },
-        "performer": [
-          {
-            "@type": "Person",
-            "name": "Neal Rosen"
-          },
-          {
-            "@type": "Person",
-            "name": "Andy Huggins"
-          },
-          {
-            "@type": "Person",
-            "name": "Mason James"
-          },
-          {
-            "@type": "Person",
-            "name": "Bob Morrissey"
-          },
-          {
-            "@type": "Person",
-            "name": "Victor Ramos"
-          },
-          {
-            "@type": "Person",
-            "name": "Allison Wojtowecz"
-          }
-        ]
-      }
-    },
     "https://www.theriothtx.com/events/riot-comedy-club-presents-monday-night-standup-comedy-open-mic-2026-12-07210000": {
-      "lastmod": "2026-12-06T07:23:00-06:00",
+      "lastmod": "2026-12-07T03:03:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -111,7 +46,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-wednesday-night-standup-comedy-showcase-hump-day-32": {
-      "lastmod": "2026-12-03T07:27:00-06:00",
+      "lastmod": "2026-12-07T06:35:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -155,12 +90,24 @@
           {
             "@type": "Person",
             "name": "Andy Huggins"
+          },
+          {
+            "@type": "Person",
+            "name": "Mason James"
+          },
+          {
+            "@type": "Person",
+            "name": "Matt B.C."
+          },
+          {
+            "@type": "Person",
+            "name": "Tre Tutson"
           }
         ]
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-the-one-minute-comedy-showdown-with-jeff-joe-30": {
-      "lastmod": "2026-12-03T07:27:00-06:00",
+      "lastmod": "2026-12-07T06:35:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -205,7 +152,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-thursday-night-standup-comedy-showcase-41": {
-      "lastmod": "2026-12-03T09:54:00-06:00",
+      "lastmod": "2026-12-07T01:14:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -249,12 +196,28 @@
           {
             "@type": "Person",
             "name": "Andy Huggins"
+          },
+          {
+            "@type": "Person",
+            "name": "Brandon Gonzalez"
+          },
+          {
+            "@type": "Person",
+            "name": "Keisha Hunt"
+          },
+          {
+            "@type": "Person",
+            "name": "Jody Ferdig"
+          },
+          {
+            "@type": "Person",
+            "name": "Ebad Jann"
           }
         ]
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-swipe-right-comedy-dating-game-for-singles-couples-13": {
-      "lastmod": "2026-12-03T09:54:00-06:00",
+      "lastmod": "2026-12-07T01:14:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -303,7 +266,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-friday-night-standup-comedy-showcase-32": {
-      "lastmod": "2026-12-03T10:10:00-06:00",
+      "lastmod": "2026-12-07T01:16:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -351,12 +314,24 @@
           {
             "@type": "Person",
             "name": "Brian Gendron"
+          },
+          {
+            "@type": "Person",
+            "name": "Raimey Roberts"
+          },
+          {
+            "@type": "Person",
+            "name": "Dylan Kendrick"
+          },
+          {
+            "@type": "Person",
+            "name": "Nathaniel Amador"
           }
         ]
       }
     },
     "https://www.theriothtx.com/events/the-riot-comedy-club-presents-friday-night-standup-comedy-late-showcase-28": {
-      "lastmod": "2026-12-03T10:10:00-06:00",
+      "lastmod": "2026-12-07T01:16:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -425,7 +400,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-comedy-club-presents-saturday-night-standup-comedy-late-show-32": {
-      "lastmod": "2026-12-01T07:12:00-06:00",
+      "lastmod": "2026-12-07T01:23:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -461,11 +436,36 @@
           "name": "The Riot Houston",
           "url": "https://www.theriothtx.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Raimey Roberts"
+          },
+          {
+            "@type": "Person",
+            "name": "Will Loden"
+          },
+          {
+            "@type": "Person",
+            "name": "Danny Guerrero"
+          },
+          {
+            "@type": "Person",
+            "name": "Timely Rain Watson"
+          },
+          {
+            "@type": "Person",
+            "name": "Jordan Cavarrubio"
+          },
+          {
+            "@type": "Person",
+            "name": "Stacy Anderson"
+          }
+        ]
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-houstons-funniest-sunday-comedy-showcase-66": {
-      "lastmod": "2026-11-17T06:06:00-06:00",
+      "lastmod": "2026-12-07T02:36:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -501,11 +501,36 @@
           "name": "The Riot Houston",
           "url": "https://www.theriothtx.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Marz Pimentel"
+          },
+          {
+            "@type": "Person",
+            "name": "Daniel Contreras"
+          },
+          {
+            "@type": "Person",
+            "name": "Mike Ryan"
+          },
+          {
+            "@type": "Person",
+            "name": "Luis Dejesus"
+          },
+          {
+            "@type": "Person",
+            "name": "Son Tran"
+          },
+          {
+            "@type": "Person",
+            "name": "Mason James"
+          }
+        ]
       }
     },
     "https://www.theriothtx.com/events/the-riot-comedy-club-presents-sunday-night-standup-comedy-showcase-32": {
-      "lastmod": "2026-11-17T06:25:00-06:00",
+      "lastmod": "2026-12-07T02:31:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -541,11 +566,36 @@
           "name": "The Riot Houston",
           "url": "https://www.theriothtx.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Christian Alexander"
+          },
+          {
+            "@type": "Person",
+            "name": "Matthew Zane"
+          },
+          {
+            "@type": "Person",
+            "name": "Jackson Nami"
+          },
+          {
+            "@type": "Person",
+            "name": "Adam Bob"
+          },
+          {
+            "@type": "Person",
+            "name": "George Brito"
+          },
+          {
+            "@type": "Person",
+            "name": "Keisha Hunt"
+          }
+        ]
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-monday-night-standup-comedy-showcase-17": {
-      "lastmod": "2026-11-17T06:25:00-06:00",
+      "lastmod": "2026-12-07T04:31:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -581,7 +631,32 @@
           "name": "The Riot Houston",
           "url": "https://www.theriothtx.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Victor Ramos"
+          },
+          {
+            "@type": "Person",
+            "name": "Allison Wojtowecz"
+          },
+          {
+            "@type": "Person",
+            "name": "Neal Rosen"
+          },
+          {
+            "@type": "Person",
+            "name": "Bob Morrissey"
+          },
+          {
+            "@type": "Person",
+            "name": "Andy Huggins"
+          },
+          {
+            "@type": "Person",
+            "name": "Mason James"
+          }
+        ]
       }
     },
     "https://www.theriothtx.com/events/riot-comedy-club-presents-monday-night-standup-comedy-open-mic-2026-12-14210000": {
@@ -2070,7 +2145,7 @@
       }
     },
     "https://www.theriothtx.com/events/andy-haynes-hbo-late-night-with-jimmy-fallon-headlines-the-riot-comedy-club": {
-      "lastmod": "2026-11-17T08:34:00-06:00",
+      "lastmod": "2026-12-07T02:41:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -2115,7 +2190,7 @@
       }
     },
     "https://www.theriothtx.com/events/andy-haynes-hbo-late-night-with-jimmy-fallon-headlines-the-riot-comedy-club-the-riot-houston": {
-      "lastmod": "2026-11-17T08:35:00-06:00",
+      "lastmod": "2026-12-07T04:24:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -2510,7 +2585,7 @@
       }
     },
     "https://www.theriothtx.com/events/luke-touma-headlines-the-riot-houston": {
-      "lastmod": "2026-11-30T05:55:00-06:00",
+      "lastmod": "2026-12-07T02:22:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -2554,6 +2629,10 @@
           {
             "@type": "Person",
             "name": "christophe jean"
+          },
+          {
+            "@type": "Person",
+            "name": "Ebad Jann"
           }
         ]
       }
@@ -5059,7 +5138,7 @@
       }
     },
     "https://www.theriothtx.com/events/yokes-jokes-saturday-brunch-comedy-show-2026-12-12130000": {
-      "lastmod": "2026-12-01T07:12:00-06:00",
+      "lastmod": "2026-12-07T01:27:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -5099,12 +5178,32 @@
           {
             "@type": "Person",
             "name": "Will Hunsinger"
+          },
+          {
+            "@type": "Person",
+            "name": "Jeremy Lawrence"
+          },
+          {
+            "@type": "Person",
+            "name": "Marz Pimentel"
+          },
+          {
+            "@type": "Person",
+            "name": "Son Tran"
+          },
+          {
+            "@type": "Person",
+            "name": "Marlo Ray"
+          },
+          {
+            "@type": "Person",
+            "name": "Stacy Anderson"
           }
         ]
       }
     },
     "https://www.theriothtx.com/events/yolks-jokes-sunday-funday-brunch-comedy-show-2026-12-13130000": {
-      "lastmod": "2026-11-19T04:05:00-06:00",
+      "lastmod": "2026-12-07T02:31:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -5140,7 +5239,32 @@
           "name": "The Riot Houston",
           "url": "https://www.theriothtx.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Luis Dejesus"
+          },
+          {
+            "@type": "Person",
+            "name": "Malay Vyas"
+          },
+          {
+            "@type": "Person",
+            "name": "Tess Vergult"
+          },
+          {
+            "@type": "Person",
+            "name": "Darius Gullett"
+          },
+          {
+            "@type": "Person",
+            "name": "Mason James"
+          },
+          {
+            "@type": "Person",
+            "name": "Nate Ortiz"
+          }
+        ]
       }
     },
     "https://www.theriothtx.com/events/yokes-jokes-saturday-brunch-comedy-show-2026-12-19130000": {
@@ -6169,7 +6293,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-saturday-night-early-standup-comedy-showcase-2026-12-12190000": {
-      "lastmod": "2026-12-01T07:12:00-06:00",
+      "lastmod": "2026-12-07T01:23:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -6234,7 +6358,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-saturday-night-standup-comedy-showcase-2026-12-12210000": {
-      "lastmod": "2026-12-01T07:12:00-06:00",
+      "lastmod": "2026-12-07T01:23:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -6290,6 +6414,10 @@
           {
             "@type": "Person",
             "name": "Tomek Kolecki"
+          },
+          {
+            "@type": "Person",
+            "name": "Son Tran"
           }
         ]
       }
@@ -6989,46 +7117,6 @@
         "performer": []
       }
     },
-    "https://www.theriothtx.com/events/the-riot-presents-thursday-night-late-standup-comedy-showcase-2027-01-07210000": {
-      "lastmod": "2026-11-24T10:24:00-06:00",
-      "node": {
-        "@context": "https://schema.org",
-        "@type": "ComedyEvent",
-        "name": "The Riot Presents Thursday Night Late Standup Comedy Showcase!",
-        "startDate": "2027-01-07T21:00:00-06:00",
-        "location": {
-          "@type": "Place",
-          "name": "The Riot Houston",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "1925 Washington Ave",
-            "addressLocality": "Houston",
-            "postalCode": "77007",
-            "addressRegion": "TX",
-            "addressCountry": "US"
-          }
-        },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.theriothtx.com/events/the-riot-presents-thursday-night-late-standup-comedy-showcase-2027-01-07210000",
-          "priceCurrency": "USD",
-          "price": "15.00",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-11-24T10:24:11-06:00"
-        },
-        "url": "https://www.theriothtx.com/events/the-riot-presents-thursday-night-late-standup-comedy-showcase-2027-01-07210000",
-        "image": "/img/shows/Showcase-Templates-24-1-49f70dad-large-thumb.png",
-        "description": "Join us for a hilarious night of standup comedy - Get ready for a night of non-stop laughter!Located at Rudyard's, this event promises a cozy and intimate atmosphere that'll make you feel right at home. With its friendly staff and great drinks, Rudyard's is the perfect venue to enjoy a night of comedy. So come on down and be part of the fun!Tickets are limited, so make sure to secure yours in advance. Don't miss out on this incredible opportunity to see some of the best talent in the city live on stage. Get ready for a night filled with laughter, good vibes, and unforgettable memories. We can't wait to see you there!All shows Ages 21 &amp; Up. Photo ID Required for Entry.&nbsp;Complimentary Valet--Looking for the fun thing to do in Houston? Whether you’re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you’ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 5500 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails—all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston’s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
-        "organizer": {
-          "@type": "Organization",
-          "name": "The Riot Houston",
-          "url": "https://www.theriothtx.com"
-        },
-        "performer": []
-      }
-    },
     "https://www.theriothtx.com/events/the-riot-presents-friday-night-early-standup-comedy-showcase-2027-01-08190000": {
       "lastmod": "2026-11-24T10:25:00-06:00",
       "node": {
@@ -7150,7 +7238,7 @@
       }
     },
     "https://www.theriothtx.com/events/yolks-jokes-saturday-brunch-comedy-show-2027-01-09130000": {
-      "lastmod": "2026-11-24T10:28:00-06:00",
+      "lastmod": "2026-12-07T02:22:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -7190,7 +7278,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-saturday-night-standup-comedy-showcase-2027-01-09210000": {
-      "lastmod": "2026-11-30T05:55:00-06:00",
+      "lastmod": "2026-12-07T02:22:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -7239,7 +7327,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-comedy-club-presents-saturday-night-standup-comedy-late-show-2027-01-09230000": {
-      "lastmod": "2026-11-30T05:55:00-06:00",
+      "lastmod": "2026-12-07T02:22:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -7658,7 +7746,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-friday-night-standup-comedy-showcase-2027-01-15210000": {
-      "lastmod": "2026-11-24T10:26:00-06:00",
+      "lastmod": "2026-12-07T02:41:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -7694,11 +7782,16 @@
           "name": "The Riot Houston",
           "url": "https://www.theriothtx.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Tyler Arceneaux"
+          }
+        ]
       }
     },
     "https://www.theriothtx.com/events/the-riot-comedy-club-presents-friday-night-standup-comedy-late-showcase-2027-01-15230000": {
-      "lastmod": "2026-11-24T10:27:00-06:00",
+      "lastmod": "2026-12-07T02:41:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -7734,11 +7827,16 @@
           "name": "The Riot Houston",
           "url": "https://www.theriothtx.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Tyler Arceneaux"
+          }
+        ]
       }
     },
     "https://www.theriothtx.com/events/yolks-jokes-saturday-brunch-comedy-show-2027-01-16130000": {
-      "lastmod": "2026-11-24T10:28:00-06:00",
+      "lastmod": "2026-12-07T04:24:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -7778,7 +7876,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-saturday-night-standup-comedy-showcase-2027-01-16210000": {
-      "lastmod": "2026-11-24T10:29:00-06:00",
+      "lastmod": "2026-12-07T04:24:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -7818,7 +7916,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-comedy-club-presents-saturday-night-standup-comedy-late-show-2027-01-16230000": {
-      "lastmod": "2026-11-24T10:30:00-06:00",
+      "lastmod": "2026-12-07T04:24:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -7854,7 +7952,12 @@
           "name": "The Riot Houston",
           "url": "https://www.theriothtx.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Tyler Arceneaux"
+          }
+        ]
       }
     },
     "https://www.theriothtx.com/events/yolks-jokes-sunday-funday-brunch-comedy-show-2027-01-17130000": {
@@ -9109,46 +9212,6 @@
         "url": "https://www.theriothtx.com/events/the-riot-presents-houston-s-funniest-sunday-comedy-showcase-2027-01-31180000",
         "image": "/img/shows/Showcase-Templates-4-17bb0cfb-large-thumb.png",
         "description": "The Riot presents “Houston’s Funniest,” a weekly Sunday showcase celebrating the best comedians in the city. Featuring a rotating lineup of Houston comics who have headlined or featured at The Riot's&nbsp;legendary comedy room, this show is a true highlight of the local scene.&nbsp;Come hang with The Riot and discover some of the funniest talent Houston has to offer—it's the perfect way to end your weekend on a high note.All shows Ages 21 &amp; Up. Photo ID Required for Entry.&nbsp;Complimentary Valet--Looking for the fun thing to do in Houston? Whether you’re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you’ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 5500 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails—all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston’s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
-        "organizer": {
-          "@type": "Organization",
-          "name": "The Riot Houston",
-          "url": "https://www.theriothtx.com"
-        },
-        "performer": []
-      }
-    },
-    "https://www.theriothtx.com/events/the-riot-comedy-club-presents-sunday-night-standup-comedy-showcase-2027-01-31200000": {
-      "lastmod": "2026-11-24T10:33:00-06:00",
-      "node": {
-        "@context": "https://schema.org",
-        "@type": "ComedyEvent",
-        "name": "The Riot Comedy Club Presents Sunday Night Standup Comedy Showcase",
-        "startDate": "2027-01-31T20:00:00-06:00",
-        "location": {
-          "@type": "Place",
-          "name": "The Riot Houston",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "1925 Washington Ave",
-            "addressLocality": "Houston",
-            "postalCode": "77007",
-            "addressRegion": "TX",
-            "addressCountry": "US"
-          }
-        },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.theriothtx.com/events/the-riot-comedy-club-presents-sunday-night-standup-comedy-showcase-2027-01-31200000",
-          "priceCurrency": "USD",
-          "price": "15.00",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-11-24T10:33:28-06:00"
-        },
-        "url": "https://www.theriothtx.com/events/the-riot-comedy-club-presents-sunday-night-standup-comedy-showcase-2027-01-31200000",
-        "image": "/img/shows/Showcase-Templates-15-Saturday-11pm-0fd71212-large-thumb.png",
-        "description": "Join us for a hilarious Sunday night of stand-up comedy at The Riot! Get ready for nonstop laughs in one of Houston’s most iconic and intimate venues. With a cozy atmosphere, great drinks, and a friendly vibe, it’s the perfect spot to kick back and end your weekend on a high note.We’re bringing some of the best comedians in the city to the stage for a night full of big laughs, good energy, and unforgettable moments.Tickets are limited, so grab yours early and don’t miss out—this is your Sunday night plan.All shows Ages 21 &amp; Up. Photo ID Required for Entry. Complementary Valet Parking. Local Street &amp; Paid Parking within one block.--Looking for the fun thing to do in Houston? Whether you’re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you’ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 6000 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails—all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston’s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
         "organizer": {
           "@type": "Organization",
           "name": "The Riot Houston",
@@ -12543,7 +12606,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-zahid-dewji-don-t-tell-comedy-tonight-show-jimmy-fallon-headlines-the-riot-comedy-club": {
-      "lastmod": "2026-12-03T10:10:00-06:00",
+      "lastmod": "2026-12-07T01:16:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -12572,8 +12635,8 @@
           "validFrom": "2026-12-02T10:08:54-06:00"
         },
         "url": "https://www.theriothtx.com/events/comedian-zahid-dewji-don-t-tell-comedy-tonight-show-jimmy-fallon-headlines-the-riot-comedy-club",
-        "image": "/img/comedians/2024-03-03-Steve-Martin-Presents-Union-Hall-CR3-1625-364315af-large-thumb.jpg",
-        "description": "Zahid Dewji is an NYC based comedian and former staff writer on NBC&rsquo;s The Tonight Show Starring Jimmy Fallon. He was previously the head writer of OFTV&rsquo;s Roast of Bert Kreischer &amp; The Roast of Whitney Cummings.Born in Queens, NY to East African Indian immigrants, the Z-man was raised in Houston, where he began his comedy career and quickly became a Texas favorite. Zahid has toured the country with comedy icon Whitney Cummings as well as viral sensation Noel Miller and has been featured on countless comedy festivals including Oddball Comedy Fest, Laughing Skull and Moontower Comedy Festival.&nbsp;His debut special &ldquo;Where is God?&rdquo; was released in 2023 with Don&rsquo;t Tell Comedy. He also has a set filmed with OFTV available to stream exclusively on Only Fans (yes, really).All shows Ages 21 &amp; Up. Photo ID Required for Entry. Two(2) Drink Minimum Per Person. Complimentary Valet--Looking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 5500 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
+        "image": "/img/events/Screenshot-174-cfe20a99-large-thumb.png",
+        "description": "Zahid Dewji is an NYC based comedian and former staff writer on NBC&rsquo;s The Tonight Show Starring Jimmy Fallon. He was previously the head writer of OFTV&rsquo;s Roast of Bert Kreischer &amp; The Roast of Whitney Cummings.&lt;br&gt;&lt;br&gt;Born in Queens, NY to East African Indian immigrants, the Z-man was raised in Houston, where he began his comedy career and quickly became a Texas favorite. Zahid has toured the country with comedy icon Whitney Cummings as well as viral sensation Noel Miller and has been featured on countless comedy festivals including Oddball Comedy Fest, Laughing Skull and Moontower Comedy Festival.&lt;br&gt; &lt;br&gt;His debut special &ldquo;Where is God?&rdquo; was released in 2023 with Don&rsquo;t Tell Comedy. &nbsp;He also has a set filmed with OFTV available to stream exclusively on Only Fans (yes, really).All shows Ages 21 &amp; Up. Photo ID Required for Entry. Two(2) Drink Minimum Per Person. Complimentary Valet--Looking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 5500 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
         "organizer": {
           "@type": "Organization",
           "name": "The Riot Houston",
@@ -12582,7 +12645,7 @@
         "performer": [
           {
             "@type": "Person",
-            "name": "Zahid Dewji"
+            "name": "Christian Alexander"
           },
           {
             "@type": "Person",
@@ -12590,7 +12653,7 @@
           },
           {
             "@type": "Person",
-            "name": "Matt B.C."
+            "name": "Zahid Dewji"
           }
         ]
       }
@@ -12838,6 +12901,286 @@
             "name": "Lotto Marie"
           }
         ]
+      }
+    },
+    "https://www.theriothtx.com/events/jaime-garcia-brandon-gonzalez-fabrizio-guido-co-headline-the-riot-comedy-club": {
+      "lastmod": "2026-12-07T01:08:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Jaime Garcia, Brandon Gonzalez & Fabrizio Guido Co-Headline The Riot Comedy Club",
+        "startDate": "2027-01-07T21:00:00-06:00",
+        "location": {
+          "@type": "Place",
+          "name": "The Riot Houston",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1925 Washington Ave",
+            "addressLocality": "Houston",
+            "postalCode": "77007",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.theriothtx.com/events/jaime-garcia-brandon-gonzalez-fabrizio-guido-co-headline-the-riot-comedy-club",
+          "priceCurrency": "USD",
+          "price": "0.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2026-12-07T13:06:16-06:00"
+        },
+        "url": "https://www.theriothtx.com/events/jaime-garcia-brandon-gonzalez-fabrizio-guido-co-headline-the-riot-comedy-club",
+        "image": "/img/events/Screenshot-176-cf0b0aa8-large-thumb.png",
+        "description": "Houston-based stand-up comedian Brandon Gonzalez is quickly making his mark on the comedy scene. Known for his relatable perspective, natural stage presence, and unapologetic humor, Brandon has toured alongside Ralph Barbosa, performing for audiences across the country. With a growing fanbase and his own distinct comedic voice, he&#39;s bringing a fresh energy to the next generation of stand-up comedy.Born and raised in Dallas, Texas, Jaime Garcia is a stand-up comedian and podcaster known for his dry wit, effortless delivery, and relatable humor. A regular opening act for Ralph Barbosa, Jaime has also appeared on TigerBelly with Bobby Lee and hosts FatFish, continuing to build a following with his laid-back personality and sharp comedic perspective.Fabrizio Guido is a stand-up comedian and actor bringing his personality, sharp humor, and unique perspective to the stage. While making his mark in the stand-up comedy scene, Fabrizio is also known for his acting work, including his role as Jackie Moreno in Netflix&#39;s hit comedy series Running Point. With experience both on screen and behind the microphone, he&#39;s bringing audiences the best of both worlds. All shows Ages 21 &amp; Up. Photo ID Required for Entry. Two(2) Drink Minimum Per Person. Complimentary Valet--Looking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 5500 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Houston",
+          "url": "https://www.theriothtx.com"
+        },
+        "performer": []
+      }
+    },
+    "https://www.theriothtx.com/events/comedian-jordan-thewlis-don-t-tell-comedy-headlines-the-riot-comedy-club": {
+      "lastmod": "2026-12-07T01:05:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Comedian Jordan Thewlis (Don't Tell Comedy) Headlines The Riot Comedy Club",
+        "startDate": "2027-01-31T20:00:00-06:00",
+        "location": {
+          "@type": "Place",
+          "name": "The Riot Houston",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1925 Washington Ave",
+            "addressLocality": "Houston",
+            "postalCode": "77007",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.theriothtx.com/events/comedian-jordan-thewlis-don-t-tell-comedy-headlines-the-riot-comedy-club",
+          "priceCurrency": "USD",
+          "price": "0.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2026-12-07T12:33:54-06:00"
+        },
+        "url": "https://www.theriothtx.com/events/comedian-jordan-thewlis-don-t-tell-comedy-headlines-the-riot-comedy-club",
+        "image": "/img/events/Screenshot-173-cfda0aa9-large-thumb.png",
+        "description": "Jordan Thewlis is a stand up comedian and writer based out of Los Angeles. He got his start as a club favorite in the Bay Area before making his move to Los Angeles, where he&#39;s now &quot;In-Development&quot; at the world famous Comedy Store. He taped with Don&#39;t Tell Comedy in January, and he is a Daily Contributor to the satire news site The Onion. He&#39;s performed in SF Sketchfest, Comic Con, and Fest in Gainesville, Florida. With a collective 25 million views across various social media platforms, he&#39;s sold out shows all around the country.All shows Ages 21 &amp; Up. Photo ID Required for Entry. Two(2) Drink Minimum Per Person. Complimentary Valet--Looking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 5500 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Houston",
+          "url": "https://www.theriothtx.com"
+        },
+        "performer": []
+      }
+    },
+    "https://www.riotconroe.com/events/comedian-tyler-fischer-the-joe-rogan-experience-kill-tony-live-at-the-riot-in-conroe": {
+      "lastmod": "2026-12-07T12:46:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Comedian Tyler Fischer (The Joe Rogan Experience, Kill Tony) Live at the Riot in Conroe",
+        "startDate": "2027-03-11T20:00:00-06:00",
+        "location": {
+          "@type": "Place",
+          "name": "The Riot Conroe",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "219 Simonton Street",
+            "addressLocality": "Conroe",
+            "postalCode": "77301",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.riotconroe.com/events/comedian-tyler-fischer-the-joe-rogan-experience-kill-tony-live-at-the-riot-in-conroe",
+          "priceCurrency": "USD",
+          "price": "25.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2026-12-07T12:42:59-06:00"
+        },
+        "url": "https://www.riotconroe.com/events/comedian-tyler-fischer-the-joe-rogan-experience-kill-tony-live-at-the-riot-in-conroe",
+        "image": "/img/events/Screenshot-175-cee60aa7-large-thumb.png",
+        "description": "Tyler Fischer is a rising star of stand-up comedy, as well as an actor and viral content creator. He has appeared/performed on the biggest podcasts and shows in the world, including The Joe Rogan Experience, Kill Tony, and Gutfeld, to name a few. Tyler is also known for his performances on Last Week Tonight with John Oliver and America&rsquo;s Got Talent, as well as his own viral videos, which boast over half a billion views in total. Tyler is a regular at The Comedy Cellar in NYC and The Comedy Mothership in Austin TX, where he filmed his most recent stand-up special The Election Special. Previously he released The Pandemic Special, which again showcases his singular knack for blending cultural commentary with laugh-out-loud humor. Tyler&rsquo;s unique voice resonates across generations and political leanings, and he is currently touring his stand-up comedy across the US and beyond.---ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Conroe",
+          "url": "https://www.riotconroe.com"
+        },
+        "performer": []
+      }
+    },
+    "https://www.riotconroe.com/events/comedian-tyler-fischer-the-joe-rogan-experience-kill-tony-live-at-the-riot-in-conroe-2027-03-12190000": {
+      "lastmod": "2026-12-07T12:46:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Comedian Tyler Fischer (The Joe Rogan Experience, Kill Tony) Live at the Riot in Conroe",
+        "startDate": "2027-03-12T19:00:00-06:00",
+        "location": {
+          "@type": "Place",
+          "name": "The Riot Conroe",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "219 Simonton Street",
+            "addressLocality": "Conroe",
+            "postalCode": "77301",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.riotconroe.com/events/comedian-tyler-fischer-the-joe-rogan-experience-kill-tony-live-at-the-riot-in-conroe-2027-03-12190000",
+          "priceCurrency": "USD",
+          "price": "25.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2026-12-07T12:46:52-06:00"
+        },
+        "url": "https://www.riotconroe.com/events/comedian-tyler-fischer-the-joe-rogan-experience-kill-tony-live-at-the-riot-in-conroe-2027-03-12190000",
+        "image": "/img/events/Screenshot-175-cee60aa7-large-thumb.png",
+        "description": "Tyler Fischer is a rising star of stand-up comedy, as well as an actor and viral content creator. He has appeared/performed on the biggest podcasts and shows in the world, including The Joe Rogan Experience, Kill Tony, and Gutfeld, to name a few. Tyler is also known for his performances on Last Week Tonight with John Oliver and America’s Got Talent, as well as his own viral videos, which boast over half a billion views in total. Tyler is a regular at The Comedy Cellar in NYC and The Comedy Mothership in Austin TX, where he filmed his most recent stand-up special The Election Special. Previously he released The Pandemic Special, which again showcases his singular knack for blending cultural commentary with laugh-out-loud humor. Tyler’s unique voice resonates across generations and political leanings, and he is currently touring his stand-up comedy across the US and beyond.---ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Conroe",
+          "url": "https://www.riotconroe.com"
+        },
+        "performer": []
+      }
+    },
+    "https://www.riotconroe.com/events/comedian-tyler-fischer-the-joe-rogan-experience-kill-tony-live-at-the-riot-in-conroe-2027-03-12210000": {
+      "lastmod": "2026-12-07T12:46:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Comedian Tyler Fischer (The Joe Rogan Experience, Kill Tony) Live at the Riot in Conroe",
+        "startDate": "2027-03-12T21:00:00-06:00",
+        "location": {
+          "@type": "Place",
+          "name": "The Riot Conroe",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "219 Simonton Street",
+            "addressLocality": "Conroe",
+            "postalCode": "77301",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.riotconroe.com/events/comedian-tyler-fischer-the-joe-rogan-experience-kill-tony-live-at-the-riot-in-conroe-2027-03-12210000",
+          "priceCurrency": "USD",
+          "price": "25.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2026-12-07T12:46:53-06:00"
+        },
+        "url": "https://www.riotconroe.com/events/comedian-tyler-fischer-the-joe-rogan-experience-kill-tony-live-at-the-riot-in-conroe-2027-03-12210000",
+        "image": "/img/events/Screenshot-175-cee60aa7-large-thumb.png",
+        "description": "Tyler Fischer is a rising star of stand-up comedy, as well as an actor and viral content creator. He has appeared/performed on the biggest podcasts and shows in the world, including The Joe Rogan Experience, Kill Tony, and Gutfeld, to name a few. Tyler is also known for his performances on Last Week Tonight with John Oliver and America’s Got Talent, as well as his own viral videos, which boast over half a billion views in total. Tyler is a regular at The Comedy Cellar in NYC and The Comedy Mothership in Austin TX, where he filmed his most recent stand-up special The Election Special. Previously he released The Pandemic Special, which again showcases his singular knack for blending cultural commentary with laugh-out-loud humor. Tyler’s unique voice resonates across generations and political leanings, and he is currently touring his stand-up comedy across the US and beyond.---ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Conroe",
+          "url": "https://www.riotconroe.com"
+        },
+        "performer": []
+      }
+    },
+    "https://www.riotconroe.com/events/comedian-tyler-fischer-the-joe-rogan-experience-kill-tony-live-at-the-riot-in-conroe-2027-03-13190000": {
+      "lastmod": "2026-12-07T12:46:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Comedian Tyler Fischer (The Joe Rogan Experience, Kill Tony) Live at the Riot in Conroe",
+        "startDate": "2027-03-13T19:00:00-06:00",
+        "location": {
+          "@type": "Place",
+          "name": "The Riot Conroe",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "219 Simonton Street",
+            "addressLocality": "Conroe",
+            "postalCode": "77301",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.riotconroe.com/events/comedian-tyler-fischer-the-joe-rogan-experience-kill-tony-live-at-the-riot-in-conroe-2027-03-13190000",
+          "priceCurrency": "USD",
+          "price": "25.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2026-12-07T12:46:53-06:00"
+        },
+        "url": "https://www.riotconroe.com/events/comedian-tyler-fischer-the-joe-rogan-experience-kill-tony-live-at-the-riot-in-conroe-2027-03-13190000",
+        "image": "/img/events/Screenshot-175-cee60aa7-large-thumb.png",
+        "description": "Tyler Fischer is a rising star of stand-up comedy, as well as an actor and viral content creator. He has appeared/performed on the biggest podcasts and shows in the world, including The Joe Rogan Experience, Kill Tony, and Gutfeld, to name a few. Tyler is also known for his performances on Last Week Tonight with John Oliver and America’s Got Talent, as well as his own viral videos, which boast over half a billion views in total. Tyler is a regular at The Comedy Cellar in NYC and The Comedy Mothership in Austin TX, where he filmed his most recent stand-up special The Election Special. Previously he released The Pandemic Special, which again showcases his singular knack for blending cultural commentary with laugh-out-loud humor. Tyler’s unique voice resonates across generations and political leanings, and he is currently touring his stand-up comedy across the US and beyond.---ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Conroe",
+          "url": "https://www.riotconroe.com"
+        },
+        "performer": []
+      }
+    },
+    "https://www.riotconroe.com/events/comedian-tyler-fischer-the-joe-rogan-experience-kill-tony-live-at-the-riot-in-conroe-2027-03-13210000": {
+      "lastmod": "2026-12-07T12:46:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Comedian Tyler Fischer (The Joe Rogan Experience, Kill Tony) Live at the Riot in Conroe",
+        "startDate": "2027-03-13T21:00:00-06:00",
+        "location": {
+          "@type": "Place",
+          "name": "The Riot Conroe",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "219 Simonton Street",
+            "addressLocality": "Conroe",
+            "postalCode": "77301",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.riotconroe.com/events/comedian-tyler-fischer-the-joe-rogan-experience-kill-tony-live-at-the-riot-in-conroe-2027-03-13210000",
+          "priceCurrency": "USD",
+          "price": "25.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2026-12-07T12:46:53-06:00"
+        },
+        "url": "https://www.riotconroe.com/events/comedian-tyler-fischer-the-joe-rogan-experience-kill-tony-live-at-the-riot-in-conroe-2027-03-13210000",
+        "image": "/img/events/Screenshot-175-cee60aa7-large-thumb.png",
+        "description": "Tyler Fischer is a rising star of stand-up comedy, as well as an actor and viral content creator. He has appeared/performed on the biggest podcasts and shows in the world, including The Joe Rogan Experience, Kill Tony, and Gutfeld, to name a few. Tyler is also known for his performances on Last Week Tonight with John Oliver and America’s Got Talent, as well as his own viral videos, which boast over half a billion views in total. Tyler is a regular at The Comedy Cellar in NYC and The Comedy Mothership in Austin TX, where he filmed his most recent stand-up special The Election Special. Previously he released The Pandemic Special, which again showcases his singular knack for blending cultural commentary with laugh-out-loud humor. Tyler’s unique voice resonates across generations and political leanings, and he is currently touring his stand-up comedy across the US and beyond.---ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Conroe",
+          "url": "https://www.riotconroe.com"
+        },
+        "performer": []
       }
     }
   }

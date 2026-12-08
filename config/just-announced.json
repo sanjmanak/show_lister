@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T04:43:06.722Z",
+ "updated": "2026-12-08T03:03:13.157Z",
  "announcements": [
   {
    "id": "e436f420d332ecf4",
@@ -30,7 +30,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 12d out (min 14)",
+   "notable_reason": "only 11d out (min 14)",
    "first_seen": "2026-11-25T05:45:27.077Z"
   },
   {
@@ -206,7 +206,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 3d out (min 14)",
+   "notable_reason": "only 2d out (min 14)",
    "first_seen": "2026-12-01T03:55:14.019Z"
   },
   {
@@ -222,7 +222,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 10d out (min 14)",
+   "notable_reason": "only 9d out (min 14)",
    "first_seen": "2026-12-01T03:55:14.019Z"
   },
   {
@@ -350,7 +350,7 @@
    "source": "standuptix",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 4d out (min 14)",
+   "notable_reason": "only 3d out (min 14)",
    "first_seen": "2026-12-02T18:36:19.203Z"
   },
   {
@@ -592,6 +592,70 @@
    "tier": "headliner_room",
    "notable_reason": "headliner room",
    "first_seen": "2026-12-07T04:43:06.722Z"
+  },
+  {
+   "id": "a27a58d5bdcfff74",
+   "name": "Houston Af",
+   "venue": "Houston Improv",
+   "date": "2026-12-23",
+   "time": "7:30 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "ticket_url": "https://www.ticketweb.com/event/houston-af-houston-improv-tickets/15097323?REFERRAL_ID=tmfeed",
+   "source": "ticketmaster",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2026-12-08T03:03:13.157Z"
+  },
+  {
+   "id": "7df96c48738a25b8",
+   "name": "Jaime Garcia, Brandon Gonzalez & Fabrizio Guido Co-Headline The Riot Comedy Club",
+   "venue": "The Riot Comedy Club",
+   "date": "2027-01-07",
+   "time": "9:00 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://www.theriothtx.com/img/events/Screenshot-176-cf0b0aa8-large-thumb.png",
+   "ticket_url": "https://www.theriothtx.com/events/jaime-garcia-brandon-gonzalez-fabrizio-guido-co-headline-the-riot-comedy-club",
+   "source": "standuptix",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2026-12-08T03:03:13.157Z"
+  },
+  {
+   "id": "91524a7f7606a035",
+   "name": "Comedian Jordan Thewlis (Don't Tell Comedy) Headlines The Riot Comedy Club",
+   "venue": "The Riot Comedy Club",
+   "date": "2027-01-31",
+   "time": "8:00 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://www.theriothtx.com/img/events/Screenshot-173-cfda0aa9-large-thumb.png",
+   "ticket_url": "https://www.theriothtx.com/events/comedian-jordan-thewlis-don-t-tell-comedy-headlines-the-riot-comedy-club",
+   "source": "standuptix",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2026-12-08T03:03:13.157Z"
+  },
+  {
+   "id": "37f1fb9d9171b18c",
+   "name": "Margaret Cho",
+   "venue": "Houston Improv",
+   "date": "2027-03-07",
+   "time": "6:00 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://s1.ticketm.net/dam/a/881/853bc405-3922-4368-bed0-127532b30881_SOURCE",
+   "ticket_url": "https://www.ticketweb.com/event/margaret-cho-houston-improv-tickets/14331244?REFERRAL_ID=tmfeed",
+   "source": "ticketmaster",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2026-12-08T03:03:13.157Z"
   }
  ]
 }
