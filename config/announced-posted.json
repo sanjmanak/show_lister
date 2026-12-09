@@ -723,9 +723,10 @@
       "date": "2027-03-03",
       "posted_at": "2026-12-04T22:43:01.850Z",
       "mode": "image",
-      "ig_media_id": "18407936161200926",
-      "ig_story_id": "18134584951850972",
-      "fb_post_id": "1481728444051896"
+      "ig_media_id": null,
+      "ig_story_id": null,
+      "fb_post_id": null,
+      "pruned_at": "2026-12-09T01:27:37.950Z"
     },
     {
       "id": "b9efab729ceb5229",
@@ -750,6 +751,18 @@
       "ig_media_id": "18510441097100741",
       "ig_story_id": "17908133361606995",
       "fb_post_id": "1485333807024693"
+    },
+    {
+      "id": "37f1fb9d9171b18c",
+      "name": "Margaret Cho",
+      "performer_name": "Margaret Cho",
+      "venue": "Houston Improv",
+      "date": "2027-03-07",
+      "posted_at": "2026-12-09T01:26:57.268Z",
+      "mode": "image",
+      "ig_media_id": "17932846830179858",
+      "ig_story_id": "18119448662169242",
+      "fb_post_id": "1486289436929130"
     }
   ],
   "skipped": [
