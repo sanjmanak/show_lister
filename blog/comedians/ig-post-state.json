@@ -32,15 +32,6 @@
   "manifest_version": 1794873153633,
   "cleanup_queue": [
     {
-      "slug": "raambo2funny-the-secret-group-2026-12-03",
-      "comedianName": "Raambo2funny",
-      "igFeedMediaId": "18147476347729082",
-      "igStoryMediaId": "18158882371542128",
-      "fbFeedPostId": "1480212937536780",
-      "fbStoryPostId": "2127148224836892",
-      "postedAt": "2026-12-03T12:45:39.144Z"
-    },
-    {
       "slug": "michael-yo-punch-line-houston-2026-12-04",
       "comedianName": "Michael Yo",
       "igFeedMediaId": "18140945992655013",
