@@ -13,6 +13,17 @@
       position: relative;
       background: #0a0a0f;
     }
+    .photo-bg {
+      position: absolute;
+      top: -60px;
+      left: -60px;
+      width: calc(100% + 120px);
+      height: calc(55% + 120px);
+      background-size: cover;
+      background-position: center;
+      filter: blur(40px) brightness(0.55);
+    }
+    .photo.fit { object-fit: contain; object-position: center top; }
     .photo {
       position: absolute;
       top: 0;
@@ -81,9 +92,23 @@
       z-index: 2;
     }
   </style>
+  <script>
+    // A photo much taller than its frame (a portrait headshot in the square
+    // card) loses the top of the head to a cover-crop, so it is shown whole
+    // over a blurred copy of itself. Wide photos keep the cover-crop: they
+    // lose only the sides, and promo art centers the face.
+    function fitPhoto(img) {
+      var box = img.clientWidth / img.clientHeight;
+      var pic = img.naturalWidth / img.naturalHeight;
+      if (pic < box * 0.7) img.classList.add("fit");
+    }
+  </script>
 </head>
 <body>
-  <img class="photo" src="https://s1.ticketm.net/dam/a/a12/f6c544db-b3a3-4d88-b839-922713136a12_EVENT_DETAIL_PAGE_16_9.jpg" alt="Usama Siddiquee">
+  <div class="photo-bg" style="background-image:url('https://s1.ticketm.net/dam/a/a12/f6c544db-b3a3-4d88-b839-922713136a12_TABLET_LANDSCAPE_LARGE_16_9.jpg'), url('https://s1.ticketm.net/dam/a/a12/f6c544db-b3a3-4d88-b839-922713136a12_EVENT_DETAIL_PAGE_16_9.jpg')"></div>
+  <img class="photo" src="https://s1.ticketm.net/dam/a/a12/f6c544db-b3a3-4d88-b839-922713136a12_TABLET_LANDSCAPE_LARGE_16_9.jpg" alt="Usama Siddiquee"
+       onerror="if(this.src!=='https://s1.ticketm.net/dam/a/a12/f6c544db-b3a3-4d88-b839-922713136a12_EVENT_DETAIL_PAGE_16_9.jpg'){this.src='https://s1.ticketm.net/dam/a/a12/f6c544db-b3a3-4d88-b839-922713136a12_EVENT_DETAIL_PAGE_16_9.jpg';}"
+       onload="fitPhoto(this)">
   <div class="gradient"></div>
   <div class="content">
     <div class="accent-line"></div>
