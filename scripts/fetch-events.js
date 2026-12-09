@@ -934,18 +934,28 @@ function pickBestImage(images) {
  * better exists: the site's event cards can show it, and the collage /
  * spotlight templates reject it via image-utils and use initials instead.
  */
+// Below this width a 16:9 image turns to mush on a 1080px Instagram card.
+const MIN_GOOD_IMAGE_WIDTH = 1000;
+
 function pickEventImage(ev) {
-  const own = pickBestImage(ev.images || []);
-  if (own && !isTmPlaceholderImage(own)) return own;
   const attractions =
     ev._embedded && Array.isArray(ev._embedded.attractions)
       ? ev._embedded.attractions
       : [];
-  for (const a of attractions) {
-    const pic = pickBestImage(a && a.images ? a.images : []);
-    if (pic && !isTmPlaceholderImage(pic)) return pic;
-  }
-  return own;
+  const own = pickBestImage(ev.images || []);
+  // TicketWeb rooms (Houston Improv) often list the artist photo on the
+  // event only as a 205x115 EVENT_DETAIL_PAGE thumbnail, with every large
+  // size being category stock art. The old "own real image wins" rule took
+  // that thumbnail and never looked at the attraction, which carries the
+  // same photo at 2048px (Nasser Al-Rayess, Phil Hanley, Kev Adams, Ellen
+  // Skrmetti and Usama Siddiquee went out blurry, Nov-Dec 2026). So pool
+  // the real images from the event AND its attractions, then pick from
+  // the large ones first.
+  const real = [ev, ...attractions]
+    .flatMap((x) => (x && Array.isArray(x.images) ? x.images : []))
+    .filter((i) => i && i.url && !isTmPlaceholderImage(i.url));
+  const large = real.filter((i) => (i.width || 0) >= MIN_GOOD_IMAGE_WIDTH);
+  return pickBestImage(large) || pickBestImage(real) || own;
 }
 
 // ---------------------------------------------------------------------------

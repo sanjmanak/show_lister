@@ -30,6 +30,18 @@ function formatDateForDisplay(dateStr) {
   });
 }
 
+// Ticketmaster serves every artist photo in a fixed set of renditions that
+// share one hash; the small ones (EVENT_DETAIL_PAGE is 205x115) blur badly
+// at 1080px. Ask for the 2048px rendition and let the <img> fall back to the
+// original if that rendition does not exist.
+const TM_SMALL_RENDITION =
+  /^(https:\/\/s1\.ticketm\.net\/dam\/[ae]\/[^?#]+?_)(EVENT_DETAIL_PAGE_16_9|RECOMENDATION_16_9|ARTIST_PAGE_3_2|EVENT_LISTING_3_2|RETINA_PORTRAIT_3_2|RETINA_PORTRAIT_16_9|RETINA_LANDSCAPE_16_9|TABLET_LANDSCAPE_16_9|TABLET_LANDSCAPE_3_2|CUSTOM)(\.jpg)$/i;
+
+function upgradeImageUrl(url) {
+  const m = typeof url === "string" ? url.match(TM_SMALL_RENDITION) : null;
+  return m ? `${m[1]}TABLET_LANDSCAPE_LARGE_16_9${m[3]}` : url;
+}
+
 function generateComedianGraphicHTML(name, venue, dateStr, imageUrl, size) {
   const displayDate = formatDateForDisplay(dateStr);
   const safeName = name
@@ -47,9 +59,9 @@ function generateComedianGraphicHTML(name, venue, dateStr, imageUrl, size) {
     .replace(/</g, "&lt;")
     .replace(/>/g, "&gt;")
     .replace(/"/g, "&quot;");
-  const safeImage = (imageUrl || "")
-    .replace(/&/g, "&amp;")
-    .replace(/"/g, "&quot;");
+  const esc = (u) => (u || "").replace(/&/g, "&amp;").replace(/"/g, "&quot;");
+  const safeImage = esc(upgradeImageUrl(imageUrl));
+  const safeFallback = esc(imageUrl);
 
   const dims = {
     square:   { w: 1080, h: 1080 },
@@ -120,6 +132,17 @@ function generateComedianGraphicHTML(name, venue, dateStr, imageUrl, size) {
       position: relative;
       background: #0a0a0f;
     }
+    .photo-bg {
+      position: absolute;
+      top: -60px;
+      left: -60px;
+      width: calc(100% + 120px);
+      height: calc(${c.photoHeight} + 120px);
+      background-size: cover;
+      background-position: center;
+      filter: blur(40px) brightness(0.55);
+    }
+    .photo.fit { object-fit: contain; object-position: center top; }
     .photo {
       position: absolute;
       top: 0;
@@ -188,9 +211,23 @@ function generateComedianGraphicHTML(name, venue, dateStr, imageUrl, size) {
       z-index: 2;
     }
   </style>
+  <script>
+    // A photo much taller than its frame (a portrait headshot in the square
+    // card) loses the top of the head to a cover-crop, so it is shown whole
+    // over a blurred copy of itself. Wide photos keep the cover-crop: they
+    // lose only the sides, and promo art centers the face.
+    function fitPhoto(img) {
+      var box = img.clientWidth / img.clientHeight;
+      var pic = img.naturalWidth / img.naturalHeight;
+      if (pic < box * 0.7) img.classList.add("fit");
+    }
+  </script>
 </head>
 <body>
-  ${imageUrl ? `<img class="photo" src="${safeImage}" alt="${safeName}">` : ""}
+  ${imageUrl ? `<div class="photo-bg" style="background-image:url('${safeImage}'), url('${safeFallback}')"></div>
+  <img class="photo" src="${safeImage}" alt="${safeName}"
+       onerror="if(this.src!=='${safeFallback}'){this.src='${safeFallback}';}"
+       onload="fitPhoto(this)">` : ""}
   <div class="gradient"></div>
   <div class="content">
     <div class="accent-line"></div>
@@ -235,6 +272,7 @@ function writeComedianGraphics(name, venue, date, imageUrl, slug) {
 }
 
 module.exports = {
+  upgradeImageUrl,
   generateComedianGraphicHTML,
   writeComedianGraphics,
   formatDateForDisplay,

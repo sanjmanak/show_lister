@@ -23,6 +23,7 @@ const fs = require("fs");
 const path = require("path");
 const puppeteer = require("puppeteer");
 const { generateComedianGraphicHTML, imagesDir } = require("./lib/comedian-graphics");
+const { isUsableImageUrl } = require("./lib/image-utils");
 
 const COMEDIANS_DIR = path.resolve(__dirname, "..", "blog", "comedians");
 const IMAGES_DIR = imagesDir();
@@ -75,7 +76,11 @@ function loadManifests() {
   for (const { name, manifest } of manifests) {
     for (const post of manifest.posts || []) {
       if (!post.slug) continue;
-      const imageUrl = post.imageUrl || post.graphicImageUrl || "";
+      // graphicImageUrl is the generator's vetted choice ("" when the event
+      // only had stock art). Falling back to the raw imageUrl rebuilt cards
+      // with the Ticketmaster stage-lights placeholder the generator rejected.
+      const raw = post.graphicImageUrl || "";
+      const imageUrl = isUsableImageUrl(raw) ? raw : "";
       for (const size of Object.keys(SIZES)) {
         const png = path.join(IMAGES_DIR, `${post.slug}-${size}.png`);
         if (fs.existsSync(png)) continue;

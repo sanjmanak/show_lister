@@ -132,7 +132,18 @@ function getNextToPost(manifest, state) {
   }
 
   const postedSlugs = new Set(state.posted.map((p) => p.slug));
-  const remaining = manifest.posts.filter((p) => !postedSlugs.has(p.slug));
+  // No real photo (event only had Ticketmaster stock art) means the card is
+  // a black panel with a name on it: Liz Faublas-Wallace, Boyacoman, Dale
+  // Elliott Jr. and Ivan Fematt went out like that at 11-20 reach. The
+  // spotlight page still publishes on the site; it just never hits social.
+  const remaining = manifest.posts.filter((p) => {
+    if (postedSlugs.has(p.slug)) return false;
+    if (!p.graphicImageUrl) {
+      console.log(`  Skipping ${p.comedianName}: no usable photo (social post would be a blank card).`);
+      return false;
+    }
+    return true;
+  });
 
   return remaining.length === 0 ? null : remaining[0];
 }
@@ -200,59 +211,8 @@ function resolveHandle(post, caption) {
 // full incident history.
 
 // ---------------------------------------------------------------------------
-// Channel 1: Instagram Feed — carousel (if teasers exist) or single image
+// Channel 1: Instagram Feed — single designed image
 // ---------------------------------------------------------------------------
-
-/**
- * Check if blog teaser images exist for this comedian on GitHub Pages.
- * Returns array of teaser URLs that are accessible, or empty array.
- */
-async function findTeaserImages(slug) {
-  const teasers = [];
-  // Only one teaser is generated now (the top-of-page shot). Sharing a
-  // second screenshot of the article body gives away too much of the post.
-  for (let i = 1; i <= 1; i++) {
-    const url = `${IMAGES_BASE_URL}/${slug}-teaser-${i}.png`;
-    try {
-      await verifyImageUrl(url);
-      teasers.push(url);
-    } catch {
-      // Teaser doesn't exist — that's fine
-    }
-  }
-  return teasers;
-}
-
-/**
- * Create a single carousel child container.
- *
- * Meta's Graph API does NOT accept `user_tags` on the carousel parent
- * (returns 400 / OAuthException 100 / subcode 2207065). Tags must be
- * attached to the child container at creation time. We tag only slide 1
- * (the comedian's main image).
- *
- * If a handle is bad (private/invalid/deleted), Meta rejects the create
- * call. createTaggedContainer drops the lowest-priority tag and retries,
- * down to none, so the post still goes out — the caption already
- * references the comedian's @handle as text.
- */
-async function createCarouselChild(imageUrl, userTags = []) {
-  const baseParams = {
-    image_url: imageUrl,
-    is_carousel_item: true,
-    access_token: IG_ACCESS_TOKEN,
-  };
-
-  const child = await createTaggedContainer(baseParams, userTags);
-  // Do NOT poll a carousel *child* item container's status. Unlike single-image
-  // and parent carousel containers, the Graph API rejects a status GET on a
-  // child item with GraphMethodException code 100 / subcode 33 ("Authorization
-  // Error") even though the create call returned 200 — observed persistently
-  // (every poll, not a transient race) in production. Child readiness is
-  // reflected by the PARENT carousel container's status, which IS pollable and
-  // which we wait on before publishing. So just return the child ID.
-  return child.id;
-}
 
 async function postInstagramFeed(post, caption, userTags) {
   const squareUrl = `${IMAGES_BASE_URL}/${post.slug}-square.png`;
@@ -260,55 +220,11 @@ async function postInstagramFeed(post, caption, userTags) {
   console.log(`\n  IG FEED — ${post.comedianName}`);
   await verifyImageUrl(squareUrl);
 
-  // Check for teaser images (for carousel)
-  console.log("   Checking for blog teaser images…");
-  const teaserUrls = await findTeaserImages(post.slug);
-
-  if (teaserUrls.length > 0) {
-    // ---- CAROUSEL MODE ----
-    console.log(`   Found ${teaserUrls.length} teaser(s) — building carousel.`);
-    const allImages = [squareUrl, ...teaserUrls];
-
-    // Step 1 — Create child containers for each image. Tag the comedian
-    // on slide 1 only; Meta rejects user_tags on the carousel parent.
-    const childIds = [];
-    for (let i = 0; i < allImages.length; i++) {
-      console.log(`   Creating carousel child ${i + 1}/${allImages.length}…`);
-      const childTags = i === 0 ? userTags : [];
-      const childId = await createCarouselChild(allImages[i], childTags);
-      childIds.push(childId);
-      const tagNote = childTags.length > 0
-        ? ` (tagging ${childTags.map((t) => "@" + t.username).join(", ")})`
-        : "";
-      console.log(`   Child ${i + 1}: ${childId}${tagNote}`);
-    }
-
-    // Step 2 — Create the carousel container (no user_tags here — Meta
-    // rejects them on CAROUSEL_V2 parents).
-    console.log("   Creating carousel container…");
-    const carouselParams = {
-      media_type: "CAROUSEL",
-      caption,
-      children: childIds.join(","),
-      access_token: IG_ACCESS_TOKEN,
-    };
-
-    const carousel = await graphRequest("POST", `/${IG_USER_ID}/media`, carouselParams);
-    console.log(`   Carousel container: ${carousel.id}`);
-
-    await waitForContainer(carousel.id);
-
-    // Step 3 — Publish (with 9007 "not ready" retry — see publishWithRetry)
-    console.log("   Publishing carousel…");
-    const result = await publishWithRetry(carousel.id, "Carousel");
-
-    console.log(`   IG Feed posted as CAROUSEL (${allImages.length} slides)! Media ID: ${result.id}`);
-    return result.id;
-
-  } else {
-    // ---- SINGLE IMAGE MODE (fallback) ----
-    console.log("   No teasers found — posting single image.");
-
+  // Single image only. Until 2026-12 the week-of post was a carousel whose
+  // slide 2 was a screenshot of the spotlight web page: unreadable on a
+  // phone, no clickable link, and when the event had no photo it showed
+  // Ticketmaster's stage-lights stock art. Retired with refresh-live-creative.js.
+  {
     const mediaParams = {
       image_url: squareUrl,
       caption,
