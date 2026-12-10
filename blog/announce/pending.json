@@ -1,20 +1,3 @@
 {
-  "generated_at": "2026-12-10T05:56:00.142Z",
-  "dry_run": false,
-  "items": [
-    {
-      "id": "5fb601ffa24e1d16",
-      "name": "Frank Caliendo",
-      "performer_name": "Frank Caliendo",
-      "venue": "Houston Improv",
-      "date": "2027-02-05",
-      "ticket_url": "https://www.ticketweb.com/event/frank-caliendo-houston-improv-tickets/15100833?REFERRAL_ID=tmfeed",
-      "files": {
-        "portrait": "2027-02-05-frank-caliendo-portrait.png",
-        "story": "2027-02-05-frank-caliendo-story.png"
-      },
-      "caption": "The MADtv alum and Fox NFL Sunday impressionist is back on the road with his voice arsenal.\nFrank Caliendo performs at Houston Improv on February 5, 2027. Known for impressions of sports stars and politicians. Tickets on sale now. Link in bio.\n\n#houstoncomedy #comedyhouston #standupcomedy #houston",
-      "confidence": 0.99
-    }
-  ]
+  "items": []
 }

@@ -736,9 +736,10 @@
       "date": "2027-03-04",
       "posted_at": "2026-12-05T22:27:54.690Z",
       "mode": "image",
-      "ig_media_id": "17949562884369200",
-      "ig_story_id": "17967053667255167",
-      "fb_post_id": "1482818573942883"
+      "ig_media_id": null,
+      "ig_story_id": null,
+      "fb_post_id": null,
+      "pruned_at": "2026-12-10T05:56:43.764Z"
     },
     {
       "id": "65cbf3377d18e13b",
@@ -763,6 +764,18 @@
       "ig_media_id": "17932846830179858",
       "ig_story_id": "18119448662169242",
       "fb_post_id": "1486289436929130"
+    },
+    {
+      "id": "5fb601ffa24e1d16",
+      "name": "Frank Caliendo",
+      "performer_name": "Frank Caliendo",
+      "venue": "Houston Improv",
+      "date": "2027-02-05",
+      "posted_at": "2026-12-10T05:56:05.171Z",
+      "mode": "image",
+      "ig_media_id": "18086243276361088",
+      "ig_story_id": "17902626534394225",
+      "fb_post_id": "1487541930137214"
     }
   ],
   "skipped": [
