@@ -50,15 +50,6 @@
   "manifest_version": 1794873153633,
   "cleanup_queue": [
     {
-      "slug": "michael-yo-punch-line-houston-2026-12-04",
-      "comedianName": "Michael Yo",
-      "igFeedMediaId": "18140945992655013",
-      "igStoryMediaId": "18112611335263112",
-      "fbFeedPostId": "1481071517450922",
-      "fbStoryPostId": "2051720402667465",
-      "postedAt": "2026-12-04T08:58:49.285Z"
-    },
-    {
       "slug": "ola-dada-punch-line-houston-2026-12-09",
       "comedianName": "Ola Dada",
       "igFeedMediaId": "17892078753687644",
