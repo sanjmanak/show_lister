@@ -3488,6 +3488,26 @@
       "model": "gpt-5.6-luna",
       "taxonomy": 2,
       "classified_at": "2026-12-09"
+    },
+    "matt bergman": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-10"
+    },
+    "godfrey": {
+      "tags": [
+        "black-comedy"
+      ],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-10"
+    },
+    "roseanne barr": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-10"
     }
   }
 }

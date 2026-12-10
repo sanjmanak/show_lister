@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T08:02:36.230Z",
+ "updated": "2026-12-10T04:12:26.521Z",
  "announcements": [
   {
    "id": "e436f420d332ecf4",
@@ -30,7 +30,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 10d out (min 14)",
+   "notable_reason": "only 9d out (min 14)",
    "first_seen": "2026-11-25T05:45:27.077Z"
   },
   {
@@ -206,7 +206,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 1d out (min 14)",
+   "notable_reason": "only 0d out (min 14)",
    "first_seen": "2026-12-01T03:55:14.019Z"
   },
   {
@@ -222,7 +222,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 8d out (min 14)",
+   "notable_reason": "only 7d out (min 14)",
    "first_seen": "2026-12-01T03:55:14.019Z"
   },
   {
@@ -350,7 +350,7 @@
    "source": "standuptix",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 2d out (min 14)",
+   "notable_reason": "only 1d out (min 14)",
    "first_seen": "2026-12-02T18:36:19.203Z"
   },
   {
@@ -604,9 +604,9 @@
    "image_url": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
    "ticket_url": "https://www.ticketweb.com/event/houston-af-houston-improv-tickets/15097323?REFERRAL_ID=tmfeed",
    "source": "ticketmaster",
-   "notable": true,
-   "tier": "headliner_room",
-   "notable_reason": "headliner room",
+   "notable": false,
+   "tier": null,
+   "notable_reason": "only 13d out (min 14)",
    "first_seen": "2026-12-08T03:03:13.157Z"
   },
   {
@@ -704,6 +704,134 @@
    "tier": "big_room",
    "notable_reason": "big room",
    "first_seen": "2026-12-09T00:09:17.956Z"
+  },
+  {
+   "id": "992909f80ed57277",
+   "name": "Matt Bergman",
+   "venue": "Punch Line Houston",
+   "date": "2027-01-07",
+   "time": "7:30 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://s1.ticketm.net/dam/a/1d2/c9ff88a8-6199-4c43-817a-6570658a91d2_SOURCE",
+   "ticket_url": "https://www.ticketmaster.com/matt-bergman-houston-texas-01-07-2027/event/3A006585E5677877",
+   "source": "ticketmaster",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2026-12-10T04:12:26.521Z"
+  },
+  {
+   "id": "f49ad48e47089562",
+   "name": "Godfrey",
+   "venue": "Houston Improv",
+   "date": "2027-01-15",
+   "time": "7:30 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://s1.ticketm.net/dam/a/5cc/4c227195-7b94-4072-b9f5-9d3e9d1535cc_SOURCE",
+   "ticket_url": "https://www.ticketweb.com/event/godfrey-houston-improv-tickets/15103703?REFERRAL_ID=tmfeed",
+   "source": "ticketmaster",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2026-12-10T04:12:26.521Z"
+  },
+  {
+   "id": "d0dd3db70e3a3988",
+   "name": "Godfrey",
+   "venue": "Houston Improv",
+   "date": "2027-01-16",
+   "time": "7:00 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://s1.ticketm.net/dam/a/5cc/4c227195-7b94-4072-b9f5-9d3e9d1535cc_SOURCE",
+   "ticket_url": "https://www.ticketweb.com/event/godfrey-houston-improv-tickets/15103743?REFERRAL_ID=tmfeed",
+   "source": "ticketmaster",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2026-12-10T04:12:26.521Z"
+  },
+  {
+   "id": "2fefab673305bf4d",
+   "name": "Godfrey",
+   "venue": "Houston Improv",
+   "date": "2027-01-17",
+   "time": "7:30 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://s1.ticketm.net/dam/a/5cc/4c227195-7b94-4072-b9f5-9d3e9d1535cc_SOURCE",
+   "ticket_url": "https://www.ticketweb.com/event/godfrey-houston-improv-tickets/15103733?REFERRAL_ID=tmfeed",
+   "source": "ticketmaster",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2026-12-10T04:12:26.521Z"
+  },
+  {
+   "id": "cd749e5e4d24138d",
+   "name": "Roseanne Barr",
+   "venue": "Punch Line Houston",
+   "date": "2027-03-04",
+   "time": "7:00 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://s1.ticketm.net/dam/a/0e3/5e0ac52e-2d30-4b91-a8cb-59058ebf30e3_SOURCE",
+   "ticket_url": "https://www.ticketmaster.com/roseanne-barr-houston-texas-03-04-2027/event/3A00658502AD9EFF",
+   "source": "ticketmaster",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2026-12-10T04:12:26.521Z"
+  },
+  {
+   "id": "94dbd201707e9f08",
+   "name": "Roseanne Barr",
+   "venue": "Punch Line Houston",
+   "date": "2027-03-05",
+   "time": "7:00 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://s1.ticketm.net/dam/a/0e3/5e0ac52e-2d30-4b91-a8cb-59058ebf30e3_SOURCE",
+   "ticket_url": "https://www.ticketmaster.com/roseanne-barr-houston-texas-03-05-2027/event/3A00658502B69F12",
+   "source": "ticketmaster",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2026-12-10T04:12:26.521Z"
+  },
+  {
+   "id": "2946aabfe8b7ae47",
+   "name": "Roseanne Barr",
+   "venue": "Punch Line Houston",
+   "date": "2027-03-06",
+   "time": "7:00 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://s1.ticketm.net/dam/a/0e3/5e0ac52e-2d30-4b91-a8cb-59058ebf30e3_SOURCE",
+   "ticket_url": "https://www.ticketmaster.com/roseanne-barr-houston-texas-03-06-2027/event/3A00658502BF9F1D",
+   "source": "ticketmaster",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2026-12-10T04:12:26.521Z"
+  },
+  {
+   "id": "227ed5e04084b97e",
+   "name": "Roseanne Barr",
+   "venue": "Punch Line Houston",
+   "date": "2027-03-07",
+   "time": "7:00 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://s1.ticketm.net/dam/a/0e3/5e0ac52e-2d30-4b91-a8cb-59058ebf30e3_SOURCE",
+   "ticket_url": "https://www.ticketmaster.com/roseanne-barr-houston-texas-03-07-2027/event/3A00658502C99F3B",
+   "source": "ticketmaster",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2026-12-10T04:12:26.521Z"
   }
  ]
 }
