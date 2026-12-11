@@ -1,121 +1,7 @@
 {
   "pages": {
-    "https://www.theriothtx.com/events/the-riot-presents-thursday-night-standup-comedy-showcase-41": {
-      "lastmod": "2026-12-09T12:39:00-06:00",
-      "node": {
-        "@context": "https://schema.org",
-        "@type": "ComedyEvent",
-        "name": "The Riot Presents Thursday Night Standup Comedy Showcase!",
-        "startDate": "2026-12-10T19:00:00-06:00",
-        "location": {
-          "@type": "Place",
-          "name": "The Riot Houston",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "1925 Washington Ave",
-            "addressLocality": "Houston",
-            "postalCode": "77007",
-            "addressRegion": "TX",
-            "addressCountry": "US"
-          }
-        },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.theriothtx.com/events/the-riot-presents-thursday-night-standup-comedy-showcase-41",
-          "priceCurrency": "USD",
-          "price": "15.00",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-08-08T12:10:52-05:00"
-        },
-        "url": "https://www.theriothtx.com/events/the-riot-presents-thursday-night-standup-comedy-showcase-41",
-        "image": "/img/shows/CTX-Thursday-Showcase-2-48800df6-large-thumb.png",
-        "description": "Join us for a hilarious night of standup comedy - Get ready for a night of non-stop laughter!Located at the Riot on Washington Ave this event promises a cozy and intimate atmosphere that&#39;ll make you feel right at home. With its friendly staff and great drinks, The Riot is the perfect venue to enjoy a night of comedy. So come on down and be part of the fun!Tickets are limited, so make sure to secure yours in advance. Don&#39;t miss out on this incredible opportunity to see some of the best talent in the city live on stage. Get ready for a night filled with laughter, good vibes, and unforgettable memories. We can&#39;t wait to see you there!All shows Ages 21 &amp; Up. Photo ID Required for Entry. Complimentary ValetLooking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 5500 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
-        "organizer": {
-          "@type": "Organization",
-          "name": "The Riot Houston",
-          "url": "https://www.theriothtx.com"
-        },
-        "performer": [
-          {
-            "@type": "Person",
-            "name": "Tomek Kolecki"
-          },
-          {
-            "@type": "Person",
-            "name": "Andy Huggins"
-          },
-          {
-            "@type": "Person",
-            "name": "Brandon Gonzalez"
-          },
-          {
-            "@type": "Person",
-            "name": "Keisha Hunt"
-          },
-          {
-            "@type": "Person",
-            "name": "Jody Ferdig"
-          },
-          {
-            "@type": "Person",
-            "name": "Ebad Jann"
-          }
-        ]
-      }
-    },
-    "https://www.theriothtx.com/events/the-riot-presents-swipe-right-comedy-dating-game-for-singles-couples-13": {
-      "lastmod": "2026-12-09T12:39:00-06:00",
-      "node": {
-        "@context": "https://schema.org",
-        "@type": "ComedyEvent",
-        "name": "The Riot Presents \"Swipe Right\" Comedy Dating Game for Singles & Couples",
-        "startDate": "2026-12-10T21:00:00-06:00",
-        "location": {
-          "@type": "Place",
-          "name": "The Riot Houston",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "1925 Washington Ave",
-            "addressLocality": "Houston",
-            "postalCode": "77007",
-            "addressRegion": "TX",
-            "addressCountry": "US"
-          }
-        },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.theriothtx.com/events/the-riot-presents-swipe-right-comedy-dating-game-for-singles-couples-13",
-          "priceCurrency": "USD",
-          "price": "10.00",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-08-09T09:26:14-05:00"
-        },
-        "url": "https://www.theriothtx.com/events/the-riot-presents-swipe-right-comedy-dating-game-for-singles-couples-13",
-        "image": "/img/shows/swipe-72ae07e4-large-thumb.jpg",
-        "description": "Maybe find love? Definitely find a good time. The Dating app game is a such a gamble, let&rsquo;s take it back to the old school&hellip; Live dating games. Come as a contestant or come to just watch.What happens when you put around a hundred single people together in a room and mess with a few of them on stage? We hope&hellip; love. Couples are welcome to come party too as hilarious comedians Jeff Joe and Lotto Marie play a series of games with newly matched singles and couples. At the end, only one couple will stand as a winner. We will setup the winner with prizes for their first date!Stick around and mingle at the after show mixer.All shows Ages 21 &amp; Up. Photo ID Required for Entry. Complimentary Valet--Looking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 5500 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
-        "organizer": {
-          "@type": "Organization",
-          "name": "The Riot Houston",
-          "url": "https://www.theriothtx.com"
-        },
-        "performer": [
-          {
-            "@type": "Person",
-            "name": "Jeff Joe"
-          },
-          {
-            "@type": "Person",
-            "name": "Lotto Marie"
-          }
-        ]
-      }
-    },
     "https://www.theriothtx.com/events/the-riot-presents-friday-night-standup-comedy-showcase-32": {
-      "lastmod": "2026-12-09T12:47:00-06:00",
+      "lastmod": "2026-12-10T10:47:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -180,7 +66,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-comedy-club-presents-friday-night-standup-comedy-late-showcase-28": {
-      "lastmod": "2026-12-09T12:47:00-06:00",
+      "lastmod": "2026-12-10T10:47:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -249,7 +135,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-comedy-club-presents-saturday-night-standup-comedy-late-show-32": {
-      "lastmod": "2026-12-09T12:51:00-06:00",
+      "lastmod": "2026-12-10T11:30:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -309,6 +195,10 @@
           {
             "@type": "Person",
             "name": "Stacy Anderson"
+          },
+          {
+            "@type": "Person",
+            "name": "Tre Tutson"
           }
         ]
       }
@@ -1994,7 +1884,7 @@
       }
     },
     "https://www.theriothtx.com/events/andy-haynes-hbo-late-night-with-jimmy-fallon-headlines-the-riot-comedy-club": {
-      "lastmod": "2026-12-07T02:41:00-06:00",
+      "lastmod": "2026-12-10T02:11:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -2039,7 +1929,7 @@
       }
     },
     "https://www.theriothtx.com/events/andy-haynes-hbo-late-night-with-jimmy-fallon-headlines-the-riot-comedy-club-the-riot-houston": {
-      "lastmod": "2026-12-07T04:24:00-06:00",
+      "lastmod": "2026-12-10T02:12:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -2084,7 +1974,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-charles-haycock-headlines-the-riot-comedy-club": {
-      "lastmod": "2026-11-17T08:37:00-06:00",
+      "lastmod": "2026-12-10T02:12:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -2124,7 +2014,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-charles-haycock-headlines-the-riot-comedy-club-the-riot-houston": {
-      "lastmod": "2026-11-17T08:37:00-06:00",
+      "lastmod": "2026-12-10T02:12:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -2434,7 +2324,7 @@
       }
     },
     "https://www.theriothtx.com/events/luke-touma-headlines-the-riot-houston": {
-      "lastmod": "2026-12-07T02:22:00-06:00",
+      "lastmod": "2026-12-10T01:41:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -2458,7 +2348,7 @@
           "@type": "Offer",
           "url": "https://www.theriothtx.com/events/luke-touma-headlines-the-riot-houston",
           "priceCurrency": "USD",
-          "price": "20.00",
+          "price": "0.00",
           "availability": "https://schema.org/InStock",
           "validFrom": "2026-08-17T15:20:27-05:00"
         },
@@ -2657,7 +2547,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-ian-fidance-comedy-central-hbo-netflix-headlines-the-riot-comedy-club": {
-      "lastmod": "2026-11-17T09:00:00-06:00",
+      "lastmod": "2026-12-10T02:18:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -2702,7 +2592,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-ian-fidance-comedy-central-hbo-netflix-headlines-the-riot-comedy-club-2027-03-19210000": {
-      "lastmod": "2026-11-17T09:02:00-06:00",
+      "lastmod": "2026-12-10T02:18:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -2747,7 +2637,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-ian-fidance-comedy-central-hbo-netflix-headlines-the-riot-comedy-club-2027-03-20190000": {
-      "lastmod": "2026-11-17T09:03:00-06:00",
+      "lastmod": "2026-12-10T02:19:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -2792,7 +2682,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-ian-fidance-comedy-central-hbo-netflix-headlines-the-riot-comedy-club-2027-03-20210000": {
-      "lastmod": "2026-11-17T09:04:00-06:00",
+      "lastmod": "2026-12-10T02:19:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -3262,7 +3152,7 @@
       }
     },
     "https://www.riotconroe.com/events/comedian-maggie-hughes-live-in-conroe": {
-      "lastmod": "2026-12-09T08:51:00-06:00",
+      "lastmod": "2026-12-10T09:15:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -3368,7 +3258,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-sophie-buddle-the-tonight-show-sirius-xm-kevin-hart-s-lol-headlines-the-riot-comedy-club": {
-      "lastmod": "2026-11-17T06:31:00-06:00",
+      "lastmod": "2026-12-10T01:39:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -3413,7 +3303,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-sophie-buddle-the-tonight-show-sirius-xm-kevin-hart-s-lol-headlines-the-riot-comedy-club-2026-12-19190000": {
-      "lastmod": "2026-11-17T07:50:00-06:00",
+      "lastmod": "2026-12-10T01:39:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -3458,7 +3348,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-sophie-buddle-the-tonight-show-sirius-xm-kevin-hart-s-lol-headlines-the-riot-comedy-club-2026-12-19210000": {
-      "lastmod": "2026-11-17T07:50:00-06:00",
+      "lastmod": "2026-12-10T01:40:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -3593,7 +3483,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-michael-longfellow-snl-netflix-is-a-joke-fest-headlines-the-riot-comedy-club": {
-      "lastmod": "2026-11-17T09:29:00-06:00",
+      "lastmod": "2026-12-10T02:25:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -3638,7 +3528,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-michael-longfellow-snl-netflix-is-a-joke-fest-headlines-the-riot-comedy-club-2027-05-22190000": {
-      "lastmod": "2026-11-17T09:30:00-06:00",
+      "lastmod": "2026-12-10T02:26:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -3772,59 +3662,6 @@
         ]
       }
     },
-    "https://www.riotconroe.com/events/jeremy-alder-sirius-xm-headlines-the-riot-comedy-club": {
-      "lastmod": "2026-12-09T08:39:00-06:00",
-      "node": {
-        "@context": "https://schema.org",
-        "@type": "ComedyEvent",
-        "name": "Jeremy Alder (Sirius XM) Headlines The Riot Comedy Club",
-        "startDate": "2026-12-10T20:00:00-06:00",
-        "location": {
-          "@type": "Place",
-          "name": "The Riot Conroe",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "219 Simonton Street",
-            "addressLocality": "Conroe",
-            "postalCode": "77301",
-            "addressRegion": "TX",
-            "addressCountry": "US"
-          }
-        },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.riotconroe.com/events/jeremy-alder-sirius-xm-headlines-the-riot-comedy-club",
-          "priceCurrency": "USD",
-          "price": "20.00",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-09-04T14:05:09-05:00"
-        },
-        "url": "https://www.riotconroe.com/events/jeremy-alder-sirius-xm-headlines-the-riot-comedy-club",
-        "image": "/img/events/IMG-0488-700c072c-large-thumb.jpg",
-        "description": "Jeremy Alder is a warm, dry, delightfully irreverent comedian with the vibe of a former church kid finally saying, &quot;Y&#39;all aren&#39;t ready for this conversation... but here we go.&quot; Raised homeschooled in a deeply religious Texas family, he now turns that world into quietly audacious, deceptively sharp comedy&mdash;exploring faith, doubt, marriage, parenting, and growing up &quot;Texas&quot; with a calm, precise delivery that draws audiences into conversations they didn&#39;t expect but can&#39;t stop laughing through.Headlining nationwide, Jeremy&rsquo;s Dry Bar Comedy special has earned over 7 million views; he&#39;s been featured on Nate Bargatze&#39;s Nateland Presents, and he&#39;s in regular rotation on SiriusXM. His debut album,Almost a Grown Man, and his online series, Christians Who Don&#39;t Suck, showcase the same probing humor that&#39;s cemented his place as comedy&#39;s favorite soft-spoken agent of chaos. If you like your comedy hilarious, thoughtful, and a little spicy, Jeremy&#39;s your guy.ALL SHOWS ARE AGES 21 &amp; UP. TWO(2) DRINK MINIMUM INCLUSIVE OF NON-ALCOHOLIC DRINKS---",
-        "organizer": {
-          "@type": "Organization",
-          "name": "The Riot Conroe",
-          "url": "https://www.riotconroe.com"
-        },
-        "performer": [
-          {
-            "@type": "Person",
-            "name": "Dylan Kendrick"
-          },
-          {
-            "@type": "Person",
-            "name": "Jeremy Alder"
-          },
-          {
-            "@type": "Person",
-            "name": "Waldo Rodas"
-          }
-        ]
-      }
-    },
     "https://www.riotconroe.com/events/comedian-ivan-decker-netflix-conan-live-in-conroe": {
       "lastmod": "2026-11-17T02:23:00-06:00",
       "node": {
@@ -3916,7 +3753,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-alingon-mitra-conan-comedy-central-headlines-the-riot-comedy-club": {
-      "lastmod": "2026-11-17T08:45:00-06:00",
+      "lastmod": "2026-12-10T02:16:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -3961,7 +3798,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-alingon-mitra-conan-comedy-central-headlines-the-riot-comedy-club-2027-02-19210000": {
-      "lastmod": "2026-11-17T08:47:00-06:00",
+      "lastmod": "2026-12-10T02:16:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -4006,7 +3843,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-alingon-mitra-conan-comedy-central-headlines-the-riot-comedy-club-2027-02-20190000": {
-      "lastmod": "2026-11-17T08:47:00-06:00",
+      "lastmod": "2026-12-10T02:16:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -4051,7 +3888,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-alingon-mitra-conan-comedy-central-headlines-the-riot-comedy-club-2027-02-20210000": {
-      "lastmod": "2026-11-17T08:48:00-06:00",
+      "lastmod": "2026-12-10T02:17:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -4276,7 +4113,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-geoffrey-asmus-headlines-the-riot-comedy-club": {
-      "lastmod": "2026-11-17T09:15:00-06:00",
+      "lastmod": "2026-12-10T02:22:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -4321,7 +4158,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-geoffrey-asmus-headlines-the-riot-comedy-club-2027-04-29210000": {
-      "lastmod": "2026-11-17T09:16:00-06:00",
+      "lastmod": "2026-12-10T02:22:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -4366,7 +4203,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-geoffrey-asmus-headlines-the-riot-comedy-club-2027-04-30190000": {
-      "lastmod": "2026-11-17T09:17:00-06:00",
+      "lastmod": "2026-12-10T02:22:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -4411,7 +4248,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-geoffrey-asmus-headlines-the-riot-comedy-club-2027-04-30210000": {
-      "lastmod": "2026-11-17T09:18:00-06:00",
+      "lastmod": "2026-12-10T02:22:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -4496,7 +4333,7 @@
       }
     },
     "https://www.theriothtx.com/events/dylan-carlino-headlines-the-riot-comedy-club-2027-04-17190000": {
-      "lastmod": "2026-11-17T09:08:00-06:00",
+      "lastmod": "2026-12-10T02:21:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -4536,7 +4373,7 @@
       }
     },
     "https://www.theriothtx.com/events/dylan-carlino-headlines-the-riot-comedy-club-2027-04-17210000": {
-      "lastmod": "2026-11-17T09:09:00-06:00",
+      "lastmod": "2026-12-10T02:21:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -4757,7 +4594,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-cristina-mariani-kill-tony-comedy-mothership-headlines-the-riot-comedy-club": {
-      "lastmod": "2026-11-17T09:19:00-06:00",
+      "lastmod": "2026-12-10T02:22:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -4797,7 +4634,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-cristina-mariani-kill-tony-comedy-mothership-headlines-the-riot-comedy-club-2027-05-07190000": {
-      "lastmod": "2026-11-17T09:20:00-06:00",
+      "lastmod": "2026-12-10T02:22:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -4837,7 +4674,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-cristina-mariani-kill-tony-comedy-mothership-headlines-the-riot-comedy-club-2027-05-07210000": {
-      "lastmod": "2026-11-17T09:20:00-06:00",
+      "lastmod": "2026-12-10T02:23:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -4877,7 +4714,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-cristina-mariani-kill-tony-comedy-mothership-headlines-the-riot-comedy-club-2027-05-08190000": {
-      "lastmod": "2026-11-17T09:21:00-06:00",
+      "lastmod": "2026-12-10T02:23:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -4917,7 +4754,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-cristina-mariani-kill-tony-comedy-mothership-headlines-the-riot-comedy-club-2027-05-08210000": {
-      "lastmod": "2026-11-17T09:25:00-06:00",
+      "lastmod": "2026-12-10T02:23:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -5002,7 +4839,7 @@
       }
     },
     "https://www.theriothtx.com/events/vincent-bryant-headlines-the-riot-comedy-club": {
-      "lastmod": "2026-11-17T08:33:00-06:00",
+      "lastmod": "2026-12-10T01:41:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -5377,7 +5214,7 @@
       }
     },
     "https://www.theriothtx.com/events/raymond-orta-headlines-the-riot-comedy-club": {
-      "lastmod": "2026-11-17T09:27:00-06:00",
+      "lastmod": "2026-12-10T02:25:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -5401,7 +5238,7 @@
           "@type": "Offer",
           "url": "https://www.theriothtx.com/events/raymond-orta-headlines-the-riot-comedy-club",
           "priceCurrency": "USD",
-          "price": "40.00",
+          "price": "0.00",
           "availability": "https://schema.org/InStock",
           "validFrom": "2026-10-14T14:40:33-05:00"
         },
@@ -5417,7 +5254,7 @@
       }
     },
     "https://www.theriothtx.com/events/raymond-orta-headlines-the-riot-comedy-club-2027-05-15190000": {
-      "lastmod": "2026-11-17T09:27:00-06:00",
+      "lastmod": "2026-12-10T02:25:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -5441,7 +5278,7 @@
           "@type": "Offer",
           "url": "https://www.theriothtx.com/events/raymond-orta-headlines-the-riot-comedy-club-2027-05-15190000",
           "priceCurrency": "USD",
-          "price": "40.00",
+          "price": "0.00",
           "availability": "https://schema.org/InStock",
           "validFrom": "2026-10-14T14:46:07-05:00"
         },
@@ -5592,7 +5429,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-charles-engle-don-t-tell-comedy-headlines-the-riot-comedy-club-in-houston": {
-      "lastmod": "2026-11-17T09:26:00-06:00",
+      "lastmod": "2026-12-10T02:25:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -12295,7 +12132,7 @@
       }
     },
     "https://www.theriothtx.com/events/ify-nwadiwe-comedy-central-headlines-the-riot-comedy-club": {
-      "lastmod": "2026-11-30T04:21:00-06:00",
+      "lastmod": "2026-12-10T02:11:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -12325,7 +12162,7 @@
         },
         "url": "https://www.theriothtx.com/events/ify-nwadiwe-comedy-central-headlines-the-riot-comedy-club",
         "image": "/img/events/IFY-3-685206f6-large-thumb.jpg",
-        "description": "Ify&nbsp;Nwadiwe has a whole lot of hyphens!&nbsp;He does stand-up comedy, acts (Workaholics, Comedy Bang! Bang!, Adam Ruins Everything), does improv (The Big Team at UCB), writes for TV (Twisted Metal, Grand Crew, Tigtone), writes for video games (Apex Legends and Borderlands 4),&nbsp;and is the host of the nerdiest Panel show on the internet, Um, Actually on Dropout TV.All shows Ages 21 &amp; Up. Photo ID Required for Entry. Complimentary Valet Parking--Looking for the fun thing to do in Houston? Whether you’re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you’ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 5500 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails—all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston’s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
+        "description": "Ify&nbsp;Nwadiwe has a whole lot of hyphens!&nbsp;He does stand-up comedy, acts (Workaholics, Comedy Bang! Bang!, Adam Ruins Everything), does improv (The Big Team at UCB), writes for TV (Twisted Metal, Grand Crew, Tigtone), writes for video games (Apex Legends and Borderlands 4),&nbsp;and is the host of the nerdiest Panel show on the internet, Um, Actually on Dropout TV.All shows Ages 21 &amp; Up. Photo ID Required for Entry. Complimentary Valet Parking--Looking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 5500 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
         "organizer": {
           "@type": "Organization",
           "name": "The Riot Houston",
@@ -12380,7 +12217,7 @@
       }
     },
     "https://www.theriothtx.com/events/erica-rhodes-headlines-the-riot-comedy-club": {
-      "lastmod": "2026-11-30T03:28:00-06:00",
+      "lastmod": "2026-12-10T02:26:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -12410,7 +12247,7 @@
         },
         "url": "https://www.theriothtx.com/events/erica-rhodes-headlines-the-riot-comedy-club",
         "image": "/img/shows/IMG-0450-7d1d0785-large-thumb.jpg",
-        "description": "Erica Rhodes is one of Deadline Hollywood’s Comics to Watch for 2026 and a breakout favorite from America’s Got Talent. She is currently on her CALL ME CRAZY tour, performing to packed rooms across the country.Erica’s comedy has been featured on America’s Got Talent, The Late Show with Stephen Colbert, Just For Laughs, Don’t Tell Comedy, Comics Unleashed, @midnight, NBC’s Bring the Funny, CW’s Howie Mandel Comedy Extravaganza, and Fox’s Punchline. She was a New Faceat the 2018 Just for Laughs Festival and has performed at JFL Bermuda and Vancouver, Netflix Is a Joke Fest, Moontower Comedy Festival, New York Comedy Festival, and San Francisco Sketchfest. Sofia Vergara called Erica “the best comedy act she has ever seen on AGT” andBring the Funny judge Jeff Foxworthy described her as “the best-defined comic voice of the competition.”Erica was a semi-regular performer and writer on NPR’s A Prairie Home Companion. She can be seen in Modern Family, VEEP, New Girl, Audible’s Dr. Katz: The Audiobook, ABC’s The Off-Season, and voiced the scene-stealing character “Dotty” in Netflix’s A Tale Dark and Grimm.Her comedy albums Sad Lemon and Ladybug both debuted at #1 on the iTunes Comedy charts. Her Dry Bar special Love You More has over 2 million views on YouTube, and her second special, La Vie en Rhodes, premiered as part of the Tribeca Drive-In Festival and streams onAmazon. Her two Don’t Tell Comedy sets have amassed over 1 million views.All shows Ages 21 &amp; Up. Photo ID Required for Entry. Complimentary Valet Parking--Looking for the fun thing to do in Houston? Whether you’re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you’ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 5500 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails—all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston’s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
+        "description": "Erica Rhodes is one of Deadline Hollywood&rsquo;s Comics to Watch for 2026 and a breakout favorite from America&rsquo;s Got Talent. She is currently on her CALL ME CRAZY tour, performing to packed rooms across the country.Erica&rsquo;s comedy has been featured on America&rsquo;s Got Talent, The Late Show with Stephen Colbert, Just For Laughs, Don&rsquo;t Tell Comedy, Comics Unleashed, @midnight, NBC&rsquo;s Bring the Funny, CW&rsquo;s Howie Mandel Comedy Extravaganza, and Fox&rsquo;s Punchline. She was a New Faceat the 2018 Just for Laughs Festival and has performed at JFL Bermuda and Vancouver, Netflix Is a Joke Fest, Moontower Comedy Festival, New York Comedy Festival, and San Francisco Sketchfest. Sofia Vergara called Erica &ldquo;the best comedy act she has ever seen on AGT&rdquo; andBring the Funny judge Jeff Foxworthy described her as &ldquo;the best-defined comic voice of the competition.&rdquo;Erica was a semi-regular performer and writer on NPR&rsquo;s A Prairie Home Companion. She can be seen in Modern Family, VEEP, New Girl, Audible&rsquo;s Dr. Katz: The Audiobook, ABC&rsquo;s The Off-Season, and voiced the scene-stealing character &ldquo;Dotty&rdquo; in Netflix&rsquo;s A Tale Dark and Grimm.Her comedy albums Sad Lemon and Ladybug both debuted at #1 on the iTunes Comedy charts. Her Dry Bar special Love You More has over 2 million views on YouTube, and her second special, La Vie en Rhodes, premiered as part of the Tribeca Drive-In Festival and streams onAmazon. Her two Don&rsquo;t Tell Comedy sets have amassed over 1 million views.All shows Ages 21 &amp; Up. Photo ID Required for Entry. Complimentary Valet Parking--Looking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 5500 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
         "organizer": {
           "@type": "Organization",
           "name": "The Riot Houston",
@@ -12425,7 +12262,7 @@
       }
     },
     "https://www.theriothtx.com/events/erica-rhodes-americas-got-talent-don-t-tell-comedy-netflix-is-a-joke-fest-headlines-the-riot-comedy-club-the-riot-houston-1": {
-      "lastmod": "2026-11-30T03:29:00-06:00",
+      "lastmod": "2026-12-10T02:26:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -12470,7 +12307,7 @@
       }
     },
     "https://www.theriothtx.com/events/erica-rhodes-americas-got-talent-don-t-tell-comedy-netflix-is-a-joke-fest-headlines-the-riot-comedy-club-the-riot-houston": {
-      "lastmod": "2026-11-30T03:30:00-06:00",
+      "lastmod": "2026-12-10T02:26:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -12500,7 +12337,7 @@
         },
         "url": "https://www.theriothtx.com/events/erica-rhodes-americas-got-talent-don-t-tell-comedy-netflix-is-a-joke-fest-headlines-the-riot-comedy-club-the-riot-houston",
         "image": "/img/shows/IMG-0450-7d1d0785-large-thumb.jpg",
-        "description": "Erica Rhodes is one of Deadline Hollywood’s Comics to Watch for 2026 and a breakout favorite from America’s Got Talent. She is currently on her CALL ME CRAZY tour, performing to packed rooms across the country.Erica’s comedy has been featured on America’s Got Talent, The Late Show with Stephen Colbert, Just For Laughs, Don’t Tell Comedy, Comics Unleashed, @midnight, NBC’s Bring the Funny, CW’s Howie Mandel Comedy Extravaganza, and Fox’s Punchline. She was a New Faceat the 2018 Just for Laughs Festival and has performed at JFL Bermuda and Vancouver, Netflix Is a Joke Fest, Moontower Comedy Festival, New York Comedy Festival, and San Francisco Sketchfest. Sofia Vergara called Erica “the best comedy act she has ever seen on AGT” andBring the Funny judge Jeff Foxworthy described her as “the best-defined comic voice of the competition.”Erica was a semi-regular performer and writer on NPR’s A Prairie Home Companion. She can be seen in Modern Family, VEEP, New Girl, Audible’s Dr. Katz: The Audiobook, ABC’s The Off-Season, and voiced the scene-stealing character “Dotty” in Netflix’s A Tale Dark and Grimm.Her comedy albums Sad Lemon and Ladybug both debuted at #1 on the iTunes Comedy charts. Her Dry Bar special Love You More has over 2 million views on YouTube, and her second special, La Vie en Rhodes, premiered as part of the Tribeca Drive-In Festival and streams onAmazon. Her two Don’t Tell Comedy sets have amassed over 1 million views.All shows Ages 21 &amp; Up. Photo ID Required for Entry. Complimentary Valet Parking--Looking for the fun thing to do in Houston? Whether you’re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you’ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 5500 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails—all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston’s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
+        "description": "Erica Rhodes is one of Deadline Hollywood&rsquo;s Comics to Watch for 2026 and a breakout favorite from America&rsquo;s Got Talent. She is currently on her CALL ME CRAZY tour, performing to packed rooms across the country.Erica&rsquo;s comedy has been featured on America&rsquo;s Got Talent, The Late Show with Stephen Colbert, Just For Laughs, Don&rsquo;t Tell Comedy, Comics Unleashed, @midnight, NBC&rsquo;s Bring the Funny, CW&rsquo;s Howie Mandel Comedy Extravaganza, and Fox&rsquo;s Punchline. She was a New Faceat the 2018 Just for Laughs Festival and has performed at JFL Bermuda and Vancouver, Netflix Is a Joke Fest, Moontower Comedy Festival, New York Comedy Festival, and San Francisco Sketchfest. Sofia Vergara called Erica &ldquo;the best comedy act she has ever seen on AGT&rdquo; andBring the Funny judge Jeff Foxworthy described her as &ldquo;the best-defined comic voice of the competition.&rdquo;Erica was a semi-regular performer and writer on NPR&rsquo;s A Prairie Home Companion. She can be seen in Modern Family, VEEP, New Girl, Audible&rsquo;s Dr. Katz: The Audiobook, ABC&rsquo;s The Off-Season, and voiced the scene-stealing character &ldquo;Dotty&rdquo; in Netflix&rsquo;s A Tale Dark and Grimm.Her comedy albums Sad Lemon and Ladybug both debuted at #1 on the iTunes Comedy charts. Her Dry Bar special Love You More has over 2 million views on YouTube, and her second special, La Vie en Rhodes, premiered as part of the Tribeca Drive-In Festival and streams onAmazon. Her two Don&rsquo;t Tell Comedy sets have amassed over 1 million views.All shows Ages 21 &amp; Up. Photo ID Required for Entry. Complimentary Valet Parking--Looking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 5500 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
         "organizer": {
           "@type": "Organization",
           "name": "The Riot Houston",
@@ -12515,7 +12352,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-zahid-dewji-don-t-tell-comedy-tonight-show-jimmy-fallon-headlines-the-riot-comedy-club": {
-      "lastmod": "2026-12-09T12:47:00-06:00",
+      "lastmod": "2026-12-10T07:42:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -12554,15 +12391,15 @@
         "performer": [
           {
             "@type": "Person",
-            "name": "Christian Alexander"
-          },
-          {
-            "@type": "Person",
-            "name": "Brian Gendron"
-          },
-          {
-            "@type": "Person",
             "name": "Zahid Dewji"
+          },
+          {
+            "@type": "Person",
+            "name": "Matt B.C."
+          },
+          {
+            "@type": "Person",
+            "name": "Tre Tutson"
           }
         ]
       }
@@ -13084,6 +12921,86 @@
         "url": "https://www.riotconroe.com/events/comedian-tyler-fischer-the-joe-rogan-experience-kill-tony-live-at-the-riot-in-conroe-2027-03-13210000",
         "image": "/img/events/Screenshot-175-cee60aa7-large-thumb.png",
         "description": "Tyler Fischer is a rising star of stand-up comedy, as well as an actor and viral content creator. He has appeared/performed on the biggest podcasts and shows in the world, including The Joe Rogan Experience, Kill Tony, and Gutfeld, to name a few. Tyler is also known for his performances on Last Week Tonight with John Oliver and America’s Got Talent, as well as his own viral videos, which boast over half a billion views in total. Tyler is a regular at The Comedy Cellar in NYC and The Comedy Mothership in Austin TX, where he filmed his most recent stand-up special The Election Special. Previously he released The Pandemic Special, which again showcases his singular knack for blending cultural commentary with laugh-out-loud humor. Tyler’s unique voice resonates across generations and political leanings, and he is currently touring his stand-up comedy across the US and beyond.---ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Conroe",
+          "url": "https://www.riotconroe.com"
+        },
+        "performer": []
+      }
+    },
+    "https://www.riotconroe.com/events/comedian-keith-alberstadt-live-in-conroe": {
+      "lastmod": "2026-12-10T02:49:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Comedian Keith Alberstadt (Comedy Cellar, Late Night with Jimmy Fallon) Live in Conroe",
+        "startDate": "2027-03-05T19:30:00-06:00",
+        "location": {
+          "@type": "Place",
+          "name": "The Riot Conroe",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "219 Simonton Street",
+            "addressLocality": "Conroe",
+            "postalCode": "77301",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.riotconroe.com/events/comedian-keith-alberstadt-live-in-conroe",
+          "priceCurrency": "USD",
+          "price": "20.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2026-12-10T14:42:24-06:00"
+        },
+        "url": "https://www.riotconroe.com/events/comedian-keith-alberstadt-live-in-conroe",
+        "image": "/img/events/Screenshot-177-ceba0aa0-large-thumb.png",
+        "description": "Keith Alberstadt has made a name for himself as a must-see comedian. With a playful personality that radiates onstage, Keith grabs every audience with a genuine likability and a clever wit.Starting in his hometown of Nashville, Keith soon moved to New York City, where it didn&rsquo;t take him long to land in the national spotlight. His credits include...The Late Show with David LettermanLate Night with Seth MeyersLast Comic StandingThe Late Show with Stephen ColbertSpecial Guest on Nate Bargatze&rsquo;s ToursSpecial Guest on Leanne Morgan&rsquo;s ToursRegular at the world-famous Comedy Cellar in New York CityCMT (&ldquo;Next Big Comic&rdquo; Finalist)Saturday Night Live (Weekend Update freelance writer)Late Night with Jimmy Fallon (monologue freelance writer)Several tours for US troops in the Middle EastWhile he covers a variety of topics, Keith&rsquo;s main inspirations are family, marriage, and the idiosyncrasies in life that often go unnoticed. He mixes light-hearted sarcasm with a southern charm and has become a favorite at comedy clubs across the country. Simply put, Keith&rsquo;s unique style and relatable humor leave a lasting impression with audiences everywhere.ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.--",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Conroe",
+          "url": "https://www.riotconroe.com"
+        },
+        "performer": []
+      }
+    },
+    "https://www.riotconroe.com/events/comedian-keith-alberstadt-live-in-conroe-2027-03-06190000": {
+      "lastmod": "2026-12-10T02:49:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Comedian Keith Alberstadt (Comedy Cellar, Late Night with Jimmy Fallon) Live in Conroe",
+        "startDate": "2027-03-06T19:00:00-06:00",
+        "location": {
+          "@type": "Place",
+          "name": "The Riot Conroe",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "219 Simonton Street",
+            "addressLocality": "Conroe",
+            "postalCode": "77301",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.riotconroe.com/events/comedian-keith-alberstadt-live-in-conroe-2027-03-06190000",
+          "priceCurrency": "USD",
+          "price": "20.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2026-12-10T14:48:21-06:00"
+        },
+        "url": "https://www.riotconroe.com/events/comedian-keith-alberstadt-live-in-conroe-2027-03-06190000",
+        "image": "/img/events/Screenshot-177-ceba0aa0-large-thumb.png",
+        "description": "Keith Alberstadt has made a name for himself as a must-see comedian. With a playful personality that radiates onstage, Keith grabs every audience with a genuine likability and a clever wit.Starting in his hometown of Nashville, Keith soon moved to New York City, where it didn’t take him long to land in the national spotlight. His credits include...The Late Show with David LettermanLate Night with Seth MeyersLast Comic StandingThe Late Show with Stephen ColbertSpecial Guest on Nate Bargatze’s ToursSpecial Guest on Leanne Morgan’s ToursRegular at the world-famous Comedy Cellar in New York CityCMT (“Next Big Comic” Finalist)Saturday Night Live (Weekend Update freelance writer)Late Night with Jimmy Fallon (monologue freelance writer)Several tours for US troops in the Middle EastWhile he covers a variety of topics, Keith’s main inspirations are family, marriage, and the idiosyncrasies in life that often go unnoticed. He mixes light-hearted sarcasm with a southern charm and has become a favorite at comedy clubs across the country. Simply put, Keith’s unique style and relatable humor leave a lasting impression with audiences everywhere.ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.--",
         "organizer": {
           "@type": "Organization",
           "name": "The Riot Conroe",

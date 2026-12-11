@@ -1,19 +1,8 @@
 {
   "_readme": "Events removed by config/filters.json at the last fetch. Review for false positives; edit the config to adjust.",
-  "last_updated": "2026-12-10T11:36:20.640Z",
-  "total_excluded": 21,
+  "last_updated": "2026-12-11T06:39:09.848Z",
+  "total_excluded": 20,
   "events": [
-    {
-      "name": "Karaoke every THURSDAY!",
-      "venue": "The Secret Group",
-      "venue_city": "Houston",
-      "date": "2026-12-10",
-      "time": "9:00 PM",
-      "source": "eventbrite",
-      "genre": null,
-      "ticket_url": "https://www.eventbrite.com/e/karaoke-every-thursday-tickets-2004569669844",
-      "reason": "title keyword blocklisted: \"karaoke\""
-    },
     {
       "name": "Classic Movie Night At The Jefferson Home Alone 2: Lost In New York",
       "venue": "Jefferson Theatre",
