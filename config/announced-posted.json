@@ -749,9 +749,10 @@
       "date": "2027-03-06",
       "posted_at": "2026-12-08T04:35:48.806Z",
       "mode": "image",
-      "ig_media_id": "18510441097100741",
-      "ig_story_id": "17908133361606995",
-      "fb_post_id": "1485333807024693"
+      "ig_media_id": null,
+      "ig_story_id": null,
+      "fb_post_id": null,
+      "pruned_at": "2026-12-11T07:48:03.938Z"
     },
     {
       "id": "37f1fb9d9171b18c",
@@ -776,6 +777,18 @@
       "ig_media_id": "18086243276361088",
       "ig_story_id": "17902626534394225",
       "fb_post_id": "1487541930137214"
+    },
+    {
+      "id": "f49ad48e47089562",
+      "name": "Godfrey",
+      "performer_name": "Godfrey",
+      "venue": "Houston Improv",
+      "date": "2027-01-15",
+      "posted_at": "2026-12-11T07:47:28.310Z",
+      "mode": "image",
+      "ig_media_id": "17932048542432680",
+      "ig_story_id": "18151203307583809",
+      "fb_post_id": "1488677746690299"
     }
   ],
   "skipped": [
