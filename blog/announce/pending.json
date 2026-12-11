@@ -1,3 +1,20 @@
 {
-  "items": []
+  "generated_at": "2026-12-11T07:47:24.096Z",
+  "dry_run": false,
+  "items": [
+    {
+      "id": "f49ad48e47089562",
+      "name": "Godfrey",
+      "performer_name": "Godfrey",
+      "venue": "Houston Improv",
+      "date": "2027-01-15",
+      "ticket_url": "https://www.ticketweb.com/event/godfrey-houston-improv-tickets/15103703?REFERRAL_ID=tmfeed",
+      "files": {
+        "portrait": "2027-01-15-godfrey-portrait.png",
+        "story": "2027-01-15-godfrey-story.png"
+      },
+      "caption": "The In Godfrey We Trust podcast host returns to the mic with unfiltered stand-up.\nGodfrey performs at Houston Improv on January 15, 2027. His stand-up special Regular Black Dude is available from Comedy Dynamics. Tickets on sale now. Link in bio.\n\n#houstoncomedy #comedyhouston #standupcomedy #houston",
+      "confidence": 0.97
+    }
+  ]
 }
