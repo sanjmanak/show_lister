@@ -1,47 +1,11 @@
 {
-  "generated_at": "2026-12-08T04:33:03.534Z",
+  "generated_at": "2026-12-12T06:41:23.364Z",
   "source_manifests": [
-    "manifest-2026-12-07.json",
     "manifest-2026-12-14.json",
     "manifest-2026-12-21.json",
     "manifest-2026-12-28.json"
   ],
   "posts": [
-    {
-      "date": "2026-12-09",
-      "comedianName": "Liz Faublas-Wallace",
-      "slug": "liz-faublas-wallace-houston-improv-2026-12-09",
-      "wpLink": "https://comedyhouston.com/comedians/liz-faublas-wallace/",
-      "venue": "Houston Improv"
-    },
-    {
-      "date": "2026-12-09",
-      "comedianName": "Ola Dada",
-      "slug": "ola-dada-punch-line-houston-2026-12-09",
-      "wpLink": "https://comedyhouston.com/comedians/ola-dada/",
-      "venue": "Punch Line Houston"
-    },
-    {
-      "date": "2026-12-10",
-      "comedianName": "Jeremy Alder",
-      "slug": "jeremy-alder-the-riot-comedy-club-conroe-2026-12-10",
-      "wpLink": "https://comedyhouston.com/comedians/jeremy-alder/",
-      "venue": "The Riot Comedy Club — Conroe"
-    },
-    {
-      "date": "2026-12-10",
-      "comedianName": "Keith Alberstadt",
-      "slug": "keith-alberstadt-punch-line-houston-2026-12-10",
-      "wpLink": "https://comedyhouston.com/comedians/keith-alberstadt/",
-      "venue": "Punch Line Houston"
-    },
-    {
-      "date": "2026-12-10",
-      "comedianName": "Nasser Al-Rayess",
-      "slug": "nasser-al-rayess-houston-improv-2026-12-10",
-      "wpLink": "https://comedyhouston.com/comedians/nasser-al-rayess/",
-      "venue": "Houston Improv"
-    },
     {
       "date": "2026-12-16",
       "comedianName": "Chloe Radcliffe",

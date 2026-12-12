@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T04:33:03.538Z",
+  "generated_at": "2026-12-12T06:41:23.370Z",
   "comedians": [
     {
       "slug": "abby-govindan",
@@ -235,7 +235,7 @@
       ],
       "wpLink": "https://comedyhouston.com/comedians/jeremy-alder/",
       "legacy_slugs": [],
-      "next_show": "2026-12-10"
+      "next_show": null
     },
     {
       "slug": "joanne-mcnally",
@@ -301,7 +301,7 @@
       ],
       "wpLink": "https://comedyhouston.com/comedians/keith-alberstadt/",
       "legacy_slugs": [],
-      "next_show": "2026-12-10"
+      "next_show": null
     },
     {
       "slug": "keropi-sanchez",
@@ -361,7 +361,7 @@
       ],
       "wpLink": "https://comedyhouston.com/comedians/liz-faublas-wallace/",
       "legacy_slugs": [],
-      "next_show": "2026-12-09"
+      "next_show": null
     },
     {
       "slug": "luke-kidgell",
@@ -455,7 +455,7 @@
       ],
       "wpLink": "https://comedyhouston.com/comedians/nasser-al-rayess/",
       "legacy_slugs": [],
-      "next_show": "2026-12-10"
+      "next_show": null
     },
     {
       "slug": "nikki-glaser",
@@ -487,7 +487,7 @@
       ],
       "wpLink": "https://comedyhouston.com/comedians/ola-dada/",
       "legacy_slugs": [],
-      "next_show": "2026-12-09"
+      "next_show": null
     },
     {
       "slug": "pauly-shore",
