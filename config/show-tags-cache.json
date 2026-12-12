@@ -3550,6 +3550,38 @@
       "model": "gpt-5.6-luna",
       "taxonomy": 2,
       "classified_at": "2026-12-11"
+    },
+    "flip phone: selena and jenni rivera drag brunch": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-12"
+    },
+    "sydnee washington: my black barbie story": {
+      "tags": [
+        "black-comedy"
+      ],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-12"
+    },
+    "eric andre: subtle": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-12"
+    },
+    "ehsan ahmad live in houston": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-12"
+    },
+    "comedian brendan sagalow (barstool sports) headlines the riot comedy club in houston": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-12"
     }
   }
 }
