@@ -762,9 +762,10 @@
       "date": "2027-03-07",
       "posted_at": "2026-12-09T01:26:57.268Z",
       "mode": "image",
-      "ig_media_id": "17932846830179858",
-      "ig_story_id": "18119448662169242",
-      "fb_post_id": "1486289436929130"
+      "ig_media_id": null,
+      "ig_story_id": null,
+      "fb_post_id": null,
+      "pruned_at": "2026-12-12T07:50:11.161Z"
     },
     {
       "id": "5fb601ffa24e1d16",
@@ -789,6 +790,18 @@
       "ig_media_id": "17932048542432680",
       "ig_story_id": "18151203307583809",
       "fb_post_id": "1488677746690299"
+    },
+    {
+      "id": "da45b353c29621b1",
+      "name": "Eric Andre: Subtle",
+      "performer_name": "Eric André",
+      "venue": "Bayou Music Center",
+      "date": "2027-03-11",
+      "posted_at": "2026-12-12T07:49:36.136Z",
+      "mode": "image",
+      "ig_media_id": "18138413458674676",
+      "ig_story_id": "18125566376062845",
+      "fb_post_id": "1489762749915132"
     }
   ],
   "skipped": [
