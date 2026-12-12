@@ -1,3 +1,20 @@
 {
-  "items": []
+  "generated_at": "2026-12-12T07:49:32.280Z",
+  "dry_run": false,
+  "items": [
+    {
+      "id": "da45b353c29621b1",
+      "name": "Eric Andre: Subtle",
+      "performer_name": "Eric André",
+      "venue": "Bayou Music Center",
+      "date": "2027-03-11",
+      "ticket_url": "https://www.ticketmaster.com/eric-andre-subtle-houston-texas-03-11-2027/event/3A00654DFD23EAD6",
+      "files": {
+        "portrait": "2027-03-11-eric-andr-portrait.png",
+        "story": "2027-03-11-eric-andr-story.png"
+      },
+      "caption": "The Eric André Show creator returns to stand-up with the Subtle tour.\nEric André performs at Bayou Music Center on March 11, 2027. The comedian and prank-show host is touring Subtle. Tickets on sale now. Link in bio.\n\n#houstoncomedy #comedyhouston #standupcomedy #houston",
+      "confidence": 0.99
+    }
+  ]
 }
