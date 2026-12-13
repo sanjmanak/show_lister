@@ -1,3 +1,20 @@
 {
-  "items": []
+  "generated_at": "2026-12-13T06:04:15.613Z",
+  "dry_run": false,
+  "items": [
+    {
+      "id": "784250919e5d8fda",
+      "name": "JOSH JOHNSON'S COMEDY BAND CAMP",
+      "performer_name": "Josh Johnson",
+      "venue": "713 Music Hall",
+      "date": "2027-03-12",
+      "ticket_url": "https://www.ticketmaster.com/josh-johnsons-comedy-band-camp-houston-texas-03-12-2027/event/3A00652B2F10865D",
+      "files": {
+        "portrait": "2027-03-12-josh-johnson-portrait.png",
+        "story": "2027-03-12-josh-johnson-story.png"
+      },
+      "caption": "Former The Daily Show correspondent Josh Johnson is touring with Comedy Band Camp.\nJosh Johnson’s Comedy Band Camp is at 713 Music Hall on March 12, 2027. Tickets on sale now. Link in bio.\n\n#houstoncomedy #comedyhouston #standupcomedy #houston",
+      "confidence": 0.97
+    }
+  ]
 }
