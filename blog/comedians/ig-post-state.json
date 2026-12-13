@@ -50,24 +50,6 @@
   "manifest_version": 1794873153633,
   "cleanup_queue": [
     {
-      "slug": "ola-dada-punch-line-houston-2026-12-09",
-      "comedianName": "Ola Dada",
-      "igFeedMediaId": "17892078753687644",
-      "igStoryMediaId": "18193747693417479",
-      "fbFeedPostId": "1484763590415048",
-      "fbStoryPostId": "1831887514531174",
-      "postedAt": "2026-12-07T15:55:40.285Z"
-    },
-    {
-      "slug": "liz-faublas-wallace-houston-improv-2026-12-09",
-      "comedianName": "Liz Faublas-Wallace",
-      "igFeedMediaId": "18041173361855082",
-      "igStoryMediaId": "18168654160499755",
-      "fbFeedPostId": "1485361913688549",
-      "fbStoryPostId": "1513498724023378",
-      "postedAt": "2026-12-08T05:15:54.713Z"
-    },
-    {
       "slug": "keith-alberstadt-punch-line-houston-2026-12-10",
       "comedianName": "Keith Alberstadt",
       "igFeedMediaId": "18007596342040711",
