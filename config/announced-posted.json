@@ -775,9 +775,10 @@
       "date": "2027-02-05",
       "posted_at": "2026-12-10T05:56:05.171Z",
       "mode": "image",
-      "ig_media_id": "18086243276361088",
-      "ig_story_id": "17902626534394225",
-      "fb_post_id": "1487541930137214"
+      "ig_media_id": null,
+      "ig_story_id": null,
+      "fb_post_id": null,
+      "pruned_at": "2026-12-13T06:05:01.372Z"
     },
     {
       "id": "f49ad48e47089562",
@@ -802,6 +803,18 @@
       "ig_media_id": "18138413458674676",
       "ig_story_id": "18125566376062845",
       "fb_post_id": "1489762749915132"
+    },
+    {
+      "id": "784250919e5d8fda",
+      "name": "JOSH JOHNSON'S COMEDY BAND CAMP",
+      "performer_name": "Josh Johnson",
+      "venue": "713 Music Hall",
+      "date": "2027-03-12",
+      "posted_at": "2026-12-13T06:04:21.713Z",
+      "mode": "image",
+      "ig_media_id": "18020340521977603",
+      "ig_story_id": "18084068309590706",
+      "fb_post_id": "1490872089804198"
     }
   ],
   "skipped": [
