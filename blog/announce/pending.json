@@ -1,3 +1,20 @@
 {
-  "items": []
+  "generated_at": "2026-12-14T05:52:47.865Z",
+  "dry_run": false,
+  "items": [
+    {
+      "id": "350d84efa06fd142",
+      "name": "Sydnee Washington: My Black Barbie Story",
+      "performer_name": "Sydnee Washington",
+      "venue": "Punch Line Houston",
+      "date": "2027-03-11",
+      "ticket_url": "https://www.ticketmaster.com/sydnee-washington-my-black-barbie-story-houston-texas-03-11-2027/event/3A00658503C5A0D7",
+      "files": {
+        "portrait": "2027-03-11-sydnee-washington-portrait.png",
+        "story": "2027-03-11-sydnee-washington-story.png"
+      },
+      "caption": "The Unofficial Expert co-host turns her Black Barbie story into a live show.\nSydnee Washington performs at Punch Line Houston on March 11, 2027. The billed show is titled My Black Barbie Story. Tickets on sale now. Link in bio.\n\n#houstoncomedy #comedyhouston #standupcomedy #houston",
+      "confidence": 0.9
+    }
+  ]
 }
