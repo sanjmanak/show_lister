@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T04:27:12.144Z",
+ "updated": "2026-12-14T11:04:09.258Z",
  "announcements": [
   {
    "id": "e436f420d332ecf4",
@@ -1104,6 +1104,22 @@
    "tier": "headliner_room",
    "notable_reason": "headliner room",
    "first_seen": "2026-12-14T04:27:12.144Z"
+  },
+  {
+   "id": "3ede86b7e096107b",
+   "name": "Kinky Wednesdays",
+   "venue": "The Secret Group",
+   "date": "2027-01-13",
+   "time": "8:00 PM",
+   "price_min": 20.36,
+   "price_max": 20.36,
+   "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1193704512%2F3558237521%2F1%2Foriginal.20260916-231130?auto=format%2Ccompress&q=75&sharp=10&s=18fec350970f50ee7212d498edfaad66",
+   "ticket_url": "https://www.eventbrite.com/e/kinky-wednesdays-tickets-2006684426137",
+   "source": "eventbrite",
+   "notable": false,
+   "tier": null,
+   "notable_reason": "small room",
+   "first_seen": "2026-12-14T11:04:09.258Z"
   }
  ]
 }
