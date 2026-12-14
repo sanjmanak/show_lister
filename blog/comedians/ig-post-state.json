@@ -1,53 +1,17 @@
 {
   "posted": [
     {
-      "slug": "ola-dada-punch-line-houston-2026-12-09",
-      "comedianName": "Ola Dada",
-      "igFeedMediaId": "17892078753687644",
-      "igStoryMediaId": "18193747693417479",
-      "fbFeedPostId": "1484763590415048",
-      "fbStoryPostId": "1831887514531174",
-      "postedAt": "2026-12-07T15:55:40.285Z"
-    },
-    {
-      "slug": "liz-faublas-wallace-houston-improv-2026-12-09",
-      "comedianName": "Liz Faublas-Wallace",
-      "igFeedMediaId": "18041173361855082",
-      "igStoryMediaId": "18168654160499755",
-      "fbFeedPostId": "1485361913688549",
-      "fbStoryPostId": "1513498724023378",
-      "postedAt": "2026-12-08T05:15:54.713Z"
-    },
-    {
-      "slug": "keith-alberstadt-punch-line-houston-2026-12-10",
-      "comedianName": "Keith Alberstadt",
-      "igFeedMediaId": "18007596342040711",
-      "igStoryMediaId": "18132615388893171",
-      "fbFeedPostId": "1486152043609536",
-      "fbStoryPostId": "1754507859795743",
-      "postedAt": "2026-12-08T22:00:20.507Z"
-    },
-    {
-      "slug": "nasser-al-rayess-houston-improv-2026-12-10",
-      "comedianName": "Nasser Al-Rayess",
-      "igFeedMediaId": "17970555894235709",
-      "igStoryMediaId": "18083526398390670",
-      "fbFeedPostId": "1486529993571741",
-      "fbStoryPostId": "1145229001763836",
-      "postedAt": "2026-12-09T06:54:12.648Z"
-    },
-    {
-      "slug": "jeremy-alder-the-riot-comedy-club-conroe-2026-12-10",
-      "comedianName": "Jeremy Alder",
-      "igFeedMediaId": "18234524887334570",
-      "igStoryMediaId": "17886202071629896",
-      "fbFeedPostId": "1487346996823374",
-      "fbStoryPostId": "2180660755895928",
-      "postedAt": "2026-12-10T01:00:46.121Z"
+      "slug": "chloe-radcliffe-punch-line-houston-2026-12-16",
+      "comedianName": "Chloe Radcliffe",
+      "igFeedMediaId": "18663425017051644",
+      "igStoryMediaId": "18148498642592587",
+      "fbFeedPostId": "1492066133018127",
+      "fbStoryPostId": "2256226065007366",
+      "postedAt": "2026-12-14T10:04:38.515Z"
     }
   ],
-  "week_range": "December 7 – December 13, 2026",
-  "manifest_version": 1794873153633,
+  "week_range": "December 14 – December 20, 2026",
+  "manifest_version": 1795486971205,
   "cleanup_queue": [
     {
       "slug": "keith-alberstadt-punch-line-houston-2026-12-10",
@@ -75,6 +39,15 @@
       "fbFeedPostId": "1487346996823374",
       "fbStoryPostId": "2180660755895928",
       "postedAt": "2026-12-10T01:00:46.121Z"
+    },
+    {
+      "slug": "chloe-radcliffe-punch-line-houston-2026-12-16",
+      "comedianName": "Chloe Radcliffe",
+      "igFeedMediaId": "18663425017051644",
+      "igStoryMediaId": "18148498642592587",
+      "fbFeedPostId": "1492066133018127",
+      "fbStoryPostId": "2256226065007366",
+      "postedAt": "2026-12-14T10:04:38.515Z"
     }
   ]
 }
