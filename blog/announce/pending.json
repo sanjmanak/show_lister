@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-14T05:52:47.865Z",
+  "generated_at": "2026-12-15T12:11:40.348Z",
   "dry_run": false,
   "items": [
     {
-      "id": "350d84efa06fd142",
-      "name": "Sydnee Washington: My Black Barbie Story",
-      "performer_name": "Sydnee Washington",
+      "id": "c97d2416639f229e",
+      "name": "Ben Palmer",
+      "performer_name": "Ben Palmer",
       "venue": "Punch Line Houston",
-      "date": "2027-03-11",
-      "ticket_url": "https://www.ticketmaster.com/sydnee-washington-my-black-barbie-story-houston-texas-03-11-2027/event/3A00658503C5A0D7",
+      "date": "2027-03-13",
+      "ticket_url": "https://www.ticketmaster.com/ben-palmer-houston-texas-03-13-2027/event/3A00654B49E85948",
       "files": {
-        "portrait": "2027-03-11-sydnee-washington-portrait.png",
-        "story": "2027-03-11-sydnee-washington-story.png"
+        "portrait": "2027-03-13-ben-palmer-portrait.png",
+        "story": "2027-03-13-ben-palmer-story.png"
       },
-      "caption": "The Unofficial Expert co-host turns her Black Barbie story into a live show.\nSydnee Washington performs at Punch Line Houston on March 11, 2027. The billed show is titled My Black Barbie Story. Tickets on sale now. Link in bio.\n\n#houstoncomedy #comedyhouston #standupcomedy #houston",
-      "confidence": 0.9
+      "caption": "The viral sketch comic is turning online characters into a national stand-up tour.\nBen Palmer performs at Punch Line Houston on March 13, 2027. Known for character-driven online comedy and stand-up. Tickets on sale now. Link in bio.\n\n#houstoncomedy #comedyhouston #standupcomedy #houston",
+      "confidence": 0.82
     }
   ]
 }
