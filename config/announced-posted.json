@@ -788,9 +788,10 @@
       "date": "2027-01-15",
       "posted_at": "2026-12-11T07:47:28.310Z",
       "mode": "image",
-      "ig_media_id": "17932048542432680",
-      "ig_story_id": "18151203307583809",
-      "fb_post_id": "1488677746690299"
+      "ig_media_id": null,
+      "ig_story_id": null,
+      "fb_post_id": null,
+      "pruned_at": "2026-12-15T12:12:23.350Z"
     },
     {
       "id": "da45b353c29621b1",
@@ -815,6 +816,18 @@
       "ig_media_id": "18020340521977603",
       "ig_story_id": "18084068309590706",
       "fb_post_id": "1490872089804198"
+    },
+    {
+      "id": "c97d2416639f229e",
+      "name": "Ben Palmer",
+      "performer_name": "Ben Palmer",
+      "venue": "Punch Line Houston",
+      "date": "2027-03-13",
+      "posted_at": "2026-12-15T12:11:45.523Z",
+      "mode": "image",
+      "ig_media_id": "18119337230605201",
+      "ig_story_id": "17962059243273980",
+      "fb_post_id": "1493227766235297"
     }
   ],
   "skipped": [

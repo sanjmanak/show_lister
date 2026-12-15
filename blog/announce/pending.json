@@ -1,20 +1,3 @@
 {
-  "generated_at": "2026-12-15T12:11:40.348Z",
-  "dry_run": false,
-  "items": [
-    {
-      "id": "c97d2416639f229e",
-      "name": "Ben Palmer",
-      "performer_name": "Ben Palmer",
-      "venue": "Punch Line Houston",
-      "date": "2027-03-13",
-      "ticket_url": "https://www.ticketmaster.com/ben-palmer-houston-texas-03-13-2027/event/3A00654B49E85948",
-      "files": {
-        "portrait": "2027-03-13-ben-palmer-portrait.png",
-        "story": "2027-03-13-ben-palmer-story.png"
-      },
-      "caption": "The viral sketch comic is turning online characters into a national stand-up tour.\nBen Palmer performs at Punch Line Houston on March 13, 2027. Known for character-driven online comedy and stand-up. Tickets on sale now. Link in bio.\n\n#houstoncomedy #comedyhouston #standupcomedy #houston",
-      "confidence": 0.82
-    }
-  ]
+  "items": []
 }
