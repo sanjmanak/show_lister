@@ -1,9 +1,10 @@
 {
-  "generated_at": "2026-12-12T06:41:23.364Z",
+  "generated_at": "2026-12-15T12:11:38.688Z",
   "source_manifests": [
     "manifest-2026-12-14.json",
     "manifest-2026-12-21.json",
-    "manifest-2026-12-28.json"
+    "manifest-2026-12-28.json",
+    "manifest-2027-01-04.json"
   ],
   "posts": [
     {
@@ -89,6 +90,41 @@
       "slug": "steve-hofstetter-the-secret-group-2026-12-31",
       "wpLink": "https://comedyhouston.com/comedians/steve-hofstetter/",
       "venue": "The Secret Group"
+    },
+    {
+      "date": "2027-01-06",
+      "comedianName": "Joselito DaPuppet",
+      "slug": "joselito-dapuppet-punch-line-houston-2027-01-06",
+      "wpLink": "https://comedyhouston.com/comedians/joselito-dapuppet/",
+      "venue": "Punch Line Houston"
+    },
+    {
+      "date": "2027-01-07",
+      "comedianName": "Jaime Garcia",
+      "slug": "jaime-garcia-the-riot-comedy-club-2027-01-07",
+      "wpLink": "https://comedyhouston.com/comedians/jaime-garcia/",
+      "venue": "The Riot Comedy Club"
+    },
+    {
+      "date": "2027-01-07",
+      "comedianName": "Matt Bergman",
+      "slug": "matt-bergman-punch-line-houston-2027-01-07",
+      "wpLink": "https://comedyhouston.com/comedians/matt-bergman/",
+      "venue": "Punch Line Houston"
+    },
+    {
+      "date": "2027-01-08",
+      "comedianName": "Chris D'Elia",
+      "slug": "chris-delia-houston-improv-2027-01-08",
+      "wpLink": "https://comedyhouston.com/comedians/chris-d-elia/",
+      "venue": "Houston Improv"
+    },
+    {
+      "date": "2027-01-08",
+      "comedianName": "Luke Severeid",
+      "slug": "luke-severeid-punch-line-houston-2027-01-08",
+      "wpLink": "https://comedyhouston.com/comedians/luke-severeid/",
+      "venue": "Punch Line Houston"
     }
   ]
 }

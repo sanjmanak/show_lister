@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:41:23.370Z",
+  "generated_at": "2026-12-15T12:11:38.691Z",
   "comedians": [
     {
       "slug": "abby-govindan",
@@ -66,6 +66,16 @@
       "wpLink": "https://comedyhouston.com/comedians/chloe-radcliffe/",
       "legacy_slugs": [],
       "next_show": "2026-12-16"
+    },
+    {
+      "slug": "chris-d-elia",
+      "name": "Chris D'Elia",
+      "match": [
+        "chris d elia"
+      ],
+      "wpLink": "https://comedyhouston.com/comedians/chris-d-elia/",
+      "legacy_slugs": [],
+      "next_show": "2027-01-08"
     },
     {
       "slug": "chris-fleming",
@@ -228,6 +238,16 @@
       "next_show": null
     },
     {
+      "slug": "jaime-garcia",
+      "name": "Jaime Garcia",
+      "match": [
+        "jaime garcia"
+      ],
+      "wpLink": "https://comedyhouston.com/comedians/jaime-garcia/",
+      "legacy_slugs": [],
+      "next_show": "2027-01-07"
+    },
+    {
       "slug": "jeremy-alder",
       "name": "Jeremy Alder",
       "match": [
@@ -248,6 +268,16 @@
         "joanne-mcnally-punch-line-houston-2026-10-21"
       ],
       "next_show": null
+    },
+    {
+      "slug": "joselito-dapuppet",
+      "name": "Joselito DaPuppet",
+      "match": [
+        "joselito dapuppet"
+      ],
+      "wpLink": "https://comedyhouston.com/comedians/joselito-dapuppet/",
+      "legacy_slugs": [],
+      "next_show": "2027-01-06"
     },
     {
       "slug": "josh-blue",
@@ -374,6 +404,16 @@
       "next_show": null
     },
     {
+      "slug": "luke-severeid",
+      "name": "Luke Severeid",
+      "match": [
+        "luke severeid"
+      ],
+      "wpLink": "https://comedyhouston.com/comedians/luke-severeid/",
+      "legacy_slugs": [],
+      "next_show": "2027-01-08"
+    },
+    {
       "slug": "marito-lopez",
       "name": "Marito Lopez",
       "match": [
@@ -394,6 +434,16 @@
       "wpLink": "https://comedyhouston.com/comedians/marlon-wayans/",
       "legacy_slugs": [],
       "next_show": null
+    },
+    {
+      "slug": "matt-bergman",
+      "name": "Matt Bergman",
+      "match": [
+        "matt bergman"
+      ],
+      "wpLink": "https://comedyhouston.com/comedians/matt-bergman/",
+      "legacy_slugs": [],
+      "next_show": "2027-01-07"
     },
     {
       "slug": "michael-blackson",

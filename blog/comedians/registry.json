@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T06:41:23.351Z",
+  "updated_at": "2026-12-15T12:11:38.683Z",
   "comedians": [
     {
       "slug": "abby-govindan",
@@ -246,6 +246,61 @@
       ],
       "archived_at": null,
       "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/11/chloe-radcliffe-houston.png"
+    },
+    {
+      "slug": "chris-d-elia",
+      "name": "Chris D'Elia",
+      "match": [
+        "chris d elia"
+      ],
+      "status": "live",
+      "created_at": "2026-12-15T12:09:45.589Z",
+      "profile_written_at": "2026-12-15T12:11:27.768Z",
+      "profile_html": "<p>Chris D'Elia began doing stand-up in 2006. He grew up in Montclair, New Jersey, then relocated to Los Angeles at 12, according to <a href=\"https://en.wikipedia.org/wiki/Chris_D%27Elia\">his biography</a>.</p>\n\n<p>His specials include Comedy Central’s <i>White Male. Black Comic.</i> (2013); Netflix’s <a href=\"https://www.netflix.com/title/80029368\"><i>Incorrigible</i></a> (2015), <i>Man on Fire</i> (2017), and <a href=\"https://media.netflix.com/en/only-on-netflix/81036229\"><i>No Pain</i></a> (2020). His 2023 special, <i>Grow or Die</i>, arrived through his <a href=\"https://www.chrisdelia.com/\">official store</a> and YouTube. Dating, marriage, parenthood, social behavior, and Millennial culture recur in the material. So do “British dudes,” “Drunk Girls,” and bears on dates at Applebee’s.</p>\n\n<p>On television, D'Elia played Alex Miller on NBC’s <i>Whitney</i> from 2011 to 2013 and Danny Burton on <i>Undateable</i> from 2014 to 2016. He appeared as Topher in the <i>Workaholics</i> episode “To Friend a Predator” and as Henderson in season two of Netflix’s <i>You</i>. The <i>San Francisco Chronicle</i> called his live delivery “hot-blooded and restless.”</p>",
+      "research_json": "{\n  \"full_name\": \"Christopher William D'Elia\",\n  \"hometown\": \"Montclair, New Jersey, U.S.\",\n  \"career_start_year\": 2006,\n  \"specials\": [\n    {\n      \"title\": \"White Male. Black Comic.\",\n      \"platform\": \"Comedy Central\",\n      \"year\": 2013\n    },\n    {\n      \"title\": \"Incorrigible\",\n      \"platform\": \"Netflix\",\n      \"year\": 2015\n    },\n    {\n      \"title\": \"Man on Fire\",\n      \"platform\": \"Netflix\",\n      \"year\": 2017\n    },\n    {\n      \"title\": \"No Pain\",\n      \"platform\": \"Netflix\",\n      \"year\": 2020\n    },\n    {\n      \"title\": \"Grow or Die\",\n      \"platform\": \"Chris D'Elia official store / YouTube\",\n      \"year\": 2023\n    }\n  ],\n  \"podcast_appearances\": [\n    {\n      \"show\": \"Trying Not to Die\",\n      \"year_approx\": 2026\n    },\n    {\n      \"show\": \"The Barn\",\n      \"year_approx\": 2026\n    }\n  ],\n  \"tv_appearances\": [\n    {\n      \"show\": \"Whitney\",\n      \"context\": \"Played Alex Miller on the NBC sitcom from 2011 to 2013.\"\n    },\n    {\n      \"show\": \"Undateable\",\n      \"context\": \"Played Danny Burton on the NBC sitcom from 2014 to 2016.\"\n    },\n    {\n      \"show\": \"Workaholics\",\n      \"context\": \"Played Topher in the episode \\\"To Friend a Predator.\\\"\"\n    },\n    {\n      \"show\": \"You\",\n      \"context\": \"Played Henderson in season two of the Netflix thriller series.\"\n    }\n  ],\n  \"comedy_style\": {\n    \"tone\": \"High-energy, observational, and performance-driven.\",\n    \"structure\": \"Stand-up built around everyday observations, act-outs, and vocal or celebrity impressions.\",\n    \"recurring_themes\": [\n      \"Dating and relationships\",\n      \"Marriage and parenthood\",\n      \"Everyday social behavior\",\n      \"Millennial culture\"\n    ],\n    \"comparable_to\": \"\"\n  },\n  \"live_reputation\": \"The San Francisco Chronicle described his live delivery as having \\\"hot-blooded and restless energy\\\" and characterized his comedy as observational, focused on the silliness and particulars of Millennial culture.\",\n  \"recent_activity_2025_2026\": \"As of December 15, 2026, his official site listed stand-up dates in Indianapolis on December 17-19, 2026, followed by 2027 club dates in Los Angeles, Houston, Calgary, Austin, San Antonio, Tampa, Dallas, Raleigh and other cities. Apple Podcasts also listed new weekly episodes of his podcast, Congratulations with Chris D'Elia, in December 2026.\",\n  \"recent_hook\": {\n    \"summary\": \"D'Elia's official site listed an active run of stand-up dates beginning December 17, 2026, at Helium Comedy Club in Indianapolis, with additional U.S. and Canadian club dates scheduled into 2027.\",\n    \"quote\": \"Tour Dates\",\n    \"source_publication\": \"Chris D'Elia official website\",\n    \"source_url\": \"https://www.chrisdelia.com/\",\n    \"date\": \"2026-12-15\"\n  },\n  \"instagram_handle\": \"@chrisdelia\",\n  \"notable_bits_or_quotes\": [\n    \"\\\"Drunk Girls\\\"\",\n    \"\\\"British dudes\\\"\",\n    \"\\\"bears on romantic dates at Applebee's\\\"\"\n  ],\n  \"unverifiable_claims_to_avoid\": [\n    \"That D'Elia's first-ever stand-up set was specifically at the Ha Ha Cafe in North Hollywood; this appeared in a low-authority comedy-profile result but was not independently verified.\",\n    \"That other podcasts were \\\"heavily influenced\\\" by D'Elia's style; this claim appears in biographical summaries without a reliable supporting source.\",\n    \"That he is a co-star of The Golden Hour; venue promotional copy made this claim, but it was not independently verified for this research.\",\n    \"Claims assigning a definitive audience reputation such as being universally regarded as a major touring draw or a particular demographic's favorite comic.\"\n  ],\n  \"background_story\": \"D'Elia was born in Montclair, New Jersey, and his family relocated to Los Angeles when he was 12. He attended La Cañada High School and began doing stand-up in 2006. His father is television producer-director Bill D'Elia.\",\n  \"source_urls\": [\n    {\n      \"label\": \"Wikipedia\",\n      \"url\": \"https://en.wikipedia.org/wiki/Chris_D%27Elia\"\n    },\n    {\n      \"label\": \"Netflix — Chris D'Elia: Incorrigible\",\n      \"url\": \"https://www.netflix.com/title/80029368\"\n    },\n    {\n      \"label\": \"Netflix Media Center — Chris D'Elia: No Pain\",\n      \"url\": \"https://media.netflix.com/en/only-on-netflix/81036229\"\n    },\n    {\n      \"label\": \"Chris D'Elia official site\",\n      \"url\": \"https://www.chrisdelia.com/\"\n    },\n    {\n      \"label\": \"Phoenix New Times interview\",\n      \"url\": \"https://www.phoenixnewtimes.com/arts-culture/chris-delia-on-open-mics-and-why-he-hates-hecklers-6581586/\"\n    },\n    {\n      \"label\": \"The Barn — Chris D'Elia interview\",\n      \"url\": \"https://music.amazon.com/podcasts/7aff7d00-c41b-4154-94cf-221a808e3595/episodes/f25ace82-5e7d-4f1a-8205-58223dad7d75/the-barn-chris-d'elia-exclusive-interview-with-the-barn\"\n    }\n  ]\n}",
+      "sameAs": [
+        "https://en.wikipedia.org/wiki/Chris_D%27Elia",
+        "https://www.netflix.com/title/80029368",
+        "https://media.netflix.com/en/only-on-netflix/81036229",
+        "https://www.instagram.com/chrisdelia/"
+      ],
+      "instagramHandle": "@chrisdelia",
+      "imageUrl": "https://s1.ticketm.net/dam/a/4ec/f4c30093-f419-47e7-8a43-74290435d4ec_SOURCE",
+      "wpPageId": 2407,
+      "wpLink": "https://comedyhouston.com/comedians/chris-d-elia/",
+      "wpImageMediaId": 2406,
+      "legacy_slugs": [],
+      "shows": [
+        {
+          "date": "2027-01-08",
+          "venue": "Houston Improv",
+          "time": "7:30 PM",
+          "name": "Chris D'Elia",
+          "ticket_url": "https://www.ticketweb.com/event/chris-delia-houston-improv-tickets/14221104?REFERRAL_ID=tmfeed",
+          "event_id": "23e18c1392c110b0",
+          "image_url": "https://s1.ticketm.net/dam/a/4ec/f4c30093-f419-47e7-8a43-74290435d4ec_SOURCE"
+        },
+        {
+          "date": "2027-01-09",
+          "venue": "Houston Improv",
+          "time": "7:00 PM",
+          "name": "Chris D'Elia",
+          "ticket_url": "https://www.ticketweb.com/event/chris-delia-houston-improv-tickets/14221134?REFERRAL_ID=tmfeed",
+          "event_id": "de2ebd2c2fb7e1a2",
+          "image_url": "https://s1.ticketm.net/dam/a/4ec/f4c30093-f419-47e7-8a43-74290435d4ec_SOURCE"
+        },
+        {
+          "date": "2027-01-10",
+          "venue": "Houston Improv",
+          "time": "7:30 PM",
+          "name": "Chris D'Elia",
+          "ticket_url": "https://www.ticketweb.com/event/chris-delia-houston-improv-tickets/14221144?REFERRAL_ID=tmfeed",
+          "event_id": "7f9fa4ece8821d44",
+          "image_url": "https://s1.ticketm.net/dam/a/4ec/f4c30093-f419-47e7-8a43-74290435d4ec_SOURCE"
+        }
+      ],
+      "archived_at": null,
+      "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/12/chris-d-elia-houston.jpg"
     },
     {
       "slug": "chris-fleming",
@@ -871,6 +926,41 @@
       "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/10/ivan-fematt-la-mole-houston.jpg"
     },
     {
+      "slug": "jaime-garcia",
+      "name": "Jaime Garcia",
+      "match": [
+        "jaime garcia"
+      ],
+      "status": "live",
+      "created_at": "2026-12-15T12:06:52.611Z",
+      "profile_written_at": "2026-12-15T12:08:02.176Z",
+      "profile_html": "<p>“Happy Thanksgiving and Deep-Fried Turkey” headlined a November 2026 episode of <a href=\"https://podcasts.apple.com/ca/podcast/friendsgiving-in-the-hood/id1775448583?i=1000803557015\">The FatFish Podcast’s “Friendsgiving in the Hood”</a>, co-hosted by Jaime Garcia and Ralph Barbosa.</p>\n\n<p>Garcia was born and raised in Dallas. He regularly opens for Barbosa on tour and has co-hosted TigerBelly with Bobby Lee.</p>",
+      "research_json": "{\n  \"full_name\": \"Jaime Garcia\",\n  \"hometown\": \"Dallas, Texas, United States\",\n  \"career_start_year\": null,\n  \"specials\": [],\n  \"podcast_appearances\": [\n    {\n      \"show\": \"Let Me Tell Ya Something!\",\n      \"year_approx\": 2025\n    },\n    {\n      \"show\": \"What's Up Fool? Podcast\",\n      \"year_approx\": 2025\n    }\n  ],\n  \"tv_appearances\": [],\n  \"comedy_style\": {\n    \"tone\": \"Dry wit\",\n    \"structure\": \"Matter-of-fact, effortless delivery\",\n    \"recurring_themes\": [],\n    \"comparable_to\": \"\"\n  },\n  \"live_reputation\": \"Comedy-club biographies describe Garcia as a Dallas-born stand-up with dry wit and an effortless delivery who regularly opens for Ralph Barbosa on tour.\",\n  \"recent_activity_2025_2026\": \"Garcia continued co-hosting The FatFish Podcast in 2025 and 2026. The podcast released the episode \\\"Friendsgiving in the Hood\\\" on November 23, 2026. He also appeared on What's Up Fool? Podcast on July 17, 2025 and Let Me Tell Ya Something! on March 10, 2025.\",\n  \"recent_hook\": {\n    \"summary\": \"Garcia co-hosted the November 23, 2026 FatFish Podcast episode \\\"Friendsgiving in the Hood,\\\" a recent installment of the show he co-hosts with Ralph Barbosa.\",\n    \"quote\": \"Happy Thanksgiving and Deep-Fried Turkey\",\n    \"source_publication\": \"Apple Podcasts\",\n    \"source_url\": \"https://podcasts.apple.com/ca/podcast/friendsgiving-in-the-hood/id1775448583?i=1000803557015\",\n    \"date\": \"2026-11-23\"\n  },\n  \"instagram_handle\": \"@thejaimegarcia\",\n  \"notable_bits_or_quotes\": [],\n  \"unverifiable_claims_to_avoid\": [\n    \"That Jaime Garcia is a professional photographer.\",\n    \"That he has collaborated comically with Kumail Nanjiani or Ms. Pat.\",\n    \"That a specific TigerBelly appearance was his career 'breakout' appearance.\",\n    \"That he holds any formal 'Rizzologist' credential.\"\n  ],\n  \"background_story\": \"Garcia is a stand-up comedian born and raised in Dallas, Texas. He co-hosts The FatFish Podcast with Ralph Barbosa and has appeared as a co-host on TigerBelly with Bobby Lee. Venue biographies state that he regularly opens for Barbosa on tour.\",\n  \"source_urls\": [\n    {\n      \"label\": \"Helium Comedy Club biography and event listing\",\n      \"url\": \"https://portland.heliumcomedy.com/shows/393607\"\n    },\n    {\n      \"label\": \"The FatFish Podcast official YouTube channel\",\n      \"url\": \"https://www.youtube.com/channel/UCwZ4Xl12airZPjkXpkRjKJw\"\n    },\n    {\n      \"label\": \"Apple Podcasts — Friendsgiving in the Hood\",\n      \"url\": \"https://podcasts.apple.com/ca/podcast/friendsgiving-in-the-hood/id1775448583?i=1000803557015\"\n    },\n    {\n      \"label\": \"Apple Podcasts — What's Up Fool? Podcast, Ep. 537\",\n      \"url\": \"https://podcasts.apple.com/us/podcast/ep-537-jaime-garcia/id853118658?i=1000717772583\"\n    },\n    {\n      \"label\": \"Apple Podcasts — Let Me Tell Ya Something!, Jaime Garcia | Rizzpectfully\",\n      \"url\": \"https://podcasts.apple.com/us/podcast/jaime-garcia-rizzpectfully/id1536253559?i=1000698580166\"\n    }\n  ]\n}",
+      "sameAs": [
+        "https://www.youtube.com/channel/UCwZ4Xl12airZPjkXpkRjKJw",
+        "https://www.instagram.com/thejaimegarcia/"
+      ],
+      "instagramHandle": "@thejaimegarcia",
+      "imageUrl": "https://www.theriothtx.com/img/events/Screenshot-176-cf0b0aa8-large-thumb.png",
+      "wpPageId": 2401,
+      "wpLink": "https://comedyhouston.com/comedians/jaime-garcia/",
+      "wpImageMediaId": 2400,
+      "legacy_slugs": [],
+      "shows": [
+        {
+          "date": "2027-01-07",
+          "venue": "The Riot Comedy Club",
+          "time": "9:00 PM",
+          "name": "Jaime Garcia, Brandon Gonzalez & Fabrizio Guido Co-Headline The Riot Comedy Club",
+          "ticket_url": "https://www.theriothtx.com/events/jaime-garcia-brandon-gonzalez-fabrizio-guido-co-headline-the-riot-comedy-club",
+          "event_id": "7df96c48738a25b8",
+          "image_url": "https://www.theriothtx.com/img/events/Screenshot-176-cf0b0aa8-large-thumb.png"
+        }
+      ],
+      "archived_at": null,
+      "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/12/jaime-garcia-houston.png"
+    },
+    {
       "slug": "jeremy-alder",
       "name": "Jeremy Alder",
       "match": [
@@ -942,6 +1032,42 @@
       ],
       "archived_at": null,
       "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/10/joanne-mcnally-houston.jpg"
+    },
+    {
+      "slug": "joselito-dapuppet",
+      "name": "Joselito DaPuppet",
+      "match": [
+        "joselito dapuppet"
+      ],
+      "status": "live",
+      "created_at": "2026-12-15T12:03:26.180Z",
+      "profile_written_at": "2026-12-15T12:04:36.569Z",
+      "profile_html": "<p>Joselito DaPuppet began performing stand-up in April 2017, after online comedy skits gained attention in 2015, according to <a href=\"https://www.ticketmaster.com/joselito-dapuppet-tickets/artist/2699790?tt_scene=anchor_view\">Ticketmaster’s artist biography</a>.</p>\n\n<p>The act is adult-oriented, high-energy puppet stand-up featuring Joselito DaPuppet and members of the Litos family, including Papi and Abuela. Puerto Rican family dynamics, generational differences, and observational material drive the set, alongside Spanish-English “Splangish.”</p>\n\n<p>On the 2022 <a href=\"https://www.youtube.com/watch?v=FCiypZLun6Y\">Nah Dood Podcast episode “Behind the Puppet”</a>, Joselito DaPuppet was identified as the “voice and mind” behind the character. He later appeared on <a href=\"https://podcasts.apple.com/gb/podcast/mofongo-thread-count-podcast-53-joselito-dapuppet/id1775337769?i=1000736099038\">Thread Count Podcast’s 2025 episode “Mofongo”</a> and the June 2026 Brooklyn Basement Podcast episode “The Basement Gets Chaotic.”</p>",
+      "research_json": "{\n  \"full_name\": \"Daniel Burgo\",\n  \"hometown\": null,\n  \"career_start_year\": 2017,\n  \"specials\": [],\n  \"podcast_appearances\": [\n    {\n      \"show\": \"Nah Dood Podcast, Episode 78: Behind the Puppet (Joselito Da Puppet)\",\n      \"year_approx\": 2022\n    },\n    {\n      \"show\": \"Thread Count Podcast, Episode 53: Mofongo\",\n      \"year_approx\": 2025\n    },\n    {\n      \"show\": \"Brooklyn Basement Podcast: The Basement Gets Chaotic w/ Black Rose & Joselito Dapuppet\",\n      \"year_approx\": 2026\n    }\n  ],\n  \"tv_appearances\": [],\n  \"comedy_style\": {\n    \"tone\": \"Adult-oriented, high-energy puppet stand-up.\",\n    \"structure\": \"A stand-up set performed through Joselito and puppet family members known as The Litos, including Papi and Abuela.\",\n    \"recurring_themes\": [\n      \"Puerto Rican family dynamics\",\n      \"Spanish-English bilingual humor described as \\\"Splangish\\\"\",\n      \"Observational comedy\",\n      \"Generational differences\"\n    ],\n    \"comparable_to\": \"\"\n  },\n  \"live_reputation\": \"Joselito DaPuppet is presented by venues and Ticketmaster as a touring puppet stand-up act whose live show uses Spanish-English \\\"Splangish\\\" comedy and includes the characters Papi and Abuela.\",\n  \"recent_activity_2025_2026\": \"He appeared on Thread Count Podcast in November 2025 and Brooklyn Basement Podcast in June 2026. A December 10, 2026 Instagram post promoted dates on his #puppetwave stand-up comedy tour, including Estero, Houston, Irving, Bridgeport, Chicago, Brooklyn, San Diego, Manhattan, Orlando, Philadelphia, and Boca Raton.\",\n  \"recent_hook\": {\n    \"summary\": \"On December 10, 2026, Joselito promoted an expanded run of dates for his #puppetwave stand-up comedy tour.\",\n    \"quote\": \"Click link in my bio for tickets to see your fav puppet live on the #puppetwave🏄🏻‍♂️ stand up comedy tour:\",\n    \"source_publication\": \"Instagram (mirrored by Imginn)\",\n    \"source_url\": \"https://imginn.com/p/Dgx_YZzvbpo/\",\n    \"date\": \"2026-12-10\"\n  },\n  \"instagram_handle\": \"@dpuppetjoselito\",\n  \"notable_bits_or_quotes\": [\n    \"Click link in my bio for tickets to see your fav puppet live on the #puppetwave🏄🏻‍♂️ stand up comedy tour:\"\n  ],\n  \"unverifiable_claims_to_avoid\": [\n    \"That he appeared on The Wendy Williams Show.\",\n    \"That he appeared on WorldStarHipHop or Power 105.1 FM.\",\n    \"That he was a social-media influencer for Hot 97.1 FM Summer Jam.\",\n    \"That he made cameos in music videos for Fat Joe and Baby Bash.\",\n    \"That he is the first-ever Puerto Rican puppet stand-up comedian.\",\n    \"Specific claims about his total social-media following, weekly reach, or monthly reach.\",\n    \"Claims that he sold out particular venues or cities unless a venue-specific record is independently supplied.\"\n  ],\n  \"background_story\": \"Joselito DaPuppet is performed by Daniel Burgo, identified by Nah Dood Podcast as the \\\"voice and mind\\\" behind the character. Ticketmaster and venue biographies state that Joselito began stand-up in April 2017 after online comedy skits had gained attention in 2015. His act centers on the puppet character Joselito and The Litos, including Papi and Abuela.\",\n  \"source_urls\": [\n    {\n      \"label\": \"Ticketmaster artist page\",\n      \"url\": \"https://www.ticketmaster.com/joselito-dapuppet-tickets/artist/2699790?tt_scene=anchor_view\"\n    },\n    {\n      \"label\": \"Nah Dood Podcast, Episode 78\",\n      \"url\": \"https://www.youtube.com/watch?v=FCiypZLun6Y\"\n    },\n    {\n      \"label\": \"Thread Count Podcast, Episode 53\",\n      \"url\": \"https://podcasts.apple.com/gb/podcast/mofongo-thread-count-podcast-53-joselito-dapuppet/id1775337769?i=1000736099038\"\n    },\n    {\n      \"label\": \"Brooklyn Basement Podcast appearance\",\n      \"url\": \"https://www.youtube.com/watch?v=r6sgVCw7fbc\"\n    },\n    {\n      \"label\": \"Instagram tour post mirror\",\n      \"url\": \"https://imginn.com/p/Dgx_YZzvbpo/\"\n    },\n    {\n      \"label\": \"J. Vito's Supper Club and Lounge event page\",\n      \"url\": \"https://jvitos.com/event/comedy-joselito-dapuppet/\"\n    }\n  ]\n}",
+      "sameAs": [
+        "https://www.youtube.com/watch?v=FCiypZLun6Y",
+        "https://www.youtube.com/watch?v=r6sgVCw7fbc",
+        "https://www.instagram.com/dpuppetjoselito/"
+      ],
+      "instagramHandle": "@dpuppetjoselito",
+      "imageUrl": "https://s1.ticketm.net/dam/a/262/a4c97774-ecbb-4faf-bd5c-1be9e1b6d262_SOURCE",
+      "wpPageId": 2395,
+      "wpLink": "https://comedyhouston.com/comedians/joselito-dapuppet/",
+      "wpImageMediaId": 2394,
+      "legacy_slugs": [],
+      "shows": [
+        {
+          "date": "2027-01-06",
+          "venue": "Punch Line Houston",
+          "time": "7:30 PM",
+          "name": "Joselito DaPuppet",
+          "ticket_url": "https://www.ticketmaster.com/joselito-dapuppet-houston-texas-01-06-2027/event/3A00655205EEB700",
+          "event_id": "25a18ad9cb8b4e05",
+          "image_url": "https://s1.ticketm.net/dam/a/262/a4c97774-ecbb-4faf-bd5c-1be9e1b6d262_SOURCE"
+        }
+      ],
+      "archived_at": null,
+      "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/12/joselito-dapuppet-houston.jpg"
     },
     {
       "slug": "josh-blue",
@@ -1399,6 +1525,50 @@
       "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/10/luke-kidgell-houston.jpg"
     },
     {
+      "slug": "luke-severeid",
+      "name": "Luke Severeid",
+      "match": [
+        "luke severeid"
+      ],
+      "status": "live",
+      "created_at": "2026-12-15T12:08:11.546Z",
+      "profile_written_at": "2026-12-15T12:09:29.812Z",
+      "profile_html": "<p>On the October 5, 2026 episode of <a href=\"https://www.podscan.fm/podcasts/occupy-the-void-with-xtina/episodes/comedian-luke-severeid-dealing-dopamine-metal-as-medicine-amp-his-new-double-special\">Occupy The Void with Xtina</a>, Luke Severeid discussed a forthcoming double-feature special. “I've just been me the whole time and I've been chaotic on stage,” he said. The Seattle-based comic’s official bio calls the act “insightfully idiotic,” “aggressively absurd,” and “unmedicated ADHD in action.”</p>\n\n<p>Heavy metal runs through the material, along with ADHD, sobriety, baldness, Pacific Northwest life, religion, and blasphemy. The Seattle International Comedy Competition describes Severeid as a performer with more than a decade working across the United States and Canada. His 2025 long-form stand-up video, <a href=\"https://www.youtube.com/watch?v=-bfX982MIms\">LUKE SEVEREID in Arizona Intentionally</a>, has the loud, high-energy, metal-informed absurdity of his act. He has also appeared on <a href=\"https://podcasts.apple.com/us/podcast/a-very-small-intervention-w-luke-severeid-episode-227/id1031138713?i=1000790057901\">Oblivious Maximus</a>, <em>Crash Cast</em>, and <em>Your Therapist Needs Therapy</em>.</p>\n\n<p>An audience comment can pull Severeid from the planned set. In comedy and interviews, he connects touring and stand-up to isolation and dopamine swings, and describes comedians as people who spend “more time than the average person digging in the sad.”</p>",
+      "research_json": "{\n  \"full_name\": \"Luke Severeid\",\n  \"hometown\": \"Seattle, Washington\",\n  \"career_start_year\": null,\n  \"specials\": [],\n  \"podcast_appearances\": [\n    {\n      \"show\": \"Skullet\",\n      \"year_approx\": 2024\n    },\n    {\n      \"show\": \"Your Therapist Needs Therapy\",\n      \"year_approx\": 2024\n    },\n    {\n      \"show\": \"Crash Cast\",\n      \"year_approx\": 2025\n    },\n    {\n      \"show\": \"Oblivious Maximus\",\n      \"year_approx\": 2026\n    },\n    {\n      \"show\": \"Occupy The Void with Xtina\",\n      \"year_approx\": 2026\n    }\n  ],\n  \"tv_appearances\": [],\n  \"comedy_style\": {\n    \"tone\": \"High-energy, loud, absurd, and metal-informed.\",\n    \"structure\": \"He has described himself as chaotic onstage and inclined to depart from his planned set when an audience member says something.\",\n    \"recurring_themes\": [\n      \"Heavy metal\",\n      \"ADHD and neurodivergence\",\n      \"Sobriety\",\n      \"Baldness\",\n      \"Pacific Northwest life\",\n      \"Religion and blasphemy\"\n    ],\n    \"comparable_to\": null\n  },\n  \"live_reputation\": \"His official bio describes his act as “insightfully idiotic,” “aggressively absurd,” and “unmedicated ADHD in action.” The Seattle International Comedy Competition described him as having more than a decade of experience performing across the United States and Canada.\",\n  \"recent_activity_2025_2026\": \"In 2025, Severeid released the YouTube stand-up video “LUKE SEVEREID in Arizona Intentionally,” recorded at Mic Drop Mania in Chandler, Arizona. In 2026, he completed the “Here to F@#K Spiders” Australia/New Zealand tour, appeared on multiple podcasts, released Seattle-recorded material including “Soggy in Seattle,” and announced that a double-feature special is coming soon.\",\n  \"recent_hook\": {\n    \"summary\": \"Severeid discussed a forthcoming double special on the October 5, 2026 episode of Occupy The Void with Xtina. His official website also states: “double feature special coming soon.”\",\n    \"quote\": \"I've just been me the whole time and I've been chaotic on stage.\",\n    \"source_publication\": \"Occupy The Void with Xtina\",\n    \"source_url\": \"https://www.podscan.fm/podcasts/occupy-the-void-with-xtina/episodes/comedian-luke-severeid-dealing-dopamine-metal-as-medicine-amp-his-new-double-special\",\n    \"date\": \"2026-10-05\"\n  },\n  \"instagram_handle\": \"@lukesevereid\",\n  \"notable_bits_or_quotes\": [\n    \"“I've just been me the whole time and I've been chaotic on stage.”\",\n    \"“Comedians just spend more time than the average person digging in the sad.”\"\n  ],\n  \"unverifiable_claims_to_avoid\": [\n    \"That either “LUKE SEVEREID in Arizona Intentionally” or “LUKE SEVEREID / Virginia ain't for Lovers” is officially designated by Severeid as a stand-up special; the verified YouTube listings establish them as long-form stand-up videos, but not an official special designation.\",\n    \"That the forthcoming double-feature special has confirmed titles, a release date, a distributor, or a Knotfest-exclusive release.\",\n    \"That he has exactly 13 years of comedy experience; this appeared in a Crash Cast episode description but was not independently verified.\",\n    \"That he was the first comedian ever to perform at Knotfest; his official site calls him “Knotfest’s first ever comedian,” but an independent festival confirmation was not located.\",\n    \"Specific television credits or appearances; no verified TV appearance was located.\"\n  ],\n  \"background_story\": \"Severeid is a Seattle-based stand-up comedian and Pacific Northwest native. His official materials identify him as a heavy-metal fan and hill hiker. His comedy and interviews frequently connect metal culture, ADHD, sobriety, touring, and the isolation and dopamine swings of stand-up.\",\n  \"source_urls\": [\n    {\n      \"label\": \"Official website\",\n      \"url\": \"https://www.lukesevereid.com/\"\n    },\n    {\n      \"label\": \"Official biography\",\n      \"url\": \"https://www.lukesevereid.com/about\"\n    },\n    {\n      \"label\": \"Seattle International Comedy Competition profile\",\n      \"url\": \"https://seattlecomedycompetition.org/2023-competition/luke-severied/\"\n    },\n    {\n      \"label\": \"YouTube: LUKE SEVEREID in Arizona Intentionally\",\n      \"url\": \"https://www.youtube.com/watch?v=-bfX982MIms\"\n    },\n    {\n      \"label\": \"Occupy The Void with Xtina podcast episode\",\n      \"url\": \"https://www.podscan.fm/podcasts/occupy-the-void-with-xtina/episodes/comedian-luke-severeid-dealing-dopamine-metal-as-medicine-amp-his-new-double-special\"\n    },\n    {\n      \"label\": \"Oblivious Maximus podcast episode\",\n      \"url\": \"https://podcasts.apple.com/us/podcast/a-very-small-intervention-w-luke-severeid-episode-227/id1031138713?i=1000790057901\"\n    }\n  ]\n}",
+      "sameAs": [
+        "https://www.youtube.com/watch?v=-bfX982MIms",
+        "https://www.instagram.com/lukesevereid/"
+      ],
+      "instagramHandle": "@lukesevereid",
+      "imageUrl": "https://s1.ticketm.net/dam/a/596/943b4cff-7e3c-48b9-9490-203947927596_SOURCE",
+      "wpPageId": 2404,
+      "wpLink": "https://comedyhouston.com/comedians/luke-severeid/",
+      "wpImageMediaId": 2403,
+      "legacy_slugs": [],
+      "shows": [
+        {
+          "date": "2027-01-08",
+          "venue": "Punch Line Houston",
+          "time": "7:00 PM",
+          "name": "Luke Severeid",
+          "ticket_url": "https://www.ticketmaster.com/luke-severeid-houston-texas-01-08-2027/event/3A0065753610D173",
+          "event_id": "cf26c65289f0eb19",
+          "image_url": "https://s1.ticketm.net/dam/a/596/943b4cff-7e3c-48b9-9490-203947927596_SOURCE"
+        },
+        {
+          "date": "2027-01-09",
+          "venue": "Punch Line Houston",
+          "time": "7:00 PM",
+          "name": "Luke Severeid",
+          "ticket_url": "https://www.ticketmaster.com/luke-severeid-houston-texas-01-09-2027/event/3A0065753623D1B4",
+          "event_id": "14807783c134f957",
+          "image_url": "https://s1.ticketm.net/dam/a/596/943b4cff-7e3c-48b9-9490-203947927596_SOURCE"
+        }
+      ],
+      "archived_at": null,
+      "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/12/luke-severeid-houston.png"
+    },
+    {
       "slug": "marito-lopez",
       "name": "Marito Lopez",
       "match": [
@@ -1488,6 +1658,40 @@
       ],
       "archived_at": null,
       "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/10/marlon-wayans-houston.jpg"
+    },
+    {
+      "slug": "matt-bergman",
+      "name": "Matt Bergman",
+      "match": [
+        "matt bergman"
+      ],
+      "status": "live",
+      "created_at": "2026-12-15T12:04:53.544Z",
+      "profile_written_at": "2026-12-15T12:06:38.567Z",
+      "profile_html": "<p>In November 2026, <a href=\"https://podcasts.apple.com/us/podcast/the-shredd-ragan-show-podcast-thursday-11-19-26/id1479068373?i=1000802954725\">The Shredd &amp; Ragan Show Daily Podcast</a> featured Matt Bergman alongside Bills' Spencer Brown and Steve Tasker. A Buffalo native, Bergman got interested in stand-up while studying criminal justice in college. He started at open mics at Comix Cafe, sometimes opening for touring headliners, then chose comedy over criminal justice because, as he put it, he was afraid of criminals.</p>\n\n<p>Bergman’s material covers family, marriage, parents, everyday mistakes and the decision not to have children. He describes the act as conversational and PG-13-leaning. Jon Stewart and Colin Quinn were early influences.</p>\n\n<p>His 2014 television debut came on <em>Gotham Comedy Live</em>. In 2020, he released the Dry Bar special <a href=\"https://tv.apple.com/us/movie/matt-bergman-a-little-bit-balder-now/umc.cmc.2ixlrm7509bkweiex2wvjt4m1\"><em>A Little Bit Balder Now</em></a>. Comedy Dynamics released <a href=\"https://www.comedydynamics.com/catalog/matt-bergman-mostly-nice/\"><em>Mostly Nice</em></a> in 2024.</p>\n\n<p>Bergman prefers intimate comedy clubs of roughly 200 seats or fewer.</p>",
+      "research_json": "{\n  \"full_name\": \"Matt Bergman\",\n  \"hometown\": \"Buffalo, New York\",\n  \"career_start_year\": null,\n  \"specials\": [\n    {\n      \"title\": \"A Little Bit Balder Now\",\n      \"platform\": \"Dry Bar Comedy / Angel Studios / Apple TV\",\n      \"year\": 2020\n    },\n    {\n      \"title\": \"Mostly Nice\",\n      \"platform\": \"Comedy Dynamics; available through Amazon, Apple TV, Google Play, Tubi, Vimeo, and YouTube\",\n      \"year\": 2024\n    }\n  ],\n  \"podcast_appearances\": [\n    {\n      \"show\": \"You Can't Laugh At That\",\n      \"year_approx\": 2021\n    },\n    {\n      \"show\": \"The Shredd & Ragan Show Daily Podcast\",\n      \"year_approx\": 2026\n    },\n    {\n      \"show\": \"Potter & Bergman\",\n      \"year_approx\": null\n    }\n  ],\n  \"tv_appearances\": [\n    {\n      \"show\": \"Gotham Comedy Live\",\n      \"context\": \"Appeared as a comedian in 2014; Bergman identified it as his television debut in a 2025 interview.\"\n    },\n    {\n      \"show\": \"Dry Bar Comedy\",\n      \"context\": \"Featured in the 2020 episode/special \\\"A Little Bit Balder Now.\\\"\"\n    },\n    {\n      \"show\": \"Comedy Central Live\",\n      \"context\": \"Listed as a television appearance in Bergman's official biography; no episode or air date was independently verified.\"\n    }\n  ],\n  \"comedy_style\": {\n    \"tone\": \"PG-13-leaning, conversational, and not overly R-rated, according to Bergman.\",\n    \"structure\": \"A mixture of observational comedy and personal storytelling.\",\n    \"recurring_themes\": [\n      \"Family\",\n      \"Marriage\",\n      \"Childhood and parents\",\n      \"Choosing not to have children\",\n      \"Everyday human mistakes\",\n      \"Society\"\n    ],\n    \"comparable_to\": \"Bergman named Jon Stewart and Colin Quinn as early influences.\"\n  },\n  \"live_reputation\": \"Bergman's official biography describes him as \\\"easily relatable and versatile.\\\" In a 2025 interview, he said he prefers intimate comedy clubs of roughly 200 seats or fewer.\",\n  \"recent_activity_2025_2026\": \"Comedy Dynamics lists \\\"Mostly Nice\\\" as released on December 24, 2024; Bergman's official biography says it reached Amazon Prime on March 25, 2025. In 2026, he was billed for live dates including Kenan After Dark in Lockport, New York, on November 27, and appeared on The Shredd & Ragan Show Daily Podcast on November 19. The Westport Funny Bone lists him for February 25-28, 2027.\",\n  \"recent_hook\": {\n    \"summary\": \"Matt Bergman was a guest on The Shredd & Ragan Show Daily Podcast, published November 19, 2026.\",\n    \"quote\": \"This Morning we travel to your 3 favorite states in OTF and we're joined by comedian Matt Bergman, the Bills' Spencer Brown and Steve Tasker on #BUFvsMIA.\",\n    \"source_publication\": \"The Shredd & Ragan Show Daily Podcast / Apple Podcasts\",\n    \"source_url\": \"https://podcasts.apple.com/us/podcast/the-shredd-ragan-show-podcast-thursday-11-19-26/id1479068373?i=1000802954725\",\n    \"date\": \"2026-11-19\"\n  },\n  \"instagram_handle\": \"@bergmancomedy\",\n  \"notable_bits_or_quotes\": [\n    \"\\\"Teachers Having Guns\\\"\",\n    \"\\\"Maybe Jewish\\\"\",\n    \"\\\"Bad Parenting\\\"\"\n  ],\n  \"unverifiable_claims_to_avoid\": [\n    \"That Bergman was selected for the inaugural Laughing Skull Festival.\",\n    \"That he has worked with Mike Birbiglia and Bruce Bruce.\",\n    \"That \\\"Don't Cry On Your Wedding Day\\\" was a 2017 special; a verified Dry Bar upload exists from 2021, but the claimed 2017 release year was not independently confirmed.\",\n    \"That \\\"Mostly Nice\\\" is Bergman's only stand-up special; \\\"A Little Bit Balder Now\\\" is independently verified as a 2020 special.\",\n    \"Any precise career-start year. Sources establish that he began performing while in college and that he started at age 19, but no reliable source established a calendar year.\"\n  ],\n  \"background_story\": \"Bergman is a Buffalo native who became interested in stand-up while studying criminal justice in college. He began through open mics at Buffalo's Comix Cafe, where he said he was sometimes allowed to open for touring headliners. After graduating, he chose stand-up rather than a criminal-justice career, joking that he was afraid of criminals. He later moved to Washington, D.C.\",\n  \"source_urls\": [\n    {\n      \"label\": \"Official biography\",\n      \"url\": \"https://www.mattbergmancomedy.com/bio\"\n    },\n    {\n      \"label\": \"Comedy Dynamics special page\",\n      \"url\": \"https://www.comedydynamics.com/catalog/matt-bergman-mostly-nice/\"\n    },\n    {\n      \"label\": \"Apple TV special page\",\n      \"url\": \"https://tv.apple.com/us/movie/matt-bergman-a-little-bit-balder-now/umc.cmc.2ixlrm7509bkweiex2wvjt4m1\"\n    },\n    {\n      \"label\": \"Charleston.com interview\",\n      \"url\": \"https://charleston.com/charleston-insider/arts-culture/stand-up-comic-matt-bergman-got-hooked-early-on\"\n    },\n    {\n      \"label\": \"The Shredd & Ragan Show Daily Podcast episode\",\n      \"url\": \"https://podcasts.apple.com/us/podcast/the-shredd-ragan-show-podcast-thursday-11-19-26/id1479068373?i=1000802954725\"\n    },\n    {\n      \"label\": \"Westport Funny Bone listing\",\n      \"url\": \"https://stlouisfunnybone.com/stlouis/ComicInfo/6c926c57-8de9-4998-a115-5c832547e16a/718bd264-309b-4fa0-a6fa-0b93455f88d0/Matt_Bergman/Westport_Funny_Bone\"\n    }\n  ]\n}",
+      "sameAs": [
+        "https://www.instagram.com/bergmancomedy/"
+      ],
+      "instagramHandle": "@bergmancomedy",
+      "imageUrl": "https://s1.ticketm.net/dam/a/1d2/c9ff88a8-6199-4c43-817a-6570658a91d2_SOURCE",
+      "wpPageId": 2398,
+      "wpLink": "https://comedyhouston.com/comedians/matt-bergman/",
+      "wpImageMediaId": 2397,
+      "legacy_slugs": [],
+      "shows": [
+        {
+          "date": "2027-01-07",
+          "venue": "Punch Line Houston",
+          "time": "7:30 PM",
+          "name": "Matt Bergman",
+          "ticket_url": "https://www.ticketmaster.com/matt-bergman-houston-texas-01-07-2027/event/3A006585E5677877",
+          "event_id": "992909f80ed57277",
+          "image_url": "https://s1.ticketm.net/dam/a/1d2/c9ff88a8-6199-4c43-817a-6570658a91d2_SOURCE"
+        }
+      ],
+      "archived_at": null,
+      "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/12/matt-bergman-houston.jpg"
     },
     {
       "slug": "michael-blackson",
