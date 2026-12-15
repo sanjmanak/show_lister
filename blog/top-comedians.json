@@ -1,117 +1,117 @@
 {
-  "generated_at": "2026-12-08T04:17:47.793Z",
-  "week_range": "December 7 – December 13, 2026",
+  "generated_at": "2026-12-15T11:59:33.187Z",
+  "week_range": "December 14 – December 20, 2026",
   "comedians": [
     {
-      "name": "Joey Diaz",
-      "displayName": "Joey Diaz",
+      "name": "DeRay Davis",
+      "displayName": "DeRay Davis",
       "names": [
-        "Joey Diaz"
+        "DeRay Davis"
       ],
-      "show": "Joey Diaz",
-      "venue": "Smart Financial Centre at Sugar Land",
-      "date": "2026-12-12",
-      "eventKey": "joeydiaz@smartfinancialcentreatsugarland",
-      "imageUrl": "https://s1.ticketm.net/dam/a/488/69d90d6c-2681-4629-a407-37948c1ef488_SOURCE",
-      "displayImage": "https://s1.ticketm.net/dam/a/488/69d90d6c-2681-4629-a407-37948c1ef488_SOURCE",
-      "imageSource": "event"
-    },
-    {
-      "name": "Chris Redd",
-      "displayName": "Chris Redd",
-      "names": [
-        "Chris Redd"
-      ],
-      "show": "Chris Redd",
-      "venue": "Punch Line Houston",
-      "date": "2026-12-11",
-      "eventKey": "chrisredd@punchlinehouston",
-      "imageUrl": "https://s1.ticketm.net/dam/a/694/2b909bdc-f113-4ea4-b2c9-7ea10d4e1694_SOURCE",
-      "displayImage": "https://s1.ticketm.net/dam/a/694/2b909bdc-f113-4ea4-b2c9-7ea10d4e1694_SOURCE",
-      "imageSource": "event"
-    },
-    {
-      "name": "Nasser Al-Rayess",
-      "displayName": "Nasser Al-Rayess",
-      "names": [
-        "Nasser Al-Rayess"
-      ],
-      "show": "Nasser Al-Rayess",
+      "show": "DeRay Davis",
       "venue": "Houston Improv",
-      "date": "2026-12-10",
-      "eventKey": "nasseralrayess@houstonimprov",
-      "imageUrl": "https://s1.ticketm.net/dam/a/c62/07c4d381-2d68-4131-a0e4-8ab076046c62_EVENT_DETAIL_PAGE_16_9.jpg",
-      "displayImage": "https://s1.ticketm.net/dam/a/c62/07c4d381-2d68-4131-a0e4-8ab076046c62_EVENT_DETAIL_PAGE_16_9.jpg",
+      "date": "2026-12-17",
+      "eventKey": "deraydavis@houstonimprov",
+      "imageUrl": "https://s1.ticketm.net/dam/a/332/b7e2b245-267c-402a-a78f-c50f46a63332_SOURCE",
+      "displayImage": "https://s1.ticketm.net/dam/a/332/b7e2b245-267c-402a-a78f-c50f46a63332_SOURCE",
       "imageSource": "event"
     },
     {
-      "name": "Ola Dada",
-      "displayName": "Ola Dada",
+      "name": "KevOnStage",
+      "displayName": "KevOnStage",
       "names": [
-        "Ola Dada"
+        "KevOnStage"
       ],
-      "show": "Ola Dada",
+      "show": "Grief Sucks: A One Man Show By KevOnStage",
+      "venue": "House of Blues Houston",
+      "date": "2026-12-17",
+      "eventKey": "griefsucksaonemanshowbykevonstage@houseofblueshouston",
+      "imageUrl": "https://s1.ticketm.net/dam/a/c1c/40e5588d-d4a5-4637-a79e-941147744c1c_SOURCE",
+      "displayImage": "https://s1.ticketm.net/dam/a/c1c/40e5588d-d4a5-4637-a79e-941147744c1c_SOURCE",
+      "imageSource": "event"
+    },
+    {
+      "name": "Denny Love",
+      "displayName": "Denny Love",
+      "names": [
+        "Denny Love"
+      ],
+      "show": "DENNY LOVE: SHOW LOVE TOUR",
+      "venue": "House of Blues Houston",
+      "date": "2026-12-19",
+      "eventKey": "dennyloveshowlovetour@houseofblueshouston",
+      "imageUrl": "https://s1.ticketm.net/dam/a/f92/e1c2e781-7d2e-4630-ab16-df685704af92_SOURCE",
+      "displayImage": "https://s1.ticketm.net/dam/a/f92/e1c2e781-7d2e-4630-ab16-df685704af92_SOURCE",
+      "imageSource": "event"
+    },
+    {
+      "name": "Gabby Bryan",
+      "displayName": "Gabby Bryan",
+      "names": [
+        "Gabby Bryan"
+      ],
+      "show": "Gabby Bryan",
       "venue": "Punch Line Houston",
-      "date": "2026-12-09",
-      "eventKey": "oladada@punchlinehouston",
-      "imageUrl": "https://s1.ticketm.net/dam/a/fc6/2a89fdfa-506a-476c-9bdd-e52a679a3fc6_SOURCE",
-      "displayImage": "https://s1.ticketm.net/dam/a/fc6/2a89fdfa-506a-476c-9bdd-e52a679a3fc6_SOURCE",
+      "date": "2026-12-17",
+      "eventKey": "gabbybryan@punchlinehouston",
+      "imageUrl": "https://s1.ticketm.net/dam/a/291/73be4736-73ad-4dd9-ab3f-c9f2c803e291_SOURCE",
+      "displayImage": "https://s1.ticketm.net/dam/a/291/73be4736-73ad-4dd9-ab3f-c9f2c803e291_SOURCE",
       "imageSource": "event"
     },
     {
-      "name": "T. Murph",
-      "displayName": "T. Murph",
+      "name": "Chloe Radcliffe",
+      "displayName": "Chloe Radcliffe",
       "names": [
-        "T. Murph"
+        "Chloe Radcliffe"
       ],
-      "show": "T. Murph",
-      "venue": "Houston Improv",
-      "date": "2026-12-13",
-      "eventKey": "tmurph@houstonimprov",
-      "imageUrl": "https://s1.ticketm.net/dam/a/606/78092880-cd94-49bc-b15d-58adfc027606_EVENT_DETAIL_PAGE_16_9.jpg",
-      "displayImage": "https://s1.ticketm.net/dam/a/606/78092880-cd94-49bc-b15d-58adfc027606_EVENT_DETAIL_PAGE_16_9.jpg",
+      "show": "Chloe Radcliffe",
+      "venue": "Punch Line Houston",
+      "date": "2026-12-16",
+      "eventKey": "chloeradcliffe@punchlinehouston",
+      "imageUrl": "https://s1.ticketm.net/dam/a/bd6/7b2d83dc-9e22-4262-b8f7-a27eec2fbbd6_SOURCE",
+      "displayImage": "https://s1.ticketm.net/dam/a/bd6/7b2d83dc-9e22-4262-b8f7-a27eec2fbbd6_SOURCE",
       "imageSource": "event"
     },
     {
-      "name": "Tomek Kołecki",
-      "displayName": "Tomek Kołecki",
+      "name": "Leyla Ingalls",
+      "displayName": "Leyla Ingalls",
       "names": [
-        "Tomek Kołecki"
+        "Leyla Ingalls"
       ],
-      "show": "Tomek Kołecki Live in Houston!",
+      "show": "Leyla Ingalls Live in Houston",
       "venue": "The Pink Flamingo Comedy Club",
-      "date": "2026-12-12",
-      "eventKey": "tomekkoeckiliveinhouston@thepinkflamingocomedyclub",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198209809%2F2996872667695%2F1%2Foriginal.20261118-012005?auto=format%2Ccompress&q=75&sharp=10&s=bac66dce0c632fe4aaf2286445bdafb5",
-      "displayImage": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1198209809%2F2996872667695%2F1%2Foriginal.20261118-012005?auto=format%2Ccompress&q=75&sharp=10&s=bac66dce0c632fe4aaf2286445bdafb5",
+      "date": "2026-12-19",
+      "eventKey": "leylaingallsliveinhouston@thepinkflamingocomedyclub",
+      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1191192727%2F2996872667695%2F1%2Foriginal.20260816-191551?auto=format%2Ccompress&q=75&sharp=10&s=849f8fa5e42a4fc77cedbee6eddafa64",
+      "displayImage": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1191192727%2F2996872667695%2F1%2Foriginal.20260816-191551?auto=format%2Ccompress&q=75&sharp=10&s=849f8fa5e42a4fc77cedbee6eddafa64",
       "imageSource": "event"
     },
     {
-      "name": "Zahid Dewji",
-      "displayName": "Zahid Dewji",
+      "name": "Sophie Buddle",
+      "displayName": "Sophie Buddle",
       "names": [
-        "Zahid Dewji"
+        "Sophie Buddle"
       ],
-      "show": "Comedian Zahid Dewji (Don't Tell Comedy, Tonight Show Jimmy Fallon) Headlines The Riot Comedy Club",
+      "show": "Comedian Sophie Buddle (The Tonight Show, Sirius XM, Kevin Hart's LOL) Headlines The Riot Comedy Club",
       "venue": "The Riot Comedy Club",
-      "date": "2026-12-11",
-      "eventKey": "comedianzahiddewjidonttellcomedytonightshowjimmyfallonheadlinestheriotcomedyclub@theriotcomedyclub",
-      "imageUrl": "https://www.theriothtx.com/img/events/Screenshot-174-cfe20a99-large-thumb.png",
-      "displayImage": "https://www.theriothtx.com/img/events/Screenshot-174-cfe20a99-large-thumb.png",
+      "date": "2026-12-18",
+      "eventKey": "comediansophiebuddlethetonightshowsiriusxmkevinhartslolheadlinestheriotcomedyclub@theriotcomedyclub",
+      "imageUrl": "https://www.theriothtx.com/img/events/Guadalaharrys-70-eaf30b9a-large-thumb.png",
+      "displayImage": "https://www.theriothtx.com/img/events/Guadalaharrys-70-eaf30b9a-large-thumb.png",
       "imageSource": "event"
     },
     {
-      "name": "Maggie Hughes DePalo",
-      "displayName": "Maggie Hughes DePalo",
+      "name": "Gabriel Rutledge",
+      "displayName": "Gabriel Rutledge",
       "names": [
-        "Maggie Hughes DePalo"
+        "Gabriel Rutledge"
       ],
-      "show": "Comedian Maggie Hughes DePalo Live in Conroe",
+      "show": "Comedian Gabriel Rutledge (Amazon Prime Video, Comedy Central) Live at the Riot in Conroe",
       "venue": "The Riot Comedy Club — Conroe",
-      "date": "2026-12-11",
-      "eventKey": "comedianmaggiehughesdepaloliveinconroe@theriotcomedyclubconroe",
-      "imageUrl": "https://www.riotconroe.com/img/shows/data-1-77f807cc-large-thumb.png",
-      "displayImage": "https://www.riotconroe.com/img/shows/data-1-77f807cc-large-thumb.png",
+      "date": "2026-12-18",
+      "eventKey": "comediangabrielrutledgeamazonprimevideocomedycentralliveattheriotinconroe@theriotcomedyclubconroe",
+      "imageUrl": "https://www.riotconroe.com/img/events/Guadalaharrys-56-e92a0b7f-large-thumb.png",
+      "displayImage": "https://www.riotconroe.com/img/events/Guadalaharrys-56-e92a0b7f-large-thumb.png",
       "imageSource": "event"
     }
   ]
