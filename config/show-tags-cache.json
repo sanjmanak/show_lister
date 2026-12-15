@@ -3600,6 +3600,30 @@
       "model": "gpt-5.6-luna",
       "taxonomy": 2,
       "classified_at": "2026-12-13"
+    },
+    "set phasers to metal - william shatner & the *uckers": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-15"
+    },
+    "sean reilly & friends": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-15"
+    },
+    "the riot presents tuesday nights naughty list comedy show": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-15"
+    },
+    "the riot presents wednesday night \"hump day: eggnog edition\" comedy show": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-15"
     }
   }
 }
