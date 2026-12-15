@@ -23,33 +23,6 @@
   "manifest_version": 1795486971205,
   "cleanup_queue": [
     {
-      "slug": "keith-alberstadt-punch-line-houston-2026-12-10",
-      "comedianName": "Keith Alberstadt",
-      "igFeedMediaId": "18007596342040711",
-      "igStoryMediaId": null,
-      "fbFeedPostId": null,
-      "fbStoryPostId": null,
-      "postedAt": "2026-12-08T22:00:20.507Z"
-    },
-    {
-      "slug": "nasser-al-rayess-houston-improv-2026-12-10",
-      "comedianName": "Nasser Al-Rayess",
-      "igFeedMediaId": "17970555894235709",
-      "igStoryMediaId": "18083526398390670",
-      "fbFeedPostId": "1486529993571741",
-      "fbStoryPostId": "1145229001763836",
-      "postedAt": "2026-12-09T06:54:12.648Z"
-    },
-    {
-      "slug": "jeremy-alder-the-riot-comedy-club-conroe-2026-12-10",
-      "comedianName": "Jeremy Alder",
-      "igFeedMediaId": "18234524887334570",
-      "igStoryMediaId": "17886202071629896",
-      "fbFeedPostId": "1487346996823374",
-      "fbStoryPostId": "2180660755895928",
-      "postedAt": "2026-12-10T01:00:46.121Z"
-    },
-    {
       "slug": "chloe-radcliffe-punch-line-houston-2026-12-16",
       "comedianName": "Chloe Radcliffe",
       "igFeedMediaId": "18663425017051644",
