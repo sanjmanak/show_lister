@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T10:53:09.942Z",
+ "updated": "2026-12-15T17:08:16.544Z",
  "announcements": [
   {
    "id": "e436f420d332ecf4",
@@ -1184,6 +1184,22 @@
    "tier": "big_room",
    "notable_reason": "big room",
    "first_seen": "2026-12-15T10:53:09.942Z"
+  },
+  {
+   "id": "a2c592d7655e854a",
+   "name": "secret headliner comedy show: wednesday 8pm",
+   "venue": "The Den Comedy Club",
+   "date": "2026-12-16",
+   "time": "8:00 PM",
+   "price_min": 19,
+   "price_max": 154.46,
+   "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199839896%2F2991795842957%2F1%2Foriginal.20261215-162228?auto=format%2Ccompress&q=75&sharp=10&s=09958203876909d8d964a1cb336eeda3",
+   "ticket_url": "https://www.eventbrite.com/e/secret-headliner-comedy-show-wednesday-8pm-tickets-2006849242106",
+   "source": "eventbrite",
+   "notable": false,
+   "tier": null,
+   "notable_reason": "only 1d out (min 14)",
+   "first_seen": "2026-12-15T17:08:16.544Z"
   }
  ]
 }

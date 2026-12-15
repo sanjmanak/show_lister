@@ -91,7 +91,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-thursday-night-standup-comedy-showcase-42": {
-      "lastmod": "2026-12-14T06:14:00-06:00",
+      "lastmod": "2026-12-15T10:46:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -138,10 +138,6 @@
           },
           {
             "@type": "Person",
-            "name": "Tess Vergult"
-          },
-          {
-            "@type": "Person",
             "name": "Grady Pruitt"
           },
           {
@@ -151,6 +147,10 @@
           {
             "@type": "Person",
             "name": "Andy Huggins"
+          },
+          {
+            "@type": "Person",
+            "name": "Chelby Morgan"
           }
         ]
       }
@@ -12191,7 +12191,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-wednesday-night-hump-day-eggnog-edition-comedy-show": {
-      "lastmod": "2026-12-14T09:03:00-06:00",
+      "lastmod": "2026-12-15T10:45:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -12385,20 +12385,20 @@
       }
     },
     "https://www.theriothtx.com/events/kat-bird-headlines-the-riot-comedy-festival-in-houston": {
-      "lastmod": "2026-12-14T03:52:00-06:00",
+      "lastmod": "2026-12-15T10:42:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
-        "name": "The Riot Presents Tuesday Night Standup Comedy Showcase!",
-        "startDate": "2026-12-01T19:00:00-06:00",
+        "name": "Kat Bird Headlines The Riot Comedy Festival in Houston",
+        "startDate": "2027-04-07T20:30:00-05:00",
         "location": {
           "@type": "Place",
-          "name": "The Riot Houston",
+          "name": "Levitt Pavillion",
           "address": {
             "@type": "PostalAddress",
-            "streetAddress": "1925 Washington Ave",
+            "streetAddress": "5521 Gasmer Dr",
             "addressLocality": "Houston",
-            "postalCode": "77007",
+            "postalCode": "77035",
             "addressRegion": "TX",
             "addressCountry": "US"
           }
@@ -12407,46 +12407,21 @@
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
         "offers": {
           "@type": "Offer",
-          "url": "https://www.theriothtx.com/events/the-riot-presents-tuesday-night-standup-comedy-showcase-12-01-26-07-00-pm",
+          "url": "https://www.theriothtx.com/events/kat-bird-headlines-the-riot-comedy-festival-in-houston",
           "priceCurrency": "USD",
-          "price": "12.00",
+          "price": "0.00",
           "availability": "https://schema.org/InStock",
-          "validFrom": "2026-08-09T10:26:09-05:00"
+          "validFrom": "2027-02-12T00:00:00-06:00"
         },
-        "url": "https://www.theriothtx.com/events/the-riot-presents-tuesday-night-standup-comedy-showcase-12-01-26-07-00-pm",
-        "image": "/img/shows/HTX-Saturday-Night-Showcases-1-2-e1ae10f9-large-thumb.png",
-        "description": "Keep the week rolling with a night of live standup comedy at The New Riot on Washington!Join us Tuesday night for a killer lineup of comedians bringing their best to the stage. Whether you&rsquo;re looking to break up the workweek, grab drinks with friends, or just need a good laugh, Tuesday night at The Riot is the place to be.Tickets are limited, so grab yours in advance and make some midweek plans worth looking forward to. Great comedy, great drinks, and a room built for laughs &mdash; we&rsquo;ll see you Tuesday night at The New Riot on Washington.All shows Ages 21 &amp; Up. Photo ID Required for Entry. Complimentary Valet ParkingLooking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 5500 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
+        "url": "https://www.theriothtx.com/events/kat-bird-headlines-the-riot-comedy-festival-in-houston",
+        "image": "/img/events/RCF27-Web-Kat-Bird-e0da0b0d-large-thumb.jpg",
+        "description": "Kat Bird is a born &amp; raised LA comedian, actress, and host of the Kat Bird Pod. Kat&rsquo;s toured with some of the biggest names in comedy including Bobby Lee, Marc Maron, Andrew Santino, Theo Von, and Iliza Shelsinger. You can see her regularly at the Comedy Store, Hollywood Improv, and Laugh Factory.All shows Ages 21 &amp; Up. Photo ID Required for Entry.&nbsp;--About the Riot Comedy Festival:Houston, it&rsquo;s time to laugh like never before! The Riot Comedy Festival returns for its fourth year from April 7th&ndash;10th, 2026, and Montrose is the place to be for four days of top-tier comedy, exciting events, and unforgettable experiences.Founded by award-winning comedian and entrepreneur Brian Gendron, this annual festival has become a highlight of Houston&rsquo;s entertainment calendar, featuring over 30 comedy shows including stand-up from famous headliners, live podcasts, improv, music, and a national comedy contest.&bull; Three&nbsp;Amazing Venues:&nbsp;Shows will take place at The Riot Comedy Club on Washington &amp; The Riot Conroe, Levitt Theatre, and The Gordy Theatre, a short walk or a quick ride on the Riot Festival Cool Bus between locations.&bull; Exclusive Events: We have a lot of fun activities planned this year throughout the weekend including exclusive parties and our second annual all-you-can-eat Riot Comedy &amp; BBQ Cookoff.&bull; A Unique Comedy Experience: With intimate venues and a focus on connecting comedians and fans, this festival offers a personal, up-close way to enjoy live comedy.Grab your weekend passes now and join us for a laughter-filled adventure that will leave you smiling long after the shows are over. Don&rsquo;t wait&mdash;secure your spot today!",
         "organizer": {
           "@type": "Organization",
           "name": "The Riot Houston",
           "url": "https://www.theriothtx.com"
         },
-        "performer": [
-          {
-            "@type": "Person",
-            "name": "Andy Huggins"
-          },
-          {
-            "@type": "Person",
-            "name": "Will Loden"
-          },
-          {
-            "@type": "Person",
-            "name": "Christian Alexander"
-          },
-          {
-            "@type": "Person",
-            "name": "A.D. Hodge"
-          },
-          {
-            "@type": "Person",
-            "name": "Matthew Zane"
-          },
-          {
-            "@type": "Person",
-            "name": "Onkar Singh"
-          }
-        ]
+        "performer": []
       }
     },
     "https://www.riotconroe.com/events/comedian-myles-weber-and-erik-escobar-co-headline-live-at-the-riot-in-conroe": {
