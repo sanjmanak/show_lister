@@ -1,20 +1,3 @@
 {
-  "generated_at": "2026-12-16T22:45:20.761Z",
-  "dry_run": false,
-  "items": [
-    {
-      "id": "bb072c89ca1959ed",
-      "name": "Gabriel Iglesias",
-      "performer_name": "Gabriel Iglesias",
-      "venue": "Toyota Center - TX",
-      "date": "2027-02-13",
-      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAIee",
-      "files": {
-        "portrait": "2027-02-13-gabriel-iglesias-portrait.png",
-        "story": "2027-02-13-gabriel-iglesias-story.png"
-      },
-      "caption": "The first comedian to sell out Dodger Stadium returns with Netflix's Stadium Fluffy credentials.\nGabriel Iglesias performs at Toyota Center on February 13, 2027. His Netflix special Stadium Fluffy: Live from Los Angeles captured his Dodger Stadium set. Tickets on sale now. Link in bio.\n\n#houstoncomedy #comedyhouston #standupcomedy #houston",
-      "confidence": 0.99
-    }
-  ]
+  "items": []
 }
