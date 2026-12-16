@@ -1,7 +1,7 @@
 {
   "pages": {
     "https://www.theriothtx.com/events/the-riot-presents-the-one-minute-comedy-showdown-with-jeff-joe-31": {
-      "lastmod": "2026-12-14T06:14:00-06:00",
+      "lastmod": "2026-12-16T03:03:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -683,46 +683,6 @@
             "name": "Jeff Joe"
           }
         ]
-      }
-    },
-    "https://www.theriothtx.com/events/the-riot-presents-thursday-night-standup-comedy-showcase-43": {
-      "lastmod": "2026-11-17T08:16:00-06:00",
-      "node": {
-        "@context": "https://schema.org",
-        "@type": "ComedyEvent",
-        "name": "The Riot Presents Thursday Night Standup Comedy Showcase!",
-        "startDate": "2026-12-24T19:00:00-06:00",
-        "location": {
-          "@type": "Place",
-          "name": "The Riot Houston",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "1925 Washington Ave",
-            "addressLocality": "Houston",
-            "postalCode": "77007",
-            "addressRegion": "TX",
-            "addressCountry": "US"
-          }
-        },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.theriothtx.com/events/the-riot-presents-thursday-night-standup-comedy-showcase-43",
-          "priceCurrency": "USD",
-          "price": "15.00",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-08-08T12:10:52-05:00"
-        },
-        "url": "https://www.theriothtx.com/events/the-riot-presents-thursday-night-standup-comedy-showcase-43",
-        "image": "/img/shows/CTX-Thursday-Showcase-2-48800df6-large-thumb.png",
-        "description": "Join us for a hilarious night of standup comedy - Get ready for a night of non-stop laughter!Located at the Riot on Washington Ave this event promises a cozy and intimate atmosphere that&#39;ll make you feel right at home. With its friendly staff and great drinks, The Riot is the perfect venue to enjoy a night of comedy. So come on down and be part of the fun!Tickets are limited, so make sure to secure yours in advance. Don&#39;t miss out on this incredible opportunity to see some of the best talent in the city live on stage. Get ready for a night filled with laughter, good vibes, and unforgettable memories. We can&#39;t wait to see you there!All shows Ages 21 &amp; Up. Photo ID Required for Entry. Complimentary ValetLooking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 5500 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
-        "organizer": {
-          "@type": "Organization",
-          "name": "The Riot Houston",
-          "url": "https://www.theriothtx.com"
-        },
-        "performer": []
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-thursday-night-late-standup-comedy-showcase-the-riot-houston-30": {
@@ -12081,7 +12041,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-wednesday-night-hump-day-eggnog-edition-comedy-show": {
-      "lastmod": "2026-12-15T10:45:00-06:00",
+      "lastmod": "2026-12-16T01:03:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -12275,12 +12235,12 @@
       }
     },
     "https://www.theriothtx.com/events/kat-bird-headlines-the-riot-comedy-festival-in-houston": {
-      "lastmod": "2026-12-15T10:42:00-06:00",
+      "lastmod": "2026-12-16T03:30:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
         "name": "Kat Bird Headlines The Riot Comedy Festival in Houston",
-        "startDate": "2027-04-07T20:30:00-05:00",
+        "startDate": "2027-04-08T21:00:00-05:00",
         "location": {
           "@type": "Place",
           "name": "Levitt Pavillion",
@@ -12304,7 +12264,7 @@
           "validFrom": "2027-02-12T00:00:00-06:00"
         },
         "url": "https://www.theriothtx.com/events/kat-bird-headlines-the-riot-comedy-festival-in-houston",
-        "image": "/img/events/RCF27-Web-Kat-Bird-e0da0b0d-large-thumb.jpg",
+        "image": "/img/events/Screenshot-190-ce510a96-large-thumb.png",
         "description": "Kat Bird is a born &amp; raised LA comedian, actress, and host of the Kat Bird Pod. Kat&rsquo;s toured with some of the biggest names in comedy including Bobby Lee, Marc Maron, Andrew Santino, Theo Von, and Iliza Shelsinger. You can see her regularly at the Comedy Store, Hollywood Improv, and Laugh Factory.All shows Ages 21 &amp; Up. Photo ID Required for Entry.&nbsp;--About the Riot Comedy Festival:Houston, it&rsquo;s time to laugh like never before! The Riot Comedy Festival returns for its fourth year from April 7th&ndash;10th, 2026, and Montrose is the place to be for four days of top-tier comedy, exciting events, and unforgettable experiences.Founded by award-winning comedian and entrepreneur Brian Gendron, this annual festival has become a highlight of Houston&rsquo;s entertainment calendar, featuring over 30 comedy shows including stand-up from famous headliners, live podcasts, improv, music, and a national comedy contest.&bull; Three&nbsp;Amazing Venues:&nbsp;Shows will take place at The Riot Comedy Club on Washington &amp; The Riot Conroe, Levitt Theatre, and The Gordy Theatre, a short walk or a quick ride on the Riot Festival Cool Bus between locations.&bull; Exclusive Events: We have a lot of fun activities planned this year throughout the weekend including exclusive parties and our second annual all-you-can-eat Riot Comedy &amp; BBQ Cookoff.&bull; A Unique Comedy Experience: With intimate venues and a focus on connecting comedians and fans, this festival offers a personal, up-close way to enjoy live comedy.Grab your weekend passes now and join us for a laughter-filled adventure that will leave you smiling long after the shows are over. Don&rsquo;t wait&mdash;secure your spot today!",
         "organizer": {
           "@type": "Organization",
@@ -12386,6 +12346,526 @@
         "url": "https://www.riotconroe.com/events/comedian-myles-weber-and-erik-escobar-co-headline-live-at-the-riot-in-conroe-2027-03-27190000",
         "image": "/img/events/MylesWeber2025-blue-8x10-51150da5-large-thumb.jpg",
         "description": "\"Gabriel Rutledge is a quick thinking, fast talking, hard working badass.\" - Louisville WeeklyA past winner of both the Seattle International Comedy Competition and The Laughing Skull Comedy Festival in Atlanta, Gabriel has made numerous television appearances including Comedy Central's Live at Gotham, Nickelodeon's Nickmom Night Out, Laughs on FOX, and Inside Joke streaming on Amazon Prime Video. His Dry Bar Comedy special “A Third of the Room,” as well as his YouTube special “Nectarine” have garnered millions of views online. He is also the author of the book \"Happiness Isn't Funny: True Stories of a Road Comic.”---ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.Erik Escobar is the premiere Mexipino stand-up comedian performing internationally at clubs, colleges, cruises, and theatres. He just dropped his new special Breaking Dad as part of Comedy InvAsian on Tubi and Prime and has appeared on CBS’ Comics Unleashed, Amazon Prime’s BEAST GAMES, NBC’s Last Comic Standing, FuseTV’s Fresh Faces of Comedy, BuzzFeed, FOX’s I Can See Your Voice, Gordon Ramsay’s Idiot Sandwich, his TED Talk, BET+’s Angel, and as the host of The Big Deal on LatiNation. He has collaborated with top digital creators including Kevin Langue, The Stokes Twins, The Botez Sisters, Aaron Branch, Law by Mike, and MrBeast. Erik holds an MFA in Improvisation &amp; Comedy Studies from Goddard College and resides in Anaheim, CA. He loves theme parks, karaoke, professional wrestling, and you!Myles Weber’s viral success online is taking him on tour! He's racked up over 100 million views across all platforms, was featured on MTV’s Greatest Party Story Ever Told, has two Top 10 Dry Bar Comedy Specials, two Specials on Amazon Prime and has been featured on Comics Unleashed.Myles has been featured on The Uncensored Podcast with Mario Adrion, The Unlearned Podcast, Building With Rob Dyrdek Podcast, and the Vulnerable Podcast with Christy Carlson Romano.Weber has also been apart of some of the biggest Comedy Competitions and Festivals in the United States. He took first place in the San Francisco International Comedy Competition and was among the \"Best of The Fest\" groups at the Burbank Comedy Festival, San Luis Obispo Comedy Festival (2x) and Big Pine Comedy Festival.",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Conroe",
+          "url": "https://www.riotconroe.com"
+        },
+        "performer": []
+      }
+    },
+    "https://www.theriothtx.com/events/crystal-marie-headlines-the-riot-comedy-festival-in-houston": {
+      "lastmod": "2026-12-16T12:47:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Crystal Marie Headlines The Riot Comedy Festival in Houston",
+        "startDate": "2027-04-07T20:00:00-05:00",
+        "location": {
+          "@type": "Place",
+          "name": "The Sterling Stage at The Gordy",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "800 Rosine St",
+            "addressLocality": "Houston",
+            "postalCode": "77019",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.theriothtx.com/events/crystal-marie-headlines-the-riot-comedy-festival-in-houston",
+          "priceCurrency": "USD",
+          "price": "35.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2027-02-12T00:00:00-06:00"
+        },
+        "url": "https://www.theriothtx.com/events/crystal-marie-headlines-the-riot-comedy-festival-in-houston",
+        "image": "/img/events/IMG-0683-7e25078c-large-thumb.jpg",
+        "description": "Crystal Marie is a Los Angeles&ndash;based comedian, actress and producer whose sharp, unapologetic comedy has built her a rapidly growing audience both online and onstage. She headlines across the U.S. and internationally, selling out every major city on her tour so far, and has shared the stage with some of the biggest names in comedy, including Jo Koy, Jay Leno, Russell Peters, Adam Carolla and more. Crystal is currently on the road with a brand-new hour on her Call Me Mommy Tour. She was a featured artist at the 2026 Netflix Is A Joke Festival, recently recorded for Netflix Is A Joke Radio&rsquo;s SiriusXM show Are You Still Listening?, and is preparing to film her debut one-hour comedy special. Her audience has exploded in recent months, with her social following more than quadrupling in just four months. She now has more than 600,000 followers on Instagram alone, where her comedy generates over 50 million views a month. With sold-out shows, a rapidly growing fanbase and an entirely new hour, Crystal Marie is becoming one of comedy&rsquo;s most exciting acts to watch. Catch her live on the Call Me Mommy Tour.All shows Ages 21 &amp; Up. Photo ID Required for Entry.&nbsp;--About the Riot Comedy Festival:Houston, it&rsquo;s time to laugh like never before! The Riot Comedy Festival returns for its fourth year from April 7th&ndash;10th, 2026, and Montrose is the place to be for four days of top-tier comedy, exciting events, and unforgettable experiences.Founded by award-winning comedian and entrepreneur Brian Gendron, this annual festival has become a highlight of Houston&rsquo;s entertainment calendar, featuring over 30 comedy shows including stand-up from famous headliners, live podcasts, improv, music, and a national comedy contest.&bull; Three&nbsp;Amazing Venues:&nbsp;Shows will take place at The Riot Comedy Club on Washington &amp; The Riot Conroe, Levitt Theatre, and The Gordy Theatre, a short walk or a quick ride on the Riot Festival Cool Bus between locations.&bull; Exclusive Events: We have a lot of fun activities planned this year throughout the weekend including exclusive parties and our second annual all-you-can-eat Riot Comedy &amp; BBQ Cookoff.&bull; A Unique Comedy Experience: With intimate venues and a focus on connecting comedians and fans, this festival offers a personal, up-close way to enjoy live comedy.Grab your weekend passes now and join us for a laughter-filled adventure that will leave you smiling long after the shows are over. Don&rsquo;t wait&mdash;secure your spot today!",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Houston",
+          "url": "https://www.theriothtx.com"
+        },
+        "performer": []
+      }
+    },
+    "https://www.theriothtx.com/events/mandal-headlines-the-riot-comedy-festival-in-houston": {
+      "lastmod": "2026-12-16T03:23:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Mandal Headlines The Riot Comedy Festival in Houston",
+        "startDate": "2027-04-07T20:30:00-05:00",
+        "location": {
+          "@type": "Place",
+          "name": "Levitt Pavillion",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "5521 Gasmer Dr",
+            "addressLocality": "Houston",
+            "postalCode": "77035",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.theriothtx.com/events/mandal-headlines-the-riot-comedy-festival-in-houston",
+          "priceCurrency": "USD",
+          "price": "0.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2027-02-12T00:00:00-06:00"
+        },
+        "url": "https://www.theriothtx.com/events/mandal-headlines-the-riot-comedy-festival-in-houston",
+        "image": "/img/events/Screenshot-191-cf6c0aa4-large-thumb.png",
+        "description": "MANDAL is a comedian based out of Atlanta, Georgia. He has been seen and heard on Adult Swim, Netflix Is A Joke Radio, and Don&rsquo;t Tell Comedy. He was selected as one of Netflix Is A Joke&rsquo;s INTRODUCING Comics, and as one of Vulture&rsquo;s Comics to Watch. He is currently developing an animated series with Adult Swim based off of his SMALLS series, Mandal Takes an L. He can also be seen on the new Jordan Peele-produced comedy series Scare Tactics. Mandal opened for John Mulaney at the Hollywood Bowl and works on his Netflix talk-show series, Everybody&#39;s in LA.All shows Ages 21 &amp; Up. Photo ID Required for Entry.&nbsp;--About the Riot Comedy Festival:Houston, it&rsquo;s time to laugh like never before! The Riot Comedy Festival returns for its fourth year from April 7th&ndash;10th, 2026, and Montrose is the place to be for four days of top-tier comedy, exciting events, and unforgettable experiences.Founded by award-winning comedian and entrepreneur Brian Gendron, this annual festival has become a highlight of Houston&rsquo;s entertainment calendar, featuring over 30 comedy shows including stand-up from famous headliners, live podcasts, improv, music, and a national comedy contest.&bull; Three&nbsp;Amazing Venues:&nbsp;Shows will take place at The Riot Comedy Club on Washington &amp; The Riot Conroe, Levitt Theatre, and The Gordy Theatre, a short walk or a quick ride on the Riot Festival Cool Bus between locations.&bull; Exclusive Events: We have a lot of fun activities planned this year throughout the weekend including exclusive parties and our second annual all-you-can-eat Riot Comedy &amp; BBQ Cookoff.&bull; A Unique Comedy Experience: With intimate venues and a focus on connecting comedians and fans, this festival offers a personal, up-close way to enjoy live comedy.Grab your weekend passes now and join us for a laughter-filled adventure that will leave you smiling long after the shows are over. Don&rsquo;t wait&mdash;secure your spot today!",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Houston",
+          "url": "https://www.theriothtx.com"
+        },
+        "performer": []
+      }
+    },
+    "https://www.theriothtx.com/events/chris-higgins-headlines-the-riot-comedy-festival-in-houston": {
+      "lastmod": "2026-12-16T10:57:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Chris Higgins Headlines The Riot Comedy Festival in Houston",
+        "startDate": "2027-04-09T07:00:00-05:00",
+        "location": {
+          "@type": "Place",
+          "name": "The Riot Houston",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1925 Washington Ave",
+            "addressLocality": "Houston",
+            "postalCode": "77007",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.theriothtx.com/events/chris-higgins-headlines-the-riot-comedy-festival-in-houston",
+          "priceCurrency": "USD",
+          "price": "0.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2027-02-12T00:00:00-06:00"
+        },
+        "url": "https://www.theriothtx.com/events/chris-higgins-headlines-the-riot-comedy-festival-in-houston",
+        "image": "/img/events/Chris-Higgins-2026-Photo-51ce0ded-large-thumb.png",
+        "description": "Chris Higgins is a nationally touring comedian from Colorado, now based in Chicago, who brings a unique blend of stoner wisdom, masterful impressions, and outdoorsy sensibilities to stages across the country. Known for his viral stand-up clips that haveamassed millions of views, his online sketch series &quot;God n Angel&quot; (1.6M followers), and his comedy special &quot;Live at the Fort&quot;. Chris is quickly establishing himself as one of comedy&#39;s most distinctive rising voices.A festival favorite, Chris has performed at the New York Comedy Festival, Netflix is a Joke Comedy Festival, and High Plains Comedy Festival, while taking home &quot;Best of the Fest&quot; honors at both Westend Comedy Festival and 10,000 Laughs ComedyFestival. His comedy has been featured on Don&#39;t Tell Comedy, ViceTV, Bob &amp; Tom, and he&#39;s currently selling out stops nationwide.Chris&#39;s comedy attracts fans of comics like Rory Scovel, Kyle Kinane, and Mitch Hedberg - audiences who appreciate clever wordplay, unexpected perspectives, and a comedian who proves you can be both laid-back and razor-sharp. Chris combinesColorado&#39;s outdoor spirit with Chicago&#39;s comedy hustle to create something entirely his own.Chris would list more credits, but it&#39;s generally frowned upon to claim you&#39;re the host of the Tonight Show without being Jimmy Fallon.All shows Ages 21 &amp; Up. Photo ID Required for Entry. Two(2) Drink Minimum Per Person. Complimentary Valet--Looking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!About the Riot Comedy Festival:Houston, it&rsquo;s time to laugh like never before! The Riot Comedy Festival returns for its fourth year from April 7th&ndash;10th, 2026, and Montrose is the place to be for four days of top-tier comedy, exciting events, and unforgettable experiences.Founded by award-winning comedian and entrepreneur Brian Gendron, this annual festival has become a highlight of Houston&rsquo;s entertainment calendar, featuring over 30 comedy shows including stand-up from famous headliners, live podcasts, improv, music, and a national comedy contest.&bull; Three&nbsp;Amazing Venues:&nbsp;Shows will take place at The Riot Comedy Club on Washington &amp; The Riot Conroe, Levitt Theatre, and The Gordy Theatre, a short walk or a quick ride on the Riot Festival Cool Bus between locations.&bull; Exclusive Events: We have a lot of fun activities planned this year throughout the weekend including exclusive parties and our second annual all-you-can-eat Riot Comedy &amp; BBQ Cookoff.&bull; A Unique Comedy Experience: With intimate venues and a focus on connecting comedians and fans, this festival offers a personal, up-close way to enjoy live comedy.Grab your weekend passes now and join us for a laughter-filled adventure that will leave you smiling long after the shows are over. Don&rsquo;t wait&mdash;secure your spot today!",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Houston",
+          "url": "https://www.theriothtx.com"
+        },
+        "performer": []
+      }
+    },
+    "https://www.theriothtx.com/events/good-cop-rad-cop-headlines-the-riot-comedy-festival-in-houston": {
+      "lastmod": "2026-12-16T08:41:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Good Cop Rad Cop Headlines The Riot Comedy Festival in Houston",
+        "startDate": "2027-04-09T19:30:00-05:00",
+        "location": {
+          "@type": "Place",
+          "name": "Levitt Pavillion",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "5521 Gasmer Dr",
+            "addressLocality": "Houston",
+            "postalCode": "77035",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.theriothtx.com/events/good-cop-rad-cop-headlines-the-riot-comedy-festival-in-houston",
+          "priceCurrency": "USD",
+          "price": "0.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2027-02-12T00:00:00-06:00"
+        },
+        "url": "https://www.theriothtx.com/events/good-cop-rad-cop-headlines-the-riot-comedy-festival-in-houston",
+        "image": "/img/events/Screenshot-188-ce2e0a97-large-thumb.png",
+        "description": "Good Cop/ Rad Cop (Netflix, Netflix is a Joke Festival, Moontower Comedy Fest) is a high-energy comedy duo from Atlanta, Georgia. With fast banter and barn-burning performances, they leave audiences on their feet singing and laughing. Armed with nothing but a guitar, a kazoo, and a robot that does crowdwork, comedians&nbsp;Dave Hannah&nbsp;and&nbsp;Ryan Darling&nbsp;sing, scream, and harmonize their way into the hearts of every crowd, with absurd and often poignant songs influenced by their love of punk and country.&nbsp;Good Cop/Rad Cop made their television debut in 2026 on&nbsp;Netflix&rsquo;s&nbsp;Star Search.&nbsp;They have been featured performers on&nbsp;Netflix is a Joke Comedy Festival, Moontower Comedy Festival,&nbsp;and have toured with the punk band,&nbsp;Dropkick Murphys. They have had the pleasure to work with such great comics as Bobcat Goldthwait, Felipe Esparza, Roy Wood Jr., and have appeared on podcasts with Trae Crowder and Eddie Pepitone. &nbsp;They&rsquo;ve crowd-surfed in living rooms, performed singing telegrams for Mother&rsquo;s Day, and played the 7th inning stretch for minor league baseball games. Good Cop/ Rad Cop is a musical comedy experience that feels like a week&#39;s worth of summer camp packed into one show.All shows Ages 21 &amp; Up. Photo ID Required for Entry.&nbsp;--Your browser does not support HTML5 video.About the Riot Comedy Festival:Houston, it&rsquo;s time to laugh like never before! The Riot Comedy Festival returns for its fourth year from April 7th&ndash;10th, 2026, and Montrose is the place to be for four days of top-tier comedy, exciting events, and unforgettable experiences.Founded by award-winning comedian and entrepreneur Brian Gendron, this annual festival has become a highlight of Houston&rsquo;s entertainment calendar, featuring over 30 comedy shows including stand-up from famous headliners, live podcasts, improv, music, and a national comedy contest.&bull; Three&nbsp;Amazing Venues:&nbsp;Shows will take place at The Riot Comedy Club on Washington &amp; The Riot Conroe, Levitt Theatre, and The Gordy Theatre, a short walk or a quick ride on the Riot Festival Cool Bus between locations.&bull; Exclusive Events: We have a lot of fun activities planned this year throughout the weekend including exclusive parties and our second annual all-you-can-eat Riot Comedy &amp; BBQ Cookoff.&bull; A Unique Comedy Experience: With intimate venues and a focus on connecting comedians and fans, this festival offers a personal, up-close way to enjoy live comedy.Grab your weekend passes now and join us for a laughter-filled adventure that will leave you smiling long after the shows are over. Don&rsquo;t wait&mdash;secure your spot today!",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Houston",
+          "url": "https://www.theriothtx.com"
+        },
+        "performer": []
+      }
+    },
+    "https://www.theriothtx.com/events/jim-norton-headlines-the-riot-comedy-festival-in-houston": {
+      "lastmod": "2026-12-16T12:34:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Jim Norton Headlines The Riot Comedy Festival in Houston",
+        "startDate": "2027-04-09T20:00:00-05:00",
+        "location": {
+          "@type": "Place",
+          "name": "The Sterling Stage at The Gordy",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "800 Rosine St",
+            "addressLocality": "Houston",
+            "postalCode": "77019",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.theriothtx.com/events/jim-norton-headlines-the-riot-comedy-festival-in-houston",
+          "priceCurrency": "USD",
+          "price": "35.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2027-02-12T00:00:00-06:00"
+        },
+        "url": "https://www.theriothtx.com/events/jim-norton-headlines-the-riot-comedy-festival-in-houston",
+        "image": "/img/events/Screenshot-194-ce6f0aa2-large-thumb.png",
+        "description": "Jim Norton is a stand-up comedian, radio host, actor, and a twice NY Times bestsellingauthor. He hosts the podcastsJim Norton Can&#39;t Save Youand co-hostsThe Anthony and Jim Show.His comedy specials can be seen on Netflix, HBO MAX, Hulu, and Amazon. In addition to his stand-up specials, he has released 8 comedy albums. Throughout his career he has made multiple appearances on late night talk shows and makes regular appearances onGutfeld!Jim has appeared in many tv shows and films, including Martin Scorsese&rsquo;s,The Irishman. A longtime fan of mixed martial arts, Jim is also the co-host of the official podcast of the UFC,UFC Unfiltered with Jim Norton &amp; Matt Serra.He lives in New York City.All shows Ages 21 &amp; Up. Photo ID Required for Entry.&nbsp;--About the Riot Comedy Festival:Houston, it&rsquo;s time to laugh like never before! The Riot Comedy Festival returns for its fourth year from April 7th&ndash;10th, 2026, and Montrose is the place to be for four days of top-tier comedy, exciting events, and unforgettable experiences.Founded by award-winning comedian and entrepreneur Brian Gendron, this annual festival has become a highlight of Houston&rsquo;s entertainment calendar, featuring over 30 comedy shows including stand-up from famous headliners, live podcasts, improv, music, and a national comedy contest.&bull; Three&nbsp;Amazing Venues:&nbsp;Shows will take place at The Riot Comedy Club on Washington &amp; The Riot Conroe, Levitt Theatre, and The Gordy Theatre, a short walk or a quick ride on the Riot Festival Cool Bus between locations.&bull; Exclusive Events: We have a lot of fun activities planned this year throughout the weekend including exclusive parties and our second annual all-you-can-eat Riot Comedy &amp; BBQ Cookoff.&bull; A Unique Comedy Experience: With intimate venues and a focus on connecting comedians and fans, this festival offers a personal, up-close way to enjoy live comedy.Grab your weekend passes now and join us for a laughter-filled adventure that will leave you smiling long after the shows are over. Don&rsquo;t wait&mdash;secure your spot today!",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Houston",
+          "url": "https://www.theriothtx.com"
+        },
+        "performer": []
+      }
+    },
+    "https://www.theriothtx.com/events/guys-we-f-d-headlines-the-riot-comedy-festival-in-houston": {
+      "lastmod": "2026-12-16T09:01:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Guys We F****d Headlines The Riot Comedy Festival in Houston",
+        "startDate": "2027-04-09T21:30:00-05:00",
+        "location": {
+          "@type": "Place",
+          "name": "Levitt Pavillion",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "5521 Gasmer Dr",
+            "addressLocality": "Houston",
+            "postalCode": "77035",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.theriothtx.com/events/guys-we-f-d-headlines-the-riot-comedy-festival-in-houston",
+          "priceCurrency": "USD",
+          "price": "0.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2027-02-12T00:00:00-06:00"
+        },
+        "url": "https://www.theriothtx.com/events/guys-we-f-d-headlines-the-riot-comedy-festival-in-houston",
+        "image": "/img/events/Screenshot-189-cefd0aa5-large-thumb.png",
+        "description": "CORINNE FISHER is a stand-up comedian, author, director &amp;amp; actor originally from Union, NJand currently residing in New York City. Most recently, she took a pause from the entertainmentbusiness to run for Mayor of New York City in the 2025 election as a Democratic candidate (yes,really). This year, she will be melding her comedic and political skills to tour PAGEANT TO THEPEOPLE, her town hall style talent show featuring interviews with local elected officials createdto get people more interested and engaged in municipal politics.In 2024, she appeared in The Daily Show Presents: Jordan Klepper Fingers The Pulse:Rally Together where she conducted comedic interviews with Trump rally attendees in Latrobe,PA. Her segment went viral with millions of views on social media.Previously, Corinne directed the debut comedy special from her and her longtime comedypartner, Krystyna Hutchinson, that premiered last year. The duo is most known for co-creatingand co-hosting their groundbreaking, genre-creating GUYS WE F*CKED Podcast &mdash; avulnerable firsthand look into modern female sexuality from a comedic perspective &mdash; whichbegan tearing up charts in December 2013. Over a decade later, the show boasts millions oflisteners nationally and internationally and has inspired dozens of female-led comedy/sexualityshows. The podcast has hit #1 on the iTunes comedy charts multiple times and has beenfeatured in Vogue, Interview, Esquire, The Huﬃngton Post, The Daily Beast, Splitsider, MotherJones, Perez Hilton, Elle, A.V. Club, E! News, People, US Magazine, Bust, CNN, and TheVillage Voice as well as on Sirius Radio, and NBC!s Last Call with Carson Daly. The podcastwas also turned into a book by HarperCollins entitled F*CKED: Being Sexually Explorative andSelf-Confident in a World That&rsquo;s Screwed and the duo was asked to give a TEDx talk exploringtopics from their show.Corinne first made a splash in the comedy scene with her debut one-woman show CorinneFisher: I STALK YOU (Dir. David Crabb) which had a run at The Peoples Improv Theater in theSummer of 2010 and was a featured show in Time Out New York. Since then, she has been aregular on the stand-up scene selling out shows at world-famous clubs and theaters. Fisherhas also been selected to perform at the prestigious Just For Laughs Comedy Festival in bothMontreal and Toronto, Moontower Comedy Festival, Netflix Is A Joke, New York ComedyFestival, Boston Comedy Festival, and cult favorite Skankfest. She&rsquo;s been seen and heard onThe Joe Rogan Experience, Where My Moms At?, Brilliant Idiots, Legion of Skanks, Tiger MILF,Bertcast, and FOX&rsquo;s Laughs. Her live show with fellow comic Katie Hannigan, THECOMEDIENNE PROJECT (Dir. Ted Alexandro), was also selected for the NYC Fringe Festival.Fisher remains an innovator in podcasting and currently hosts WITHOUT A COUNTRY, aweekly news shows that uses sources from the left and right to encourage critical thinking andstop the spread of misinformation. She also previously co-hosted and co-created TWO LESSLONELY GIRLS, a pop culture podcast for adult Justin Bieber fans, with comedian RosebudBaker.In an unexpected plot twist, she took over her late Dad&rsquo;s baseball card and horrorcollectibles store, Perfectly Centered, in 2021. Continuously trying to manifest a role as aScream Queen, Corinne currently hosts a horror movie themed stand-up comedy show at TheComedy Store in Los Angeles called GASH whenever she finds herself on the West Coast.All shows Ages 21 &amp; Up. Photo ID Required for Entry.&nbsp;--About the Riot Comedy Festival:Houston, it&rsquo;s time to laugh like never before! The Riot Comedy Festival returns for its fourth year from April 7th&ndash;10th, 2026, and Montrose is the place to be for four days of top-tier comedy, exciting events, and unforgettable experiences.Founded by award-winning comedian and entrepreneur Brian Gendron, this annual festival has become a highlight of Houston&rsquo;s entertainment calendar, featuring over 30 comedy shows including stand-up from famous headliners, live podcasts, improv, music, and a national comedy contest.&bull; Three&nbsp;Amazing Venues:&nbsp;Shows will take place at The Riot Comedy Club on Washington &amp; The Riot Conroe, Levitt Theatre, and The Gordy Theatre, a short walk or a quick ride on the Riot Festival Cool Bus between locations.&bull; Exclusive Events: We have a lot of fun activities planned this year throughout the weekend including exclusive parties and our second annual all-you-can-eat Riot Comedy &amp; BBQ Cookoff.&bull; A Unique Comedy Experience: With intimate venues and a focus on connecting comedians and fans, this festival offers a personal, up-close way to enjoy live comedy.Grab your weekend passes now and join us for a laughter-filled adventure that will leave you smiling long after the shows are over. Don&rsquo;t wait&mdash;secure your spot today!",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Houston",
+          "url": "https://www.theriothtx.com"
+        },
+        "performer": []
+      }
+    },
+    "https://www.theriothtx.com/events/joe-derosa-headlines-the-riot-comedy-club": {
+      "lastmod": "2026-12-16T10:28:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Joe Derosa Headlines The Riot Comedy Festival in Houston",
+        "startDate": "2027-04-10T07:00:00-05:00",
+        "location": {
+          "@type": "Place",
+          "name": "The Riot Houston",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1925 Washington Ave",
+            "addressLocality": "Houston",
+            "postalCode": "77007",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.theriothtx.com/events/joe-derosa-headlines-the-riot-comedy-club",
+          "priceCurrency": "USD",
+          "price": "0.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2027-02-12T00:00:00-06:00"
+        },
+        "url": "https://www.theriothtx.com/events/joe-derosa-headlines-the-riot-comedy-club",
+        "image": "/img/events/Joe-DeRosa-Headshot-1-18b50cce-large-thumb.jpg",
+        "description": "Joe DeRosa is a stand-up comedian, actor, writer and podcaster whose latest hour long special, I NEVERPROMISED YOU A ROSE GARDEN, is now streaming on Netflix.As an actor, Joe is known for his recurring role as Dr. Caldera on Vince Gilligan&rsquo;s BETTER CALL SAULopposite Bob Odenkirk and Rhea Seahorn and appears throughout the Netflix comedy series TIRESopposite Shane Gillis. On the feature side, Joe most recently wrapped a film starring alongside Ed Helms.In addition to his stand-up and acting work, Joe is an accomplished writer and podcaster.All shows Ages 21 &amp; Up. Photo ID Required for Entry. Two(2) Drink Minimum Per Person. Complimentary Valet--Looking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 5500 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Houston",
+          "url": "https://www.theriothtx.com"
+        },
+        "performer": []
+      }
+    },
+    "https://www.theriothtx.com/events/billy-sorrells-headlines-the-riot-comedy-festival-in-houston": {
+      "lastmod": "2026-12-16T12:12:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Billy Sorrells Headlines The Riot Comedy Festival in Houston",
+        "startDate": "2027-04-10T19:30:00-05:00",
+        "location": {
+          "@type": "Place",
+          "name": "Levitt Pavillion",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "5521 Gasmer Dr",
+            "addressLocality": "Houston",
+            "postalCode": "77035",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.theriothtx.com/events/billy-sorrells-headlines-the-riot-comedy-festival-in-houston",
+          "priceCurrency": "USD",
+          "price": "0.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2027-02-12T00:00:00-06:00"
+        },
+        "url": "https://www.theriothtx.com/events/billy-sorrells-headlines-the-riot-comedy-festival-in-houston",
+        "image": "/img/events/594-58c10659-large-thumb.jpg",
+        "description": "Billy Sorrells, an illustrious American actor, comedian, and digital content creator, has etched an indelible imprint upon the realms of both traditional and digital entertainment. His prowess in captivating audiences knows no bounds, as he deftly harnesses platforms like YouTube and Instagram to forge an ever-expanding audience. Leveraging his distinctive humor and magnetic persona, Sorrells has ingeniously carved a niche for himself in the dynamic and competitive entertainment industry.Commencing his career as a stand-up comedian, Sorrells captivated the national spotlight with his stellar performance on the esteemed stand-up comedy television show, &quot;Comic View,&quot; alongside a remarkable breakthrough on Jamie Foxx&#39;s acclaimed &quot;Foxxhole.&quot; These early triumphs served as a resplendent testament to his comedic dexterity, propelling him toward a plethora of enticing opportunities in the realm of television. Notably, Sorrells attained widespread recognition for his appearances on MTV&#39;s illustrious sketch comedy series, &quot;Nick Cannon Presents: Wild &#39;N Out,&quot; as well as BET&#39;s acclaimed &quot;Comic View.&quot; Moreover, he showcased his multifaceted talents and seamless command of both comedy and drama through his participation in the Marlon Wayans series, &quot;Funniest Wins,&quot; where he emerged as a distinguished finalist. Sorrells also left an indelible mark on television with his notable roles in &quot;Black Jesus,&quot; a testament to his impeccable comedic timing and his adeptness at handling weightier, dramatic content.On the digital frontier, Sorrells ascended as a formidable force to be reckoned with on YouTube. Merging his comedic prowess with his prowess as a digital content creator, he mesmerized millions worldwide through an extraordinary repertoire of sketches, parodies, and series. Among his resounding successes are the widely acclaimed &quot;This is a commentary&quot; and &quot;SH*T Black Girls Say,&quot; which have garnered millions of views. These captivating video series impeccably showcase Sorrells&#39; incisive wit, his innate grasp of digital trends, and his extraordinary ability to resonate with diverse audiences. Serving as a testament to his comedic virtuosity, Sorrells further solidifies his position as a luminary through his Instagram platform, @billysorrells. Through a captivating blend of regular posts, engaging skits, and behind-the-scenes insights, he extends an intimate invitation into his life and work. Demonstrating a multifaceted persona that transcends the bounds of the screen, Sorrells utilizes this platform not only as a vessel for humor but also as a forum to tackle topical issues, thereby revealing the myriad dimensions of his personality.Notwithstanding his numerous accolades and triumphs, Sorrells remains admirably grounded. In openly sharing his journey, personal struggles, and invaluable experiences, he fosters an intimate connection with his legion of followers, who perceive him not merely as an entertainer but as a relatable and authentic individual. Sorrells stands as a living testament to the redemptive power of laughter and the immutable significance of remaining true to one&#39;s origins. In essence, Billy Sorrells personifies the vanguard of contemporary comedy, wherein laughter extends far beyond the confines of the stage and screen, permeating the digital realm with resounding impact. Continuously making waves in Hollywood and beyond, he serves as a shining embodiment of how the potent amalgamation of talent, perseverance, and authenticity can surmount any obstacle encountered along the path to greatness.Venturing beyond his formidable career as an actor, Sorrells has also demonstrated his exceptional aptitude behind the camera. Boasting a multitude of writing and producing credits, including the renowned web series &quot;Office Code,&quot; he unveils his multifaceted talents and his profound comprehension of storytelling from both an actor&#39;s and a creator&#39;s perspective. This artistic versatility further solidifies Sorrells&#39; position as a true Renaissance artist. His remarkable journey in the entertainment industry serves as a testament to his unwavering work ethic, prodigious talent, and unwavering resilience.Delving into Sorrells&#39; filmography, his presence in the realm of cinema is equally noteworthy. The silver screen became his canvas to showcase his acting prowess, seamlessly translating his comedic talents to captivating performances. In films such as &quot;&quot;Because I Love You,&quot; &quot;Gus Down as well as Most Notably the John Goudeau Classic &quot; La Familia&quot; Sorrells masterfully demonstrated his range as an actor, effortlessly navigating the delicate balance between comedy and drama. These roles propelled him into the echelons of esteemed performers, solidifying his status as a versatile entertainer capable of leaving an indelible impression on audiences.Television continued to serve as a fertile ground for Sorrells&#39; artistic endeavors. Notable appearances on esteemed TV shows such as &quot;In the Cut,&quot; &quot;Family Time,&quot; and &quot;Black Jesus&quot; further enriched his acting portfolio. Sorrells&#39; ability to seamlessly adapt to diverse characters and settings further showcased his versatility as an actor. Notably, his presence extended into the realm of holiday movies, with standout performances in &quot;Hip Hop Family Christmas,&quot; &quot;Hip Hop Family Wedding,&quot; and &quot;One Crazy Christmas,&quot; earning him a well-deserved presence in the hearts of holiday movie aficionados.Beyond his captivating on-screen performances, Sorrells continues to transcend expectations as a prolific writer and producer. His credits extend far beyond acting, demonstrating his acute understanding of storytelling and his ability to craft engaging narratives. The web series &quot;Office Code&quot; stands as a testament to Sorrells&#39; multifaceted talent, seamlessly blending his acting acumen with his creative vision to deliver compelling content to his eager audience.As his remarkable career unfolds, Sorrells&#39; influence continues to permeate the entertainment industry. He remains a paragon of dedication, persistence, and innovation, capturing the hearts and minds of audiences around the world. His unwavering commitment to his craft, coupled with his magnetic personality and ability to connect with his audience on a deeply personal level, solidifies his status as a true trailblazer of our time.In the ever-evolving landscape of entertainment, Billy Sorrells stands as an enduring testament to the power of talent, authenticity, and resilience. His journey serves as a source of inspiration for aspiring artists and a testament to the transformative power of laughter. As he continues to make remarkable strides in Hollywood and beyond, Sorrells remains a beacon of light, reminding us that greatness is achieved not only through success but also through the ability to bring joy, laughter, and a touch of humanity to the lives of others.All shows Ages 21 &amp; Up. Photo ID Required for Entry.&nbsp;--About the Riot Comedy Festival:Houston, it&rsquo;s time to laugh like never before! The Riot Comedy Festival returns for its fourth year from April 7th&ndash;10th, 2026, and Montrose is the place to be for four days of top-tier comedy, exciting events, and unforgettable experiences.Founded by award-winning comedian and entrepreneur Brian Gendron, this annual festival has become a highlight of Houston&rsquo;s entertainment calendar, featuring over 30 comedy shows including stand-up from famous headliners, live podcasts, improv, music, and a national comedy contest.&bull; Three&nbsp;Amazing Venues:&nbsp;Shows will take place at The Riot Comedy Club on Washington &amp; The Riot Conroe, Levitt Theatre, and The Gordy Theatre, a short walk or a quick ride on the Riot Festival Cool Bus between locations.&bull; Exclusive Events: We have a lot of fun activities planned this year throughout the weekend including exclusive parties and our second annual all-you-can-eat Riot Comedy &amp; BBQ Cookoff.&bull; A Unique Comedy Experience: With intimate venues and a focus on connecting comedians and fans, this festival offers a personal, up-close way to enjoy live comedy.Grab your weekend passes now and join us for a laughter-filled adventure that will leave you smiling long after the shows are over. Don&rsquo;t wait&mdash;secure your spot today!",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Houston",
+          "url": "https://www.theriothtx.com"
+        },
+        "performer": []
+      }
+    },
+    "https://www.theriothtx.com/events/jeff-dye-headlines-the-riot-comedy-festival-in-houston": {
+      "lastmod": "2026-12-16T12:26:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Jeff Dye Headlines The Riot Comedy Festival in Houston",
+        "startDate": "2027-04-10T20:00:00-05:00",
+        "location": {
+          "@type": "Place",
+          "name": "The Sterling Stage at The Gordy",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "800 Rosine St",
+            "addressLocality": "Houston",
+            "postalCode": "77019",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.theriothtx.com/events/jeff-dye-headlines-the-riot-comedy-festival-in-houston",
+          "priceCurrency": "USD",
+          "price": "35.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2027-02-12T00:00:00-06:00"
+        },
+        "url": "https://www.theriothtx.com/events/jeff-dye-headlines-the-riot-comedy-festival-in-houston",
+        "image": "/img/events/IMG-2235-76fe0755-large-thumb.jpg",
+        "description": "Jeff Dye isn&#39;t here to play nice, he&#39;s here to wreck polite conversation and leave audiences howling. A regular on Gutfeld! and The Joe Rogan Experience, he delivers comedy that&#39;s loud, sharp, and hilariously inappropriate. He conned America on MTV&#39;s Money From Strangers, globe-hopped with legends on NBC&#39;s Better Late Than Never, and somehow kept a straight face while cracking jokes on The Tonight Show. Jeff&#39;s not chasing clout - he&#39;s chasing truth, mic in hand, and not looking backAll shows Ages 21 &amp; Up. Photo ID Required for Entry.&nbsp;--About the Riot Comedy Festival:Houston, it&rsquo;s time to laugh like never before! The Riot Comedy Festival returns for its fourth year from April 7th&ndash;10th, 2026, and Montrose is the place to be for four days of top-tier comedy, exciting events, and unforgettable experiences.Founded by award-winning comedian and entrepreneur Brian Gendron, this annual festival has become a highlight of Houston&rsquo;s entertainment calendar, featuring over 30 comedy shows including stand-up from famous headliners, live podcasts, improv, music, and a national comedy contest.&bull; Three&nbsp;Amazing Venues:&nbsp;Shows will take place at The Riot Comedy Club on Washington &amp; The Riot Conroe, Levitt Theatre, and The Gordy Theatre, a short walk or a quick ride on the Riot Festival Cool Bus between locations.&bull; Exclusive Events: We have a lot of fun activities planned this year throughout the weekend including exclusive parties and our second annual all-you-can-eat Riot Comedy &amp; BBQ Cookoff.&bull; A Unique Comedy Experience: With intimate venues and a focus on connecting comedians and fans, this festival offers a personal, up-close way to enjoy live comedy.Grab your weekend passes now and join us for a laughter-filled adventure that will leave you smiling long after the shows are over. Don&rsquo;t wait&mdash;secure your spot today!",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Houston",
+          "url": "https://www.theriothtx.com"
+        },
+        "performer": []
+      }
+    },
+    "https://www.theriothtx.com/events/martin-phillips-headlines-the-riot-comedy-festival-in-houston": {
+      "lastmod": "2026-12-16T10:23:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Martin Phillips Headlines The Riot Comedy Festival in Houston",
+        "startDate": "2027-04-10T21:30:00-05:00",
+        "location": {
+          "@type": "Place",
+          "name": "Levitt Pavillion",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "5521 Gasmer Dr",
+            "addressLocality": "Houston",
+            "postalCode": "77035",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.theriothtx.com/events/martin-phillips-headlines-the-riot-comedy-festival-in-houston",
+          "priceCurrency": "USD",
+          "price": "0.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2027-02-12T00:00:00-06:00"
+        },
+        "url": "https://www.theriothtx.com/events/martin-phillips-headlines-the-riot-comedy-festival-in-houston",
+        "image": "/img/events/Headshot-8daa08e3-large-thumb.jpg",
+        "description": "Martin Phillips is a nationally touring comedian and fan favorite from Kill Tony, currently based in Austin, TX. A former &ldquo;Golden Ticket&rdquo; winner on Kill Tony, Martin has become one of the show&rsquo;s most recognizable recurring performers and is currently touring theaters nationwide as part of the 2026 Killers of Kill Tony tour alongside some of the podcast&rsquo;s biggest names. Martin brings a high-energy, personable style that works across theaters, comedy clubs, colleges, festivals, and corporate events. Before comedy took him around the country, he was named DC&rsquo;s Funniest Student, launching a career that has taken him from the DC comedy scene to major stages across the country. Whether audiences know him from Kill Tony or are seeing him for the first time, Martin delivers smart, accessible comedy with a big personality and plenty of laughs. Currently: Touring nationally with Killers of Kill Tony and performing regularly in Austin.All shows Ages 21 &amp; Up. Photo ID Required for Entry.&nbsp;--About the Riot Comedy Festival:Houston, it&rsquo;s time to laugh like never before! The Riot Comedy Festival returns for its fourth year from April 7th&ndash;10th, 2026, and Montrose is the place to be for four days of top-tier comedy, exciting events, and unforgettable experiences.Founded by award-winning comedian and entrepreneur Brian Gendron, this annual festival has become a highlight of Houston&rsquo;s entertainment calendar, featuring over 30 comedy shows including stand-up from famous headliners, live podcasts, improv, music, and a national comedy contest.&bull; Three&nbsp;Amazing Venues:&nbsp;Shows will take place at The Riot Comedy Club on Washington &amp; The Riot Conroe, Levitt Theatre, and The Gordy Theatre, a short walk or a quick ride on the Riot Festival Cool Bus between locations.&bull; Exclusive Events: We have a lot of fun activities planned this year throughout the weekend including exclusive parties and our second annual all-you-can-eat Riot Comedy &amp; BBQ Cookoff.&bull; A Unique Comedy Experience: With intimate venues and a focus on connecting comedians and fans, this festival offers a personal, up-close way to enjoy live comedy.Grab your weekend passes now and join us for a laughter-filled adventure that will leave you smiling long after the shows are over. Don&rsquo;t wait&mdash;secure your spot today!",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Houston",
+          "url": "https://www.theriothtx.com"
+        },
+        "performer": []
+      }
+    },
+    "https://www.riotconroe.com/events/chris-higgins-headlines-the-riot-comedy-festival": {
+      "lastmod": "2026-12-16T11:09:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Chris Higgins Headlines The Riot Comedy Festival ",
+        "startDate": "2027-04-08T20:00:00-05:00",
+        "location": {
+          "@type": "Place",
+          "name": "The Riot Conroe",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "219 Simonton Street",
+            "addressLocality": "Conroe",
+            "postalCode": "77301",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.riotconroe.com/events/chris-higgins-headlines-the-riot-comedy-festival",
+          "priceCurrency": "USD",
+          "price": "25.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2027-02-12T00:00:00-06:00"
+        },
+        "url": "https://www.riotconroe.com/events/chris-higgins-headlines-the-riot-comedy-festival",
+        "image": "/img/events/Chris-Higgins-2026-Photo-50ec0dd9-large-thumb.png",
+        "description": "Chris Higgins is a nationally touring comedian from Colorado, now based in Chicago, who brings a unique blend of stoner wisdom, masterful impressions, and outdoorsy sensibilities to stages across the country. Known for his viral stand-up clips that have amassed millions of views, his online sketch series &quot;God n Angel&quot; (1.6M followers), and his comedy special &quot;Live at the Fort&quot;. Chris is quickly establishing himself as one of comedy&#39;s most distinctive rising voices.A festival favorite, Chris has performed at the New York Comedy Festival, Netflix is a Joke Comedy Festival, and High Plains Comedy Festival, while taking home &quot;Best of the Fest&quot; honors at both Westend Comedy Festival and 10,000 Laughs ComedyFestival. His comedy has been featured on Don&#39;t Tell Comedy, ViceTV, Bob &amp; Tom, and he&#39;s currently selling out stops nationwide.Chris&#39;s comedy attracts fans of comics like Rory Scovel, Kyle Kinane, and Mitch Hedberg - audiences who appreciate clever wordplay, unexpected perspectives, and a comedian who proves you can be both laid-back and razor-sharp. Chris combinesColorado&#39;s outdoor spirit with Chicago&#39;s comedy hustle to create something entirely his own.Chris would list more credits, but it&#39;s generally frowned upon to claim you&#39;re the host of the Tonight Show without being Jimmy Fallon.---ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.About the Riot Comedy Festival:Houston, it&rsquo;s time to laugh like never before! The Riot Comedy Festival returns for its fourth year from April 7th&ndash;10th, 2026, and Montrose is the place to be for four days of top-tier comedy, exciting events, and unforgettable experiences.Founded by award-winning comedian and entrepreneur Brian Gendron, this annual festival has become a highlight of Houston&rsquo;s entertainment calendar, featuring over 30 comedy shows including stand-up from famous headliners, live podcasts, improv, music, and a national comedy contest.&bull; Three&nbsp;Amazing Venues:&nbsp;Shows will take place at The Riot Comedy Club on Washington &amp; The Riot Conroe, Levitt Theatre, and The Gordy Theatre, a short walk or a quick ride on the Riot Festival Cool Bus between locations.&bull; Exclusive Events: We have a lot of fun activities planned this year throughout the weekend including exclusive parties and our second annual all-you-can-eat Riot Comedy &amp; BBQ Cookoff.&bull; A Unique Comedy Experience: With intimate venues and a focus on connecting comedians and fans, this festival offers a personal, up-close way to enjoy live comedy.Grab your weekend passes now and join us for a laughter-filled adventure that will leave you smiling long after the shows are over. Don&rsquo;t wait&mdash;secure your spot today!",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Conroe",
+          "url": "https://www.riotconroe.com"
+        },
+        "performer": []
+      }
+    },
+    "https://www.riotconroe.com/events/craig-gass-headlines-the-riot-comedy-festival": {
+      "lastmod": "2026-12-16T11:13:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Craig Gass Headlines The Riot Comedy Festival ",
+        "startDate": "2027-04-09T19:00:00-05:00",
+        "location": {
+          "@type": "Place",
+          "name": "The Riot Conroe",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "219 Simonton Street",
+            "addressLocality": "Conroe",
+            "postalCode": "77301",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.riotconroe.com/events/craig-gass-headlines-the-riot-comedy-festival",
+          "priceCurrency": "USD",
+          "price": "25.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2027-02-12T00:00:00-06:00"
+        },
+        "url": "https://www.riotconroe.com/events/craig-gass-headlines-the-riot-comedy-festival",
+        "image": "/img/events/13422249-1080750548652241-389535026058477517-o-24250f32-large-thumb.jpg",
+        "description": "--- Celebrity voices on Family Guy &amp; American Dad--- Recently debuted on Kill Tony and Story Warz--- Featured performer on The Roasts of Gene Simmons &amp; Corey Taylor--- Miranda&#39;s &quot;Glazed Donut&quot; boyfriend on Sex and The City--- &quot;The New Guy&quot; at Kevin James&#39; work on King of Queens--- Co Host of &quot;Beardo and Weirdo&quot; w/ Chris Kael from Five Finger Death Punch (over 22 million views on IG reels alone in the first 18 months)---ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.About the Riot Comedy Festival:Houston, it&rsquo;s time to laugh like never before! The Riot Comedy Festival returns for its fourth year from April 7th&ndash;10th, 2026, and Montrose is the place to be for four days of top-tier comedy, exciting events, and unforgettable experiences.Founded by award-winning comedian and entrepreneur Brian Gendron, this annual festival has become a highlight of Houston&rsquo;s entertainment calendar, featuring over 30 comedy shows including stand-up from famous headliners, live podcasts, improv, music, and a national comedy contest.&bull; Three&nbsp;Amazing Venues:&nbsp;Shows will take place at The Riot Comedy Club on Washington &amp; The Riot Conroe, Levitt Theatre, and The Gordy Theatre, a short walk or a quick ride on the Riot Festival Cool Bus between locations.&bull; Exclusive Events: We have a lot of fun activities planned this year throughout the weekend including exclusive parties and our second annual all-you-can-eat Riot Comedy &amp; BBQ Cookoff.&bull; A Unique Comedy Experience: With intimate venues and a focus on connecting comedians and fans, this festival offers a personal, up-close way to enjoy live comedy.Grab your weekend passes now and join us for a laughter-filled adventure that will leave you smiling long after the shows are over. Don&rsquo;t wait&mdash;secure your spot today!",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Conroe",
+          "url": "https://www.riotconroe.com"
+        },
+        "performer": []
+      }
+    },
+    "https://www.riotconroe.com/events/tom-rhodes-headlines-the-riot-comedy-festival": {
+      "lastmod": "2026-12-16T11:19:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Tom Rhodes Headlines The Riot Comedy Festival ",
+        "startDate": "2027-04-10T19:00:00-05:00",
+        "location": {
+          "@type": "Place",
+          "name": "The Riot Conroe",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "219 Simonton Street",
+            "addressLocality": "Conroe",
+            "postalCode": "77301",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.riotconroe.com/events/tom-rhodes-headlines-the-riot-comedy-festival",
+          "priceCurrency": "USD",
+          "price": "25.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2027-02-12T00:00:00-06:00"
+        },
+        "url": "https://www.riotconroe.com/events/tom-rhodes-headlines-the-riot-comedy-festival",
+        "image": "/img/events/Screenshot-192-ce950a8e-large-thumb.png",
+        "description": "&ldquo;A mostly natural intellect with a knack for reporting the harsh realities of life with a dark and absurdly optimistic cynicism.&rdquo; &mdash;The New York Times&nbsp;&quot;Highly recommended if you want a fast-thinking, razor-sharp, and&mdash;above all&mdash;irreverently funny show.&quot; &mdash;Evening News&nbsp;&quot;Superb, cutting humor delivered with tremendous rhythm and charm. A joy to see a master of the craft at work. This is how you do it.&quot; &mdash;The Mirror&nbsp;&quot;No comedian has done it like Tom Rhodes. After proving himself as a top-tier American club comic, life and love took Tom elsewhere. He established a fierce international presence and for decades maintained relevance in both spheres. He is simultaneously both relaxed and hungry to conquer.&quot; &mdash;Miami New Times&nbsp;Tom Rhodes is an international comedy sensation who has performed in 40 countries and is currently celebrating four decades in stand-up. Known for his adventurous spirit, Rhodes has built a career that includes seven albums, numerous specials, a sitcom, a late-night talk show, travel writing, and his acclaimed podcast, &quot;Tom Rhodes Smart Camp.&quot;&nbsp;His album &quot;Around the World,&quot; recorded in different countries and capturing unique local flavors on each track, was longlisted for the Grammy Awards in 2021 and reached the Top Ten on Billboard in March 2020. Rhodes was one of the first comedians to air a special on Netflix, solidifying his influence in the comedy world. He regularly appears on popular platforms like Joe Rogan, WTF with Marc Maron, Joey Diaz, Ari Shaffir, and Comedy Central.&nbsp;Rhodes&#39; comedy journey began at 17, quickly gaining recognition from Florida to New York, and later San Francisco, where he refined his craft alongside comedy greats like Margaret Cho, Patton Oswalt, and Marc Maron. In the 1990s, Rhodes became Comedy Central&#39;s first spokesperson and starred in the network&#39;s commercials and travel show, &quot;Viva Vietnam.&rdquo; He was also the first client of Dave Becky&rsquo;s 3Arts Management, marking a significant step in his career.&nbsp;His international journey started with performances in London and expanded to include shows in Norway, Australia, and beyond. Rhodes became a fixture on Dutch television with his talk show &quot;Kevin Masters Show starring Tom Rhodes&quot; and the travel series &quot;Yorin Travel.&quot; His comedy, shaped by global experiences, is known for its dark humor and sharp wit.&nbsp;Rhodes has appeared on numerous TV shows, including &quot;Just for Laughs,&quot; &quot;Comedy Bang Bang,&quot; and &quot;Sullivan and Son.&quot; His podcast, &quot;Tom Rhodes Smart Camp,&quot; has been praised by Matador Network and The Onion AV Club as one of the best. It features interviews with notable guests like Judd Apatow, Steve Wozniak, Hannah Gadsby, Marc Maron, Aisha Tyler, Margaret Cho, and many international comedians.&nbsp;A seasoned travel writer, Rhodes&#39; work has been featured in the Huffington Post, where his stories have earned recognition in Top Ten travel lists. His career is a testament to his adaptability and relentless pursuit of comedy that resonates across cultures. His most recent album, &quot;King of Ha Ha,&quot; continues to showcase his unique comedic voice, further cementing his status as a respected and influential figure in the comedy world.---ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.About the Riot Comedy Festival:Houston, it&rsquo;s time to laugh like never before! The Riot Comedy Festival returns for its fourth year from April 7th&ndash;10th, 2026, and Montrose is the place to be for four days of top-tier comedy, exciting events, and unforgettable experiences.Founded by award-winning comedian and entrepreneur Brian Gendron, this annual festival has become a highlight of Houston&rsquo;s entertainment calendar, featuring over 30 comedy shows including stand-up from famous headliners, live podcasts, improv, music, and a national comedy contest.&bull; Three&nbsp;Amazing Venues:&nbsp;Shows will take place at The Riot Comedy Club on Washington &amp; The Riot Conroe, Levitt Theatre, and The Gordy Theatre, a short walk or a quick ride on the Riot Festival Cool Bus between locations.&bull; Exclusive Events: We have a lot of fun activities planned this year throughout the weekend including exclusive parties and our second annual all-you-can-eat Riot Comedy &amp; BBQ Cookoff.&bull; A Unique Comedy Experience: With intimate venues and a focus on connecting comedians and fans, this festival offers a personal, up-close way to enjoy live comedy.Grab your weekend passes now and join us for a laughter-filled adventure that will leave you smiling long after the shows are over. Don&rsquo;t wait&mdash;secure your spot today!",
         "organizer": {
           "@type": "Organization",
           "name": "The Riot Conroe",
