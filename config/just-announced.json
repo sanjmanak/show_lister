@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:08:16.544Z",
+ "updated": "2026-12-16T06:37:17.417Z",
  "announcements": [
   {
    "id": "e436f420d332ecf4",
@@ -30,7 +30,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 4d out (min 14)",
+   "notable_reason": "only 3d out (min 14)",
    "first_seen": "2026-11-25T05:45:27.077Z"
   },
   {
@@ -206,7 +206,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 2d out (min 14)",
+   "notable_reason": "only 1d out (min 14)",
    "first_seen": "2026-12-01T03:55:14.019Z"
   },
   {
@@ -382,7 +382,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 9d out (min 14)",
+   "notable_reason": "only 8d out (min 14)",
    "first_seen": "2026-12-04T11:44:54.177Z"
   },
   {
@@ -574,7 +574,7 @@
    "source": "ticketmaster",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 8d out (min 14)",
+   "notable_reason": "only 7d out (min 14)",
    "first_seen": "2026-12-08T03:03:13.157Z"
   },
   {
@@ -1198,7 +1198,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 1d out (min 14)",
+   "notable_reason": "only 0d out (min 14)",
    "first_seen": "2026-12-15T17:08:16.544Z"
   }
  ]
