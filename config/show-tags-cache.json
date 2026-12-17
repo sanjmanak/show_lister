@@ -3686,6 +3686,42 @@
       "model": "gpt-5.6-luna",
       "taxonomy": 2,
       "classified_at": "2026-12-16"
+    },
+    "the riot presents thursday night office holiday party standup comedy showcase!": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-17"
+    },
+    "the riot presents thursday night late white elephant showcase!": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-17"
+    },
+    "the riot presents friday night home for the holidays comedy showcase": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-17"
+    },
+    "the riot comedy club presents friday night spiked eggnog after dark comedy showcase!": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-17"
+    },
+    "the riot presents tuesday night  last-minute shoppers comedy showcase!": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-17"
+    },
+    "the riot presents wednesday night festivus: airing of grievances comedy showcase": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-17"
     }
   }
 }

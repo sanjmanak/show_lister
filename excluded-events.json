@@ -1,7 +1,7 @@
 {
   "_readme": "Events removed by config/filters.json at the last fetch. Review for false positives; edit the config to adjust.",
-  "last_updated": "2026-12-16T21:45:02.229Z",
-  "total_excluded": 20,
+  "last_updated": "2026-12-17T03:35:01.154Z",
+  "total_excluded": 21,
   "events": [
     {
       "name": "Karaoke every THURSDAY!",
@@ -222,6 +222,17 @@
       "genre": "Comedy",
       "ticket_url": "https://www.ticketmaster.com/red-dirt-comedy-presentswilliam-lee-martin-beaumont-texas-01-23-2027/event/3A006563A80E6A76",
       "reason": "venue blocklisted: Jefferson Theatre"
+    },
+    {
+      "name": "80s Dance Party Houston!",
+      "venue": "The Secret Group",
+      "venue_city": "Houston",
+      "date": "2027-02-26",
+      "time": "8:00 PM",
+      "source": "eventbrite",
+      "genre": null,
+      "ticket_url": "https://www.eventbrite.com/e/80s-dance-party-houston-tickets-2007039267477",
+      "reason": "title keyword blocklisted: \"dance party\""
     }
   ]
 }
