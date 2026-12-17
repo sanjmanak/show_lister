@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:37:33.479Z",
+ "updated": "2026-12-17T18:30:08.571Z",
  "announcements": [
   {
    "id": "e436f420d332ecf4",
@@ -1360,6 +1360,22 @@
    "tier": "headliner_room",
    "notable_reason": "headliner room",
    "first_seen": "2026-12-16T21:47:41.956Z"
+  },
+  {
+   "id": "bc1b5346d2a586b9",
+   "name": "Una cita con Jorge Cremades (En Español)",
+   "venue": "Punch Line Houston",
+   "date": "2027-02-19",
+   "time": "7:00 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://s1.ticketm.net/dam/a/74b/5517bb84-b136-44a5-93f4-83436ce3d74b_SOURCE",
+   "ticket_url": "https://www.ticketmaster.com/una-cita-con-jorge-cremades-en-houston-texas-02-19-2027/event/3A00658ED5528DB9",
+   "source": "ticketmaster",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2026-12-17T18:30:08.571Z"
   }
  ]
 }

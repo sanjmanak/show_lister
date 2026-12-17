@@ -1,7 +1,7 @@
 {
   "_readme": "Events removed by config/filters.json at the last fetch. Review for false positives; edit the config to adjust.",
-  "last_updated": "2026-12-17T03:35:01.154Z",
-  "total_excluded": 21,
+  "last_updated": "2026-12-17T18:27:25.534Z",
+  "total_excluded": 23,
   "events": [
     {
       "name": "Karaoke every THURSDAY!",
@@ -224,6 +224,17 @@
       "reason": "venue blocklisted: Jefferson Theatre"
     },
     {
+      "name": "Classic Movie Night At The Jefferson Muppet Treasure Island",
+      "venue": "Jefferson Theatre",
+      "venue_city": "Beaumont",
+      "date": "2027-01-29",
+      "time": "7:00 PM",
+      "source": "ticketmaster",
+      "genre": "Comedy",
+      "ticket_url": "https://www.ticketmaster.com/classic-movie-night-at-the-jefferson-beaumont-texas-01-29-2027/event/3A00658EBBD6778D",
+      "reason": "venue blocklisted: Jefferson Theatre"
+    },
+    {
       "name": "80s Dance Party Houston!",
       "venue": "The Secret Group",
       "venue_city": "Houston",
@@ -233,6 +244,17 @@
       "genre": null,
       "ticket_url": "https://www.eventbrite.com/e/80s-dance-party-houston-tickets-2007039267477",
       "reason": "title keyword blocklisted: \"dance party\""
+    },
+    {
+      "name": "Classic Movie Night At The Jefferson Sister Act",
+      "venue": "Jefferson Theatre",
+      "venue_city": "Beaumont",
+      "date": "2027-03-05",
+      "time": "7:00 PM",
+      "source": "ticketmaster",
+      "genre": "Comedy",
+      "ticket_url": "https://www.ticketmaster.com/classic-movie-night-at-the-jefferson-beaumont-texas-03-05-2027/event/3A006590D0EFB181",
+      "reason": "venue blocklisted: Jefferson Theatre"
     }
   ]
 }

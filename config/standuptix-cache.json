@@ -66,7 +66,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-comedy-club-presents-saturday-night-standup-comedy-late-show-33": {
-      "lastmod": "2026-12-11T04:39:00-06:00",
+      "lastmod": "2026-12-17T08:46:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -106,6 +106,22 @@
           {
             "@type": "Person",
             "name": "Victor Tran"
+          },
+          {
+            "@type": "Person",
+            "name": "Matt B.C."
+          },
+          {
+            "@type": "Person",
+            "name": "Jeff Joe"
+          },
+          {
+            "@type": "Person",
+            "name": "Chelby Morgan"
+          },
+          {
+            "@type": "Person",
+            "name": "Tre Tutson"
           }
         ]
       }
@@ -1111,7 +1127,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-charles-haycock-headlines-the-riot-comedy-club": {
-      "lastmod": "2026-12-10T02:12:00-06:00",
+      "lastmod": "2026-12-17T12:10:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -1151,7 +1167,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-charles-haycock-headlines-the-riot-comedy-club-the-riot-houston": {
-      "lastmod": "2026-12-10T02:12:00-06:00",
+      "lastmod": "2026-12-17T12:12:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -2311,7 +2327,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-sophie-buddle-the-tonight-show-sirius-xm-kevin-hart-s-lol-headlines-the-riot-comedy-club": {
-      "lastmod": "2026-12-16T07:57:00-06:00",
+      "lastmod": "2026-12-17T11:23:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -2360,7 +2376,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-sophie-buddle-the-tonight-show-sirius-xm-kevin-hart-s-lol-headlines-the-riot-comedy-club-2026-12-19190000": {
-      "lastmod": "2026-12-16T08:07:00-06:00",
+      "lastmod": "2026-12-17T10:24:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -3752,51 +3768,6 @@
         "performer": []
       }
     },
-    "https://www.riotconroe.com/events/comedian-janet-mcnamara-headlines-the-riot-comedy-club": {
-      "lastmod": "2026-11-17T02:20:00-06:00",
-      "node": {
-        "@context": "https://schema.org",
-        "@type": "ComedyEvent",
-        "name": "Comedian Janet McNamara Headlines The Riot Comedy Club",
-        "startDate": "2027-01-08T19:30:00-06:00",
-        "location": {
-          "@type": "Place",
-          "name": "The Riot Conroe",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "219 Simonton Street",
-            "addressLocality": "Conroe",
-            "postalCode": "77301",
-            "addressRegion": "TX",
-            "addressCountry": "US"
-          }
-        },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.riotconroe.com/events/comedian-janet-mcnamara-headlines-the-riot-comedy-club",
-          "priceCurrency": "USD",
-          "price": "20.00",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-09-24T11:13:50-05:00"
-        },
-        "url": "https://www.riotconroe.com/events/comedian-janet-mcnamara-headlines-the-riot-comedy-club",
-        "image": "/img/events/image-6fcd07a5-large-thumb.jpg",
-        "description": "Janet McNamara&nbsp;is a Boston-bred comedian now based in New York City, where she recently became a regular at The Comedy Cellar following the viral success of her debut special,\r\nNot Smart Enough. Her special was also just featured on&nbsp;Vulture&rsquo;s 2026 &ldquo;9 New Comedy Specials You Should Definitely Watch&rdquo; List.After spending 15 years balancing stand-up with a career in accounting in her hometown of Summerville, MA, Janet has emerged as one of comedy&rsquo;s most distinctive voices&mdash;pairing razor-sharp joke writing with an unbothered, plainspoken delivery that sneaks up on you and then levels the room.Praised by Maria Bamford as &ldquo;a fantastic comic with an amazing delivery and enviable timing of very unique material,&rdquo; Janet has also had her stand-up shared by Amy Schumer and Bill Burr, further cementing her reputation as a comic&rsquo;s comic with mainstream heat.Her offbeat perspective has been featured on &quot;Don&#39;t Tell Comedy&rdquo;, &ldquo;America&rsquo;s Got Talent&rdquo; and &ldquo;American Idol&rdquo; (yes, really). Janet has opened for Maria Bamford, Jessica Kirson, and Eugene Mirman, and has performed at festivals including the Women in Comedy Festival, Asheville Comedy Festival, Rogue Island Comedy Festival, Boston Comedy Festival, Big Sky Comedy Festival, and Hampton Beach Comedy Festival.Her debut comedy album,\r\nNot Smart Enough, is available now on PGF Records.ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.---",
-        "organizer": {
-          "@type": "Organization",
-          "name": "The Riot Conroe",
-          "url": "https://www.riotconroe.com"
-        },
-        "performer": [
-          {
-            "@type": "Person",
-            "name": "Janet McNamara"
-          }
-        ]
-      }
-    },
     "https://www.theriothtx.com/events/vincent-bryant-headlines-the-riot-comedy-club": {
       "lastmod": "2026-12-10T01:41:00-06:00",
       "node": {
@@ -3843,7 +3814,7 @@
       }
     },
     "https://www.theriothtx.com/events/yokes-jokes-saturday-brunch-comedy-show-2026-12-19130000": {
-      "lastmod": "2026-12-16T08:07:00-06:00",
+      "lastmod": "2026-12-17T08:46:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -6866,7 +6837,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-friday-night-standup-comedy-showcase-2027-01-22210000": {
-      "lastmod": "2026-11-24T10:26:00-06:00",
+      "lastmod": "2026-12-17T12:10:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -6902,11 +6873,16 @@
           "name": "The Riot Houston",
           "url": "https://www.theriothtx.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Bianca Parato"
+          }
+        ]
       }
     },
     "https://www.theriothtx.com/events/the-riot-comedy-club-presents-friday-night-standup-comedy-late-showcase-2027-01-22230000": {
-      "lastmod": "2026-11-24T10:27:00-06:00",
+      "lastmod": "2026-12-17T12:10:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -6942,11 +6918,16 @@
           "name": "The Riot Houston",
           "url": "https://www.theriothtx.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Bianca Parato"
+          }
+        ]
       }
     },
     "https://www.theriothtx.com/events/yolks-jokes-saturday-brunch-comedy-show-2027-01-23130000": {
-      "lastmod": "2026-11-24T10:28:00-06:00",
+      "lastmod": "2026-12-17T12:12:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -6986,7 +6967,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-saturday-night-standup-comedy-showcase-2027-01-23210000": {
-      "lastmod": "2026-11-24T10:29:00-06:00",
+      "lastmod": "2026-12-17T12:12:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -7022,11 +7003,16 @@
           "name": "The Riot Houston",
           "url": "https://www.theriothtx.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Bianca Parato"
+          }
+        ]
       }
     },
     "https://www.theriothtx.com/events/the-riot-comedy-club-presents-saturday-night-standup-comedy-late-show-2027-01-23230000": {
-      "lastmod": "2026-11-24T10:30:00-06:00",
+      "lastmod": "2026-12-17T12:12:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -7062,7 +7048,12 @@
           "name": "The Riot Houston",
           "url": "https://www.theriothtx.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Bianca Parato"
+          }
+        ]
       }
     },
     "https://www.theriothtx.com/events/yolks-jokes-sunday-funday-brunch-comedy-show-2027-01-24130000": {
@@ -10851,7 +10842,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-caleb-synan-conan-comedy-central-headlines-the-riot-houston": {
-      "lastmod": "2026-12-14T06:57:00-06:00",
+      "lastmod": "2026-12-17T12:14:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -10891,6 +10882,10 @@
           {
             "@type": "Person",
             "name": "Caleb Synan"
+          },
+          {
+            "@type": "Person",
+            "name": "Mason James"
           }
         ]
       }
@@ -11721,7 +11716,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-saturday-night-standup-comedy-showcase-27": {
-      "lastmod": "2026-12-16T08:07:00-06:00",
+      "lastmod": "2026-12-17T08:46:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -12616,7 +12611,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-friday-night-home-for-the-holidays-comedy-showcase": {
-      "lastmod": "2026-12-16T07:57:00-06:00",
+      "lastmod": "2026-12-17T11:12:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -12663,10 +12658,6 @@
           },
           {
             "@type": "Person",
-            "name": "Luis Dejesus"
-          },
-          {
-            "@type": "Person",
             "name": "Keisha Hunt"
           },
           {
@@ -12676,12 +12667,16 @@
           {
             "@type": "Person",
             "name": "Prince Elias"
+          },
+          {
+            "@type": "Person",
+            "name": "TBD"
           }
         ]
       }
     },
     "https://www.theriothtx.com/events/the-riot-comedy-club-presents-friday-night-spiked-eggnog-after-dark-comedy-showcase": {
-      "lastmod": "2026-12-16T07:57:00-06:00",
+      "lastmod": "2026-12-17T11:23:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
