@@ -814,9 +814,10 @@
       "date": "2027-03-12",
       "posted_at": "2026-12-13T06:04:21.713Z",
       "mode": "image",
-      "ig_media_id": "18020340521977603",
-      "ig_story_id": "18084068309590706",
-      "fb_post_id": "1490872089804198"
+      "ig_media_id": null,
+      "ig_story_id": null,
+      "fb_post_id": null,
+      "pruned_at": "2026-12-17T19:57:07.927Z"
     },
     {
       "id": "c97d2416639f229e",
@@ -841,6 +842,18 @@
       "ig_media_id": "17970974802234369",
       "ig_story_id": "18292431523294971",
       "fb_post_id": "1494771386080935"
+    },
+    {
+      "id": "168cb6001119e633",
+      "name": "Una cita con Jorge Cremades (En Español)",
+      "performer_name": "Jorge Cremades",
+      "venue": "Punch Line Houston",
+      "date": "2027-02-18",
+      "posted_at": "2026-12-17T19:56:26.652Z",
+      "mode": "image",
+      "ig_media_id": "17877058128642616",
+      "ig_story_id": "17995415481081965",
+      "fb_post_id": "1495664922658248"
     }
   ],
   "skipped": [
