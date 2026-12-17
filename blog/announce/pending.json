@@ -1,3 +1,20 @@
 {
-  "items": []
+  "generated_at": "2026-12-17T19:56:20.603Z",
+  "dry_run": false,
+  "items": [
+    {
+      "id": "168cb6001119e633",
+      "name": "Una cita con Jorge Cremades (En Español)",
+      "performer_name": "Jorge Cremades",
+      "venue": "Punch Line Houston",
+      "date": "2027-02-18",
+      "ticket_url": "https://www.ticketmaster.com/una-cita-con-jorge-cremades-en-houston-texas-02-18-2027/event/3A00658ED5528DB9",
+      "files": {
+        "portrait": "2027-02-18-jorge-cremades-portrait.png",
+        "story": "2027-02-18-jorge-cremades-story.png"
+      },
+      "caption": "The Spanish sketch-comedy star behind viral relationship videos is touring Una cita con Jorge Cremades.\nJorge Cremades performs at Punch Line Houston on February 18, 2027. His Spanish-language live show is titled Una cita con Jorge Cremades. Tickets on sale now. Link in bio.\n\n#houstoncomedy #comedyhouston #standupcomedy #houston",
+      "confidence": 0.9
+    }
+  ]
 }
