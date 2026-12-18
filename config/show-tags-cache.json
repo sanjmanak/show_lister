@@ -3722,6 +3722,20 @@
       "model": "gpt-5.6-luna",
       "taxonomy": 2,
       "classified_at": "2026-12-17"
+    },
+    "mason james (netflix, don't tell comedy) day after christmas family friendly comedy show at the riot": {
+      "tags": [
+        "clean-comedy"
+      ],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-18"
+    },
+    "evan lopez headlines the riot houston": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-18"
     }
   }
 }

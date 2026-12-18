@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:30:08.571Z",
+ "updated": "2026-12-18T02:50:34.542Z",
  "announcements": [
   {
    "id": "e436f420d332ecf4",
@@ -30,7 +30,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 2d out (min 14)",
+   "notable_reason": "only 1d out (min 14)",
    "first_seen": "2026-11-25T05:45:27.077Z"
   },
   {
@@ -194,22 +194,6 @@
    "first_seen": "2026-11-30T04:35:24.333Z"
   },
   {
-   "id": "8afff784caa0d0ac",
-   "name": "The Best of TSG Headliner Series - Lotto Marie",
-   "venue": "The Secret Group",
-   "date": "2026-12-17",
-   "time": "8:00 PM",
-   "price_min": 14.59,
-   "price_max": 16.9,
-   "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1176743871%2F3558237521%2F1%2Foriginal.20260205-024409?auto=format%2Ccompress&q=75&sharp=10&s=70e5049026424875ceb7fb9cbafc7ae9",
-   "ticket_url": "https://www.eventbrite.com/e/the-best-of-tsg-headliner-series-lotto-marie-tickets-2005660463437",
-   "source": "eventbrite",
-   "notable": false,
-   "tier": null,
-   "notable_reason": "only 0d out (min 14)",
-   "first_seen": "2026-12-01T03:55:14.019Z"
-  },
-  {
    "id": "ea4be772a8063b73",
    "name": "THE END OF THE WORLD: New Year's Eve Bash at The Secret Group!",
    "venue": "The Secret Group",
@@ -222,7 +206,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "small room",
+   "notable_reason": "only 13d out (min 14)",
    "first_seen": "2026-12-01T03:55:14.019Z"
   },
   {
@@ -382,7 +366,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 7d out (min 14)",
+   "notable_reason": "only 6d out (min 14)",
    "first_seen": "2026-12-04T11:44:54.177Z"
   },
   {
@@ -574,7 +558,7 @@
    "source": "ticketmaster",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 6d out (min 14)",
+   "notable_reason": "only 5d out (min 14)",
    "first_seen": "2026-12-08T03:03:13.157Z"
   },
   {
@@ -1132,9 +1116,9 @@
    "image_url": "https://www.theriothtx.com/img/events/IMG-0500-7d7a0775-large-thumb.png",
    "ticket_url": "https://www.theriothtx.com/events/comedian-chinedu-hulu-fox-headlines-the-riot-comedy-club-2026-12-31210000",
    "source": "standuptix",
-   "notable": true,
-   "tier": "headliner_room",
-   "notable_reason": "headliner room",
+   "notable": false,
+   "tier": null,
+   "notable_reason": "only 13d out (min 14)",
    "first_seen": "2026-12-15T10:53:09.942Z"
   },
   {
@@ -1198,7 +1182,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 6d out (min 14)",
+   "notable_reason": "only 5d out (min 14)",
    "first_seen": "2026-12-16T21:47:41.956Z"
   },
   {
@@ -1376,6 +1360,38 @@
    "tier": "headliner_room",
    "notable_reason": "headliner room",
    "first_seen": "2026-12-17T18:30:08.571Z"
+  },
+  {
+   "id": "24cd74eb61175f45",
+   "name": "Evan Lopez Headlines The Riot Houston",
+   "venue": "The Riot Comedy Club",
+   "date": "2027-01-21",
+   "time": "9:00 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://www.theriothtx.com/img/events/Evan-Lopez-a0390971-large-thumb.jpg",
+   "ticket_url": "https://www.theriothtx.com/events/evan-lopez-headlines-the-riot-houston",
+   "source": "standuptix",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2026-12-18T02:50:34.542Z"
+  },
+  {
+   "id": "6bf581c9ad247e26",
+   "name": "Elijah Nevels",
+   "venue": "Punch Line Houston",
+   "date": "2027-02-20",
+   "time": "7:00 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://s1.ticketm.net/dam/a/dc8/607792a3-6a9e-44c5-bd54-228a8032cdc8_SOURCE",
+   "ticket_url": "https://www.ticketmaster.com/elijah-nevels-houston-texas-02-20-2027/event/3A00657D0183A319",
+   "source": "ticketmaster",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2026-12-18T02:50:34.542Z"
   }
  ]
 }
