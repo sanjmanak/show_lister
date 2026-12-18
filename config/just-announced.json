@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:50:34.542Z",
+ "updated": "2026-12-18T18:12:32.987Z",
  "announcements": [
   {
    "id": "e436f420d332ecf4",
@@ -1392,6 +1392,22 @@
    "tier": "headliner_room",
    "notable_reason": "headliner room",
    "first_seen": "2026-12-18T02:50:34.542Z"
+  },
+  {
+   "id": "cba8944501edbc5f",
+   "name": "Comedian Marcus Monroe (The Late Show, Comedy Cellar) Headlines The Riot Houston",
+   "venue": "The Riot Comedy Club",
+   "date": "2027-03-18",
+   "time": "9:00 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://www.theriothtx.com/img/events/Screenshot-171-cd860a98-large-thumb.png",
+   "ticket_url": "https://www.theriothtx.com/events/comedian-marcus-monroe-the-late-show-comedy-cellar-headlines-the-riot-houston",
+   "source": "standuptix",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2026-12-18T18:12:32.987Z"
   }
  ]
 }

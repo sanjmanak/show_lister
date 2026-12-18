@@ -2222,7 +2222,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-sophie-buddle-the-tonight-show-sirius-xm-kevin-hart-s-lol-headlines-the-riot-comedy-club": {
-      "lastmod": "2026-12-17T11:23:00-06:00",
+      "lastmod": "2026-12-18T08:56:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -3771,46 +3771,6 @@
             "name": "Tre Tutson"
           }
         ]
-      }
-    },
-    "https://www.theriothtx.com/events/yolks-jokes-sunday-funday-brunch-comedy-show-2026-12-20130000": {
-      "lastmod": "2026-11-19T04:05:00-06:00",
-      "node": {
-        "@context": "https://schema.org",
-        "@type": "ComedyEvent",
-        "name": "Yolks & Jokes - Sunday Funday Brunch Comedy Show! ",
-        "startDate": "2026-12-20T13:00:00-06:00",
-        "location": {
-          "@type": "Place",
-          "name": "The Riot Houston",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "1925 Washington Ave",
-            "addressLocality": "Houston",
-            "postalCode": "77007",
-            "addressRegion": "TX",
-            "addressCountry": "US"
-          }
-        },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.theriothtx.com/events/yolks-jokes-sunday-funday-brunch-comedy-show-2026-12-20130000",
-          "priceCurrency": "USD",
-          "price": "0.00",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-10-11T14:07:09-05:00"
-        },
-        "url": "https://www.theriothtx.com/events/yolks-jokes-sunday-funday-brunch-comedy-show-2026-12-20130000",
-        "image": "/img/shows/Yolks-Jokes-Sunday-Brunch-6ff50f17-large-thumb.png",
-        "description": "Start your Sunday sunny side up with Yolks &amp; Jokes, The Riot&#39;s weekly Sunday comedy brunch! We&#39;re serving up a hilarious lineup of stand-up comedians alongside delicious hot breakfast, boozy brunch favorites, and plenty of laughs.Whether you&#39;re recovering from Saturday night or wrapping up your weekend in style, we&#39;ve got everything you need for the perfect Sunday Funday!Hot Breakfast Menu &ndash; Freshly prepared egg dishes, delicious paninis, hot pizzas, and more!Bloody Mary Menu &ndash; Spice up your morning with our lineup of Bloody Marys.Frozen Bellinis &amp; Mimosas &ndash; Because brunch deserves bubbles!Fresh Coffee &ndash; For those who need a little caffeine with their comedy.Cocktails &amp; Draft Beer &ndash; Full bar available for whatever your Saturday calls for.LIVE STAND-UP COMEDY &ndash; A rotating lineup of hilarious comedians bringing the laughs while you brunch!Bring your friends, grab a drink, order some breakfast, and enjoy a Saturday that&#39;s anything but ordinary.The Riot Comedy Club | 1925 Washington Ave, Houston, TXCome hungry. Leave laughing.All shows Ages 21 &amp; Up. Photo ID Required for Entry. Free Parking!--Looking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 6000 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
-        "organizer": {
-          "@type": "Organization",
-          "name": "The Riot Houston",
-          "url": "https://www.theriothtx.com"
-        },
-        "performer": []
       }
     },
     "https://www.theriothtx.com/events/yokes-jokes-saturday-brunch-comedy-show-2026-12-26130000": {
@@ -11761,7 +11721,7 @@
       }
     },
     "https://www.theriothtx.com/events/kat-bird-headlines-the-riot-comedy-festival-in-houston": {
-      "lastmod": "2026-12-17T01:55:00-06:00",
+      "lastmod": "2026-12-18T08:18:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -11787,7 +11747,7 @@
           "priceCurrency": "USD",
           "price": "0.00",
           "availability": "https://schema.org/InStock",
-          "validFrom": "2027-02-12T00:00:00-06:00"
+          "validFrom": "2026-12-18T12:00:00-06:00"
         },
         "url": "https://www.theriothtx.com/events/kat-bird-headlines-the-riot-comedy-festival-in-houston",
         "image": "/img/events/Screenshot-190-ce510a96-large-thumb.png",
@@ -11881,7 +11841,7 @@
       }
     },
     "https://www.theriothtx.com/events/crystal-marie-headlines-the-riot-comedy-festival-in-houston": {
-      "lastmod": "2026-12-16T12:47:00-06:00",
+      "lastmod": "2026-12-18T08:17:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -11907,7 +11867,7 @@
           "priceCurrency": "USD",
           "price": "35.00",
           "availability": "https://schema.org/InStock",
-          "validFrom": "2027-02-12T00:00:00-06:00"
+          "validFrom": "2026-12-18T12:00:00-06:00"
         },
         "url": "https://www.theriothtx.com/events/crystal-marie-headlines-the-riot-comedy-festival-in-houston",
         "image": "/img/events/IMG-0683-7e25078c-large-thumb.jpg",
@@ -11921,7 +11881,7 @@
       }
     },
     "https://www.theriothtx.com/events/mandal-headlines-the-riot-comedy-festival-in-houston": {
-      "lastmod": "2026-12-16T03:23:00-06:00",
+      "lastmod": "2026-12-18T08:18:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -11929,12 +11889,12 @@
         "startDate": "2027-04-07T20:30:00-05:00",
         "location": {
           "@type": "Place",
-          "name": "Levitt Pavillion",
+          "name": "Levit Stage at The Gordy",
           "address": {
             "@type": "PostalAddress",
-            "streetAddress": "5521 Gasmer Dr",
+            "streetAddress": "800 Rosine St",
             "addressLocality": "Houston",
-            "postalCode": "77035",
+            "postalCode": "77019",
             "addressRegion": "TX",
             "addressCountry": "US"
           }
@@ -11947,7 +11907,7 @@
           "priceCurrency": "USD",
           "price": "0.00",
           "availability": "https://schema.org/InStock",
-          "validFrom": "2027-02-12T00:00:00-06:00"
+          "validFrom": "2026-12-18T12:00:00-06:00"
         },
         "url": "https://www.theriothtx.com/events/mandal-headlines-the-riot-comedy-festival-in-houston",
         "image": "/img/events/Screenshot-191-cf6c0aa4-large-thumb.png",
@@ -11961,12 +11921,12 @@
       }
     },
     "https://www.theriothtx.com/events/chris-higgins-headlines-the-riot-comedy-festival-in-houston": {
-      "lastmod": "2026-12-16T10:57:00-06:00",
+      "lastmod": "2026-12-18T08:13:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
         "name": "Chris Higgins Headlines The Riot Comedy Festival in Houston",
-        "startDate": "2027-04-09T07:00:00-05:00",
+        "startDate": "2027-04-09T19:00:00-05:00",
         "location": {
           "@type": "Place",
           "name": "The Riot Houston",
@@ -11987,7 +11947,7 @@
           "priceCurrency": "USD",
           "price": "0.00",
           "availability": "https://schema.org/InStock",
-          "validFrom": "2027-02-12T00:00:00-06:00"
+          "validFrom": "2026-12-18T12:00:00-06:00"
         },
         "url": "https://www.theriothtx.com/events/chris-higgins-headlines-the-riot-comedy-festival-in-houston",
         "image": "/img/events/Chris-Higgins-2026-Photo-51ce0ded-large-thumb.png",
@@ -12001,7 +11961,7 @@
       }
     },
     "https://www.theriothtx.com/events/good-cop-rad-cop-headlines-the-riot-comedy-festival-in-houston": {
-      "lastmod": "2026-12-16T08:41:00-06:00",
+      "lastmod": "2026-12-18T08:19:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -12009,12 +11969,12 @@
         "startDate": "2027-04-09T19:30:00-05:00",
         "location": {
           "@type": "Place",
-          "name": "Levitt Pavillion",
+          "name": "Levit Stage at The Gordy",
           "address": {
             "@type": "PostalAddress",
-            "streetAddress": "5521 Gasmer Dr",
+            "streetAddress": "800 Rosine St",
             "addressLocality": "Houston",
-            "postalCode": "77035",
+            "postalCode": "77019",
             "addressRegion": "TX",
             "addressCountry": "US"
           }
@@ -12027,7 +11987,7 @@
           "priceCurrency": "USD",
           "price": "0.00",
           "availability": "https://schema.org/InStock",
-          "validFrom": "2027-02-12T00:00:00-06:00"
+          "validFrom": "2026-12-18T12:00:00-06:00"
         },
         "url": "https://www.theriothtx.com/events/good-cop-rad-cop-headlines-the-riot-comedy-festival-in-houston",
         "image": "/img/events/Screenshot-188-ce2e0a97-large-thumb.png",
@@ -12041,7 +12001,7 @@
       }
     },
     "https://www.theriothtx.com/events/jim-norton-headlines-the-riot-comedy-festival-in-houston": {
-      "lastmod": "2026-12-16T12:34:00-06:00",
+      "lastmod": "2026-12-18T08:19:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -12067,7 +12027,7 @@
           "priceCurrency": "USD",
           "price": "35.00",
           "availability": "https://schema.org/InStock",
-          "validFrom": "2027-02-12T00:00:00-06:00"
+          "validFrom": "2026-12-18T12:00:00-06:00"
         },
         "url": "https://www.theriothtx.com/events/jim-norton-headlines-the-riot-comedy-festival-in-houston",
         "image": "/img/events/Screenshot-194-ce6f0aa2-large-thumb.png",
@@ -12081,7 +12041,7 @@
       }
     },
     "https://www.theriothtx.com/events/guys-we-f-d-headlines-the-riot-comedy-festival-in-houston": {
-      "lastmod": "2026-12-16T09:01:00-06:00",
+      "lastmod": "2026-12-18T08:19:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -12089,12 +12049,12 @@
         "startDate": "2027-04-09T21:30:00-05:00",
         "location": {
           "@type": "Place",
-          "name": "Levitt Pavillion",
+          "name": "Levit Stage at The Gordy",
           "address": {
             "@type": "PostalAddress",
-            "streetAddress": "5521 Gasmer Dr",
+            "streetAddress": "800 Rosine St",
             "addressLocality": "Houston",
-            "postalCode": "77035",
+            "postalCode": "77019",
             "addressRegion": "TX",
             "addressCountry": "US"
           }
@@ -12107,7 +12067,7 @@
           "priceCurrency": "USD",
           "price": "0.00",
           "availability": "https://schema.org/InStock",
-          "validFrom": "2027-02-12T00:00:00-06:00"
+          "validFrom": "2026-12-18T12:00:00-06:00"
         },
         "url": "https://www.theriothtx.com/events/guys-we-f-d-headlines-the-riot-comedy-festival-in-houston",
         "image": "/img/events/Screenshot-189-cefd0aa5-large-thumb.png",
@@ -12121,12 +12081,12 @@
       }
     },
     "https://www.theriothtx.com/events/joe-derosa-headlines-the-riot-comedy-club": {
-      "lastmod": "2026-12-16T10:28:00-06:00",
+      "lastmod": "2026-12-18T08:19:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
         "name": "Joe Derosa Headlines The Riot Comedy Festival in Houston",
-        "startDate": "2027-04-10T07:00:00-05:00",
+        "startDate": "2027-04-10T19:00:00-05:00",
         "location": {
           "@type": "Place",
           "name": "The Riot Houston",
@@ -12147,7 +12107,7 @@
           "priceCurrency": "USD",
           "price": "0.00",
           "availability": "https://schema.org/InStock",
-          "validFrom": "2027-02-12T00:00:00-06:00"
+          "validFrom": "2026-12-18T12:00:00-06:00"
         },
         "url": "https://www.theriothtx.com/events/joe-derosa-headlines-the-riot-comedy-club",
         "image": "/img/events/Joe-DeRosa-Headshot-1-18b50cce-large-thumb.jpg",
@@ -12161,7 +12121,7 @@
       }
     },
     "https://www.theriothtx.com/events/billy-sorrells-headlines-the-riot-comedy-festival-in-houston": {
-      "lastmod": "2026-12-16T12:12:00-06:00",
+      "lastmod": "2026-12-18T08:20:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -12169,12 +12129,12 @@
         "startDate": "2027-04-10T19:30:00-05:00",
         "location": {
           "@type": "Place",
-          "name": "Levitt Pavillion",
+          "name": "Levit Stage at The Gordy",
           "address": {
             "@type": "PostalAddress",
-            "streetAddress": "5521 Gasmer Dr",
+            "streetAddress": "800 Rosine St",
             "addressLocality": "Houston",
-            "postalCode": "77035",
+            "postalCode": "77019",
             "addressRegion": "TX",
             "addressCountry": "US"
           }
@@ -12187,7 +12147,7 @@
           "priceCurrency": "USD",
           "price": "0.00",
           "availability": "https://schema.org/InStock",
-          "validFrom": "2027-02-12T00:00:00-06:00"
+          "validFrom": "2026-12-18T12:00:00-06:00"
         },
         "url": "https://www.theriothtx.com/events/billy-sorrells-headlines-the-riot-comedy-festival-in-houston",
         "image": "/img/events/594-58c10659-large-thumb.jpg",
@@ -12201,7 +12161,7 @@
       }
     },
     "https://www.theriothtx.com/events/jeff-dye-headlines-the-riot-comedy-festival-in-houston": {
-      "lastmod": "2026-12-16T12:26:00-06:00",
+      "lastmod": "2026-12-18T08:20:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -12227,7 +12187,7 @@
           "priceCurrency": "USD",
           "price": "35.00",
           "availability": "https://schema.org/InStock",
-          "validFrom": "2027-02-12T00:00:00-06:00"
+          "validFrom": "2026-12-18T12:00:00-06:00"
         },
         "url": "https://www.theriothtx.com/events/jeff-dye-headlines-the-riot-comedy-festival-in-houston",
         "image": "/img/events/IMG-2235-76fe0755-large-thumb.jpg",
@@ -12241,7 +12201,7 @@
       }
     },
     "https://www.theriothtx.com/events/martin-phillips-headlines-the-riot-comedy-festival-in-houston": {
-      "lastmod": "2026-12-16T10:23:00-06:00",
+      "lastmod": "2026-12-18T08:20:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -12249,12 +12209,12 @@
         "startDate": "2027-04-10T21:30:00-05:00",
         "location": {
           "@type": "Place",
-          "name": "Levitt Pavillion",
+          "name": "Levit Stage at The Gordy",
           "address": {
             "@type": "PostalAddress",
-            "streetAddress": "5521 Gasmer Dr",
+            "streetAddress": "800 Rosine St",
             "addressLocality": "Houston",
-            "postalCode": "77035",
+            "postalCode": "77019",
             "addressRegion": "TX",
             "addressCountry": "US"
           }
@@ -12267,7 +12227,7 @@
           "priceCurrency": "USD",
           "price": "0.00",
           "availability": "https://schema.org/InStock",
-          "validFrom": "2027-02-12T00:00:00-06:00"
+          "validFrom": "2026-12-18T12:00:00-06:00"
         },
         "url": "https://www.theriothtx.com/events/martin-phillips-headlines-the-riot-comedy-festival-in-houston",
         "image": "/img/events/Headshot-8daa08e3-large-thumb.jpg",
@@ -12281,7 +12241,7 @@
       }
     },
     "https://www.riotconroe.com/events/chris-higgins-headlines-the-riot-comedy-festival": {
-      "lastmod": "2026-12-17T02:07:00-06:00",
+      "lastmod": "2026-12-18T08:22:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -12307,7 +12267,7 @@
           "priceCurrency": "USD",
           "price": "25.00",
           "availability": "https://schema.org/InStock",
-          "validFrom": "2027-02-12T00:00:00-06:00"
+          "validFrom": "2026-12-18T12:00:00-06:00"
         },
         "url": "https://www.riotconroe.com/events/chris-higgins-headlines-the-riot-comedy-festival",
         "image": "/img/events/Chris-Higgins-2026-Photo-50ec0dd9-large-thumb.png",
@@ -12321,7 +12281,7 @@
       }
     },
     "https://www.riotconroe.com/events/craig-gass-headlines-the-riot-comedy-festival": {
-      "lastmod": "2026-12-17T02:08:00-06:00",
+      "lastmod": "2026-12-18T08:22:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -12347,7 +12307,7 @@
           "priceCurrency": "USD",
           "price": "25.00",
           "availability": "https://schema.org/InStock",
-          "validFrom": "2027-02-12T00:00:00-06:00"
+          "validFrom": "2026-12-18T12:00:00-06:00"
         },
         "url": "https://www.riotconroe.com/events/craig-gass-headlines-the-riot-comedy-festival",
         "image": "/img/events/13422249-1080750548652241-389535026058477517-o-24250f32-large-thumb.jpg",
@@ -12361,7 +12321,7 @@
       }
     },
     "https://www.riotconroe.com/events/tom-rhodes-headlines-the-riot-comedy-festival": {
-      "lastmod": "2026-12-17T02:08:00-06:00",
+      "lastmod": "2026-12-18T08:22:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -12387,7 +12347,7 @@
           "priceCurrency": "USD",
           "price": "25.00",
           "availability": "https://schema.org/InStock",
-          "validFrom": "2027-02-12T00:00:00-06:00"
+          "validFrom": "2026-12-18T12:00:00-06:00"
         },
         "url": "https://www.riotconroe.com/events/tom-rhodes-headlines-the-riot-comedy-festival",
         "image": "/img/events/Screenshot-192-ce950a8e-large-thumb.png",
@@ -12398,71 +12358,6 @@
           "url": "https://www.riotconroe.com"
         },
         "performer": []
-      }
-    },
-    "https://www.theriothtx.com/events/the-riot-presents-thursday-night-late-white-elephant-showcase": {
-      "lastmod": "2026-12-17T04:48:00-06:00",
-      "node": {
-        "@context": "https://schema.org",
-        "@type": "ComedyEvent",
-        "name": "The Riot Presents Thursday Night Late White Elephant Showcase!",
-        "startDate": "2026-12-17T21:00:00-06:00",
-        "location": {
-          "@type": "Place",
-          "name": "The Riot Houston",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "1925 Washington Ave",
-            "addressLocality": "Houston",
-            "postalCode": "77007",
-            "addressRegion": "TX",
-            "addressCountry": "US"
-          }
-        },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.theriothtx.com/events/the-riot-presents-thursday-night-late-white-elephant-showcase",
-          "priceCurrency": "USD",
-          "price": "15.00",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-08-09T09:36:46-05:00"
-        },
-        "url": "https://www.theriothtx.com/events/the-riot-presents-thursday-night-late-white-elephant-showcase",
-        "image": "/img/shows/Showcase-Templates-24-1-49f70dad-large-thumb.png",
-        "description": "The late show where nobody knows what they&#39;re going to get. A grab bag of Houston comics, a few surprises, and the kind of material that&#39;s definitely not office-appropriate. [Bring a wrapped gag gift for our intermission swap.]All shows Ages 21 &amp; Up. Photo ID Required for Entry. Complimentary Valet--Looking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 5500 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
-        "organizer": {
-          "@type": "Organization",
-          "name": "The Riot Houston",
-          "url": "https://www.theriothtx.com"
-        },
-        "performer": [
-          {
-            "@type": "Person",
-            "name": "Brian Gendron"
-          },
-          {
-            "@type": "Person",
-            "name": "Christian Alexander"
-          },
-          {
-            "@type": "Person",
-            "name": "Luis Dejesus"
-          },
-          {
-            "@type": "Person",
-            "name": "Emily Peacock"
-          },
-          {
-            "@type": "Person",
-            "name": "Tre Tutson"
-          },
-          {
-            "@type": "Person",
-            "name": "Will Owens"
-          }
-        ]
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-friday-night-home-for-the-holidays-comedy-showcase": {
@@ -12531,7 +12426,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-comedy-club-presents-friday-night-spiked-eggnog-after-dark-comedy-showcase": {
-      "lastmod": "2026-12-17T11:23:00-06:00",
+      "lastmod": "2026-12-18T08:56:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -12582,15 +12477,15 @@
           },
           {
             "@type": "Person",
-            "name": "Allison Wojtowecz"
-          },
-          {
-            "@type": "Person",
             "name": "Mackenzie jewell"
           },
           {
             "@type": "Person",
             "name": "Matt B.C."
+          },
+          {
+            "@type": "Person",
+            "name": "TBD"
           }
         ]
       }
@@ -12636,7 +12531,7 @@
       }
     },
     "https://www.theriothtx.com/events/mike-feeney-headlines-the-riot-comedy-festival-in-houston": {
-      "lastmod": "2026-12-17T01:24:00-06:00",
+      "lastmod": "2026-12-18T08:18:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -12662,7 +12557,7 @@
           "priceCurrency": "USD",
           "price": "25.00",
           "availability": "https://schema.org/InStock",
-          "validFrom": "2027-02-12T00:00:00-06:00"
+          "validFrom": "2026-12-18T12:00:00-06:00"
         },
         "url": "https://www.theriothtx.com/events/mike-feeney-headlines-the-riot-comedy-festival-in-houston",
         "image": "/img/events/New-Headshot-b80d0a44-large-thumb.jpg",
@@ -12676,7 +12571,7 @@
       }
     },
     "https://www.riotconroe.com/events/mike-feeney-headlines-the-riot-comedy-festival": {
-      "lastmod": "2026-12-17T02:08:00-06:00",
+      "lastmod": "2026-12-18T08:22:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -12702,7 +12597,7 @@
           "priceCurrency": "USD",
           "price": "25.00",
           "availability": "https://schema.org/InStock",
-          "validFrom": "2027-02-12T00:00:00-06:00"
+          "validFrom": "2026-12-18T12:00:00-06:00"
         },
         "url": "https://www.riotconroe.com/events/mike-feeney-headlines-the-riot-comedy-festival",
         "image": "/img/events/New-Headshot-b8970a59-large-thumb.jpg",
@@ -12796,12 +12691,12 @@
       }
     },
     "https://www.theriothtx.com/events/matt-ross-headlines-the-riot-comedy-festival-in-houston": {
-      "lastmod": "2026-12-17T01:13:00-06:00",
+      "lastmod": "2026-12-18T08:20:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
         "name": "Matt Ross Headlines The Riot Comedy Festival in Houston",
-        "startDate": "2027-04-10T11:00:00-05:00",
+        "startDate": "2027-04-10T23:00:00-05:00",
         "location": {
           "@type": "Place",
           "name": "The Riot Houston",
@@ -12822,7 +12717,7 @@
           "priceCurrency": "USD",
           "price": "0.00",
           "availability": "https://schema.org/InStock",
-          "validFrom": "2027-02-12T00:00:00-06:00"
+          "validFrom": "2026-12-18T12:00:00-06:00"
         },
         "url": "https://www.theriothtx.com/events/matt-ross-headlines-the-riot-comedy-festival-in-houston",
         "image": "/img/events/IMG-5839-7f5c079a-large-thumb.jpg",
@@ -12836,7 +12731,7 @@
       }
     },
     "https://www.theriothtx.com/events/friendly-fire-podcast-headlines-the-riot-comedy-festival-in-houston": {
-      "lastmod": "2026-12-17T01:22:00-06:00",
+      "lastmod": "2026-12-18T08:20:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -12862,7 +12757,7 @@
           "priceCurrency": "USD",
           "price": "25.00",
           "availability": "https://schema.org/InStock",
-          "validFrom": "2027-02-12T00:00:00-06:00"
+          "validFrom": "2026-12-18T12:00:00-06:00"
         },
         "url": "https://www.theriothtx.com/events/friendly-fire-podcast-headlines-the-riot-comedy-festival-in-houston",
         "image": "/img/events/E557AB15-E918-4B00-9A90-B3928C9F46D2-a77e0d8f-large-thumb.jpg",
