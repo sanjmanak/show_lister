@@ -827,9 +827,10 @@
       "date": "2027-03-13",
       "posted_at": "2026-12-15T12:11:45.523Z",
       "mode": "image",
-      "ig_media_id": "18119337230605201",
-      "ig_story_id": "17962059243273980",
-      "fb_post_id": "1493227766235297"
+      "ig_media_id": null,
+      "ig_story_id": null,
+      "fb_post_id": null,
+      "pruned_at": "2026-12-18T20:01:32.967Z"
     },
     {
       "id": "bb072c89ca1959ed",
@@ -854,6 +855,18 @@
       "ig_media_id": "17877058128642616",
       "ig_story_id": "17995415481081965",
       "fb_post_id": "1495664922658248"
+    },
+    {
+      "id": "8051baed57163852",
+      "name": "Bill Bellamy",
+      "performer_name": "Bill Bellamy",
+      "venue": "Houston Improv",
+      "date": "2027-02-26",
+      "posted_at": "2026-12-18T20:00:51.546Z",
+      "mode": "image",
+      "ig_media_id": "18349559752287059",
+      "ig_story_id": "18138396910756949",
+      "fb_post_id": "1496678075890266"
     }
   ],
   "skipped": [
