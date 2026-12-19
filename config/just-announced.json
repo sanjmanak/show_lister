@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:12:32.987Z",
+ "updated": "2026-12-19T02:46:05.408Z",
  "announcements": [
   {
    "id": "e436f420d332ecf4",
@@ -30,7 +30,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 1d out (min 14)",
+   "notable_reason": "only 0d out (min 14)",
    "first_seen": "2026-11-25T05:45:27.077Z"
   },
   {
@@ -206,7 +206,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 13d out (min 14)",
+   "notable_reason": "only 12d out (min 14)",
    "first_seen": "2026-12-01T03:55:14.019Z"
   },
   {
@@ -366,7 +366,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 6d out (min 14)",
+   "notable_reason": "only 5d out (min 14)",
    "first_seen": "2026-12-04T11:44:54.177Z"
   },
   {
@@ -558,7 +558,7 @@
    "source": "ticketmaster",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 5d out (min 14)",
+   "notable_reason": "only 4d out (min 14)",
    "first_seen": "2026-12-08T03:03:13.157Z"
   },
   {
@@ -1118,7 +1118,7 @@
    "source": "standuptix",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 13d out (min 14)",
+   "notable_reason": "only 12d out (min 14)",
    "first_seen": "2026-12-15T10:53:09.942Z"
   },
   {
@@ -1182,7 +1182,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 5d out (min 14)",
+   "notable_reason": "only 4d out (min 14)",
    "first_seen": "2026-12-16T21:47:41.956Z"
   },
   {
@@ -1408,6 +1408,54 @@
    "tier": "headliner_room",
    "notable_reason": "headliner room",
    "first_seen": "2026-12-18T18:12:32.987Z"
+  },
+  {
+   "id": "de0747f8f04068aa",
+   "name": "Don't Tell Comedy: Bellaire (8:00 PM Show)",
+   "venue": "Don't Tell Comedy (Secret Location)",
+   "date": "2027-02-05",
+   "time": "8:00 PM",
+   "price_min": 27,
+   "price_max": 27,
+   "image_url": "https://dont-tell-comedy.mo.cloudinary.net/private/brewery-malearmsout_CFmtNuC.webp",
+   "ticket_url": "https://www.donttellcomedy.com/shows/houston-22960/",
+   "source": "donttellcomedy",
+   "notable": false,
+   "tier": null,
+   "notable_reason": "small room",
+   "first_seen": "2026-12-19T02:46:05.408Z"
+  },
+  {
+   "id": "c22a911b505ce626",
+   "name": "Danny Jolles",
+   "venue": "Punch Line Houston",
+   "date": "2027-03-18",
+   "time": "7:30 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://s1.ticketm.net/dam/a/b47/98dd3d1c-b25c-4813-b654-bb89fae3bb47_SOURCE",
+   "ticket_url": "https://www.ticketmaster.com/danny-jolles-houston-texas-03-18-2027/event/3A00656F1C464AED",
+   "source": "ticketmaster",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2026-12-19T02:46:05.408Z"
+  },
+  {
+   "id": "e7a9a195ba7ffb02",
+   "name": "Jeff Arcuri",
+   "venue": "Smart Financial Centre at Sugar Land",
+   "date": "2027-03-18",
+   "time": "8:00 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://s1.ticketm.net/dam/a/d1a/77c2946f-11e8-4ede-a98c-eb008b303d1a_SOURCE",
+   "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PJZ9",
+   "source": "ticketmaster",
+   "notable": true,
+   "tier": "big_room",
+   "notable_reason": "big room",
+   "first_seen": "2026-12-19T02:46:05.408Z"
   }
  ]
 }
