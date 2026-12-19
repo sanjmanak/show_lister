@@ -50,15 +50,6 @@
   "manifest_version": 1795486971205,
   "cleanup_queue": [
     {
-      "slug": "chloe-radcliffe-punch-line-houston-2026-12-16",
-      "comedianName": "Chloe Radcliffe",
-      "igFeedMediaId": "18663425017051644",
-      "igStoryMediaId": "18148498642592587",
-      "fbFeedPostId": "1492066133018127",
-      "fbStoryPostId": "2256226065007366",
-      "postedAt": "2026-12-14T10:04:38.515Z"
-    },
-    {
       "slug": "kevonstage-house-of-blues-houston-2026-12-17",
       "comedianName": "KevOnStage",
       "igFeedMediaId": "18511816333096979",
