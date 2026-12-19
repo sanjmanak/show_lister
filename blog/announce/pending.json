@@ -1,20 +1,3 @@
 {
-  "generated_at": "2026-12-19T19:16:07.212Z",
-  "dry_run": false,
-  "items": [
-    {
-      "id": "e7a9a195ba7ffb02",
-      "name": "Jeff Arcuri",
-      "performer_name": "Jeff Arcuri",
-      "venue": "Smart Financial Centre at Sugar Land",
-      "date": "2027-03-18",
-      "ticket_url": "https://www.ticketmaster.com/event/Z7r9jZ1A7PJZ9",
-      "files": {
-        "portrait": "2027-03-18-jeff-arcuri-portrait.png",
-        "story": "2027-03-18-jeff-arcuri-story.png"
-      },
-      "caption": "The viral crowd-work comic behind the Full Beans tour has another theater date.\nJeff Arcuri performs at Smart Financial Centre at Sugar Land on March 18, 2027. Tickets on sale now. Link in bio.\n\n#houstoncomedy #comedyhouston #standupcomedy #houston",
-      "confidence": 0.98
-    }
-  ]
+  "items": []
 }

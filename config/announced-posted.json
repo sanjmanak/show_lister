@@ -840,9 +840,10 @@
       "date": "2027-02-13",
       "posted_at": "2026-12-16T22:45:25.354Z",
       "mode": "image",
-      "ig_media_id": "17970974802234369",
-      "ig_story_id": "18292431523294971",
-      "fb_post_id": "1494771386080935"
+      "ig_media_id": null,
+      "ig_story_id": null,
+      "fb_post_id": null,
+      "pruned_at": "2026-12-19T19:16:47.523Z"
     },
     {
       "id": "168cb6001119e633",
@@ -867,6 +868,18 @@
       "ig_media_id": "18349559752287059",
       "ig_story_id": "18138396910756949",
       "fb_post_id": "1496678075890266"
+    },
+    {
+      "id": "e7a9a195ba7ffb02",
+      "name": "Jeff Arcuri",
+      "performer_name": "Jeff Arcuri",
+      "venue": "Smart Financial Centre at Sugar Land",
+      "date": "2027-03-18",
+      "posted_at": "2026-12-19T19:16:12.333Z",
+      "mode": "image",
+      "ig_media_id": "18042190238656728",
+      "ig_story_id": "18123780155002196",
+      "fb_post_id": "1497665085791565"
     }
   ],
   "skipped": [
