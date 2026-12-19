@@ -3772,6 +3772,30 @@
       "model": "gpt-5.6-luna",
       "taxonomy": 2,
       "classified_at": "2026-12-19"
+    },
+    "yolks & jokes - santa’s hangover brunch comedy show!": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-19"
+    },
+    "the riot presents saturday night’s most wonderful time for a beer comedy showcase": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-19"
+    },
+    "the riot comedy club presents santa’s saturday night’s after party comedy late show!": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-19"
+    },
+    "comedian ian fidance (comedy central, hbo, netflix) headlines the riot comedy club": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-19"
     }
   }
 }
