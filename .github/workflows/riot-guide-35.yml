@@ -6,7 +6,7 @@ on:
 permissions: {}
 jobs:
   correct:
-    if: github.repository == 'sanjmanak/show_lister' && github.event.before == '69f9a169f6717a432fb0b773a3c9abb39b84915f' && github.run_attempt == '1'
+    if: github.repository == 'sanjmanak/show_lister' && github.event.before == '21120830f7344991ab92afe95437f3656e9d8100' && github.run_attempt == '1'
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
@@ -18,7 +18,7 @@ jobs:
         run: |
           node --input-type=module <<'NODE'
           const {WP_SITE_URL:site, WP_APP_USER:user, WP_APP_PASSWORD:password}=process.env;
-          const origin='https://comedyhouston.com';
+          const origin=site.trim().replace(/\/+$/,'');
           const slug='houston-stand-up-comedy-2026';
           const endpoint=origin+'/wp-json/wp/v2/posts/35';
           function check(ok, reason){if(!ok){console.log(reason);throw Error(reason)}}
@@ -46,11 +46,11 @@ jobs:
               req.on('error',reject);
               req.end(options.body);
             });
-            check(p.id===35 && p.slug===slug && p.status==='publish' && p.type==='post' && typeof p.content.raw==='string','Unexpected post');
+            check(p.link==='https://comedyhouston.com/'+slug+'/' && p.id===35 && p.slug===slug && p.status==='publish' && p.type==='post' && typeof p.content.raw==='string','Unexpected post');
             return p.content.raw;
           }
           try{
-            check(site.trim().replace(/\/+$/,'')===origin&&user&&password,'Check configuration');
+            check(['https://comedyhouston.com','https://www.comedyhouston.com'].includes(origin)&&user&&password,'Check configuration');
             const original=await post();
             let updated=original;
             for(const [a,b] of [
