@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T02:36:28.225Z",
+ "updated": "2026-12-20T17:50:37.575Z",
  "announcements": [
   {
    "id": "e436f420d332ecf4",
@@ -1504,6 +1504,70 @@
    "tier": "headliner_room",
    "notable_reason": "headliner room",
    "first_seen": "2026-12-20T02:36:28.225Z"
+  },
+  {
+   "id": "740e2c5ea74f5d13",
+   "name": "Lace Larrabee (America's Got Talent, Sirius XM) Headlines The Riot Comedy Club",
+   "venue": "The Riot Comedy Club",
+   "date": "2027-01-08",
+   "time": "7:00 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://www.theriothtx.com/img/events/IMG-0518-7f9c0793-large-thumb.jpg",
+   "ticket_url": "https://www.theriothtx.com/events/lace-larrabee-america-s-got-talent-sirius-xm-headlines-the-riot-comedy-club",
+   "source": "standuptix",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2026-12-20T17:50:37.575Z"
+  },
+  {
+   "id": "a70b99f6beb11007",
+   "name": "Don't Tell Comedy: Montrose (8:00 PM Show)",
+   "venue": "Don't Tell Comedy (Secret Location)",
+   "date": "2027-02-12",
+   "time": "8:00 PM",
+   "price_min": 27,
+   "price_max": 27,
+   "image_url": "https://dont-tell-comedy.mo.cloudinary.net/private/coffee_shop3_D7Qkf2S.webp",
+   "ticket_url": "https://www.donttellcomedy.com/shows/houston-22999/",
+   "source": "donttellcomedy",
+   "notable": false,
+   "tier": null,
+   "notable_reason": "small room",
+   "first_seen": "2026-12-20T17:50:37.575Z"
+  },
+  {
+   "id": "c7087dfffe8cf19e",
+   "name": "Stoned vs Drunk vs Sober",
+   "venue": "Punch Line Houston",
+   "date": "2027-03-19",
+   "time": "9:30 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://s1.ticketm.net/dam/a/d59/b0077703-808e-4459-b2ee-7a9b347e4d59_SOURCE",
+   "ticket_url": "https://www.ticketmaster.com/stoned-vs-drunk-vs-sober-houston-texas-03-19-2027/event/3A00658504FDA2D4",
+   "source": "ticketmaster",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2026-12-20T17:50:37.575Z"
+  },
+  {
+   "id": "058ff4363c49bc8b",
+   "name": "Comedian Ian Fidance (Comedy Central, HBO, Netflix) Headlines The Riot Comedy Club",
+   "venue": "The Riot Comedy Club",
+   "date": "2027-03-20",
+   "time": "7:00 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://www.theriothtx.com/img/events/Ian-HS-1-5-2-1-5-c8eb097a-large-thumb.jpg",
+   "ticket_url": "https://www.theriothtx.com/events/comedian-ian-fidance-comedy-central-hbo-netflix-headlines-the-riot-comedy-club-2027-03-20190000",
+   "source": "standuptix",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2026-12-20T17:50:37.575Z"
   }
  ]
 }
