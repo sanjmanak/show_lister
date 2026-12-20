@@ -1,0 +1,56 @@
+name: Correct The Riot location in guide 35
+on:
+  push:
+    branches: ['codex/riot-guide-35-e27e9d4']
+    paths: ['.github/workflows/riot-guide-35.yml']
+permissions: {}
+jobs:
+  correct:
+    if: github.repository == 'sanjmanak/show_lister' && github.event.before == 'e27e9d425c5441ee4e45e2457aa25ae411876394' && github.run_attempt == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: Correct only the three location references
+        env:
+          WP_SITE_URL: ${{ secrets.WP_SITE_URL }}
+          WP_APP_USER: ${{ secrets.WP_APP_USER }}
+          WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
+        run: |
+          node --input-type=module <<'NODE'
+          const {WP_SITE_URL:site, WP_APP_USER:user, WP_APP_PASSWORD:password}=process.env;
+          const origin='https://comedyhouston.com';
+          const slug='houston-stand-up-comedy-2026';
+          const endpoint=origin+'/wp-json/wp/v2/posts/35';
+          function check(ok, reason){if(!ok) throw Error(reason)}
+          async function post(content){
+            const headers={Authorization:'Basic '+Buffer.from(user+':'+password).toString('base64')};
+            const options={headers,redirect:'error',signal:AbortSignal.timeout(20000)};
+            if(content!==undefined){
+              headers['Content-Type']='application/json';
+              options.method='POST';
+              options.body=JSON.stringify({content});
+            }
+            const response=await fetch(endpoint+'?context=edit',options);
+            console.log(options.method||'GET',response.status);
+            check(response.ok,'Request failed');
+            const p=await response.json();
+            check(p.id===35 && p.slug===slug && p.status==='publish' && p.type==='post' && typeof p.content.raw==='string','Unexpected post');
+            return p.content.raw;
+          }
+          try{
+            check([origin,origin+'/'].includes(site)&&user&&password,'Check configuration');
+            const original=await post();
+            let updated=original;
+            for(const [a,b] of [
+              ['2010 Waugh Drive, Houston, TX','1925 Washington Ave., Houston, TX 77007'],
+              ['The Riot operates out of Montrose','The Riot operates in the Old Sixth Ward'],
+              ['The Riot is in Montrose','The Riot is in the Old Sixth Ward']
+            ]){
+              check(updated.split(a).length===2 && !updated.includes(b),'Unexpected location text');
+              updated=updated.replace(a,b);
+            }
+            check(await post()===original,'Concurrent edit');
+            check(await post(updated)===updated && await post()===updated,'Verify saved content');
+            console.log('Verified post 35');
+          }catch(e){console.error('Correction stopped. Verify post 35 before proceeding.');process.exitCode=1}
+          NODE
