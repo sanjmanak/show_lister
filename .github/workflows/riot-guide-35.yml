@@ -6,7 +6,7 @@ on:
 permissions: {}
 jobs:
   correct:
-    if: github.repository == 'sanjmanak/show_lister' && github.event.before == 'e27e9d425c5441ee4e45e2457aa25ae411876394' && github.run_attempt == '1'
+    if: github.repository == 'sanjmanak/show_lister' && github.event.before == '69f9a169f6717a432fb0b773a3c9abb39b84915f' && github.run_attempt == '1'
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
@@ -21,7 +21,7 @@ jobs:
           const origin='https://comedyhouston.com';
           const slug='houston-stand-up-comedy-2026';
           const endpoint=origin+'/wp-json/wp/v2/posts/35';
-          function check(ok, reason){if(!ok) throw Error(reason)}
+          function check(ok, reason){if(!ok){console.log(reason);throw Error(reason)}}
           async function post(content){
             const headers={Authorization:'Basic '+Buffer.from(user+':'+password).toString('base64')};
             const options={headers,redirect:'error',signal:AbortSignal.timeout(20000)};
@@ -30,15 +30,27 @@ jobs:
               options.method='POST';
               options.body=JSON.stringify({content});
             }
-            const response=await fetch(endpoint+'?context=edit',options);
-            console.log(options.method||'GET',response.status);
-            check(response.ok,'Request failed');
-            const p=await response.json();
+            headers['User-Agent']='ComedyHouston/1.0';
+            const https=await import('node:https');
+            const p=await new Promise((resolve,reject)=>{
+              const req=https.request(endpoint+'?context=edit',options,res=>{
+                console.log(options.method||'GET',res.statusCode);
+                let data='';
+                res.setEncoding('utf8');
+                res.on('data',chunk=>data+=chunk);
+                res.on('end',()=>{
+                  try{check(res.statusCode===200,'Request failed');resolve(JSON.parse(data))}
+                  catch{reject(Error('Invalid response'))}
+                });
+              });
+              req.on('error',reject);
+              req.end(options.body);
+            });
             check(p.id===35 && p.slug===slug && p.status==='publish' && p.type==='post' && typeof p.content.raw==='string','Unexpected post');
             return p.content.raw;
           }
           try{
-            check([origin,origin+'/'].includes(site)&&user&&password,'Check configuration');
+            check(site.trim().replace(/\/+$/,'')===origin&&user&&password,'Check configuration');
             const original=await post();
             let updated=original;
             for(const [a,b] of [
