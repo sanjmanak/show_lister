@@ -1,20 +1,3 @@
 {
-  "generated_at": "2026-12-20T19:33:19.834Z",
-  "dry_run": false,
-  "items": [
-    {
-      "id": "c22a911b505ce626",
-      "name": "Danny Jolles",
-      "performer_name": "Danny Jolles",
-      "venue": "Punch Line Houston",
-      "date": "2027-03-18",
-      "ticket_url": "https://www.ticketmaster.com/danny-jolles-houston-texas-03-18-2027/event/3A00656F1C464AED",
-      "files": {
-        "portrait": "2027-03-18-danny-jolles-portrait.png",
-        "story": "2027-03-18-danny-jolles-story.png"
-      },
-      "caption": "The Crazy Ex-Girlfriend actor is back on the stand-up circuit.\nDanny Jolles performs at Punch Line Houston on March 18, 2027. He released the stand-up special Six Parts. Tickets on sale now. Link in bio.\n\n#houstoncomedy #comedyhouston #standupcomedy #houston",
-      "confidence": 0.93
-    }
-  ]
+  "items": []
 }

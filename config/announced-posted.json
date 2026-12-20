@@ -853,9 +853,10 @@
       "date": "2027-02-18",
       "posted_at": "2026-12-17T19:56:26.652Z",
       "mode": "image",
-      "ig_media_id": "17877058128642616",
-      "ig_story_id": "17995415481081965",
-      "fb_post_id": "1495664922658248"
+      "ig_media_id": null,
+      "ig_story_id": null,
+      "fb_post_id": null,
+      "pruned_at": "2026-12-20T19:33:58.305Z"
     },
     {
       "id": "8051baed57163852",
@@ -880,6 +881,18 @@
       "ig_media_id": "18042190238656728",
       "ig_story_id": "18123780155002196",
       "fb_post_id": "1497665085791565"
+    },
+    {
+      "id": "c22a911b505ce626",
+      "name": "Danny Jolles",
+      "performer_name": "Danny Jolles",
+      "venue": "Punch Line Houston",
+      "date": "2027-03-18",
+      "posted_at": "2026-12-20T19:33:24.499Z",
+      "mode": "image",
+      "ig_media_id": "18004190421044148",
+      "ig_story_id": "18626856253067646",
+      "fb_post_id": "1498672685690805"
     }
   ],
   "skipped": [
