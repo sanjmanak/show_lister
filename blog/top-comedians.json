@@ -1,117 +1,47 @@
 {
-  "generated_at": "2026-12-15T11:59:33.187Z",
-  "week_range": "December 14 – December 20, 2026",
+  "generated_at": "2026-12-21T22:33:02.729Z",
+  "week_range": "December 21 – December 27, 2026",
   "comedians": [
     {
-      "name": "DeRay Davis",
-      "displayName": "DeRay Davis",
+      "name": "Usama Siddiquee",
+      "displayName": "Usama Siddiquee",
       "names": [
-        "DeRay Davis"
+        "Usama Siddiquee"
       ],
-      "show": "DeRay Davis",
+      "show": "Usama Siddiquee",
       "venue": "Houston Improv",
-      "date": "2026-12-17",
-      "eventKey": "deraydavis@houstonimprov",
-      "imageUrl": "https://s1.ticketm.net/dam/a/332/b7e2b245-267c-402a-a78f-c50f46a63332_SOURCE",
-      "displayImage": "https://s1.ticketm.net/dam/a/332/b7e2b245-267c-402a-a78f-c50f46a63332_SOURCE",
+      "date": "2026-12-26",
+      "eventKey": "usamasiddiquee@houstonimprov",
+      "imageUrl": "https://s1.ticketm.net/dam/a/a12/f6c544db-b3a3-4d88-b839-922713136a12_EVENT_DETAIL_PAGE_16_9.jpg",
+      "displayImage": "https://s1.ticketm.net/dam/a/a12/f6c544db-b3a3-4d88-b839-922713136a12_EVENT_DETAIL_PAGE_16_9.jpg",
       "imageSource": "event"
     },
     {
-      "name": "KevOnStage",
-      "displayName": "KevOnStage",
+      "name": "LeMaire Lee",
+      "displayName": "LeMaire Lee",
       "names": [
-        "KevOnStage"
+        "LeMaire Lee"
       ],
-      "show": "Grief Sucks: A One Man Show By KevOnStage",
-      "venue": "House of Blues Houston",
-      "date": "2026-12-17",
-      "eventKey": "griefsucksaonemanshowbykevonstage@houseofblueshouston",
-      "imageUrl": "https://s1.ticketm.net/dam/a/c1c/40e5588d-d4a5-4637-a79e-941147744c1c_SOURCE",
-      "displayImage": "https://s1.ticketm.net/dam/a/c1c/40e5588d-d4a5-4637-a79e-941147744c1c_SOURCE",
-      "imageSource": "event"
-    },
-    {
-      "name": "Denny Love",
-      "displayName": "Denny Love",
-      "names": [
-        "Denny Love"
-      ],
-      "show": "DENNY LOVE: SHOW LOVE TOUR",
-      "venue": "House of Blues Houston",
-      "date": "2026-12-19",
-      "eventKey": "dennyloveshowlovetour@houseofblueshouston",
-      "imageUrl": "https://s1.ticketm.net/dam/a/f92/e1c2e781-7d2e-4630-ab16-df685704af92_SOURCE",
-      "displayImage": "https://s1.ticketm.net/dam/a/f92/e1c2e781-7d2e-4630-ab16-df685704af92_SOURCE",
-      "imageSource": "event"
-    },
-    {
-      "name": "Gabby Bryan",
-      "displayName": "Gabby Bryan",
-      "names": [
-        "Gabby Bryan"
-      ],
-      "show": "Gabby Bryan",
+      "show": "LeMaire Lee",
       "venue": "Punch Line Houston",
-      "date": "2026-12-17",
-      "eventKey": "gabbybryan@punchlinehouston",
-      "imageUrl": "https://s1.ticketm.net/dam/a/291/73be4736-73ad-4dd9-ab3f-c9f2c803e291_SOURCE",
-      "displayImage": "https://s1.ticketm.net/dam/a/291/73be4736-73ad-4dd9-ab3f-c9f2c803e291_SOURCE",
+      "date": "2026-12-23",
+      "eventKey": "lemairelee@punchlinehouston",
+      "imageUrl": "https://s1.ticketm.net/dam/a/f2f/44e51e76-cdfc-43d2-a33d-18f648b58f2f_SOURCE",
+      "displayImage": "https://s1.ticketm.net/dam/a/f2f/44e51e76-cdfc-43d2-a33d-18f648b58f2f_SOURCE",
       "imageSource": "event"
     },
     {
-      "name": "Chloe Radcliffe",
-      "displayName": "Chloe Radcliffe",
+      "name": "Mason James",
+      "displayName": "Mason James",
       "names": [
-        "Chloe Radcliffe"
+        "Mason James"
       ],
-      "show": "Chloe Radcliffe",
-      "venue": "Punch Line Houston",
-      "date": "2026-12-16",
-      "eventKey": "chloeradcliffe@punchlinehouston",
-      "imageUrl": "https://s1.ticketm.net/dam/a/bd6/7b2d83dc-9e22-4262-b8f7-a27eec2fbbd6_SOURCE",
-      "displayImage": "https://s1.ticketm.net/dam/a/bd6/7b2d83dc-9e22-4262-b8f7-a27eec2fbbd6_SOURCE",
-      "imageSource": "event"
-    },
-    {
-      "name": "Leyla Ingalls",
-      "displayName": "Leyla Ingalls",
-      "names": [
-        "Leyla Ingalls"
-      ],
-      "show": "Leyla Ingalls Live in Houston",
-      "venue": "The Pink Flamingo Comedy Club",
-      "date": "2026-12-19",
-      "eventKey": "leylaingallsliveinhouston@thepinkflamingocomedyclub",
-      "imageUrl": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1191192727%2F2996872667695%2F1%2Foriginal.20260816-191551?auto=format%2Ccompress&q=75&sharp=10&s=849f8fa5e42a4fc77cedbee6eddafa64",
-      "displayImage": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1191192727%2F2996872667695%2F1%2Foriginal.20260816-191551?auto=format%2Ccompress&q=75&sharp=10&s=849f8fa5e42a4fc77cedbee6eddafa64",
-      "imageSource": "event"
-    },
-    {
-      "name": "Sophie Buddle",
-      "displayName": "Sophie Buddle",
-      "names": [
-        "Sophie Buddle"
-      ],
-      "show": "Comedian Sophie Buddle (The Tonight Show, Sirius XM, Kevin Hart's LOL) Headlines The Riot Comedy Club",
+      "show": "Mason James (Netflix, Don't Tell Comedy) Day After Christmas Family Friendly Comedy Show at The Riot",
       "venue": "The Riot Comedy Club",
-      "date": "2026-12-18",
-      "eventKey": "comediansophiebuddlethetonightshowsiriusxmkevinhartslolheadlinestheriotcomedyclub@theriotcomedyclub",
-      "imageUrl": "https://www.theriothtx.com/img/events/Guadalaharrys-70-eaf30b9a-large-thumb.png",
-      "displayImage": "https://www.theriothtx.com/img/events/Guadalaharrys-70-eaf30b9a-large-thumb.png",
-      "imageSource": "event"
-    },
-    {
-      "name": "Gabriel Rutledge",
-      "displayName": "Gabriel Rutledge",
-      "names": [
-        "Gabriel Rutledge"
-      ],
-      "show": "Comedian Gabriel Rutledge (Amazon Prime Video, Comedy Central) Live at the Riot in Conroe",
-      "venue": "The Riot Comedy Club — Conroe",
-      "date": "2026-12-18",
-      "eventKey": "comediangabrielrutledgeamazonprimevideocomedycentralliveattheriotinconroe@theriotcomedyclubconroe",
-      "imageUrl": "https://www.riotconroe.com/img/events/Guadalaharrys-56-e92a0b7f-large-thumb.png",
-      "displayImage": "https://www.riotconroe.com/img/events/Guadalaharrys-56-e92a0b7f-large-thumb.png",
+      "date": "2026-12-26",
+      "eventKey": "masonjamesnetflixdonttellcomedydayafterchristmasfamilyfriendlycomedyshowattheriot@theriotcomedyclub",
+      "imageUrl": "https://www.theriothtx.com/img/events/IMG-3015-7e350783-large-thumb.jpg",
+      "displayImage": "https://www.theriothtx.com/img/events/IMG-3015-7e350783-large-thumb.jpg",
       "imageSource": "event"
     }
   ]
