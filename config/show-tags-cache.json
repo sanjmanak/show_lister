@@ -3810,6 +3810,18 @@
       "model": "gpt-5.6-luna",
       "taxonomy": 2,
       "classified_at": "2026-12-20"
+    },
+    "don't tell comedy: galveston (7:00 pm show)": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-21"
+    },
+    "don't tell comedy: galveston (9:00 pm show)": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-21"
     }
   }
 }

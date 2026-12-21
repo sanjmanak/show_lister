@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:50:37.575Z",
+ "updated": "2026-12-21T02:46:20.472Z",
  "announcements": [
   {
    "id": "e436f420d332ecf4",
@@ -190,7 +190,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 11d out (min 14)",
+   "notable_reason": "only 10d out (min 14)",
    "first_seen": "2026-12-01T03:55:14.019Z"
   },
   {
@@ -204,9 +204,9 @@
    "image_url": "https://www.theriothtx.com/img/events/C-Synan-Headshot-e4670b92-large-thumb.jpg",
    "ticket_url": "https://www.theriothtx.com/events/comedian-caleb-synan-conan-comedy-central-headlines-the-riot-houston",
    "source": "standuptix",
-   "notable": true,
-   "tier": "headliner_room",
-   "notable_reason": "headliner room",
+   "notable": false,
+   "tier": null,
+   "notable_reason": "only 13d out (min 14)",
    "first_seen": "2026-12-01T03:55:14.019Z"
   },
   {
@@ -350,7 +350,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 4d out (min 14)",
+   "notable_reason": "only 3d out (min 14)",
    "first_seen": "2026-12-04T11:44:54.177Z"
   },
   {
@@ -542,7 +542,7 @@
    "source": "ticketmaster",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 3d out (min 14)",
+   "notable_reason": "only 2d out (min 14)",
    "first_seen": "2026-12-08T03:03:13.157Z"
   },
   {
@@ -1102,7 +1102,7 @@
    "source": "standuptix",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 11d out (min 14)",
+   "notable_reason": "only 10d out (min 14)",
    "first_seen": "2026-12-15T10:53:09.942Z"
   },
   {
@@ -1166,7 +1166,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 3d out (min 14)",
+   "notable_reason": "only 2d out (min 14)",
    "first_seen": "2026-12-16T21:47:41.956Z"
   },
   {
@@ -1470,7 +1470,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 10d out (min 14)",
+   "notable_reason": "only 9d out (min 14)",
    "first_seen": "2026-12-20T02:36:28.225Z"
   },
   {
@@ -1486,7 +1486,7 @@
    "source": "standuptix",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 11d out (min 14)",
+   "notable_reason": "only 10d out (min 14)",
    "first_seen": "2026-12-20T02:36:28.225Z"
   },
   {
@@ -1568,6 +1568,54 @@
    "tier": "headliner_room",
    "notable_reason": "headliner room",
    "first_seen": "2026-12-20T17:50:37.575Z"
+  },
+  {
+   "id": "b0bd78c8bf4030e1",
+   "name": "Don't Tell Comedy: Galveston (7:00 PM Show)",
+   "venue": "Don't Tell Comedy (Secret Location)",
+   "date": "2027-02-13",
+   "time": "7:00 PM",
+   "price_min": 27,
+   "price_max": 27,
+   "image_url": "https://dont-tell-comedy.mo.cloudinary.net/private/20-_DSC4292_vUr8BtI.webp",
+   "ticket_url": "https://www.donttellcomedy.com/shows/houston-22587/",
+   "source": "donttellcomedy",
+   "notable": false,
+   "tier": null,
+   "notable_reason": "small room",
+   "first_seen": "2026-12-21T02:46:20.472Z"
+  },
+  {
+   "id": "16479b0d1fc9ce8c",
+   "name": "Don't Tell Comedy: Galveston (9:00 PM Show)",
+   "venue": "Don't Tell Comedy (Secret Location)",
+   "date": "2027-02-13",
+   "time": "9:00 PM",
+   "price_min": 27,
+   "price_max": 27,
+   "image_url": "https://dont-tell-comedy.mo.cloudinary.net/private/winecellar-fullshow_ibbq1Tb.webp",
+   "ticket_url": "https://www.donttellcomedy.com/shows/houston-22588/",
+   "source": "donttellcomedy",
+   "notable": false,
+   "tier": null,
+   "notable_reason": "small room",
+   "first_seen": "2026-12-21T02:46:20.472Z"
+  },
+  {
+   "id": "42260d61105263da",
+   "name": "Danny Jolles",
+   "venue": "Punch Line Houston",
+   "date": "2027-03-20",
+   "time": "7:00 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://s1.ticketm.net/dam/a/b47/98dd3d1c-b25c-4813-b654-bb89fae3bb47_SOURCE",
+   "ticket_url": "https://www.ticketmaster.com/danny-jolles-houston-texas-03-20-2027/event/3A00656F1C574B07",
+   "source": "ticketmaster",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2026-12-21T02:46:20.472Z"
   }
  ]
 }
