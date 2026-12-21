@@ -1,7 +1,7 @@
 {
   "pages": {
     "https://www.theriothtx.com/events/the-riot-presents-monday-night-standup-comedy-showcase-18": {
-      "lastmod": "2026-12-20T06:41:00-06:00",
+      "lastmod": "2026-12-21T01:03:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -66,7 +66,7 @@
       }
     },
     "https://www.theriothtx.com/events/riot-comedy-club-presents-monday-night-standup-comedy-open-mic-2026-12-21210000": {
-      "lastmod": "2026-12-20T06:41:00-06:00",
+      "lastmod": "2026-12-21T03:03:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -265,73 +265,8 @@
         ]
       }
     },
-    "https://www.theriothtx.com/events/the-riot-presents-friday-night-standup-comedy-showcase-34": {
-      "lastmod": "2026-12-19T02:15:00-06:00",
-      "node": {
-        "@context": "https://schema.org",
-        "@type": "ComedyEvent",
-        "name": "The Riot Presents Christmas Night Standup Comedy Showcase",
-        "startDate": "2026-12-25T20:00:00-06:00",
-        "location": {
-          "@type": "Place",
-          "name": "The Riot Houston",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "1925 Washington Ave",
-            "addressLocality": "Houston",
-            "postalCode": "77007",
-            "addressRegion": "TX",
-            "addressCountry": "US"
-          }
-        },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.theriothtx.com/events/the-riot-presents-friday-night-standup-comedy-showcase-34",
-          "priceCurrency": "USD",
-          "price": "25.00",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-08-08T12:27:05-05:00"
-        },
-        "url": "https://www.theriothtx.com/events/the-riot-presents-friday-night-standup-comedy-showcase-34",
-        "image": "/img/shows/Showcase-Templates-20-friday-night-9pm-602b1388-large-thumb.png",
-        "description": "Keep your Friday going with a hilarious night of laughter at The Riot Presents Friday Night Comedy Showcase, 9 PM! When the night is just getting started, a lineup of 5&ndash;7 comedians from Houston and around the country takes the stage. The crowd is loose, the room is buzzing and the laughs don&#39;t stop. Whether you&#39;re a comedy fan or just looking for the best way to spend a Friday night, this is the show.Get here early for our Weekend Kickoff, 2&ndash;6 PM! Every Happy Hour deal is on: $5 select drafts, $5 off all pitchers, $3 off specialty cocktails, $25 bottles of select wines and $3 off all pizzas &amp; desserts, plus $2 off specialty coffee drinks, both non-alcoholic and spiked. Grab dinner and drinks and settle in before showtime.Our new home at 1925 Washington Ave is a 150-seat showroom built just for comedy, with craft cocktails, cold draught beer and food from our kitchen served right to your table all show long.Make it your first stop of the night or the main event. Friday shows sell out, so grab your tickets early!All shows Ages 21 &amp; Up. Photo ID Required for Entry. Complimentary Valet Parking--Looking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 6000 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
-        "organizer": {
-          "@type": "Organization",
-          "name": "The Riot Houston",
-          "url": "https://www.theriothtx.com"
-        },
-        "performer": [
-          {
-            "@type": "Person",
-            "name": "Darius Gullett"
-          },
-          {
-            "@type": "Person",
-            "name": "Prince Elias"
-          },
-          {
-            "@type": "Person",
-            "name": "Mason James"
-          },
-          {
-            "@type": "Person",
-            "name": "Andy Huggins"
-          },
-          {
-            "@type": "Person",
-            "name": "Danny Guerrero"
-          },
-          {
-            "@type": "Person",
-            "name": "Keisha Hunt"
-          }
-        ]
-      }
-    },
     "https://www.theriothtx.com/events/the-riot-presents-saturday-night-standup-comedy-showcase-28": {
-      "lastmod": "2026-12-20T06:49:00-06:00",
+      "lastmod": "2026-12-21T01:12:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -367,11 +302,36 @@
           "name": "The Riot Houston",
           "url": "https://www.theriothtx.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Will Loden"
+          },
+          {
+            "@type": "Person",
+            "name": "Genivive Clinton"
+          },
+          {
+            "@type": "Person",
+            "name": "Collin sledge"
+          },
+          {
+            "@type": "Person",
+            "name": "Joshua Jordan"
+          },
+          {
+            "@type": "Person",
+            "name": "Tre Tutson"
+          },
+          {
+            "@type": "Person",
+            "name": "Keisha Hunt"
+          }
+        ]
       }
     },
     "https://www.theriothtx.com/events/the-riot-comedy-club-presents-saturday-night-standup-comedy-late-show-34": {
-      "lastmod": "2026-12-20T06:49:00-06:00",
+      "lastmod": "2026-12-21T01:12:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -407,11 +367,40 @@
           "name": "The Riot Houston",
           "url": "https://www.theriothtx.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Lotto Marie"
+          },
+          {
+            "@type": "Person",
+            "name": "Genivive Clinton"
+          },
+          {
+            "@type": "Person",
+            "name": "Christian Alexander"
+          },
+          {
+            "@type": "Person",
+            "name": "Matt B.C."
+          },
+          {
+            "@type": "Person",
+            "name": "Chelby Morgan"
+          },
+          {
+            "@type": "Person",
+            "name": "John Meyer"
+          },
+          {
+            "@type": "Person",
+            "name": "TBD"
+          }
+        ]
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-houstons-funniest-sunday-comedy-showcase-68": {
-      "lastmod": "2026-12-19T01:26:00-06:00",
+      "lastmod": "2026-12-21T09:35:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -476,7 +465,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-comedy-club-presents-sunday-night-standup-comedy-showcase-34": {
-      "lastmod": "2026-12-19T01:47:00-06:00",
+      "lastmod": "2026-12-21T09:35:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -650,71 +639,6 @@
         ]
       }
     },
-    "https://www.theriothtx.com/events/the-riot-presents-tuesday-night-standup-comedy-showcase-12-29-26-07-00-pm": {
-      "lastmod": "2026-12-19T01:51:00-06:00",
-      "node": {
-        "@context": "https://schema.org",
-        "@type": "ComedyEvent",
-        "name": "The Riot Presents Tuesday Night Standup Comedy Showcase!",
-        "startDate": "2026-12-29T19:00:00-06:00",
-        "location": {
-          "@type": "Place",
-          "name": "The Riot Houston",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "1925 Washington Ave",
-            "addressLocality": "Houston",
-            "postalCode": "77007",
-            "addressRegion": "TX",
-            "addressCountry": "US"
-          }
-        },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.theriothtx.com/events/the-riot-presents-tuesday-night-standup-comedy-showcase-12-29-26-07-00-pm",
-          "priceCurrency": "USD",
-          "price": "12.00",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-08-09T10:26:10-05:00"
-        },
-        "url": "https://www.theriothtx.com/events/the-riot-presents-tuesday-night-standup-comedy-showcase-12-29-26-07-00-pm",
-        "image": "/img/shows/HTX-Saturday-Night-Showcases-1-2-e1ae10f9-large-thumb.png",
-        "description": "Keep the week rolling with a night of live standup comedy at the new Riot on Washington!Join us Tuesday night for a killer lineup of comedians bringing their best to the stage. Our new home at 1925 Washington Ave is a 150-seat showroom built just for comedy, so every seat is close to the action.Break up the workweek with a craft cocktail, a cold draught beer or something from our kitchen, all served right to your table while you laugh. It&#39;s the perfect midweek hang with friends, a date or your coworkers.Tickets are limited, so grab yours in advance and make some midweek plans worth looking forward to. We&#39;ll see you Tuesday night at the new Riot on Washington!All shows Ages 21 &amp; Up. Photo ID Required for Entry. Complimentary Valet Parking--Looking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 6000 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
-        "organizer": {
-          "@type": "Organization",
-          "name": "The Riot Houston",
-          "url": "https://www.theriothtx.com"
-        },
-        "performer": [
-          {
-            "@type": "Person",
-            "name": "Christian Alexander"
-          },
-          {
-            "@type": "Person",
-            "name": "Chelby Morgan"
-          },
-          {
-            "@type": "Person",
-            "name": "Collin sledge"
-          },
-          {
-            "@type": "Person",
-            "name": "Timely Rain Watson"
-          },
-          {
-            "@type": "Person",
-            "name": "A.D. Hodge"
-          },
-          {
-            "@type": "Person",
-            "name": "Andy Huggins"
-          }
-        ]
-      }
-    },
     "https://www.theriothtx.com/events/riot-comedy-club-presents-tuesday-night-standup-comedy-open-mic-2026-12-29210000": {
       "lastmod": "2026-12-19T01:26:00-06:00",
       "node": {
@@ -760,46 +684,6 @@
         ]
       }
     },
-    "https://www.theriothtx.com/events/the-riot-presents-wednesday-night-standup-comedy-showcase-hump-day-35": {
-      "lastmod": "2026-12-19T02:06:00-06:00",
-      "node": {
-        "@context": "https://schema.org",
-        "@type": "ComedyEvent",
-        "name": "The Riot Presents Wednesday Night Standup Comedy Showcase \"Hump Day\"",
-        "startDate": "2026-12-30T19:00:00-06:00",
-        "location": {
-          "@type": "Place",
-          "name": "The Riot Houston",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "1925 Washington Ave",
-            "addressLocality": "Houston",
-            "postalCode": "77007",
-            "addressRegion": "TX",
-            "addressCountry": "US"
-          }
-        },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.theriothtx.com/events/the-riot-presents-wednesday-night-standup-comedy-showcase-hump-day-35",
-          "priceCurrency": "USD",
-          "price": "12.00",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-08-08T12:07:06-05:00"
-        },
-        "url": "https://www.theriothtx.com/events/the-riot-presents-wednesday-night-standup-comedy-showcase-hump-day-35",
-        "image": "/img/shows/Showcase-Templates-6-239d0d36-large-thumb.png",
-        "description": "Join us for a hilarious night of laughter at The Riot&#39;s Wednesday Night Standup Comedy Showcase, lovingly dubbed &quot;Hump Day.&quot; Unwind in the middle of the week as our lineup of Houston&#39;s best comedians takes the stage to get you over the hump.Our new home at 1925 Washington Ave is a 150-seat showroom built just for comedy, with craft cocktails, cold draught beer and food from our kitchen served right to your table all show long.Mark your calendars, gather your crew and head to The Riot for a guaranteed good time on a Wednesday night. See you there!All shows Ages 21 &amp; Up. Photo ID Required for Entry. Complimentary Valet Parking--Looking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 6000 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
-        "organizer": {
-          "@type": "Organization",
-          "name": "The Riot Houston",
-          "url": "https://www.theriothtx.com"
-        },
-        "performer": []
-      }
-    },
     "https://www.theriothtx.com/events/the-riot-presents-the-one-minute-comedy-showdown-with-jeff-joe-33": {
       "lastmod": "2026-12-19T02:08:00-06:00",
       "node": {
@@ -843,46 +727,6 @@
             "name": "Jeff Joe"
           }
         ]
-      }
-    },
-    "https://www.theriothtx.com/events/the-riot-presents-thursday-night-standup-comedy-showcase-44": {
-      "lastmod": "2026-11-17T08:31:00-06:00",
-      "node": {
-        "@context": "https://schema.org",
-        "@type": "ComedyEvent",
-        "name": "The Riot Presents Thursday Night Standup Comedy Showcase!",
-        "startDate": "2026-12-31T19:00:00-06:00",
-        "location": {
-          "@type": "Place",
-          "name": "The Riot Houston",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "1925 Washington Ave",
-            "addressLocality": "Houston",
-            "postalCode": "77007",
-            "addressRegion": "TX",
-            "addressCountry": "US"
-          }
-        },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.theriothtx.com/events/the-riot-presents-thursday-night-standup-comedy-showcase-44",
-          "priceCurrency": "USD",
-          "price": "15.00",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-08-08T12:10:53-05:00"
-        },
-        "url": "https://www.theriothtx.com/events/the-riot-presents-thursday-night-standup-comedy-showcase-44",
-        "image": "/img/shows/CTX-Thursday-Showcase-2-48800df6-large-thumb.png",
-        "description": "Join us for a hilarious night of standup comedy - Get ready for a night of non-stop laughter!Located at the Riot on Washington Ave this event promises a cozy and intimate atmosphere that&#39;ll make you feel right at home. With its friendly staff and great drinks, The Riot is the perfect venue to enjoy a night of comedy. So come on down and be part of the fun!Tickets are limited, so make sure to secure yours in advance. Don&#39;t miss out on this incredible opportunity to see some of the best talent in the city live on stage. Get ready for a night filled with laughter, good vibes, and unforgettable memories. We can&#39;t wait to see you there!All shows Ages 21 &amp; Up. Photo ID Required for Entry. Complimentary ValetLooking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 5500 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
-        "organizer": {
-          "@type": "Organization",
-          "name": "The Riot Houston",
-          "url": "https://www.theriothtx.com"
-        },
-        "performer": []
       }
     },
     "https://www.theriothtx.com/events/andy-haynes-hbo-late-night-with-jimmy-fallon-headlines-the-riot-comedy-club": {
@@ -3369,7 +3213,7 @@
       }
     },
     "https://www.theriothtx.com/events/yokes-jokes-saturday-brunch-comedy-show-2026-12-26130000": {
-      "lastmod": "2026-12-20T06:49:00-06:00",
+      "lastmod": "2026-12-21T01:12:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -3408,14 +3252,6 @@
         "performer": [
           {
             "@type": "Person",
-            "name": "Joshua Jordan"
-          },
-          {
-            "@type": "Person",
-            "name": "Victor Tran"
-          },
-          {
-            "@type": "Person",
             "name": "Mason James"
           },
           {
@@ -3425,6 +3261,18 @@
           {
             "@type": "Person",
             "name": "Tre Tutson"
+          },
+          {
+            "@type": "Person",
+            "name": "Ebad Jann"
+          },
+          {
+            "@type": "Person",
+            "name": "Son Tran"
+          },
+          {
+            "@type": "Person",
+            "name": "Chelby Morgan"
           }
         ]
       }
@@ -5613,7 +5461,7 @@
       }
     },
     "https://www.theriothtx.com/events/yolks-jokes-saturday-brunch-comedy-show-2027-01-16130000": {
-      "lastmod": "2026-12-07T04:24:00-06:00",
+      "lastmod": "2026-12-21T09:39:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -5649,11 +5497,16 @@
           "name": "The Riot Houston",
           "url": "https://www.theriothtx.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Tyler Arceneaux"
+          }
+        ]
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-saturday-night-standup-comedy-showcase-2027-01-16210000": {
-      "lastmod": "2026-12-19T01:22:00-06:00",
+      "lastmod": "2026-12-21T09:39:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -5689,7 +5542,12 @@
           "name": "The Riot Houston",
           "url": "https://www.theriothtx.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Tyler Arceneaux"
+          }
+        ]
       }
     },
     "https://www.theriothtx.com/events/the-riot-comedy-club-presents-saturday-night-standup-comedy-late-show-2027-01-16230000": {
@@ -11267,7 +11125,7 @@
       }
     },
     "https://www.theriothtx.com/events/good-cop-rad-cop-headlines-the-riot-comedy-festival-in-houston": {
-      "lastmod": "2026-12-19T11:46:00-06:00",
+      "lastmod": "2026-12-21T12:24:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -11387,7 +11245,7 @@
       }
     },
     "https://www.theriothtx.com/events/joe-derosa-headlines-the-riot-comedy-club": {
-      "lastmod": "2026-12-19T11:04:00-06:00",
+      "lastmod": "2026-12-21T12:25:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -11547,7 +11405,7 @@
       }
     },
     "https://www.riotconroe.com/events/chris-higgins-headlines-the-riot-comedy-festival": {
-      "lastmod": "2026-12-18T08:22:00-06:00",
+      "lastmod": "2026-12-21T12:27:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -11587,7 +11445,7 @@
       }
     },
     "https://www.riotconroe.com/events/craig-gass-headlines-the-riot-comedy-festival": {
-      "lastmod": "2026-12-18T08:22:00-06:00",
+      "lastmod": "2026-12-21T12:27:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -11627,7 +11485,7 @@
       }
     },
     "https://www.riotconroe.com/events/tom-rhodes-headlines-the-riot-comedy-festival": {
-      "lastmod": "2026-12-18T08:22:00-06:00",
+      "lastmod": "2026-12-21T12:27:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -11772,7 +11630,7 @@
       }
     },
     "https://www.riotconroe.com/events/mike-feeney-headlines-the-riot-comedy-festival": {
-      "lastmod": "2026-12-18T08:22:00-06:00",
+      "lastmod": "2026-12-21T12:27:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -11812,7 +11670,7 @@
       }
     },
     "https://www.theriothtx.com/events/mason-james-netflix-don-t-tell-comedy-day-after-christmas-family-friendly-comedy-show-at-the-riot": {
-      "lastmod": "2026-12-20T06:49:00-06:00",
+      "lastmod": "2026-12-21T01:08:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -11848,7 +11706,20 @@
           "name": "The Riot Houston",
           "url": "https://www.theriothtx.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Luis Dejesus"
+          },
+          {
+            "@type": "Person",
+            "name": "Ebad Jann"
+          },
+          {
+            "@type": "Person",
+            "name": "Mason James"
+          }
+        ]
       }
     },
     "https://www.theriothtx.com/events/evan-lopez-headlines-the-riot-houston": {
@@ -12137,7 +12008,7 @@
       }
     },
     "https://www.theriothtx.com/events/chris-higgins-headlines-the-riot-comedy-club-on-washington-in-houston-at-riot-comedy-festival": {
-      "lastmod": "2026-12-19T09:38:00-06:00",
+      "lastmod": "2026-12-21T12:18:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -12177,7 +12048,7 @@
       }
     },
     "https://www.theriothtx.com/events/matt-ross-headlines-the-riot-comedy-club-at-the-riot-comedy-festival-in-houston": {
-      "lastmod": "2026-12-19T11:09:00-06:00",
+      "lastmod": "2026-12-21T12:26:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -12217,7 +12088,7 @@
       }
     },
     "https://www.theriothtx.com/events/yolks-jokes-sunday-funday-brunch-comedy-show-2026-12-27130000": {
-      "lastmod": "2026-12-20T06:25:00-06:00",
+      "lastmod": "2026-12-21T09:35:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -12248,6 +12119,237 @@
         "url": "https://www.theriothtx.com/events/yolks-jokes-sunday-funday-brunch-comedy-show-2026-12-27130000",
         "image": "/img/shows/Yolks-Jokes-Sunday-Brunch-6ff50f17-large-thumb.png",
         "description": "Start your Sunday sunny side up with Yolks &amp; Jokes, The Riot&#39;s weekly Sunday comedy brunch! We&#39;re serving up a hilarious lineup of stand-up comedians alongside delicious hot breakfast, boozy brunch favorites, and plenty of laughs.Whether you&#39;re recovering from Saturday night or wrapping up your weekend in style, we&#39;ve got everything you need for the perfect Sunday Funday!Hot Breakfast Menu &ndash; Freshly prepared egg dishes, delicious paninis, hot pizzas, and more!Bloody Mary Menu &ndash; Spice up your morning with our lineup of Bloody Marys.Frozen Bellinis &amp; Mimosas &ndash; Because brunch deserves bubbles!Fresh Coffee &ndash; For those who need a little caffeine with their comedy.Cocktails &amp; Draft Beer &ndash; Full bar available for whatever your Saturday calls for.LIVE STAND-UP COMEDY &ndash; A rotating lineup of hilarious comedians bringing the laughs while you brunch!Bring your friends, grab a drink, order some breakfast, and enjoy a Saturday that&#39;s anything but ordinary.The Riot Comedy Club | 1925 Washington Ave, Houston, TXCome hungry. Leave laughing.All shows Ages 21 &amp; Up. Photo ID Required for Entry. Complimentary Valet Parking--Looking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 6000 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Houston",
+          "url": "https://www.theriothtx.com"
+        },
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Marz Pimentel"
+          },
+          {
+            "@type": "Person",
+            "name": "Marlo Ray"
+          },
+          {
+            "@type": "Person",
+            "name": "Malay Vyas"
+          },
+          {
+            "@type": "Person",
+            "name": "Mason James"
+          },
+          {
+            "@type": "Person",
+            "name": "Will Loden"
+          }
+        ]
+      }
+    },
+    "https://www.theriothtx.com/events/the-riot-presents-christmas-night-escape-standup-comedy-showcase": {
+      "lastmod": "2026-12-21T10:30:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "The Riot Presents Christmas Night Escape Standup Comedy Showcase",
+        "startDate": "2026-12-25T20:00:00-06:00",
+        "location": {
+          "@type": "Place",
+          "name": "The Riot Houston",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1925 Washington Ave",
+            "addressLocality": "Houston",
+            "postalCode": "77007",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.theriothtx.com/events/the-riot-presents-christmas-night-escape-standup-comedy-showcase",
+          "priceCurrency": "USD",
+          "price": "25.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2026-08-08T12:27:05-05:00"
+        },
+        "url": "https://www.theriothtx.com/events/the-riot-presents-christmas-night-escape-standup-comedy-showcase",
+        "image": "/img/shows/Showcase-Templates-20-friday-night-9pm-602b1388-large-thumb.png",
+        "description": "Need an escape on Christmas Eve? Slip away from the family for a few hours of stand-up with Houston&#39;s best. It&#39;s anything but a silent night, and we promise nobody here will ask when you&#39;re getting married.When the night is just getting started, a lineup of 5&ndash;7 comedians from Houston and around the country takes the stage. The crowd is loose, the room is buzzing and the laughs don&#39;t stop. Whether you&#39;re a comedy fan or just looking for the best way to spend a Friday night, this is the show.Get here early for our Weekend Kickoff, 2&ndash;6 PM! Every Happy Hour deal is on: $5 select drafts, $5 off all pitchers, $3 off specialty cocktails, $25 bottles of select wines and $3 off all pizzas &amp; desserts, plus $2 off specialty coffee drinks, both non-alcoholic and spiked. Grab dinner and drinks and settle in before showtime.Our new home at 1925 Washington Ave is a 150-seat showroom built just for comedy, with craft cocktails, cold draught beer and food from our kitchen served right to your table all show long.Make it your first stop of the night or the main event. Friday shows sell out, so grab your tickets early!All shows Ages 21 &amp; Up. Photo ID Required for Entry. Complimentary Valet Parking--Looking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 6000 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Houston",
+          "url": "https://www.theriothtx.com"
+        },
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Darius Gullett"
+          },
+          {
+            "@type": "Person",
+            "name": "Prince Elias"
+          },
+          {
+            "@type": "Person",
+            "name": "Mason James"
+          },
+          {
+            "@type": "Person",
+            "name": "Andy Huggins"
+          },
+          {
+            "@type": "Person",
+            "name": "Danny Guerrero"
+          },
+          {
+            "@type": "Person",
+            "name": "Keisha Hunt"
+          }
+        ]
+      }
+    },
+    "https://www.theriothtx.com/events/the-riot-presents-tuesday-nights-sweatpants-standup-comedy-showcase": {
+      "lastmod": "2026-12-21T10:31:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "The Riot Presents Tuesday Nights Sweatpants Standup Comedy Showcase!",
+        "startDate": "2026-12-29T19:00:00-06:00",
+        "location": {
+          "@type": "Place",
+          "name": "The Riot Houston",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1925 Washington Ave",
+            "addressLocality": "Houston",
+            "postalCode": "77007",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.theriothtx.com/events/the-riot-presents-tuesday-nights-sweatpants-standup-comedy-showcase",
+          "priceCurrency": "USD",
+          "price": "12.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2026-08-09T10:26:10-05:00"
+        },
+        "url": "https://www.theriothtx.com/events/the-riot-presents-tuesday-nights-sweatpants-standup-comedy-showcase",
+        "image": "/img/shows/HTX-Saturday-Night-Showcases-1-2-e1ae10f9-large-thumb.png",
+        "description": "That stretch between Christmas and New Year&#39;s when nobody knows what day it is. Come as you are, elastic waistbands encouraged, and enjoy a laid-back night of stand-up while you recover from all that holiday food. [Discount for anyone wearing sweatpants.]Join us Tuesday night for a killer lineup of comedians bringing their best to the stage. Our new home at 1925 Washington Ave is a 150-seat showroom built just for comedy, so every seat is close to the action.Break up the workweek with a craft cocktail, a cold draught beer or something from our kitchen, all served right to your table while you laugh. It&#39;s the perfect midweek hang with friends, a date or your coworkers.Tickets are limited, so grab yours in advance and make some midweek plans worth looking forward to. We&#39;ll see you Tuesday night at the new Riot on Washington!All shows Ages 21 &amp; Up. Photo ID Required for Entry. Complimentary Valet Parking--Looking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 6000 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Houston",
+          "url": "https://www.theriothtx.com"
+        },
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Christian Alexander"
+          },
+          {
+            "@type": "Person",
+            "name": "Chelby Morgan"
+          },
+          {
+            "@type": "Person",
+            "name": "Collin sledge"
+          },
+          {
+            "@type": "Person",
+            "name": "Timely Rain Watson"
+          },
+          {
+            "@type": "Person",
+            "name": "A.D. Hodge"
+          },
+          {
+            "@type": "Person",
+            "name": "Andy Huggins"
+          }
+        ]
+      }
+    },
+    "https://www.theriothtx.com/events/the-riot-presents-wednesday-night-s-hump-day-resolutions-edition-comedy-showcase": {
+      "lastmod": "2026-12-21T10:32:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "The Riot Presents Wednesday Night's Hump Day\": Resolutions Edition Comedy Showcase",
+        "startDate": "2026-12-30T19:00:00-06:00",
+        "location": {
+          "@type": "Place",
+          "name": "The Riot Houston",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1925 Washington Ave",
+            "addressLocality": "Houston",
+            "postalCode": "77007",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.theriothtx.com/events/the-riot-presents-wednesday-night-s-hump-day-resolutions-edition-comedy-showcase",
+          "priceCurrency": "USD",
+          "price": "12.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2026-08-08T12:07:06-05:00"
+        },
+        "url": "https://www.theriothtx.com/events/the-riot-presents-wednesday-night-s-hump-day-resolutions-edition-comedy-showcase",
+        "image": "/img/shows/Showcase-Templates-6-239d0d36-large-thumb.png",
+        "description": "New year, same comics. Before you start the gym membership you&#39;ll cancel in February, our comics share the resolutions they&#39;ve already given up on. The last Hump Day of the year and the last chance to laugh before the diet starts.Our new home at 1925 Washington Ave is a 150-seat showroom built just for comedy, with craft cocktails, cold draught beer and food from our kitchen served right to your table all show long.Mark your calendars, gather your crew and head to The Riot for a guaranteed good time on a Wednesday night. See you there!All shows Ages 21 &amp; Up. Photo ID Required for Entry. Complimentary Valet Parking--Looking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 6000 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Houston",
+          "url": "https://www.theriothtx.com"
+        },
+        "performer": []
+      }
+    },
+    "https://www.theriothtx.com/events/the-riot-presents-thursday-s-new-year-s-eve-countdown-comedy-showcase": {
+      "lastmod": "2026-12-21T10:34:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "The Riot Presents Thursday's New Year's Eve Countdown Comedy Showcase!",
+        "startDate": "2026-12-31T19:00:00-06:00",
+        "location": {
+          "@type": "Place",
+          "name": "The Riot Houston",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1925 Washington Ave",
+            "addressLocality": "Houston",
+            "postalCode": "77007",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.theriothtx.com/events/the-riot-presents-thursday-s-new-year-s-eve-countdown-comedy-showcase",
+          "priceCurrency": "USD",
+          "price": "15.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2026-08-08T12:10:53-05:00"
+        },
+        "url": "https://www.theriothtx.com/events/the-riot-presents-thursday-s-new-year-s-eve-countdown-comedy-showcase",
+        "image": "/img/shows/CTX-Thursday-Showcase-2-48800df6-large-thumb.png",
+        "description": "Start your New Year&#39;s Eve with a laugh. Houston&#39;s best comics send off the year in style, so you&#39;re done by the time you head to the party. Dress up, toast with friends, and kick off the night right at The Riot.Located at the Riot on Washington Ave this event promises a cozy and intimate atmosphere that&#39;ll make you feel right at home. With its friendly staff and great drinks, The Riot is the perfect venue to enjoy a night of comedy. So come on down and be part of the fun!Tickets are limited, so make sure to secure yours in advance. Don&#39;t miss out on this incredible opportunity to see some of the best talent in the city live on stage. Get ready for a night filled with laughter, good vibes, and unforgettable memories. We can&#39;t wait to see you there!All shows Ages 21 &amp; Up. Photo ID Required for Entry. Complimentary ValetLooking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 5500 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
         "organizer": {
           "@type": "Organization",
           "name": "The Riot Houston",
