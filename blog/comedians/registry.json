@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T17:53:24.688Z",
+  "updated_at": "2026-12-21T22:47:30.600Z",
   "comedians": [
     {
       "slug": "abby-govindan",
@@ -138,6 +138,51 @@
       ],
       "archived_at": null,
       "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/10/alonzo-bodden-houston.jpg"
+    },
+    {
+      "slug": "andy-haynes",
+      "name": "Andy Haynes",
+      "match": [
+        "andy haynes"
+      ],
+      "status": "live",
+      "created_at": "2026-12-21T22:44:27.665Z",
+      "profile_written_at": "2026-12-21T22:45:35.443Z",
+      "profile_html": "<p>In August 2026, Andy Haynes said on <a href=\"https://www.iheart.com/podcast/1119-comedy-all-stars-podcast-87137103/episode/andy-haynes-342259107/\">Comedy All Stars Podcast with Rick Tittle</a> that a special was in development after major changes in his life. “Yeah, there's a special kind of coming out out kind of like, you know, because my life changed a lot over the last year basically.”</p>\n\n<p>Haynes began stand-up in 2004. He grew up near Mount Rainier, pursued professional skiing, had two knee surgeries and studied religion in college. He spent time in the Washington, D.C., comedy scene before moving to New York and Los Angeles. His <a href=\"https://www.hireandyhaynes.com/about\">official biography</a> says he lives in New York when not touring.</p>\n\n<p>His 2013 Comedy Central special, <a href=\"https://tv.apple.com/us/episode/andy-haynes/umc.cmc.3nff5u8nsq7rx54vm06ptdo9v?showId=umc.cmc.3l4mp087d6991by9f1nbpnhmm\"><em>The Half Hour: Andy Haynes</em></a>, followed appearances on <em>Late Night with Jimmy Fallon</em> and <em>Conan</em>. <a href=\"https://www.youtube.com/watch?v=jsm_1HhG8Cc\"><em>The Coward of Gramercy</em></a> was recorded at the San Francisco Punch Line in August 2021. He has also appeared on Pete Holmes’s <em>You Made It Weird</em>, Rosebud Baker’s <em>Devil’s Advocate</em>, <em>How Long Gone</em> and <em>Stavvy’s World</em>.</p>\n\n<p>For 2024’s <em>The Suggested Comedy Special</em>, Haynes took audience email suggestions and had 24 hours to develop them before a July 16, 2023, Seattle taping. The upload describes improvisation, crowdwork and storytelling. On his stand-up page, he writes: “There’s a puzzle in every joke that you have to solve.”</p>",
+      "research_json": "{\n  \"full_name\": \"Andy Haynes\",\n  \"hometown\": \"Seattle, Washington\",\n  \"career_start_year\": 2004,\n  \"specials\": [\n    {\n      \"title\": \"The Half Hour: Andy Haynes\",\n      \"platform\": \"Comedy Central\",\n      \"year\": 2013\n    },\n    {\n      \"title\": \"The Coward of Gramercy\",\n      \"platform\": \"YouTube\",\n      \"year\": 2022\n    },\n    {\n      \"title\": \"The Suggested Comedy Special\",\n      \"platform\": \"YouTube\",\n      \"year\": 2024\n    }\n  ],\n  \"podcast_appearances\": [\n    {\n      \"show\": \"You Made It Weird with Pete Holmes\",\n      \"year_approx\": 2012\n    },\n    {\n      \"show\": \"The Underground Comedy Podcast\",\n      \"year_approx\": 2019\n    },\n    {\n      \"show\": \"Devil's Advocate with Rosebud Baker\",\n      \"year_approx\": 2020\n    },\n    {\n      \"show\": \"How Long Gone\",\n      \"year_approx\": 2022\n    },\n    {\n      \"show\": \"Stavvy's World\",\n      \"year_approx\": 2024\n    },\n    {\n      \"show\": \"Comedy All Stars Podcast with Rick Tittle\",\n      \"year_approx\": 2026\n    },\n    {\n      \"show\": \"My New Thing with Dan and Zach\",\n      \"year_approx\": 2026\n    }\n  ],\n  \"tv_appearances\": [\n    {\n      \"show\": \"Late Night with Jimmy Fallon\",\n      \"context\": \"Stand-up appearance.\"\n    },\n    {\n      \"show\": \"Conan\",\n      \"context\": \"Stand-up appearance.\"\n    },\n    {\n      \"show\": \"The Half Hour\",\n      \"context\": \"Comedy Central stand-up special episode, released in 2013.\"\n    },\n    {\n      \"show\": \"The Late Late Show with James Corden\",\n      \"context\": \"Stand-up appearance referenced by the March 2020 episode description for Devil's Advocate with Rosebud Baker.\"\n    },\n    {\n      \"show\": \"Adam Ruins Everything\",\n      \"context\": \"Actor; credited as Panicking Man in one 2017 episode on IMDb.\"\n    },\n    {\n      \"show\": \"Loosely Exactly Nicole\",\n      \"context\": \"Actor; credited as Barry Drizzle on IMDb.\"\n    },\n    {\n      \"show\": \"Pause with Sam Jay\",\n      \"context\": \"Actor; credited as Party Guest in one 2021 episode on IMDb.\"\n    }\n  ],\n  \"comedy_style\": {\n    \"tone\": \"\",\n    \"structure\": \"His 2024 YouTube special, The Suggested Comedy Special, was built from audience email suggestions that he could access only 24 hours before the taping; the upload describes the performance with improvisation, crowdwork, and storytelling tags.\",\n    \"recurring_themes\": [\n      \"Seattle and Pacific Northwest background\",\n      \"relationships, marriage, and divorce\",\n      \"parenthood\",\n      \"sobriety and substance use\",\n      \"work and moving-company experiences\"\n    ],\n    \"comparable_to\": \"\"\n  },\n  \"live_reputation\": \"Haynes states on his official site that he is a regular at the Comedy Cellar in New York City and the Comedy Store in Los Angeles. His site also says he has performed almost every night for the past two decades.\",\n  \"recent_activity_2025_2026\": \"In June 2025, Haynes uploaded stand-up videos including a set from Laugh Lounge and a clip about dating after divorce. In August 2026, he said on Comedy All Stars Podcast with Rick Tittle that a new special was in the works. In September 2026, he appeared on My New Thing with Dan and Zach to discuss his newly developed interest in running.\",\n  \"recent_hook\": {\n    \"summary\": \"In an August 24, 2026 interview, Haynes said he had a comedy special in development but was revising material after major changes in his life.\",\n    \"quote\": \"Yeah, there's a special kind of coming out out kind of like, you know, because my life changed a lot over the last year basically.\",\n    \"source_publication\": \"Comedy All Stars Podcast with Rick Tittle\",\n    \"source_url\": \"https://www.iheart.com/podcast/1119-comedy-all-stars-podcast-87137103/episode/andy-haynes-342259107/\",\n    \"date\": \"2026-08-24\"\n  },\n  \"instagram_handle\": \"@imandyhaynes\",\n  \"notable_bits_or_quotes\": [\n    \"The Suggested Comedy Special: Haynes invited audience email suggestions for a special and had 24 hours to develop the material before the July 16, 2023 taping in Seattle.\",\n    \"The Coward of Gramercy was recorded live at the San Francisco Punch Line in August 2021.\",\n    \"On his official stand-up page, Haynes describes joke-writing this way: \\\"There’s a puzzle in every joke that you have to solve.\\\"\"\n  ],\n  \"unverifiable_claims_to_avoid\": [\n    \"That he has appeared on HBO; this appears in venue biographies, but no specific HBO program was independently verified in the reviewed sources.\",\n    \"That his Don't Tell Comedy set has more than one million views or is among the platform's most-viewed sets; this was found in promotional venue copy but was not independently verified.\",\n    \"That he has opened for Tim Dillon, Mark Normand, Hasan Minhaj, and Ronnie Chieng; this appeared in promotional venue copy but was not independently verified.\",\n    \"That \\\"I Look Like a Senator's Nephew\\\" is the formal title of his Comedy Central special; it is the title of Comedy Central's 2023 YouTube upload of his 2013 Half Hour material, while Apple TV identifies the program as The Half Hour: Andy Haynes.\"\n  ],\n  \"background_story\": \"Haynes was raised in the Pacific Northwest near Mount Rainier. According to his official biography, he pursued professional skiing before two knee surgeries, attended college and studied religion, began doing stand-up around that period, spent time in the Washington, D.C., comedy scene, then moved to New York and later Los Angeles. His current official biography says he lives in New York when not touring.\",\n  \"source_urls\": [\n    {\n      \"label\": \"Official biography\",\n      \"url\": \"https://www.hireandyhaynes.com/about\"\n    },\n    {\n      \"label\": \"Official stand-up page\",\n      \"url\": \"https://www.hireandyhaynes.com/stand-up\"\n    },\n    {\n      \"label\": \"Comedy Central / The Half Hour listing\",\n      \"url\": \"https://tv.apple.com/us/episode/andy-haynes/umc.cmc.3nff5u8nsq7rx54vm06ptdo9v?showId=umc.cmc.3l4mp087d6991by9f1nbpnhmm\"\n    },\n    {\n      \"label\": \"The Coward of Gramercy\",\n      \"url\": \"https://www.youtube.com/watch?v=jsm_1HhG8Cc\"\n    },\n    {\n      \"label\": \"The Suggested Comedy Special\",\n      \"url\": \"https://www.youtube.com/watch?v=6IblumR7VOE\"\n    },\n    {\n      \"label\": \"Comedy All Stars Podcast with Rick Tittle\",\n      \"url\": \"https://www.iheart.com/podcast/1119-comedy-all-stars-podcast-87137103/episode/andy-haynes-342259107/\"\n    }\n  ]\n}",
+      "sameAs": [
+        "https://www.youtube.com/watch?v=jsm_1HhG8Cc",
+        "https://www.youtube.com/watch?v=6IblumR7VOE",
+        "https://www.instagram.com/imandyhaynes/"
+      ],
+      "instagramHandle": "@imandyhaynes",
+      "imageUrl": "https://www.theriothtx.com/img/events/IMG-0453-7d19077f-large-thumb.jpg",
+      "wpPageId": 2422,
+      "wpLink": "https://comedyhouston.com/comedians/andy-haynes/",
+      "wpImageMediaId": 2421,
+      "legacy_slugs": [],
+      "shows": [
+        {
+          "date": "2027-01-15",
+          "venue": "The Riot Comedy Club",
+          "time": "7:00 PM",
+          "name": "Andy Haynes (HBO, Late Night with Jimmy Fallon) Headlines The Riot Comedy Club",
+          "ticket_url": "https://www.theriothtx.com/events/andy-haynes-hbo-late-night-with-jimmy-fallon-headlines-the-riot-comedy-club",
+          "event_id": "b60e7e6617e2b73b",
+          "image_url": "https://www.theriothtx.com/img/events/IMG-0453-7d19077f-large-thumb.jpg"
+        },
+        {
+          "date": "2027-01-16",
+          "venue": "The Riot Comedy Club",
+          "time": "7:00 PM",
+          "name": "Andy Haynes (HBO, Late Night with Jimmy Fallon) Headlines The Riot Comedy Club",
+          "ticket_url": "https://www.theriothtx.com/events/andy-haynes-hbo-late-night-with-jimmy-fallon-headlines-the-riot-comedy-club-the-riot-houston",
+          "event_id": "d4ceb20c126b770a",
+          "image_url": "https://www.theriothtx.com/img/events/IMG-0453-7d19077f-large-thumb.jpg"
+        }
+      ],
+      "archived_at": null,
+      "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/12/andy-haynes-houston.jpg"
     },
     {
       "slug": "anjelah-johnson-reyes",
@@ -693,6 +738,41 @@
       "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/10/desi-banks-houston.png"
     },
     {
+      "slug": "don-mcmillan",
+      "name": "Don McMillan",
+      "match": [
+        "don mcmillan"
+      ],
+      "status": "live",
+      "created_at": "2026-12-21T22:40:11.101Z",
+      "profile_written_at": "2026-12-21T22:41:31.083Z",
+      "profile_html": "<p>Don McMillan came to Lehigh University from Cherry Hill, New Jersey, studied electrical engineering, earned a master’s degree at Stanford University, then worked at Bell Laboratories and in Silicon Valley before turning to comedy. A <a href=\"https://alumni.lehigh.edu/news-blog/engineering-comedy-don-mcmillan-81\">Lehigh alumni profile</a> describes his PowerPoint stand-up: charts, equations, graphs, and Venn diagrams. His notable bits include “Nerd/Geek/Dork Venn diagram” and “Life After Death by PowerPoint.”</p>\n\n<p>McMillan won the San Francisco International Stand-Up Comedy Competition in 1991 and Star Search’s $100,000 Comedy Grand Champion competition in 1993. In 2022, he competed on America’s Got Talent, advancing from auditions to the live qualifier/semifinal round. That year also brought <a href=\"https://www.angel.com/watch/don-mcmillan-engineer\">Geek, Nerd or Dork?</a> for Dry Bar Comedy. Angel Studios released his 2025 special, <a href=\"https://www.angel.com/watch/don-mcmillan-engineer\">I Am Engineer</a>.</p>\n\n<p>In September 2026, <a href=\"https://www.metrosiliconvalley.com/don-mcmillan-in-san-jose/\">Metro Silicon Valley</a> described “Don McMillan 2.0: Now Powered by AI,” a show about AI replacing comedians. McMillan compares AI-generated local jokes with his own, then grades the results with Venn diagrams. Corporate life, relationships, statistics, technology, and AI supply the material. “It’s not comedy - It’s ‘Application Specific Integrated Comedy.’”</p>",
+      "research_json": "{\n  \"full_name\": \"Donald P. McMillan\",\n  \"hometown\": \"Cherry Hill, New Jersey\",\n  \"career_start_year\": null,\n  \"specials\": [\n    {\n      \"title\": \"Geek, Nerd or Dork?\",\n      \"platform\": \"Dry Bar Comedy\",\n      \"year\": 2022\n    },\n    {\n      \"title\": \"I Am Engineer\",\n      \"platform\": \"Angel Studios / Dry Bar Comedy\",\n      \"year\": 2025\n    }\n  ],\n  \"podcast_appearances\": [\n    {\n      \"show\": \"Media Path Podcast\",\n      \"year_approx\": 2022\n    },\n    {\n      \"show\": \"Creativity in Captivity\",\n      \"year_approx\": 2025\n    },\n    {\n      \"show\": \"Modern CTO Podcast\",\n      \"year_approx\": 2026\n    }\n  ],\n  \"tv_appearances\": [\n    {\n      \"show\": \"Star Search\",\n      \"context\": \"Won the $100,000 Comedy Grand Champion competition in 1993.\"\n    },\n    {\n      \"show\": \"America's Got Talent\",\n      \"context\": \"Competed in Season 17 in 2022; advanced from auditions to the live qualifier/semifinal round.\"\n    }\n  ],\n  \"comedy_style\": {\n    \"tone\": \"Clean, smart, technical, and observational.\",\n    \"structure\": \"PowerPoint-driven stand-up using charts, graphs, equations, and Venn diagrams; he combines verbal jokes with visual punchlines.\",\n    \"recurring_themes\": [\n      \"Engineering and nerd culture\",\n      \"Technology and artificial intelligence\",\n      \"Statistics and data\",\n      \"Corporate and workplace life\",\n      \"Relationships and everyday inconveniences\"\n    ],\n    \"comparable_to\": \"\"\n  },\n  \"live_reputation\": \"McMillan's live act is built around presentation-style stand-up: venues and profiles describe a clean, PowerPoint-based show using charts, graphs, and Venn diagrams. His 2026 tour is titled \\\"Don McMillan 2.0: Now Powered by AI.\\\"\",\n  \"recent_activity_2025_2026\": \"In 2025, Angel Studios released his 26-minute Dry Bar special \\\"I Am Engineer.\\\" In 2026, he discussed and toured \\\"Don McMillan 2.0: Now Powered by AI,\\\" a show in which he compares AI-generated local jokes with his own material and uses Venn diagrams to assess jokes.\",\n  \"recent_hook\": {\n    \"summary\": \"A September 2026 preview identified McMillan's current show as \\\"Don McMillan 2.0: Now Powered by AI,\\\" centered on the possibility of artificial intelligence replacing comedians.\",\n    \"quote\": \"His latest show, “Don McMillan 2.0: Now Powered by AI,” tackles the prospect of artificial intelligence replacing comedians.\",\n    \"source_publication\": \"Metro Silicon Valley\",\n    \"source_url\": \"https://www.metrosiliconvalley.com/don-mcmillan-in-san-jose/\",\n    \"date\": \"2026-09-22\"\n  },\n  \"instagram_handle\": \"@donmcmillancomedy\",\n  \"notable_bits_or_quotes\": [\n    \"Life After Death by PowerPoint\",\n    \"Geek, Nerd or Dork?\",\n    \"Nerd/Geek/Dork Venn diagram\",\n    \"“It’s not comedy – It’s ‘Application Specific Integrated Comedy.’”\"\n  ],\n  \"unverifiable_claims_to_avoid\": [\n    \"That he reached the America's Got Talent finale or was a Top 12 finalist in 2022. Verified reporting instead places him in the live qualifier/semifinal round, where he did not advance to the final.\",\n    \"That he was the first Dry Bar comedian to surpass one million Instagram followers.\",\n    \"That he was named the '#1 Corporate Comedian' by a 'CBS Business Network.'\",\n    \"That he has performed exactly 800 or more corporate shows in the last 20 years.\",\n    \"That 'Life After Death by PowerPoint' has more than 50 million views.\",\n    \"That he starred in exactly 15 national Budweiser commercials.\",\n    \"Specific claims that he holds exactly three patents.\"\n  ],\n  \"background_story\": \"McMillan came to Lehigh University from Cherry Hill, New Jersey, earned an electrical-engineering degree, and later earned a master's degree at Stanford University. He worked at Bell Laboratories and then in Silicon Valley before making comedy his career. He won the San Francisco International Stand-Up Comedy Competition in 1991 and won Star Search's $100,000 Comedy Grand Champion competition in 1993. His engineering background became the basis of a presentation-based stand-up act using PowerPoint.\",\n  \"source_urls\": [\n    {\n      \"label\": \"Wikipedia\",\n      \"url\": \"https://en.wikipedia.org/wiki/Don_McMillan\"\n    },\n    {\n      \"label\": \"Angel Studios special page\",\n      \"url\": \"https://www.angel.com/watch/don-mcmillan-engineer\"\n    },\n    {\n      \"label\": \"Lehigh Alumni profile\",\n      \"url\": \"https://alumni.lehigh.edu/news-blog/engineering-comedy-don-mcmillan-81\"\n    },\n    {\n      \"label\": \"Modern CTO Podcast interview\",\n      \"url\": \"https://moderncto.io/don-mcmillan/\"\n    },\n    {\n      \"label\": \"Creativity in Captivity podcast episode\",\n      \"url\": \"https://podcasts.apple.com/eg/podcast/don-mcmillan-sarcastic-statistics/id1567074122?i=1000720990425&l=fr-FR\"\n    },\n    {\n      \"label\": \"Metro Silicon Valley preview\",\n      \"url\": \"https://www.metrosiliconvalley.com/don-mcmillan-in-san-jose/\"\n    }\n  ]\n}",
+      "sameAs": [
+        "https://en.wikipedia.org/wiki/Don_McMillan",
+        "https://www.instagram.com/donmcmillancomedy/"
+      ],
+      "instagramHandle": "@donmcmillancomedy",
+      "imageUrl": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+      "wpPageId": 2413,
+      "wpLink": "https://comedyhouston.com/comedians/don-mcmillan/",
+      "wpImageMediaId": 2412,
+      "legacy_slugs": [],
+      "shows": [
+        {
+          "date": "2027-01-12",
+          "venue": "Houston Improv",
+          "time": "7:30 PM",
+          "name": "Don McMillan: the Venn Master",
+          "ticket_url": "https://www.ticketweb.com/event/don-mcmillan-the-venn-master-houston-improv-tickets/14846803?REFERRAL_ID=tmfeed",
+          "event_id": "c9c392e9b0deefba",
+          "image_url": "https://s1.ticketm.net/dam/c/50a/fa9caa1f-73a1-411e-b507-ec56fa59650a_106061_TABLET_LANDSCAPE_LARGE_16_9.jpg"
+        }
+      ],
+      "archived_at": null,
+      "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/12/don-mcmillan-houston.jpg"
+    },
+    {
       "slug": "dovi-neuburger",
       "name": "Dovi Neuburger",
       "match": [
@@ -853,6 +933,95 @@
       "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/11/gabby-bryan-houston.png"
     },
     {
+      "slug": "godfrey",
+      "name": "Godfrey",
+      "match": [
+        "godfrey"
+      ],
+      "status": "live",
+      "created_at": "2026-12-21T22:45:46.590Z",
+      "profile_written_at": "2026-12-21T22:47:17.133Z",
+      "profile_html": "<p>Born in Lincoln, Nebraska, and raised in Chicago, Godfrey came up through Chicago open mics before his 1995 New York club debut at Carolines on Broadway and Comic Strip Live. <a href=\"https://en.wikipedia.org/wiki/Godfrey_%28comedian%29\">His early background</a> includes Lane Tech, psychology studies at the University of Illinois at Urbana-Champaign, varsity football, and warm-up work for <em>Cosby</em>.</p>\n\n<p><a href=\"https://ir.paramount.com/news-releases/news-release-details/make-no-mistake-godfreys-first-one-hour-stand-special-debuts\"><em>Godfrey: Black By Accident</em></a>, his 2011 Comedy Central hour, moves from summer heat and umbrellas to panhandling and impressions of Russian, Jamaican, and Chinese national anthems. The 2016 Showtime special <em>Godfrey: Regular Black</em> followed. In 2021, he appeared on Netflix’s <a href=\"https://www.netflix.com/na/title/81002933\"><em>Tiffany Haddish Presents: They Ready</em></a>. In January 2026, he released the stand-up film <em>Godfrey: Rebel with a Cause</em> theatrically.</p>\n\n<p>His screen work includes recurring roles on <em>Louie</em>, <em>South Side</em>, and <em>Harlem</em>, plus Plaid Jeff on <em>Neon Joe, Werewolf Hunter</em>. The live act leans on storytelling, social commentary, and impersonations. On <a href=\"https://podcasts.apple.com/ca/podcast/godfrey-comedian-and-impressionist-shares-how-he/id1603292451?i=1000713876747\"><em>The Pivot Podcast</em></a>, he put it plainly: “Comedy, I compare it chefs, you are going to make what you are going to make and people who are gonna like it, will like it.”</p>",
+      "research_json": "{\n  \"full_name\": \"Godfrey C. Danchimah Jr.\",\n  \"hometown\": \"Chicago, Illinois (raised there; born in Lincoln, Nebraska)\",\n  \"career_start_year\": 1995,\n  \"specials\": [\n    {\n      \"title\": \"Godfrey: Black By Accident\",\n      \"platform\": \"Comedy Central\",\n      \"year\": 2011\n    },\n    {\n      \"title\": \"Godfrey: Regular Black\",\n      \"platform\": \"Showtime\",\n      \"year\": 2016\n    },\n    {\n      \"title\": \"Tiffany Haddish Presents: They Ready\",\n      \"platform\": \"Netflix\",\n      \"year\": 2021\n    },\n    {\n      \"title\": \"Godfrey: Rebel with a Cause\",\n      \"platform\": \"Theatrical release\",\n      \"year\": 2026\n    }\n  ],\n  \"podcast_appearances\": [\n    {\n      \"show\": \"Club Shay Shay\",\n      \"year_approx\": 2024\n    },\n    {\n      \"show\": \"Top Billin' With Bill Bellamy\",\n      \"year_approx\": 2023\n    },\n    {\n      \"show\": \"The Pivot Podcast\",\n      \"year_approx\": 2025\n    },\n    {\n      \"show\": \"We Might Be Drunk\",\n      \"year_approx\": 2026\n    }\n  ],\n  \"tv_appearances\": [\n    {\n      \"show\": \"Louie\",\n      \"context\": \"Recurring role on the FX series.\"\n    },\n    {\n      \"show\": \"Neon Joe, Werewolf Hunter\",\n      \"context\": \"Recurring as Plaid Jeff.\"\n    },\n    {\n      \"show\": \"Benders\",\n      \"context\": \"Recurring role on the IFC series.\"\n    },\n    {\n      \"show\": \"South Side\",\n      \"context\": \"Recurring role on the HBO series.\"\n    },\n    {\n      \"show\": \"Harlem\",\n      \"context\": \"Recurring role on the Amazon series.\"\n    },\n    {\n      \"show\": \"30 Rock\",\n      \"context\": \"Guest appearance.\"\n    }\n  ],\n  \"comedy_style\": {\n    \"tone\": \"High-energy, fearless, and observational.\",\n    \"structure\": \"Storytelling, social commentary, and character/impression work.\",\n    \"recurring_themes\": [\n      \"Contemporary culture\",\n      \"Politics\",\n      \"Race issues\",\n      \"Everyday life\",\n      \"His Nigerian-American background\"\n    ],\n    \"comparable_to\": null\n  },\n  \"live_reputation\": \"His official and agency biographies emphasize high-energy live performance, sharp observations, storytelling, and impersonations; he continues to tour comedy venues internationally.\",\n  \"recent_activity_2025_2026\": \"Godfrey released the stand-up film Godfrey: Rebel with a Cause theatrically in January 2026. He also continued hosting the weekly In Godfrey We Trust podcast; its feed published episode 712 in December 2026. His official tour page listed a December 19, 2026 date at The Wilbur in Boston and January 2027 dates at Louisville Comedy Club.\",\n  \"recent_hook\": {\n    \"summary\": \"Godfrey's podcast In Godfrey We Trust released episode 712, covering current events including the Nolan Wells case, Shedeur Sanders, Donald Trump at the G20, and entertainment news.\",\n    \"quote\": \"Legendary comedian Godfrey is back in the studio with Dante Nero and Akeem Woods for an unfiltered, no-holds-barred episode of In Godfrey We Trust!\",\n    \"source_publication\": \"Apple Podcasts\",\n    \"source_url\": \"https://podcasts.apple.com/us/podcast/in-godfrey-we-trust/id1422511043\",\n    \"date\": \"2026-12-20\"\n  },\n  \"instagram_handle\": \"@godfreycomic\",\n  \"notable_bits_or_quotes\": [\n    \"Godfrey: Black By Accident includes material about summer heat, umbrellas, panhandling, and impressions of Russian, Jamaican, and Chinese national anthems.\",\n    \"His published comedy bios repeatedly identify his impersonations as a defining part of his act.\",\n    \"On The Pivot Podcast, Godfrey said: \\\"Comedy, I compare it chefs, you are going to make what you are going to make and people who are gonna like it, will like it.\\\"\"\n  ],\n  \"unverifiable_claims_to_avoid\": [\n    \"Do not state an unqualified release year for Godfrey: Rebel with a Cause without checking the cited source: IMDb lists it as a 2025 TV special, while Godfrey's agency bio and theatrical-release listings identify a January 2026 release.\",\n    \"Do not claim he appeared in a film called Leaving Las Vegas with Nicolas Cage. A Chicago Improv bio makes that claim, but his agency bio instead lists Three Days in Vegas as the Nicolas Cage-associated credit.\",\n    \"Do not claim a specific number of social-media followers or monthly views without checking a current platform or official analytics source.\"\n  ],\n  \"background_story\": \"Godfrey was born in Lincoln, Nebraska and grew up in Chicago. He attended Lane Tech and the University of Illinois at Urbana-Champaign, where he studied psychology and played varsity football. After building experience at Chicago open mics and comedy clubs, he made his New York comedy-club debut in 1995 at Carolines on Broadway and Comic Strip Live. He subsequently worked as a warm-up comedian for Cosby.\",\n  \"source_urls\": [\n    {\n      \"label\": \"Wikipedia\",\n      \"url\": \"https://en.wikipedia.org/wiki/Godfrey_%28comedian%29\"\n    },\n    {\n      \"label\": \"Comedy Central / Paramount press release for Godfrey: Black By Accident\",\n      \"url\": \"https://ir.paramount.com/news-releases/news-release-details/make-no-mistake-godfreys-first-one-hour-stand-special-debuts\"\n    },\n    {\n      \"label\": \"Netflix page for Tiffany Haddish Presents: They Ready\",\n      \"url\": \"https://www.netflix.com/na/title/81002933\"\n    },\n    {\n      \"label\": \"Innovative Artists biography\",\n      \"url\": \"https://innovativeartists.com/godfrey/\"\n    },\n    {\n      \"label\": \"The Pivot Podcast episode\",\n      \"url\": \"https://podcasts.apple.com/ca/podcast/godfrey-comedian-and-impressionist-shares-how-he/id1603292451?i=1000713876747\"\n    },\n    {\n      \"label\": \"In Godfrey We Trust podcast\",\n      \"url\": \"https://podcasts.apple.com/us/podcast/in-godfrey-we-trust/id1422511043\"\n    }\n  ]\n}",
+      "sameAs": [
+        "https://en.wikipedia.org/wiki/Godfrey_%28comedian%29",
+        "https://www.netflix.com/na/title/81002933",
+        "https://www.instagram.com/godfreycomic/"
+      ],
+      "instagramHandle": "@godfreycomic",
+      "imageUrl": "https://s1.ticketm.net/dam/a/5cc/4c227195-7b94-4072-b9f5-9d3e9d1535cc_SOURCE",
+      "wpPageId": 2425,
+      "wpLink": "https://comedyhouston.com/comedians/godfrey/",
+      "wpImageMediaId": 2424,
+      "legacy_slugs": [],
+      "shows": [
+        {
+          "date": "2027-01-15",
+          "venue": "Houston Improv",
+          "time": "7:30 PM",
+          "name": "Godfrey",
+          "ticket_url": "https://www.ticketweb.com/event/godfrey-houston-improv-tickets/15103703?REFERRAL_ID=tmfeed",
+          "event_id": "f49ad48e47089562",
+          "image_url": "https://s1.ticketm.net/dam/a/5cc/4c227195-7b94-4072-b9f5-9d3e9d1535cc_SOURCE"
+        },
+        {
+          "date": "2027-01-16",
+          "venue": "Houston Improv",
+          "time": "7:00 PM",
+          "name": "Godfrey",
+          "ticket_url": "https://www.ticketweb.com/event/godfrey-houston-improv-tickets/15103743?REFERRAL_ID=tmfeed",
+          "event_id": "d0dd3db70e3a3988",
+          "image_url": "https://s1.ticketm.net/dam/a/5cc/4c227195-7b94-4072-b9f5-9d3e9d1535cc_SOURCE"
+        },
+        {
+          "date": "2027-01-17",
+          "venue": "Houston Improv",
+          "time": "7:30 PM",
+          "name": "Godfrey",
+          "ticket_url": "https://www.ticketweb.com/event/godfrey-houston-improv-tickets/15103733?REFERRAL_ID=tmfeed",
+          "event_id": "2fefab673305bf4d",
+          "image_url": "https://s1.ticketm.net/dam/a/5cc/4c227195-7b94-4072-b9f5-9d3e9d1535cc_SOURCE"
+        }
+      ],
+      "archived_at": null,
+      "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/12/godfrey-houston.jpg"
+    },
+    {
+      "slug": "ify-nwadiwe",
+      "name": "Ify Nwadiwe",
+      "match": [
+        "ify nwadiwe"
+      ],
+      "status": "live",
+      "created_at": "2026-12-21T22:41:37.712Z",
+      "profile_written_at": "2026-12-21T22:42:45.153Z",
+      "profile_html": "<p>Los Angeles native Ify Nwadiwe began taking classes at Upright Citizens Brigade in 2012. His comedy covers pop culture, video games, tabletop games, parenting, politics, and Nigerian-American identity. In a <a href=\"https://tollbit.forbes.com/sites/goldiechan/2022/10/11/growing-a-deeply-funny-brand-with-ify-nwadiwe/\">2022 Forbes interview</a>, he described his personal brand: “Raw is what I would call it, horny is what others may.”</p>\n\n<p>His 2017 digital album, <a href=\"https://comedydynamics.bandcamp.com/album/the-community-college-dropout\"><em>The Community College Dropout</em></a>, includes “Ifechukwude Is My Name,” “Video Games or Vidya Games,” and “Becoming a Dad.”</p>\n\n<p>His screen work includes <em>Key &amp; Peele</em>, <em>Workaholics</em>, and NBC’s <em>Grand Crew</em>, where he also wrote. In 2024, he began hosting Dropout’s pop-culture game show <em>Um, Actually</em>. He has also appeared as a player on <em>Dimension 20</em>, a contestant on <em>Game Changer</em>, and on <em>Feeling Seen</em>, <em>One Bad Mother</em>, and <em>Go Fact Yourself</em>.</p>\n\n<p>Nwadiwe regularly performs improv with The Big Team at UCB in Los Angeles.</p>",
+      "research_json": "{\n  \"full_name\": \"Ifechukwude Nwadiwe\",\n  \"hometown\": \"Los Angeles, California\",\n  \"career_start_year\": 2012,\n  \"specials\": [],\n  \"podcast_appearances\": [\n    {\n      \"show\": \"Feeling Seen\",\n      \"year_approx\": 2021\n    },\n    {\n      \"show\": \"One Bad Mother\",\n      \"year_approx\": 2022\n    },\n    {\n      \"show\": \"Go Fact Yourself\",\n      \"year_approx\": 2024\n    },\n    {\n      \"show\": \"Staying Alive with Jon Gabrus & Adam Pally\",\n      \"year_approx\": 2026\n    },\n    {\n      \"show\": \"Establishing Pod\",\n      \"year_approx\": 2026\n    }\n  ],\n  \"tv_appearances\": [\n    {\n      \"show\": \"Key & Peele\",\n      \"context\": \"Guest actor; credited as appearing in the Comedy Central sketch series.\"\n    },\n    {\n      \"show\": \"Workaholics\",\n      \"context\": \"Actor appearance listed in his official biography.\"\n    },\n    {\n      \"show\": \"Grand Crew\",\n      \"context\": \"Appeared on the NBC comedy and also wrote for the series.\"\n    },\n    {\n      \"show\": \"Um, Actually\",\n      \"context\": \"Host of Dropout's pop-culture game show beginning in 2024.\"\n    },\n    {\n      \"show\": \"Dimension 20\",\n      \"context\": \"Dropout cast member and player on the actual-play series.\"\n    },\n    {\n      \"show\": \"Game Changer\",\n      \"context\": \"Dropout cast member and contestant.\"\n    }\n  ],\n  \"comedy_style\": {\n    \"tone\": \"Raw, radically authentic, and described by the distributor of his debut album as both light-hearted and hard-hitting.\",\n    \"structure\": \"\",\n    \"recurring_themes\": [\n      \"Pop culture\",\n      \"Nerd culture\",\n      \"Video games\",\n      \"Tabletop games\",\n      \"Politics\",\n      \"Parenting\",\n      \"Nigerian-American identity\"\n    ],\n    \"comparable_to\": \"\"\n  },\n  \"live_reputation\": \"He performs stand-up internationally and regularly performs live improv with The Big Team at Upright Citizens Brigade in Los Angeles.\",\n  \"recent_activity_2025_2026\": \"In 2026, Nwadiwe appeared in the horror-anthology feature Grind, which premiered at SXSW, and continued performing live improv at UCB. His official site also lists his writing work on Twisted Metal, Grand Crew, Tigtone, Apex Legends, and Borderlands 4.\",\n  \"recent_hook\": {\n    \"summary\": \"On December 15, 2026, Good Games Morley announced Nwadiwe and Emily Louise as guest replacements on an episode of Establishing Pod focused on podcasting, Magic: The Gathering hot takes, and local-game-store Reddit stories.\",\n    \"quote\": \"Aaron is replaced by not one, but TWO special guests: Ify Nwadiwe and Emily Louise!\",\n    \"source_publication\": \"Good Games Morley on Patreon\",\n    \"source_url\": \"https://www.patreon.com/GoodGamesMorley/posts/establishing-pod-178293939\",\n    \"date\": \"2026-12-15\"\n  },\n  \"instagram_handle\": \"@ifynwadiwe\",\n  \"notable_bits_or_quotes\": [\n    {\n      \"quote\": \"Raw is what I would call it, horny is what others may.\",\n      \"context\": \"Nwadiwe describing his personal brand in a 2022 Forbes interview.\"\n    },\n    {\n      \"title\": \"Ifechukwude Is My Name\",\n      \"context\": \"Track from his 2017 Comedy Dynamics stand-up album The Community College Dropout.\"\n    },\n    {\n      \"title\": \"Video Games or Vidya Games\",\n      \"context\": \"Track from his 2017 Comedy Dynamics stand-up album The Community College Dropout.\"\n    },\n    {\n      \"title\": \"Becoming a Dad\",\n      \"context\": \"Track from his 2017 Comedy Dynamics stand-up album The Community College Dropout.\"\n    }\n  ],\n  \"unverifiable_claims_to_avoid\": [\n    \"That Um, Actually was cancelled after 11 seasons in December 2026. This claim appeared in a low-quality recent article and was not independently verified through Dropout or another authoritative source.\",\n    \"That The Community College Dropout was a filmed stand-up special. Verified distributor pages identify it as a 2017 digital comedy album, not a television or streaming special.\"\n  ],\n  \"background_story\": \"Nwadiwe is a Los Angeles native who began taking classes at Upright Citizens Brigade in Los Angeles in 2012. In a Forbes interview, he said he initially tried to pursue a safer career path favored by his Nigerian immigrant father, then returned to acting after auditioning for a community-theater production. He subsequently focused on improv and comedy, which led to television work.\",\n  \"source_urls\": [\n    {\n      \"label\": \"Wikipedia\",\n      \"url\": \"https://en.wikipedia.org/wiki/Ify_Nwadiwe\"\n    },\n    {\n      \"label\": \"Official website\",\n      \"url\": \"https://www.ifycomedy.com/\"\n    },\n    {\n      \"label\": \"Comedy Dynamics album page\",\n      \"url\": \"https://comedydynamics.bandcamp.com/album/the-community-college-dropout\"\n    },\n    {\n      \"label\": \"Forbes interview\",\n      \"url\": \"https://tollbit.forbes.com/sites/goldiechan/2022/10/11/growing-a-deeply-funny-brand-with-ify-nwadiwe/\"\n    },\n    {\n      \"label\": \"Upright Citizens Brigade profile\",\n      \"url\": \"https://ucbcomedy.com/people/ify-nwadiwe/\"\n    },\n    {\n      \"label\": \"Recent Establishing Pod announcement\",\n      \"url\": \"https://www.patreon.com/GoodGamesMorley/posts/establishing-pod-178293939\"\n    }\n  ]\n}",
+      "sameAs": [
+        "https://en.wikipedia.org/wiki/Ify_Nwadiwe",
+        "https://www.instagram.com/ifynwadiwe/"
+      ],
+      "instagramHandle": "@ifynwadiwe",
+      "imageUrl": "https://www.theriothtx.com/img/events/IFY-3-685206f6-large-thumb.jpg",
+      "wpPageId": 2416,
+      "wpLink": "https://comedyhouston.com/comedians/ify-nwadiwe/",
+      "wpImageMediaId": 2415,
+      "legacy_slugs": [],
+      "shows": [
+        {
+          "date": "2027-01-13",
+          "venue": "The Riot Comedy Club",
+          "time": "7:00 PM",
+          "name": "Ify Nwadiwe (Comedy Central) Headlines The Riot Comedy Club",
+          "ticket_url": "https://www.theriothtx.com/events/ify-nwadiwe-comedy-central-headlines-the-riot-comedy-club",
+          "event_id": "61220d830470c20b",
+          "image_url": "https://www.theriothtx.com/img/events/IFY-3-685206f6-large-thumb.jpg"
+        }
+      ],
+      "archived_at": null,
+      "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/12/ify-nwadiwe-houston.jpg"
+    },
+    {
       "slug": "ismo",
       "name": "ISMO",
       "match": [
@@ -959,6 +1128,59 @@
       ],
       "archived_at": null,
       "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/12/jaime-garcia-houston.png"
+    },
+    {
+      "slug": "janeane-garofalo",
+      "name": "Janeane Garofalo",
+      "match": [
+        "janeane garofalo"
+      ],
+      "status": "live",
+      "created_at": "2026-12-21T22:42:55.686Z",
+      "profile_written_at": "2026-12-21T22:44:15.618Z",
+      "profile_html": "<p>In December 2026, Hulu added <a href=\"https://www.disneyplus.com/browse/entity-27dff07e-16b9-45f0-b8c1-ffc4155f2a6d\">Janeane Garofalo: With Further Ado</a>, a 58-minute stand-up special about aging and the irritations of cashless payments, smart watches, and emojis.</p>\n\n<p>Janeane Garofalo was doing stand-up by 1985, after spending most of her life in Madison, New Jersey, and later living in Houston. Her television credits include <em>The Ben Stiller Show</em>, <em>Saturday Night Live</em> during the 1994, 95 season, and Paula on <em>The Larry Sanders Show</em>, which earned her two Primetime Emmy Award nominations. She later played campaign adviser Louise Thornton on <em>The West Wing</em> and Janis Gold on <em>24</em>.</p>\n\n<p>Her sets wander, with handwritten notes occasionally directing traffic. The tone is dry, conversational, and willing to linger on technology, politics, and self-deprecation: “I cringe myself to sleep every night.” Earlier specials include the 1995 <em>HBO Comedy Half-Hour</em>, 2010’s <a href=\"https://www.netflix.com/title/70141839\"><em>If You Will: Live in Seattle</em></a>, and 2016’s <em>If I May</em>.</p>\n\n<p>A February 2026 <em>Santa Barbara Independent</em> review called her “the master of the filibuster.”</p>",
+      "research_json": "{\n  \"full_name\": \"Janeane Marie Garofalo\",\n  \"hometown\": \"Madison, New Jersey (Garofalo said the majority of her life was spent there; she was born in Newton, New Jersey).\",\n  \"career_start_year\": 1985,\n  \"specials\": [\n    {\n      \"title\": \"HBO Comedy Half-Hour: Janeane Garofalo\",\n      \"platform\": \"HBO\",\n      \"year\": 1995\n    },\n    {\n      \"title\": \"Janeane Garofalo: If You Will: Live in Seattle\",\n      \"platform\": \"Epix\",\n      \"year\": 2010\n    },\n    {\n      \"title\": \"Janeane Garofalo: If I May\",\n      \"platform\": \"Digital\",\n      \"year\": 2016\n    },\n    {\n      \"title\": \"Janeane Garofalo: With Further Ado\",\n      \"platform\": \"Hulu\",\n      \"year\": 2026\n    }\n  ],\n  \"podcast_appearances\": [\n    {\n      \"show\": \"The JV Club with Janet Varney\",\n      \"year_approx\": 2025\n    },\n    {\n      \"show\": \"The Stand Comedy Club presents: 10 For 10 Podcast\",\n      \"year_approx\": 2026\n    },\n    {\n      \"show\": \"Senses Working Overtime with David Cross\",\n      \"year_approx\": 2024\n    }\n  ],\n  \"tv_appearances\": [\n    {\n      \"show\": \"The Ben Stiller Show\",\n      \"context\": \"Cast member.\"\n    },\n    {\n      \"show\": \"The Larry Sanders Show\",\n      \"context\": \"Played Paula; her work on the series earned two Primetime Emmy Award nominations.\"\n    },\n    {\n      \"show\": \"Saturday Night Live\",\n      \"context\": \"Cast member during the 1994–95 season.\"\n    },\n    {\n      \"show\": \"The West Wing\",\n      \"context\": \"Played campaign adviser Louise Thornton during the 2005–06 season.\"\n    },\n    {\n      \"show\": \"24\",\n      \"context\": \"Played Janis Gold.\"\n    },\n    {\n      \"show\": \"Wet Hot American Summer: First Day of Camp\",\n      \"context\": \"Appeared as Beth.\"\n    }\n  ],\n  \"comedy_style\": {\n    \"tone\": \"Dry, witty, irreverent, self-deprecating, and conversational.\",\n    \"structure\": \"Tangent-driven and semi-stream-of-consciousness; she has discussed bringing handwritten notes onstage.\",\n    \"recurring_themes\": [\n      \"Aging and difficulty adapting to contemporary life\",\n      \"Technology and digital culture\",\n      \"Politics and social commentary\",\n      \"Everyday personal observations\",\n      \"Self-deprecation\"\n    ],\n    \"comparable_to\": null\n  },\n  \"live_reputation\": \"A February 2026 Santa Barbara Independent review described her as balancing rambling storytelling with alternative comedy, called her “the master of the filibuster,” and said her self-deprecating, semi-stream-of-consciousness observations remained effective.\",\n  \"recent_activity_2025_2026\": \"Garofalo released the 58-minute stand-up special Janeane Garofalo: With Further Ado on Hulu on December 4, 2026. She also appeared on The JV Club with Janet Varney in February 2025 and The Stand Comedy Club presents: 10 For 10 Podcast in April 2026.\",\n  \"recent_hook\": {\n    \"summary\": \"Garofalo's newest stand-up special, Janeane Garofalo: With Further Ado, was added to Hulu on December 4, 2026. The official description centers on aging and her resistance to newer conveniences such as cashless payments, smart watches, and emojis.\",\n    \"quote\": \"With Further Ado is as funny and on point as you would expect from this comedy great.\",\n    \"source_publication\": \"Disney+\",\n    \"source_url\": \"https://www.disneyplus.com/browse/entity-27dff07e-16b9-45f0-b8c1-ffc4155f2a6d\",\n    \"date\": \"2026-12-04\"\n  },\n  \"instagram_handle\": null,\n  \"notable_bits_or_quotes\": [\n    \"“I cringe myself to sleep every night.”\",\n    \"“It’s lovely here. Even your adult store is tasteful.”\",\n    \"“our apartment looks like two junkies in a Montessori School”\"\n  ],\n  \"unverifiable_claims_to_avoid\": [\n    \"Do not conflate the 2010 Epix special Janeane Garofalo: If You Will: Live in Seattle with the 2016 special Janeane Garofalo: If I May; an online biographical summary incorrectly mixes the two titles, venue, and release details.\",\n    \"Do not identify Ben Stiller as Garofalo's partner based on entertainment-profile metadata; that claim was not independently verified in the reviewed sources.\",\n    \"Do not assign Garofalo an Instagram handle; a 2026 podcast description states that she does not use social media, and no verified official Instagram account was found.\"\n  ],\n  \"background_story\": \"Garofalo was born in Newton, New Jersey, in 1964. She said she lived briefly in Sparta, New Jersey, then in Orwigsburg, Pennsylvania, spent most of her life in Madison, New Jersey, and also lived in Houston. She attended Providence College. IMDb's biography states that she was doing stand-up by 1985. Her national television work included The Ben Stiller Show, The Larry Sanders Show, and Saturday Night Live; she later built a film and television career alongside continued stand-up.\",\n  \"source_urls\": [\n    {\n      \"label\": \"Wikipedia\",\n      \"url\": \"https://en.wikipedia.org/wiki/Janeane_Garofalo\"\n    },\n    {\n      \"label\": \"Hulu Press — December 2026 schedule\",\n      \"url\": \"https://press.hulu.com/schedule/december-2026/\"\n    },\n    {\n      \"label\": \"Disney+ — Janeane Garofalo: With Further Ado\",\n      \"url\": \"https://www.disneyplus.com/browse/entity-27dff07e-16b9-45f0-b8c1-ffc4155f2a6d\"\n    },\n    {\n      \"label\": \"Netflix — Janeane Garofalo: If You Will: Live in Seattle\",\n      \"url\": \"https://www.netflix.com/title/70141839\"\n    },\n    {\n      \"label\": \"Roundabout Theatre Company interview\",\n      \"url\": \"https://res.cloudinary.com/roundabout-theatre-company/image/upload/v1545236580/PDFs-and-FORMS/UPSTAGE/MarvinsRoom_UpstageGuide_WEB.pdf#page=8\"\n    },\n    {\n      \"label\": \"The JV Club with Janet Varney — Apple Podcasts\",\n      \"url\": \"https://podcasts.apple.com/gb/podcast/rerun-janeane-garofalo/id507523105?i=1000689572036\"\n    }\n  ]\n}",
+      "sameAs": [
+        "https://en.wikipedia.org/wiki/Janeane_Garofalo",
+        "https://www.netflix.com/title/70141839"
+      ],
+      "instagramHandle": "",
+      "imageUrl": "https://s1.ticketm.net/dam/a/788/2d7a4e0b-fad8-484e-a401-179db63b0788_SOURCE",
+      "wpPageId": 2419,
+      "wpLink": "https://comedyhouston.com/comedians/janeane-garofalo/",
+      "wpImageMediaId": 2418,
+      "legacy_slugs": [],
+      "shows": [
+        {
+          "date": "2027-01-15",
+          "venue": "Punch Line Houston",
+          "time": "7:00 PM",
+          "name": "Janeane Garofalo",
+          "ticket_url": "https://www.ticketmaster.com/janeane-garofalo-houston-texas-01-15-2027/event/3A0064D4250CD7C9",
+          "event_id": "17535560fff62c56",
+          "image_url": "https://s1.ticketm.net/dam/a/788/2d7a4e0b-fad8-484e-a401-179db63b0788_SOURCE"
+        },
+        {
+          "date": "2027-01-16",
+          "venue": "Punch Line Houston",
+          "time": "7:00 PM",
+          "name": "Janeane Garofalo",
+          "ticket_url": "https://www.ticketmaster.com/janeane-garofalo-houston-texas-01-16-2027/event/3A0064D42513D7D9",
+          "event_id": "2151ad903f0ee0f4",
+          "image_url": "https://s1.ticketm.net/dam/a/788/2d7a4e0b-fad8-484e-a401-179db63b0788_SOURCE"
+        },
+        {
+          "date": "2027-01-17",
+          "venue": "Punch Line Houston",
+          "time": "7:00 PM",
+          "name": "Janeane Garofalo",
+          "ticket_url": "https://www.ticketmaster.com/janeane-garofalo-houston-texas-01-17-2027/event/3A0064D4251BD7E5",
+          "event_id": "3ebe4c7ef7ba376b",
+          "image_url": "https://s1.ticketm.net/dam/a/788/2d7a4e0b-fad8-484e-a401-179db63b0788_SOURCE"
+        }
+      ],
+      "archived_at": null,
+      "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/12/janeane-garofalo-houston.jpg"
     },
     {
       "slug": "jeremy-alder",

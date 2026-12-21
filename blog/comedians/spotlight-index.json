@@ -1,9 +1,10 @@
 {
-  "generated_at": "2026-12-20T17:53:24.699Z",
+  "generated_at": "2026-12-21T22:47:30.603Z",
   "source_manifests": [
     "manifest-2026-12-21.json",
     "manifest-2026-12-28.json",
-    "manifest-2027-01-04.json"
+    "manifest-2027-01-04.json",
+    "manifest-2027-01-11.json"
   ],
   "posts": [
     {
@@ -88,6 +89,41 @@
       "comedianName": "Luke Severeid",
       "slug": "luke-severeid-punch-line-houston-2027-01-08",
       "wpLink": "https://comedyhouston.com/comedians/luke-severeid/",
+      "venue": "Punch Line Houston"
+    },
+    {
+      "date": "2027-01-12",
+      "comedianName": "Don McMillan",
+      "slug": "don-mcmillan-houston-improv-2027-01-12",
+      "wpLink": "https://comedyhouston.com/comedians/don-mcmillan/",
+      "venue": "Houston Improv"
+    },
+    {
+      "date": "2027-01-13",
+      "comedianName": "Ify Nwadiwe",
+      "slug": "ify-nwadiwe-the-riot-comedy-club-2027-01-13",
+      "wpLink": "https://comedyhouston.com/comedians/ify-nwadiwe/",
+      "venue": "The Riot Comedy Club"
+    },
+    {
+      "date": "2027-01-15",
+      "comedianName": "Andy Haynes",
+      "slug": "andy-haynes-the-riot-comedy-club-2027-01-15",
+      "wpLink": "https://comedyhouston.com/comedians/andy-haynes/",
+      "venue": "The Riot Comedy Club"
+    },
+    {
+      "date": "2027-01-15",
+      "comedianName": "Godfrey",
+      "slug": "godfrey-houston-improv-2027-01-15",
+      "wpLink": "https://comedyhouston.com/comedians/godfrey/",
+      "venue": "Houston Improv"
+    },
+    {
+      "date": "2027-01-15",
+      "comedianName": "Janeane Garofalo",
+      "slug": "janeane-garofalo-punch-line-houston-2027-01-15",
+      "wpLink": "https://comedyhouston.com/comedians/janeane-garofalo/",
       "venue": "Punch Line Houston"
     }
   ]
