@@ -866,9 +866,10 @@
       "date": "2027-02-26",
       "posted_at": "2026-12-18T20:00:51.546Z",
       "mode": "image",
-      "ig_media_id": "18349559752287059",
-      "ig_story_id": "18138396910756949",
-      "fb_post_id": "1496678075890266"
+      "ig_media_id": null,
+      "ig_story_id": null,
+      "fb_post_id": null,
+      "pruned_at": "2026-12-21T22:45:05.493Z"
     },
     {
       "id": "e7a9a195ba7ffb02",
@@ -893,6 +894,18 @@
       "ig_media_id": "18004190421044148",
       "ig_story_id": "18626856253067646",
       "fb_post_id": "1498672685690805"
+    },
+    {
+      "id": "740e2c5ea74f5d13",
+      "name": "Lace Larrabee (America's Got Talent, Sirius XM) Headlines The Riot Comedy Club",
+      "performer_name": "Lace Larrabee",
+      "venue": "The Riot Comedy Club",
+      "date": "2027-01-08",
+      "posted_at": "2026-12-21T22:44:29.658Z",
+      "mode": "image",
+      "ig_media_id": "18043951802650417",
+      "ig_story_id": "18138083545783612",
+      "fb_post_id": "1499764148914992"
     }
   ],
   "skipped": [
