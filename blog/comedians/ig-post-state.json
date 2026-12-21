@@ -1,53 +1,17 @@
 {
   "posted": [
     {
-      "slug": "chloe-radcliffe-punch-line-houston-2026-12-16",
-      "comedianName": "Chloe Radcliffe",
-      "igFeedMediaId": "18663425017051644",
-      "igStoryMediaId": "18148498642592587",
-      "fbFeedPostId": "1492066133018127",
-      "fbStoryPostId": "2256226065007366",
-      "postedAt": "2026-12-14T10:04:38.515Z"
-    },
-    {
-      "slug": "kevonstage-house-of-blues-houston-2026-12-17",
-      "comedianName": "KevOnStage",
-      "igFeedMediaId": "18511816333096979",
-      "igStoryMediaId": "17948743122383432",
-      "fbFeedPostId": "1493037146254359",
-      "fbStoryPostId": "29810103191952688",
-      "postedAt": "2026-12-15T07:50:12.503Z"
-    },
-    {
-      "slug": "gabby-bryan-punch-line-houston-2026-12-17",
-      "comedianName": "Gabby Bryan",
-      "igFeedMediaId": "18196628524409282",
-      "igStoryMediaId": "18125692699745156",
-      "fbFeedPostId": "1493980136160060",
-      "fbStoryPostId": "4455660867986936",
-      "postedAt": "2026-12-16T04:49:09.632Z"
-    },
-    {
-      "slug": "deray-davis-houston-improv-2026-12-17",
-      "comedianName": "DeRay Davis",
-      "igFeedMediaId": "18122768828328702",
-      "igStoryMediaId": "18164483455578205",
-      "fbFeedPostId": "1494662709425136",
-      "fbStoryPostId": "2180672179206968",
-      "postedAt": "2026-12-16T19:59:52.489Z"
-    },
-    {
-      "slug": "sophie-buddle-the-riot-comedy-club-2026-12-18",
-      "comedianName": "Sophie Buddle",
-      "igFeedMediaId": "17987615001137654",
-      "igStoryMediaId": "17913075399334360",
-      "fbFeedPostId": "1494911732733567",
-      "fbStoryPostId": "1804074657558355",
-      "postedAt": "2026-12-17T02:37:28.331Z"
+      "slug": "lemaire-lee-punch-line-houston-2026-12-23",
+      "comedianName": "LeMaire Lee",
+      "igFeedMediaId": "18679882528002431",
+      "igStoryMediaId": "18133330597881615",
+      "fbFeedPostId": "1499299642294776",
+      "fbStoryPostId": "1973374107356975",
+      "postedAt": "2026-12-21T12:07:35.817Z"
     }
   ],
-  "week_range": "December 14 – December 20, 2026",
-  "manifest_version": 1795486971205,
+  "week_range": "December 21 – December 27, 2026",
+  "manifest_version": 1796104412102,
   "cleanup_queue": [
     {
       "slug": "gabby-bryan-punch-line-houston-2026-12-17",
@@ -75,6 +39,15 @@
       "fbFeedPostId": "1494911732733567",
       "fbStoryPostId": "1804074657558355",
       "postedAt": "2026-12-17T02:37:28.331Z"
+    },
+    {
+      "slug": "lemaire-lee-punch-line-houston-2026-12-23",
+      "comedianName": "LeMaire Lee",
+      "igFeedMediaId": "18679882528002431",
+      "igStoryMediaId": "18133330597881615",
+      "fbFeedPostId": "1499299642294776",
+      "fbStoryPostId": "1973374107356975",
+      "postedAt": "2026-12-21T12:07:35.817Z"
     }
   ]
 }
