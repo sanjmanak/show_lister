@@ -23,15 +23,6 @@
   "manifest_version": 1796104412102,
   "cleanup_queue": [
     {
-      "slug": "sophie-buddle-the-riot-comedy-club-2026-12-18",
-      "comedianName": "Sophie Buddle",
-      "igFeedMediaId": "17987615001137654",
-      "igStoryMediaId": "17913075399334360",
-      "fbFeedPostId": "1494911732733567",
-      "fbStoryPostId": "1804074657558355",
-      "postedAt": "2026-12-17T02:37:28.331Z"
-    },
-    {
       "slug": "lemaire-lee-punch-line-houston-2026-12-23",
       "comedianName": "LeMaire Lee",
       "igFeedMediaId": "18679882528002431",
