@@ -3846,6 +3846,14 @@
       "model": "gpt-5.6-luna",
       "taxonomy": 2,
       "classified_at": "2026-12-21"
+    },
+    "caliente comedy": {
+      "tags": [
+        "en-espanol"
+      ],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-22"
     }
   }
 }
