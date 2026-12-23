@@ -1,7 +1,7 @@
 {
   "pages": {
     "https://www.theriothtx.com/events/the-riot-presents-wednesday-night-standup-comedy-showcase-hump-day-34": {
-      "lastmod": "2026-12-20T06:42:00-06:00",
+      "lastmod": "2026-12-23T01:03:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -9417,46 +9417,6 @@
         "performer": []
       }
     },
-    "https://www.riotconroe.com/events/riot-comedy-club-presents-saturday-night-early-standup-comedy-in-conroe-2027-02-06190000": {
-      "lastmod": "2026-11-24T10:36:00-06:00",
-      "node": {
-        "@context": "https://schema.org",
-        "@type": "ComedyEvent",
-        "name": "Riot Comedy Club presents Saturday Night Early Standup Comedy in Conroe!",
-        "startDate": "2027-02-06T19:00:00-06:00",
-        "location": {
-          "@type": "Place",
-          "name": "The Riot Conroe",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "219 Simonton Street",
-            "addressLocality": "Conroe",
-            "postalCode": "77301",
-            "addressRegion": "TX",
-            "addressCountry": "US"
-          }
-        },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.riotconroe.com/events/riot-comedy-club-presents-saturday-night-early-standup-comedy-in-conroe-2027-02-06190000",
-          "priceCurrency": "USD",
-          "price": "36.00",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-11-24T10:36:41-06:00"
-        },
-        "url": "https://www.riotconroe.com/events/riot-comedy-club-presents-saturday-night-early-standup-comedy-in-conroe-2027-02-06190000",
-        "image": "/img/shows/conroe-saturay-d8160b82-large-thumb.jpg",
-        "description": "Don’t miss your chance to catch the best live standup in Downtown Conroe at the city’s newest comedy hotspot! Featuring some of the funniest comedians from across Texas and the country.&nbsp;Welcome to Riot Comedy Conroe - Your New Weekend Destination for Laughter!Get ready for an unforgettable night of standup at GuadalaHARRY’s Bar &amp; Grill, where Riot Comedy brings top-tier comedians, delicious food, cold drinks, and a vibrant atmosphere to the heart of Downtown Conroe. Enjoy a relaxed, energetic setting perfect for comedy fans, couples, groups, and anyone looking for a great night out.---Our Comedy Showcases feature&nbsp;4-5 of the funniest comedians from Houston, Conroe, and across Texas, plus surprise drop-ins from national touring acts. You never know who might jump on stage, but you can count on big laughs all night long.Whether you're planning a date night, meeting up with friends, or discovering a new spot in Downtown Conroe, this is the place to be. Come early for food and drinks at GuadalaHARRY’s and stay late for the full Riot Comedy experience.Come for the comedy, stay for the night. ✨---ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.",
-        "organizer": {
-          "@type": "Organization",
-          "name": "The Riot Conroe",
-          "url": "https://www.riotconroe.com"
-        },
-        "performer": []
-      }
-    },
     "https://www.riotconroe.com/events/riot-comedy-club-presents-saturday-night-standup-comedy-in-conroe-2027-02-06210000": {
       "lastmod": "2026-11-24T10:37:00-06:00",
       "node": {
@@ -9689,46 +9649,6 @@
         "url": "https://www.riotconroe.com/events/the-riot-comedy-club-presents-thursday-night-standup-comedy-show-live-in-conroe-2027-02-18200000",
         "image": "/img/shows/Showcase-Templates-24-31200d5d-large-thumb.png",
         "description": "Don’t miss your chance to catch the best live standup in Downtown Conroe at the city’s newest comedy hotspot! Featuring some of the funniest comedians from across Texas and the country.Welcome to Riot Comedy Conroe - Your New Weekend Destination for Laughter!Get ready for an unforgettable night of standup at GuadalaHARRY’s Bar &amp; Grill, where Riot Comedy brings top-tier comedians, delicious food, cold drinks, and a vibrant atmosphere to the heart of Downtown Conroe. Enjoy a relaxed, energetic setting perfect for comedy fans, couples, groups, and anyone looking for a great night out.---Our Comedy Showcases feature 4-5 of the funniest comedians from Houston, Conroe, and across Texas, plus surprise drop-ins from national touring acts. You never know who might jump on stage, but you can count on big laughs all night long.Whether you're planning a date night, meeting up with friends, or discovering a new spot in Downtown Conroe, this is the place to be. Come early for food and drinks at GuadalaHARRY’s and stay late for the full Riot Comedy experience.Come for the comedy, stay for the night.✨---ALL SHOWS ARE AGES 21 &amp; UP. TWO(2) DRINK MINIMUM INCLUSIVE OF NON-ALCOHOLIC DRINKS",
-        "organizer": {
-          "@type": "Organization",
-          "name": "The Riot Conroe",
-          "url": "https://www.riotconroe.com"
-        },
-        "performer": []
-      }
-    },
-    "https://www.riotconroe.com/events/riot-comedy-club-presents-friday-night-standup-comedy-in-conroe-2027-02-19193000": {
-      "lastmod": "2026-11-24T10:44:00-06:00",
-      "node": {
-        "@context": "https://schema.org",
-        "@type": "ComedyEvent",
-        "name": "Riot Comedy Club presents Friday Night Standup Comedy in Conroe!",
-        "startDate": "2027-02-19T19:00:00-06:00",
-        "location": {
-          "@type": "Place",
-          "name": "The Riot Conroe",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "219 Simonton Street",
-            "addressLocality": "Conroe",
-            "postalCode": "77301",
-            "addressRegion": "TX",
-            "addressCountry": "US"
-          }
-        },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.riotconroe.com/events/riot-comedy-club-presents-friday-night-standup-comedy-in-conroe-2027-02-19193000",
-          "priceCurrency": "USD",
-          "price": "12.00",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-11-24T10:35:41-06:00"
-        },
-        "url": "https://www.riotconroe.com/events/riot-comedy-club-presents-friday-night-standup-comedy-in-conroe-2027-02-19193000",
-        "image": "/img/shows/friday-conroe-bece0abe-large-thumb.jpg",
-        "description": "Welcome to Riot Comedy Conroe - Your New Weekend Destination for Laughter!Get ready for an unforgettable night of standup at GuadalaHARRY&rsquo;s Bar &amp; Grill, where Riot Comedy brings top-tier comedians, delicious food, cold drinks, and a vibrant atmosphere to the heart of Downtown Conroe. Enjoy a relaxed, energetic setting perfect for comedy fans, couples, groups, and anyone looking for a great night out.---Our Comedy Showcases feature 4-5 of the funniest comedians from Houston, Conroe, and across Texas, plus surprise drop-ins from national touring acts. You never know who might jump on stage, but you can count on big laughs all night long.Whether you&#39;re planning a date night, meeting up with friends, or discovering a new spot in Downtown Conroe, this is the place to be. Come early for food and drinks at GuadalaHARRY&rsquo;s and stay late for the full Riot Comedy experience.Come for the comedy, stay for the night. ????✨---ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.",
         "organizer": {
           "@type": "Organization",
           "name": "The Riot Conroe",
@@ -12226,7 +12146,7 @@
       }
     },
     "https://www.riotconroe.com/events/comedian-john-wesling-nbc-comedy-central-live-in-conroe": {
-      "lastmod": "2026-12-22T04:35:00-06:00",
+      "lastmod": "2026-12-23T12:30:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -12234,13 +12154,13 @@
         "startDate": "2027-01-08T19:30:00-06:00",
         "location": {
           "@type": "Place",
-          "name": "New York Comedy Club",
+          "name": "The Riot Conroe",
           "address": {
             "@type": "PostalAddress",
-            "streetAddress": " 241 East 24th Street",
-            "addressLocality": "New York",
-            "postalCode": "10010",
-            "addressRegion": "NY",
+            "streetAddress": "219 Simonton Street",
+            "addressLocality": "Conroe",
+            "postalCode": "77301",
+            "addressRegion": "TX",
             "addressCountry": "US"
           }
         },
@@ -12401,6 +12321,96 @@
           {
             "@type": "Person",
             "name": "Adam Hunter"
+          }
+        ]
+      }
+    },
+    "https://www.riotconroe.com/events/comedian-alan-adams-live-in-conroe": {
+      "lastmod": "2026-12-23T12:27:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Comedian Alan Adams Live in Conroe",
+        "startDate": "2027-02-06T19:00:00-06:00",
+        "location": {
+          "@type": "Place",
+          "name": "The Riot Conroe",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "219 Simonton Street",
+            "addressLocality": "Conroe",
+            "postalCode": "77301",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.riotconroe.com/events/comedian-alan-adams-live-in-conroe",
+          "priceCurrency": "USD",
+          "price": "25.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2026-12-23T12:26:38-06:00"
+        },
+        "url": "https://www.riotconroe.com/events/comedian-alan-adams-live-in-conroe",
+        "image": "/img/events/IMG-6835-773e076f-large-thumb.jpg",
+        "description": "Riot Comedy Conroe Presents Comedian Alan Adams Live in ConroeDon&rsquo;t miss your chance to catch the best live standup in Downtown Conroe at the city&rsquo;s newest comedy hotspot! Featuring some of the funniest comedians from across Texas and the country.Welcome to Riot Comedy Conroe - Your New Weekend Destination for Laughter!Get ready for an unforgettable night of standup at GuadalaHARRY&rsquo;s Bar &amp; Grill, where Riot Comedy brings top-tier comedians, delicious food, cold drinks, and a vibrant atmosphere to the heart of Downtown Conroe. Enjoy a relaxed, energetic setting perfect for comedy fans, couples, groups, and anyone looking for a great night out.Alan Adams is the world&#39;s most sarcastic and stone-faced killer of comedy. His scathing and witty outlook is a breath of fresh air in comedy that will have you howling with laughter. Alan has growing Instagram and TikTok channels where he provides viral comedic relationship advice.---You never know who might jump on stage, but you can count on big laughs all night long.Whether you&#39;re planning a date night, meeting up with friends, or discovering a new spot in Downtown Conroe, this is the place to be. Come early for food and drinks at GuadalaHARRY&rsquo;s and stay late for the full Riot Comedy experience.Come for the comedy, stay for the night✨---ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Conroe",
+          "url": "https://www.riotconroe.com"
+        },
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Alan Adams"
+          }
+        ]
+      }
+    },
+    "https://www.riotconroe.com/events/comedian-barry-laminack-nbc-comedy-central-live-in-conroe": {
+      "lastmod": "2026-12-23T12:35:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Comedian Barry Laminack (Dry Bar, ESPN) Live in Conroe",
+        "startDate": "2027-02-19T19:30:00-06:00",
+        "location": {
+          "@type": "Place",
+          "name": "The Riot Conroe",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "219 Simonton Street",
+            "addressLocality": "Conroe",
+            "postalCode": "77301",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.riotconroe.com/events/comedian-barry-laminack-nbc-comedy-central-live-in-conroe",
+          "priceCurrency": "USD",
+          "price": "25.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2026-12-23T12:31:18-06:00"
+        },
+        "url": "https://www.riotconroe.com/events/comedian-barry-laminack-nbc-comedy-central-live-in-conroe",
+        "image": "/img/events/BL-Headshot-News-2-f8730bbf-large-thumb.jpg",
+        "description": "Riot Comedy Conroe Presents Comedian Barry Laminack Live in ConroeDon&rsquo;t miss your chance to catch the best live standup in Downtown Conroe at the city&rsquo;s newest comedy hotspot! Featuring some of the funniest comedians from across Texas and the country.Welcome to Riot Comedy Conroe - Your New Weekend Destination for Laughter!Get ready for an unforgettable night of standup at GuadalaHARRY&rsquo;s Bar &amp; Grill, where Riot Comedy brings top-tier comedians, delicious food, cold drinks, and a vibrant atmosphere to the heart of Downtown Conroe. Enjoy a relaxed, energetic setting perfect for comedy fans, couples, groups, and anyone looking for a great night out.Barry Laminack&rsquo;s comedy hits you like a breath of fresh air&mdash;genuine, energetic, and just the right amount of goofy. With a unique blend of high energy, sharp wit, and an unabashedly honest take on life, Barry has been cracking up audiences from coast to coast. Whether he&rsquo;s sharing hilarious insights on marriage, pop culture, or recounting his wild ride through Hurricane Harvey, Barry leaves no stone unturned and no topic untouched.A regular favorite at clubs across the country, Barry&rsquo;s goofy, relatable style connects with audiences in a way that makes you feel like you&rsquo;re hearing from a friend&mdash;just a much funnier one.Along with touring the nation as a headlining comedian, Barry also hosts the sports and entertainment show &ldquo;Barry On Deck&rdquo; on Twitch. He spent over 7 years on ESPN Radio where he hosted one of the highest-rated sports talk shows in Houston. Barry spent 3 years hosting/producing popular sports content for television on both KPRC (NBC) 2 and CW 39.He&rsquo;s shared the stage with comedy heavyweights like George Wallace, Gilbert Gottfried, John Witherspoon, Damon Wayans, Big Jay Oakerson, Chris Porter, Dusty Slay, and Erik Griffin (among others), and in 2023 Barry released his first comedy special, &ldquo;No Warning,&rdquo; on Dry Bar Comedy which held the #1 spot for over six weeks.Barry Laminack delivers a show packed with laughs and unforgettable moments. Now, it&rsquo;s your turn to see why Barry&rsquo;s comedy is a can&rsquo;t-miss experience.---You never know who might jump on stage, but you can count on big laughs all night long.Whether you&#39;re planning a date night, meeting up with friends, or discovering a new spot in Downtown Conroe, this is the place to be. Come early for food and drinks at GuadalaHARRY&rsquo;s and stay late for the full Riot Comedy experience.Come for the comedy, stay for the night✨---ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Conroe",
+          "url": "https://www.riotconroe.com"
+        },
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Barry Laminack"
           }
         ]
       }

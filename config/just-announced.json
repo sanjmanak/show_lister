@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:44:35.721Z",
+ "updated": "2026-12-23T19:39:24.933Z",
  "announcements": [
   {
    "id": "e436f420d332ecf4",
@@ -1616,6 +1616,70 @@
    "tier": null,
    "notable_reason": "venue excluded",
    "first_seen": "2026-12-23T03:44:35.721Z"
+  },
+  {
+   "id": "fa594c5fb182f2a5",
+   "name": "Comedian Alan Adams Live in Conroe",
+   "venue": "The Riot Comedy Club — Conroe",
+   "date": "2027-02-06",
+   "time": "7:00 PM",
+   "price_min": 25,
+   "price_max": 25,
+   "image_url": "https://www.riotconroe.com/img/events/IMG-6835-773e076f-large-thumb.jpg",
+   "ticket_url": "https://www.riotconroe.com/events/comedian-alan-adams-live-in-conroe",
+   "source": "standuptix",
+   "notable": false,
+   "tier": null,
+   "notable_reason": "venue excluded",
+   "first_seen": "2026-12-23T19:39:24.933Z"
+  },
+  {
+   "id": "9a85d4fe6627e0b1",
+   "name": "Comedian Barry Laminack (Dry Bar, ESPN) Live in Conroe",
+   "venue": "The Riot Comedy Club — Conroe",
+   "date": "2027-02-19",
+   "time": "7:30 PM",
+   "price_min": 25,
+   "price_max": 25,
+   "image_url": "https://www.riotconroe.com/img/events/BL-Headshot-News-2-f8730bbf-large-thumb.jpg",
+   "ticket_url": "https://www.riotconroe.com/events/comedian-barry-laminack-nbc-comedy-central-live-in-conroe",
+   "source": "standuptix",
+   "notable": false,
+   "tier": null,
+   "notable_reason": "venue excluded",
+   "first_seen": "2026-12-23T19:39:24.933Z"
+  },
+  {
+   "id": "69499fe15340ab35",
+   "name": "Tony Pepperoni Live in Houston!",
+   "venue": "The Pink Flamingo Comedy Club",
+   "date": "2027-03-12",
+   "time": "8:00 PM",
+   "price_min": 19.32,
+   "price_max": 117.51,
+   "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200308880%2F2996872667695%2F1%2Foriginal.20261223-125756?auto=format%2Ccompress&q=75&sharp=10&s=31f206ffb0bb5d8b3aa5147b42c68836",
+   "ticket_url": "https://www.eventbrite.com/e/tony-pepperoni-live-in-houston-tickets-2007758827701",
+   "source": "eventbrite",
+   "notable": false,
+   "tier": null,
+   "notable_reason": "small room",
+   "first_seen": "2026-12-23T19:39:24.933Z"
+  },
+  {
+   "id": "3ba65e92ea4ab24e",
+   "name": "Mike Ryan and Friends Live Taping",
+   "venue": "The Pink Flamingo Comedy Club",
+   "date": "2027-03-13",
+   "time": "7:00 PM",
+   "price_min": 13.54,
+   "price_max": 59.75,
+   "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1200309745%2F2996872667695%2F1%2Foriginal.20261223-132558?auto=format%2Ccompress&q=75&sharp=10&s=4040c9ec11df3f422f50329c60515d6e",
+   "ticket_url": "https://www.eventbrite.com/e/mike-ryan-and-friends-live-taping-tickets-2007760594987",
+   "source": "eventbrite",
+   "notable": false,
+   "tier": null,
+   "notable_reason": "small room",
+   "first_seen": "2026-12-23T19:39:24.933Z"
   }
  ]
 }
