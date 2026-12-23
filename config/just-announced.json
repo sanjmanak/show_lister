@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:58:25.926Z",
+ "updated": "2026-12-23T03:44:35.721Z",
  "announcements": [
   {
    "id": "e436f420d332ecf4",
@@ -190,7 +190,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 9d out (min 14)",
+   "notable_reason": "only 8d out (min 14)",
    "first_seen": "2026-12-01T03:55:14.019Z"
   },
   {
@@ -206,7 +206,7 @@
    "source": "standuptix",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 12d out (min 14)",
+   "notable_reason": "only 11d out (min 14)",
    "first_seen": "2026-12-01T03:55:14.019Z"
   },
   {
@@ -350,7 +350,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 2d out (min 14)",
+   "notable_reason": "only 1d out (min 14)",
    "first_seen": "2026-12-04T11:44:54.177Z"
   },
   {
@@ -542,7 +542,7 @@
    "source": "ticketmaster",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 1d out (min 14)",
+   "notable_reason": "only 0d out (min 14)",
    "first_seen": "2026-12-08T03:03:13.157Z"
   },
   {
@@ -1102,7 +1102,7 @@
    "source": "standuptix",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 9d out (min 14)",
+   "notable_reason": "only 8d out (min 14)",
    "first_seen": "2026-12-15T10:53:09.942Z"
   },
   {
@@ -1152,22 +1152,6 @@
    "tier": "big_room",
    "notable_reason": "big room",
    "first_seen": "2026-12-15T10:53:09.942Z"
-  },
-  {
-   "id": "d9471362c2433dbf",
-   "name": "secret headliner comedy show: wednesday 8pm",
-   "venue": "The Den Comedy Club",
-   "date": "2026-12-23",
-   "time": "8:00 PM",
-   "price_min": 19,
-   "price_max": 154.46,
-   "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199839896%2F2991795842957%2F1%2Foriginal.20261215-162228?auto=format%2Ccompress&q=75&sharp=10&s=09958203876909d8d964a1cb336eeda3",
-   "ticket_url": "https://www.eventbrite.com/e/secret-headliner-comedy-show-wednesday-8pm-tickets-2006849560057",
-   "source": "eventbrite",
-   "notable": false,
-   "tier": null,
-   "notable_reason": "only 1d out (min 14)",
-   "first_seen": "2026-12-16T21:47:41.956Z"
   },
   {
    "id": "8e2d19f1fb73427f",
@@ -1458,22 +1442,6 @@
    "first_seen": "2026-12-19T17:41:11.945Z"
   },
   {
-   "id": "19f24d5177157d82",
-   "name": "secret headliner comedy show: wednesday 8pm",
-   "venue": "The Den Comedy Club",
-   "date": "2026-12-30",
-   "time": "8:00 PM",
-   "price_min": 19,
-   "price_max": 154.46,
-   "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199839896%2F2991795842957%2F1%2Foriginal.20261215-162228?auto=format%2Ccompress&q=75&sharp=10&s=09958203876909d8d964a1cb336eeda3",
-   "ticket_url": "https://www.eventbrite.com/e/secret-headliner-comedy-show-wednesday-8pm-tickets-2007436375237",
-   "source": "eventbrite",
-   "notable": false,
-   "tier": null,
-   "notable_reason": "only 8d out (min 14)",
-   "first_seen": "2026-12-20T02:36:28.225Z"
-  },
-  {
    "id": "e2763e61250afedd",
    "name": "New Years Eve with Comedian Chinedu (Hulu, FOX) Headlines The Riot Comedy Club",
    "venue": "The Riot Comedy Club",
@@ -1486,7 +1454,7 @@
    "source": "standuptix",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 9d out (min 14)",
+   "notable_reason": "only 8d out (min 14)",
    "first_seen": "2026-12-20T02:36:28.225Z"
   },
   {
@@ -1632,6 +1600,22 @@
    "tier": "headliner_room",
    "notable_reason": "headliner room",
    "first_seen": "2026-12-22T04:21:44.812Z"
+  },
+  {
+   "id": "49690541aff027cc",
+   "name": "Comedian John Wesling (NBC, Comedy Central) Live in Conroe",
+   "venue": "The Riot Comedy Club — Conroe",
+   "date": "2027-01-08",
+   "time": "7:30 PM",
+   "price_min": 25,
+   "price_max": 25,
+   "image_url": "https://www.riotconroe.com/img/events/IMG-0522-7f5a0796-large-thumb.jpg",
+   "ticket_url": "https://www.riotconroe.com/events/comedian-john-wesling-nbc-comedy-central-live-in-conroe",
+   "source": "standuptix",
+   "notable": false,
+   "tier": null,
+   "notable_reason": "venue excluded",
+   "first_seen": "2026-12-23T03:44:35.721Z"
   }
  ]
 }

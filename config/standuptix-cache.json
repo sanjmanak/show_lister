@@ -1,50 +1,5 @@
 {
   "pages": {
-    "https://www.theriothtx.com/events/riot-comedy-club-presents-tuesday-night-standup-comedy-open-mic-2026-12-22210000": {
-      "lastmod": "2026-12-22T10:07:00-06:00",
-      "node": {
-        "@context": "https://schema.org",
-        "@type": "ComedyEvent",
-        "name": "Riot Comedy Club presents Tuesday Night Standup Comedy Open Mic",
-        "startDate": "2026-12-22T21:00:00-06:00",
-        "location": {
-          "@type": "Place",
-          "name": "The Riot Houston",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "1925 Washington Ave",
-            "addressLocality": "Houston",
-            "postalCode": "77007",
-            "addressRegion": "TX",
-            "addressCountry": "US"
-          }
-        },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.theriothtx.com/events/riot-comedy-club-presents-tuesday-night-standup-comedy-open-mic-2026-12-22210000",
-          "priceCurrency": "USD",
-          "price": "0.00",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-08-12T11:27:06-05:00"
-        },
-        "url": "https://www.theriothtx.com/events/riot-comedy-club-presents-tuesday-night-standup-comedy-open-mic-2026-12-22210000",
-        "image": "/img/shows/Open-Mic-July-19-2023-at-14-42-02-7-dac80f0c-large-thumb.png",
-        "description": "Random Bucket Pulls from 9&ndash;11PM | List Goes Out at 8:30PM ✏️ | $3 Lone Stars All Night ????The Riot Comedy Club hosts one of the best open mic nights in Houston, and you never know who might drop in.&nbsp;What you can count on is seasoned comics working out their newest bits and new comics finding their voice, first-timers included. The first half of the show is all names pulled at random from the bucket, and the second half is booked comedians.In the audience, you get a front-row seat to the creative process and the raw talent of Houston&#39;s up-and-coming comics, with $3 Lone Stars all night and food from our kitchen at our new home on 1925 Washington Ave.How to get on the mic: The sign-up list goes out at 8:30PM, 30 minutes before showtime. Every name goes into a bucket, and 12 names are drawn at random during the first hour for 3-minute sets.All shows Ages 21 &amp; Up. Photo ID Required for Entry. Complimentary Valet Parking--Looking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 6000 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
-        "organizer": {
-          "@type": "Organization",
-          "name": "The Riot Houston",
-          "url": "https://www.theriothtx.com"
-        },
-        "performer": [
-          {
-            "@type": "Person",
-            "name": "Quinn Doran"
-          }
-        ]
-      }
-    },
     "https://www.theriothtx.com/events/the-riot-presents-wednesday-night-standup-comedy-showcase-hump-day-34": {
       "lastmod": "2026-12-20T06:42:00-06:00",
       "node": {
@@ -575,7 +530,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-the-one-minute-comedy-showdown-with-jeff-joe-33": {
-      "lastmod": "2026-12-19T02:08:00-06:00",
+      "lastmod": "2026-12-22T07:58:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -2738,7 +2693,7 @@
       }
     },
     "https://www.riotconroe.com/events/riot-comedy-club-presents-saturday-night-early-standup-comedy-in-conroe-2026-12-26190000": {
-      "lastmod": "2026-11-17T02:19:00-06:00",
+      "lastmod": "2026-12-22T07:49:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -2774,11 +2729,32 @@
           "name": "The Riot Conroe",
           "url": "https://www.riotconroe.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Grady Pruitt"
+          },
+          {
+            "@type": "Person",
+            "name": "John Meyer"
+          },
+          {
+            "@type": "Person",
+            "name": "Blake Jones"
+          },
+          {
+            "@type": "Person",
+            "name": "A.D. Hodge"
+          },
+          {
+            "@type": "Person",
+            "name": "Rich Williams"
+          }
+        ]
       }
     },
     "https://www.riotconroe.com/events/riot-comedy-club-presents-saturday-night-standup-comedy-in-conroe-2026-12-26210000": {
-      "lastmod": "2026-11-17T02:19:00-06:00",
+      "lastmod": "2026-12-22T07:49:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -2814,7 +2790,28 @@
           "name": "The Riot Conroe",
           "url": "https://www.riotconroe.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Ricky Murphy"
+          },
+          {
+            "@type": "Person",
+            "name": "Rich Williams"
+          },
+          {
+            "@type": "Person",
+            "name": "Blake Jones"
+          },
+          {
+            "@type": "Person",
+            "name": "Grady Pruitt"
+          },
+          {
+            "@type": "Person",
+            "name": "A.D. Hodge"
+          }
+        ]
       }
     },
     "https://www.riotconroe.com/events/the-riot-comedy-club-presents-thursday-night-standup-comedy-show-live-in-conroe-2026-12-31200000": {
@@ -5853,46 +5850,6 @@
             "name": "Jeff Joe"
           }
         ]
-      }
-    },
-    "https://www.theriothtx.com/events/the-riot-presents-thursday-night-standup-comedy-showcase-2027-01-21190000": {
-      "lastmod": "2026-11-24T10:23:00-06:00",
-      "node": {
-        "@context": "https://schema.org",
-        "@type": "ComedyEvent",
-        "name": "The Riot Presents Thursday Night Standup Comedy Showcase!",
-        "startDate": "2027-01-21T19:00:00-06:00",
-        "location": {
-          "@type": "Place",
-          "name": "The Riot Houston",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "1925 Washington Ave",
-            "addressLocality": "Houston",
-            "postalCode": "77007",
-            "addressRegion": "TX",
-            "addressCountry": "US"
-          }
-        },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.theriothtx.com/events/the-riot-presents-thursday-night-standup-comedy-showcase-2027-01-21190000",
-          "priceCurrency": "USD",
-          "price": "15.00",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-11-24T10:23:23-06:00"
-        },
-        "url": "https://www.theriothtx.com/events/the-riot-presents-thursday-night-standup-comedy-showcase-2027-01-21190000",
-        "image": "/img/shows/CTX-Thursday-Showcase-2-48800df6-large-thumb.png",
-        "description": "Join us for a hilarious night of standup comedy - Get ready for a night of non-stop laughter!Located at the Riot on Washington Ave this event promises a cozy and intimate atmosphere that'll make you feel right at home. With its friendly staff and great drinks, The Riot is the perfect venue to enjoy a night of comedy. So come on down and be part of the fun!Tickets are limited, so make sure to secure yours in advance. Don't miss out on this incredible opportunity to see some of the best talent in the city live on stage. Get ready for a night filled with laughter, good vibes, and unforgettable memories. We can't wait to see you there!All shows Ages 21 &amp; Up. Photo ID Required for Entry. Complimentary ValetLooking for the fun thing to do in Houston? Whether you’re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you’ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 5500 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails—all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston’s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
-        "organizer": {
-          "@type": "Organization",
-          "name": "The Riot Houston",
-          "url": "https://www.theriothtx.com"
-        },
-        "performer": []
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-friday-night-standup-comedy-showcase-2027-01-22210000": {
@@ -11414,71 +11371,6 @@
         "performer": []
       }
     },
-    "https://www.theriothtx.com/events/the-riot-presents-tuesday-night-comedy-showcase": {
-      "lastmod": "2026-12-22T01:03:00-06:00",
-      "node": {
-        "@context": "https://schema.org",
-        "@type": "ComedyEvent",
-        "name": "The Riot Presents Tuesday Night  Last-Minute Shoppers Comedy Showcase!",
-        "startDate": "2026-12-22T19:00:00-06:00",
-        "location": {
-          "@type": "Place",
-          "name": "The Riot Houston",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "1925 Washington Ave",
-            "addressLocality": "Houston",
-            "postalCode": "77007",
-            "addressRegion": "TX",
-            "addressCountry": "US"
-          }
-        },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.theriothtx.com/events/the-riot-presents-tuesday-night-comedy-showcase",
-          "priceCurrency": "USD",
-          "price": "12.00",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-08-09T10:26:10-05:00"
-        },
-        "url": "https://www.theriothtx.com/events/the-riot-presents-tuesday-night-comedy-showcase",
-        "image": "/img/shows/HTX-Saturday-Night-Showcases-1-2-e1ae10f9-large-thumb.png",
-        "description": "Keep the week rolling with a night of live standup comedy at the new Riot on Washington!Join us Tuesday night for a killer lineup of comedians bringing their best to the stage. Our new home at 1925 Washington Ave is a 150-seat showroom built just for comedy, so every seat is close to the action.Break up the workweek with a craft cocktail, a cold draught beer or something from our kitchen, all served right to your table while you laugh. It&#39;s the perfect midweek hang with friends, a date or your coworkers.Tickets are limited, so grab yours in advance and make some midweek plans worth looking forward to. We&#39;ll see you Tuesday night at the new Riot on Washington!All shows Ages 21 &amp; Up. Photo ID Required for Entry. Complimentary Valet Parking--Looking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 6000 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
-        "organizer": {
-          "@type": "Organization",
-          "name": "The Riot Houston",
-          "url": "https://www.theriothtx.com"
-        },
-        "performer": [
-          {
-            "@type": "Person",
-            "name": "Will Loden"
-          },
-          {
-            "@type": "Person",
-            "name": "Blake Jones"
-          },
-          {
-            "@type": "Person",
-            "name": "Bob Biggerstaff"
-          },
-          {
-            "@type": "Person",
-            "name": "Andy Huggins"
-          },
-          {
-            "@type": "Person",
-            "name": "Son Tran"
-          },
-          {
-            "@type": "Person",
-            "name": "Keisha Hunt"
-          }
-        ]
-      }
-    },
     "https://www.theriothtx.com/events/mike-feeney-headlines-the-riot-comedy-festival-in-houston": {
       "lastmod": "2026-12-19T11:41:00-06:00",
       "node": {
@@ -11613,12 +11505,12 @@
       }
     },
     "https://www.theriothtx.com/events/evan-lopez-headlines-the-riot-houston": {
-      "lastmod": "2026-12-17T01:09:00-06:00",
+      "lastmod": "2026-12-22T06:58:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
         "name": "Evan Lopez Headlines The Riot Houston",
-        "startDate": "2027-01-21T21:00:00-06:00",
+        "startDate": "2027-01-21T19:00:00-06:00",
         "location": {
           "@type": "Place",
           "name": "The Riot Houston",
@@ -11778,7 +11670,7 @@
       }
     },
     "https://www.theriothtx.com/events/riot-comedy-club-presents-you-look-like-roast-contest-2027-01-14210000": {
-      "lastmod": "2026-12-20T08:41:00-06:00",
+      "lastmod": "2026-12-22T06:30:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -11818,7 +11710,7 @@
       }
     },
     "https://www.theriothtx.com/events/riot-comedy-club-presents-you-look-like-roast-contest-2027-02-11210000": {
-      "lastmod": "2026-12-20T08:40:00-06:00",
+      "lastmod": "2026-12-22T06:30:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -11858,7 +11750,7 @@
       }
     },
     "https://www.theriothtx.com/events/riot-comedy-club-presents-you-look-like-roast-contest-2027-03-11210000": {
-      "lastmod": "2026-12-20T08:41:00-06:00",
+      "lastmod": "2026-12-22T06:30:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -12169,7 +12061,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-wednesday-night-s-hump-day-resolutions-edition-comedy-showcase": {
-      "lastmod": "2026-12-21T10:32:00-06:00",
+      "lastmod": "2026-12-22T07:58:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -12205,7 +12097,12 @@
           "name": "The Riot Houston",
           "url": "https://www.theriothtx.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Neal Rosen"
+          }
+        ]
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-thursday-s-new-year-s-eve-countdown-comedy-showcase": {
@@ -12286,6 +12183,226 @@
           "url": "https://www.theriothtx.com"
         },
         "performer": []
+      }
+    },
+    "https://www.theriothtx.com/events/the-riot-presents-thursday-night-late-standup-comedy-showcase-2027-01-21210000": {
+      "lastmod": "2026-12-22T06:59:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "The Riot Presents Thursday Night Late Standup Comedy Showcase!",
+        "startDate": "2027-01-21T21:00:00-06:00",
+        "location": {
+          "@type": "Place",
+          "name": "The Riot Houston",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1925 Washington Ave",
+            "addressLocality": "Houston",
+            "postalCode": "77007",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.theriothtx.com/events/the-riot-presents-thursday-night-late-standup-comedy-showcase-2027-01-21210000",
+          "priceCurrency": "USD",
+          "price": "15.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2026-12-22T18:59:30-06:00"
+        },
+        "url": "https://www.theriothtx.com/events/the-riot-presents-thursday-night-late-standup-comedy-showcase-2027-01-21210000",
+        "image": "/img/shows/Showcase-Templates-24-1-49f70dad-large-thumb.png",
+        "description": "Join us for a hilarious night of standup comedy and get ready for non-stop laughter!The Riot Comedy Club's new home at 1925 Washington Ave is a 150-seat showroom built just for comedy. It's cozy and intimate, with a full kitchen, craft cocktails and a friendly staff, so it's the perfect place to spend a night laughing. Come be part of the fun!Tickets are limited, so get yours in advance. Don't miss the chance to see some of the best comics in the city live on stage. Expect a night full of laughs, good vibes and memories you'll keep. We can't wait to see you there!All shows Ages 21 &amp; Up. Photo ID Required for Entry. Complimentary Valet--Looking for the fun thing to do in Houston? Whether you’re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you’ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 5500 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails—all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston’s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Houston",
+          "url": "https://www.theriothtx.com"
+        },
+        "performer": []
+      }
+    },
+    "https://www.riotconroe.com/events/comedian-john-wesling-nbc-comedy-central-live-in-conroe": {
+      "lastmod": "2026-12-22T04:35:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Comedian John Wesling (NBC, Comedy Central) Live in Conroe",
+        "startDate": "2027-01-08T19:30:00-06:00",
+        "location": {
+          "@type": "Place",
+          "name": "New York Comedy Club",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": " 241 East 24th Street",
+            "addressLocality": "New York",
+            "postalCode": "10010",
+            "addressRegion": "NY",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.riotconroe.com/events/comedian-john-wesling-nbc-comedy-central-live-in-conroe",
+          "priceCurrency": "USD",
+          "price": "25.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2026-12-22T16:32:10-06:00"
+        },
+        "url": "https://www.riotconroe.com/events/comedian-john-wesling-nbc-comedy-central-live-in-conroe",
+        "image": "/img/events/IMG-0522-7f5a0796-large-thumb.jpg",
+        "description": "Riot Comedy Conroe Presents Comedian John Wessling Live in ConroeDon&rsquo;t miss your chance to catch the best live standup in Downtown Conroe at the city&rsquo;s newest comedy hotspot! Featuring some of the funniest comedians from across Texas and the country.Welcome to Riot Comedy Conroe - Your New Weekend Destination for Laughter!Get ready for an unforgettable night of standup at GuadalaHARRY&rsquo;s Bar &amp; Grill, where Riot Comedy brings top-tier comedians, delicious food, cold drinks, and a vibrant atmosphere to the heart of Downtown Conroe. Enjoy a relaxed, energetic setting perfect for comedy fans, couples, groups, and anyone looking for a great night out.This native Texan was a finalist on Last Comic Standing on NBC, roasted Jeff Foxworthy on Comedy Central, told jokes on LIVE at GOTHAM, made comedy history by performing in all 50 states in 50 consecutive days, performed two years in a row at the world famous Just For Laughs festival in Montreal, dominated as &ldquo;Killer B&rdquo; on Versus&rsquo; Network&rsquo;s FANARCHY, an award-winning podcaster, host of the AFTER LATER podcast and SPORTS RIOT LIVE on Twitch, and worked as major-market syndicated sports talk radio host. But most importantly, he&rsquo;s very funny and puts on one h&amp;%$ of a show!---You never know who might jump on stage, but you can count on big laughs all night long.Whether you&#39;re planning a date night, meeting up with friends, or discovering a new spot in Downtown Conroe, this is the place to be. Come early for food and drinks at GuadalaHARRY&rsquo;s and stay late for the full Riot Comedy experience.Come for the comedy, stay for the night✨---ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Conroe",
+          "url": "https://www.riotconroe.com"
+        },
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "John Wessling"
+          }
+        ]
+      }
+    },
+    "https://www.riotconroe.com/events/comedian-adam-amazon-prime-comedy-central-the-tonight-show-hunter-live-in-conroe": {
+      "lastmod": "2026-12-22T04:26:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Comedian Adam (Amazon Prime, Comedy Central, The Tonight Show) Hunter Live in Conroe",
+        "startDate": "2027-10-08T19:30:00-05:00",
+        "location": {
+          "@type": "Place",
+          "name": "The Riot Conroe",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "219 Simonton Street",
+            "addressLocality": "Conroe",
+            "postalCode": "77301",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.riotconroe.com/events/comedian-adam-amazon-prime-comedy-central-the-tonight-show-hunter-live-in-conroe",
+          "priceCurrency": "USD",
+          "price": "25.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2026-12-22T16:19:03-06:00"
+        },
+        "url": "https://www.riotconroe.com/events/comedian-adam-amazon-prime-comedy-central-the-tonight-show-hunter-live-in-conroe",
+        "image": "/img/events/IMG-0521-7e750780-large-thumb.jpg",
+        "description": "Riot Comedy Conroe Presents Comedian Adam Hunter Live in ConroeDon&rsquo;t miss your chance to catch the best live standup in Downtown Conroe at the city&rsquo;s newest comedy hotspot! Featuring some of the funniest comedians from across Texas and the country.Welcome to Riot Comedy Conroe - Your New Weekend Destination for Laughter!Get ready for an unforgettable night of standup at GuadalaHARRY&rsquo;s Bar &amp; Grill, where Riot Comedy brings top-tier comedians, delicious food, cold drinks, and a vibrant atmosphere to the heart of Downtown Conroe. Enjoy a relaxed, energetic setting perfect for comedy fans, couples, groups, and anyone looking for a great night out.Adam Hunter brings nonstop laughs with lightning-fast crowd work, high-energy sets, and a million jokes per minute. A regular and writer on Gutfeld!, the #1 late-night show in America, Adam headlines comedy clubs, arenas, and festivals all over the world and is currently touring with global superstar Russell Peters. He&rsquo;s been seen on The Tonight Show, Last Comic Standing, Chelsea Lately, The Upshaws, Star Trek: Picard, Showtime, The Late Late Show, ESPN&rsquo;s SportsNation, MTV, VH1, TruTV, Comedy Central, Nickelodeon, and more. Adam has multiple stand-up specials, including Throwing Punches (the first comedy special ever produced by the UFC), Adam Hunter&rsquo;s UFC Comedy Jam (two installments on UFC Fight Pass), and Adam Hunter: Still Broke (on Amazon Prime). Beyond stand-up, Adam has served as head writer of the MMA Awards for over a decade, hosts the hit MMA Roasted Podcast, and continues to develop projects for TV and streaming, including his pilot Pinned and the high-octane series Kamikaze Comedy. He has also performed countless military tours across the Far East, Middle East, Africa, and beyond, bringing laughter &nbsp;to U.S. troops worldwide.From marriage and fatherhood to pop culture and politics, no topic is off-limits for Adam&rsquo;s razor-sharp wit. With more jokes per minute than almost anyone in the game, Adam Hunter leaves audiences breathless and coming back for more---You never know who might jump on stage, but you can count on big laughs all night long.Whether you&#39;re planning a date night, meeting up with friends, or discovering a new spot in Downtown Conroe, this is the place to be. Come early for food and drinks at GuadalaHARRY&rsquo;s and stay late for the full Riot Comedy experience.Come for the comedy, stay for the night✨---ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Conroe",
+          "url": "https://www.riotconroe.com"
+        },
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Adam Hunter"
+          }
+        ]
+      }
+    },
+    "https://www.riotconroe.com/events/comedian-adam-hunter-amazon-prime-comedy-central-the-tonight-show-live-in-conroe-2027-10-08193000": {
+      "lastmod": "2026-12-22T04:30:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Comedian Adam Hunter (Amazon Prime, Comedy Central, The Tonight Show) Live in Conroe",
+        "startDate": "2027-10-08T19:30:00-05:00",
+        "location": {
+          "@type": "Place",
+          "name": "New York Comedy Club",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": " 241 East 24th Street",
+            "addressLocality": "New York",
+            "postalCode": "10010",
+            "addressRegion": "NY",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.riotconroe.com/events/comedian-adam-hunter-amazon-prime-comedy-central-the-tonight-show-live-in-conroe-2027-10-08193000",
+          "priceCurrency": "USD",
+          "price": "25.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2026-12-22T16:30:06-06:00"
+        },
+        "url": "https://www.riotconroe.com/events/comedian-adam-hunter-amazon-prime-comedy-central-the-tonight-show-live-in-conroe-2027-10-08193000",
+        "image": "/img/events/IMG-0521-7e750780-large-thumb.jpg",
+        "description": "Riot Comedy Conroe Presents Comedian Adam Hunter Live in ConroeDon’t miss your chance to catch the best live standup in Downtown Conroe at the city’s newest comedy hotspot! Featuring some of the funniest comedians from across Texas and the country.Welcome to Riot Comedy Conroe - Your New Weekend Destination for Laughter!Get ready for an unforgettable night of standup at GuadalaHARRY’s Bar &amp; Grill, where Riot Comedy brings top-tier comedians, delicious food, cold drinks, and a vibrant atmosphere to the heart of Downtown Conroe. Enjoy a relaxed, energetic setting perfect for comedy fans, couples, groups, and anyone looking for a great night out.Adam Hunter brings nonstop laughs with lightning-fast crowd work, high-energy sets, and a million jokes per minute. A regular and writer on Gutfeld!, the #1 late-night show in America, Adam headlines comedy clubs, arenas, and festivals all over the world and is currently touring with global superstar Russell Peters. He’s been seen on The Tonight Show, Last Comic Standing, Chelsea Lately, The Upshaws, Star Trek: Picard, Showtime, The Late Late Show, ESPN’s SportsNation, MTV, VH1, TruTV, Comedy Central, Nickelodeon, and more. Adam has multiple stand-up specials, including Throwing Punches (the first comedy special ever produced by the UFC), Adam Hunter’s UFC Comedy Jam (two installments on UFC Fight Pass), and Adam Hunter: Still Broke (on Amazon Prime). Beyond stand-up, Adam has served as head writer of the MMA Awards for over a decade, hosts the hit MMA Roasted Podcast, and continues to develop projects for TV and streaming, including his pilot Pinned and the high-octane series Kamikaze Comedy. He has also performed countless military tours across the Far East, Middle East, Africa, and beyond, bringing laughter &nbsp;to U.S. troops worldwide.From marriage and fatherhood to pop culture and politics, no topic is off-limits for Adam’s razor-sharp wit. With more jokes per minute than almost anyone in the game, Adam Hunter leaves audiences breathless and coming back for more---You never know who might jump on stage, but you can count on big laughs all night long.Whether you're planning a date night, meeting up with friends, or discovering a new spot in Downtown Conroe, this is the place to be. Come early for food and drinks at GuadalaHARRY’s and stay late for the full Riot Comedy experience.Come for the comedy, stay for the night✨---ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Conroe",
+          "url": "https://www.riotconroe.com"
+        },
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Adam Hunter"
+          }
+        ]
+      }
+    },
+    "https://www.riotconroe.com/events/comedian-adam-amazon-prime-comedy-central-the-tonight-show-hunter-live-in-conroe-2027-10-09190000": {
+      "lastmod": "2026-12-22T04:29:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Comedian Adam Hunter (Amazon Prime, Comedy Central, The Tonight Show) Live in Conroe",
+        "startDate": "2027-10-09T19:00:00-05:00",
+        "location": {
+          "@type": "Place",
+          "name": "New York Comedy Club",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": " 241 East 24th Street",
+            "addressLocality": "New York",
+            "postalCode": "10010",
+            "addressRegion": "NY",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.riotconroe.com/events/comedian-adam-amazon-prime-comedy-central-the-tonight-show-hunter-live-in-conroe-2027-10-09190000",
+          "priceCurrency": "USD",
+          "price": "25.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2026-12-22T16:27:19-06:00"
+        },
+        "url": "https://www.riotconroe.com/events/comedian-adam-amazon-prime-comedy-central-the-tonight-show-hunter-live-in-conroe-2027-10-09190000",
+        "image": "/img/events/IMG-0521-7e750780-large-thumb.jpg",
+        "description": "Riot Comedy Conroe Presents Comedian Adam Hunter Live in ConroeDon’t miss your chance to catch the best live standup in Downtown Conroe at the city’s newest comedy hotspot! Featuring some of the funniest comedians from across Texas and the country.Welcome to Riot Comedy Conroe - Your New Weekend Destination for Laughter!Get ready for an unforgettable night of standup at GuadalaHARRY’s Bar &amp; Grill, where Riot Comedy brings top-tier comedians, delicious food, cold drinks, and a vibrant atmosphere to the heart of Downtown Conroe. Enjoy a relaxed, energetic setting perfect for comedy fans, couples, groups, and anyone looking for a great night out.Adam Hunter brings nonstop laughs with lightning-fast crowd work, high-energy sets, and a million jokes per minute. A regular and writer on Gutfeld!, the #1 late-night show in America, Adam headlines comedy clubs, arenas, and festivals all over the world and is currently touring with global superstar Russell Peters. He’s been seen on The Tonight Show, Last Comic Standing, Chelsea Lately, The Upshaws, Star Trek: Picard, Showtime, The Late Late Show, ESPN’s SportsNation, MTV, VH1, TruTV, Comedy Central, Nickelodeon, and more. Adam has multiple stand-up specials, including Throwing Punches (the first comedy special ever produced by the UFC), Adam Hunter’s UFC Comedy Jam (two installments on UFC Fight Pass), and Adam Hunter: Still Broke (on Amazon Prime). Beyond stand-up, Adam has served as head writer of the MMA Awards for over a decade, hosts the hit MMA Roasted Podcast, and continues to develop projects for TV and streaming, including his pilot Pinned and the high-octane series Kamikaze Comedy. He has also performed countless military tours across the Far East, Middle East, Africa, and beyond, bringing laughter &nbsp;to U.S. troops worldwide.From marriage and fatherhood to pop culture and politics, no topic is off-limits for Adam’s razor-sharp wit. With more jokes per minute than almost anyone in the game, Adam Hunter leaves audiences breathless and coming back for more---You never know who might jump on stage, but you can count on big laughs all night long.Whether you're planning a date night, meeting up with friends, or discovering a new spot in Downtown Conroe, this is the place to be. Come early for food and drinks at GuadalaHARRY’s and stay late for the full Riot Comedy experience.Come for the comedy, stay for the night✨---ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Conroe",
+          "url": "https://www.riotconroe.com"
+        },
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Adam Hunter"
+          }
+        ]
       }
     }
   }
