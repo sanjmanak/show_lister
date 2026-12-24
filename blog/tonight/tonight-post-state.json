@@ -1,5 +1,5 @@
 {
-  "last_posted_date": "2026-12-23",
+  "last_posted_date": "2026-12-24",
   "posted": [
     {
       "date": "2026-12-23",
@@ -8,6 +8,14 @@
       "fbFeedPostId": null,
       "fbStoryPostId": "1166122846131385",
       "postedAt": "2026-12-23T23:51:23.164Z"
+    },
+    {
+      "date": "2026-12-24",
+      "igFeedMediaId": null,
+      "igStoryMediaId": "18183598738454824",
+      "fbFeedPostId": null,
+      "fbStoryPostId": "1220561217206164",
+      "postedAt": "2026-12-24T23:45:52.321Z"
     }
   ]
 }
