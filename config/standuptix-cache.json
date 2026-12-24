@@ -12304,6 +12304,51 @@
           }
         ]
       }
+    },
+    "https://www.theriothtx.com/events/andy-huggins-headlines-the-riot-comedy-club-on-washington-at-the-riot-comedy-festival-houston": {
+      "lastmod": "2026-12-24T01:30:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Andy Huggins Headlines The Riot Comedy Club on Washington at The Riot Comedy Festival Houston",
+        "startDate": "2027-04-10T17:00:00-05:00",
+        "location": {
+          "@type": "Place",
+          "name": "The Riot Houston",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1925 Washington Ave",
+            "addressLocality": "Houston",
+            "postalCode": "77007",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.theriothtx.com/events/andy-huggins-headlines-the-riot-comedy-club-on-washington-at-the-riot-comedy-festival-houston",
+          "priceCurrency": "USD",
+          "price": "0.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2026-12-18T12:00:00-06:00"
+        },
+        "url": "https://www.theriothtx.com/events/andy-huggins-headlines-the-riot-comedy-club-on-washington-at-the-riot-comedy-festival-houston",
+        "image": "/img/events/Andy-Huggins-600x450-1-29f40c66-large-thumb.jpg",
+        "description": "Houston comedy legend on his home turf.Andy Huggins has spent more than four decades making Texas laugh. He was one of the original Texas Outlaw Comics, the Houston crew that came up alongside Bill Hicks and helped put the city on the comedy map. He made his prime-time debut on America&#39;s Got Talent, has been featured on Don&#39;t Tell Comedy, and his special Early Bird is streaming on Prime Video and Apple TV. Over the years he&#39;s opened for everyone from Ray Charles to Jeff Dunham.Dry, sharp and quietly devastating, Andy is a comic&#39;s comic and a true original. For the 5th Annual Riot Comedy Festival, he&#39;s bringing some of his favorite comedians for a special early show at The Riot on Washington Ave. Don&#39;t miss a chance to see a Houston legend up close.This is one night only, in an intimate comedy club, as part of the 5th Annual Riot Comedy Festival. Seats are limited and this show will sell out. Get your tickets now.WANT MORE COMEDY?Make a weekend of it. Upgrade to a festival pass and see every show:All-Access Pass: $139, with reserved seats at every show and entry to the 3rd Annual Riot BBQ CookoffFestival Access Pass: $119, entry to every festival show all four daysDay Pass: from $39, every show that dayLineup also includes Jeff Dye, Jim Norton, Crystal Marie, Guys We F***ed Podcast Live, Tom Rhodes, Craig Gass, Kat Bird, Billy Sorrells, Martin Phillips, Mandal, Matt Ross, Good Cop Rad Cop, Chris Higgins and Mike Feeney.All shows Ages 21 &amp; Up. Photo ID Required for Entry.&nbsp;THE 5TH ANNUAL RIOT COMEDY FESTIVAL | APRIL 7&ndash;10, 2027 | HOUSTON, TXThree venues. One festival. Four days of standup with 35+ shows and 60+ comedians, from national headliners to Texas&#39;s best rising comics.Festival venues:Stages at The Gordy, Montrose (Festival HQ): Sterling Theater, Levitt Theater and The Edmonson, 800 Rosine StThe Riot Comedy Club Houston: 1925 Washington AveThe Riot Comedy Club Conroe: 219 Simonton StMore than just shows: a Festival Day Party, bar crawls and the 3rd Annual BBQ Cookoff, with all-you-can-eat BBQ from Houston&#39;s best pitmasters, Saturday, April 10, 2&ndash;5 PM on The Gordy&#39;s front lawn.Don&#39;t miss a show! Weekend passes, day passes and single-show tickets are all on sale now at riotcomedyfestival.com.The Riot Comedy Festival is produced by Haha for Hope, a 501(c)(3) nonprofit that brings comedy education to kids. Every ticket helps keep the laughs going.Questions? Call (713) 264-8664 or visit riotcomedyfestival.comAll shows Ages 21 &amp; Up. Photo ID Required for Entry.\\",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Houston",
+          "url": "https://www.theriothtx.com"
+        },
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Andy Huggins"
+          }
+        ]
+      }
     }
   }
 }
