@@ -2583,7 +2583,7 @@
       }
     },
     "https://www.riotconroe.com/events/riot-comedy-club-presents-saturday-night-early-standup-comedy-in-conroe-2026-12-26190000": {
-      "lastmod": "2026-12-22T07:49:00-06:00",
+      "lastmod": "2026-12-24T01:56:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -2638,13 +2638,13 @@
           },
           {
             "@type": "Person",
-            "name": "Rich Williams"
+            "name": "Bob Biggerstaff"
           }
         ]
       }
     },
     "https://www.riotconroe.com/events/riot-comedy-club-presents-saturday-night-standup-comedy-in-conroe-2026-12-26210000": {
-      "lastmod": "2026-12-22T07:49:00-06:00",
+      "lastmod": "2026-12-24T01:56:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -2687,10 +2687,6 @@
           },
           {
             "@type": "Person",
-            "name": "Rich Williams"
-          },
-          {
-            "@type": "Person",
             "name": "Blake Jones"
           },
           {
@@ -2700,6 +2696,10 @@
           {
             "@type": "Person",
             "name": "A.D. Hodge"
+          },
+          {
+            "@type": "Person",
+            "name": "Shane Tucker"
           }
         ]
       }

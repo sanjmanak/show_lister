@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-24T19:34:31.818Z",
-  "total_events": 547,
+  "last_updated": "2026-12-25T03:28:48.347Z",
+  "total_events": 548,
   "events": [
     {
       "id": "b4d487bba1a9e57d",
@@ -14449,6 +14449,35 @@
       "tags": [],
       "headliner": false,
       "venue_tier": null
+    },
+    {
+      "id": "f2d9f6d1f7adbcdd",
+      "name": "Rogelio Ramos",
+      "genre": "Comedy",
+      "venue": "Houston Improv",
+      "venue_state": "TX",
+      "venue_city": "Houston",
+      "date": "2027-03-24",
+      "time": "7:30 PM",
+      "day_of_week": "Wednesday",
+      "price_min": null,
+      "price_max": null,
+      "currency": "USD",
+      "price_source": null,
+      "ticket_url": "https://www.ticketweb.com/event/rogelio-ramos-houston-improv-tickets/15128453?REFERRAL_ID=tmfeed",
+      "image_url": "https://s1.ticketm.net/dam/a/96b/3ad9b8a0-47e1-45ef-b8f4-4a77adc8696b_SOURCE",
+      "source": "ticketmaster",
+      "age_restriction": null,
+      "status": "on_sale",
+      "description": null,
+      "last_updated": "2026-12-25T03:25:03.709Z",
+      "is_open_mic": false,
+      "performer_requests": false,
+      "tags": [
+        "en-espanol"
+      ],
+      "headliner": true,
+      "venue_tier": "headliner_room"
     }
   ]
 }

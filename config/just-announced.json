@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T19:34:31.864Z",
+ "updated": "2026-12-25T03:28:48.391Z",
  "announcements": [
   {
    "id": "e436f420d332ecf4",
@@ -190,7 +190,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 7d out (min 14)",
+   "notable_reason": "only 6d out (min 14)",
    "first_seen": "2026-12-01T03:55:14.019Z"
   },
   {
@@ -206,7 +206,7 @@
    "source": "standuptix",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 10d out (min 14)",
+   "notable_reason": "only 9d out (min 14)",
    "first_seen": "2026-12-01T03:55:14.019Z"
   },
   {
@@ -222,7 +222,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "small room",
+   "notable_reason": "only 13d out (min 14)",
    "first_seen": "2026-12-01T03:55:14.019Z"
   },
   {
@@ -336,22 +336,6 @@
    "tier": null,
    "notable_reason": "small room",
    "first_seen": "2026-12-03T15:55:23.733Z"
-  },
-  {
-   "id": "b4d487bba1a9e57d",
-   "name": "Christmas Eve Show at The Secret Group",
-   "venue": "The Secret Group",
-   "date": "2026-12-24",
-   "time": "8:00 PM",
-   "price_min": 14.59,
-   "price_max": 16.9,
-   "image_url": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199183133%2F3558237521%2F1%2Foriginal.20261204-055548?auto=format%2Ccompress&q=75&sharp=10&s=514a99a04480f3ca0df8e232d20f33b4",
-   "ticket_url": "https://www.eventbrite.com/e/christmas-eve-show-at-the-secret-group-tickets-2005668282825",
-   "source": "eventbrite",
-   "notable": false,
-   "tier": null,
-   "notable_reason": "only 0d out (min 14)",
-   "first_seen": "2026-12-04T11:44:54.177Z"
   },
   {
    "id": "045b528e53626cae",
@@ -540,9 +524,9 @@
    "image_url": "https://www.theriothtx.com/img/events/Screenshot-176-cf0b0aa8-large-thumb.png",
    "ticket_url": "https://www.theriothtx.com/events/jaime-garcia-brandon-gonzalez-fabrizio-guido-co-headline-the-riot-comedy-club",
    "source": "standuptix",
-   "notable": true,
-   "tier": "headliner_room",
-   "notable_reason": "headliner room",
+   "notable": false,
+   "tier": null,
+   "notable_reason": "only 13d out (min 14)",
    "first_seen": "2026-12-08T03:03:13.157Z"
   },
   {
@@ -636,9 +620,9 @@
    "image_url": "https://s1.ticketm.net/dam/a/1d2/c9ff88a8-6199-4c43-817a-6570658a91d2_SOURCE",
    "ticket_url": "https://www.ticketmaster.com/matt-bergman-houston-texas-01-07-2027/event/3A006585E5677877",
    "source": "ticketmaster",
-   "notable": true,
-   "tier": "headliner_room",
-   "notable_reason": "headliner room",
+   "notable": false,
+   "tier": null,
+   "notable_reason": "only 13d out (min 14)",
    "first_seen": "2026-12-10T04:12:26.521Z"
   },
   {
@@ -1086,7 +1070,7 @@
    "source": "standuptix",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 7d out (min 14)",
+   "notable_reason": "only 6d out (min 14)",
    "first_seen": "2026-12-15T10:53:09.942Z"
   },
   {
@@ -1438,7 +1422,7 @@
    "source": "standuptix",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 7d out (min 14)",
+   "notable_reason": "only 6d out (min 14)",
    "first_seen": "2026-12-20T02:36:28.225Z"
   },
   {
@@ -1664,6 +1648,22 @@
    "tier": null,
    "notable_reason": "small room",
    "first_seen": "2026-12-23T19:39:24.933Z"
+  },
+  {
+   "id": "f2d9f6d1f7adbcdd",
+   "name": "Rogelio Ramos",
+   "venue": "Houston Improv",
+   "date": "2027-03-24",
+   "time": "7:30 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://s1.ticketm.net/dam/a/96b/3ad9b8a0-47e1-45ef-b8f4-4a77adc8696b_SOURCE",
+   "ticket_url": "https://www.ticketweb.com/event/rogelio-ramos-houston-improv-tickets/15128453?REFERRAL_ID=tmfeed",
+   "source": "ticketmaster",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2026-12-25T03:28:48.391Z"
   }
  ]
 }
