@@ -1,3 +1,20 @@
 {
-  "items": []
+  "generated_at": "2026-12-25T20:50:11.713Z",
+  "dry_run": false,
+  "items": [
+    {
+      "id": "f2d9f6d1f7adbcdd",
+      "name": "Rogelio Ramos",
+      "performer_name": "Rogelio Ramos",
+      "venue": "Houston Improv",
+      "date": "2027-03-24",
+      "ticket_url": "https://www.ticketweb.com/event/rogelio-ramos-houston-improv-tickets/15128453?REFERRAL_ID=tmfeed",
+      "files": {
+        "portrait": "2027-03-24-rogelio-ramos-portrait.png",
+        "story": "2027-03-24-rogelio-ramos-story.png"
+      },
+      "caption": "HBO Latino Laugh Festival veteran Rogelio Ramos returns with road-tested stand-up.\nRogelio Ramos performs at Houston Improv on March 24, 2027. The longtime comic has also appeared on Showtime. Tickets on sale now. Link in bio.\n\n#houstoncomedy #comedyhouston #standupcomedy #houston",
+      "confidence": 0.85
+    }
+  ]
 }
