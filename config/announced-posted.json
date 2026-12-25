@@ -879,9 +879,10 @@
       "date": "2027-03-18",
       "posted_at": "2026-12-19T19:16:12.333Z",
       "mode": "image",
-      "ig_media_id": "18042190238656728",
-      "ig_story_id": "18123780155002196",
-      "fb_post_id": "1497665085791565"
+      "ig_media_id": null,
+      "ig_story_id": null,
+      "fb_post_id": null,
+      "pruned_at": "2026-12-25T20:51:09.569Z"
     },
     {
       "id": "c22a911b505ce626",
@@ -906,6 +907,18 @@
       "ig_media_id": "18043951802650417",
       "ig_story_id": "18138083545783612",
       "fb_post_id": "1499764148914992"
+    },
+    {
+      "id": "f2d9f6d1f7adbcdd",
+      "name": "Rogelio Ramos",
+      "performer_name": "Rogelio Ramos",
+      "venue": "Houston Improv",
+      "date": "2027-03-24",
+      "posted_at": "2026-12-25T20:50:29.362Z",
+      "mode": "image",
+      "ig_media_id": "18082631114452978",
+      "ig_story_id": "18152128276586518",
+      "fb_post_id": "1503814235176650"
     }
   ],
   "skipped": [
