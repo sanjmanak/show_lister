@@ -23,15 +23,6 @@
   "manifest_version": 1796104412102,
   "cleanup_queue": [
     {
-      "slug": "lemaire-lee-punch-line-houston-2026-12-23",
-      "comedianName": "LeMaire Lee",
-      "igFeedMediaId": "18679882528002431",
-      "igStoryMediaId": "18133330597881615",
-      "fbFeedPostId": "1499299642294776",
-      "fbStoryPostId": "1973374107356975",
-      "postedAt": "2026-12-21T12:07:35.817Z"
-    },
-    {
       "slug": "usama-siddiquee-houston-improv-2026-12-26",
       "comedianName": "Usama Siddiquee",
       "igFeedMediaId": "18003900309112484",
