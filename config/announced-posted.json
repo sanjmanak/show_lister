@@ -892,9 +892,10 @@
       "date": "2027-03-18",
       "posted_at": "2026-12-20T19:33:24.499Z",
       "mode": "image",
-      "ig_media_id": "18004190421044148",
-      "ig_story_id": "18626856253067646",
-      "fb_post_id": "1498672685690805"
+      "ig_media_id": null,
+      "ig_story_id": null,
+      "fb_post_id": null,
+      "pruned_at": "2026-12-26T19:40:26.267Z"
     },
     {
       "id": "740e2c5ea74f5d13",
@@ -919,6 +920,18 @@
       "ig_media_id": "18082631114452978",
       "ig_story_id": "18152128276586518",
       "fb_post_id": "1503814235176650"
+    },
+    {
+      "id": "fd19d2f9f8f77186",
+      "name": "Johnny Pemberton",
+      "performer_name": "Johnny Pemberton",
+      "venue": "Punch Line Houston",
+      "date": "2027-03-25",
+      "posted_at": "2026-12-26T19:39:51.160Z",
+      "mode": "image",
+      "ig_media_id": "18137064283701355",
+      "ig_story_id": "18114974305911908",
+      "fb_post_id": "1504758198415587"
     }
   ],
   "skipped": [
