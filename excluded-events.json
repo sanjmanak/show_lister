@@ -1,7 +1,7 @@
 {
   "_readme": "Events removed by config/filters.json at the last fetch. Review for false positives; edit the config to adjust.",
-  "last_updated": "2026-12-25T19:20:54.447Z",
-  "total_excluded": 21,
+  "last_updated": "2026-12-26T03:25:51.534Z",
+  "total_excluded": 22,
   "events": [
     {
       "name": "NOTHING MATTERS Emo | Indie | Punk Dance Party",
@@ -232,6 +232,17 @@
       "source": "ticketmaster",
       "genre": "Comedy",
       "ticket_url": "https://www.ticketmaster.com/classic-movie-night-at-the-jefferson-beaumont-texas-03-05-2027/event/3A006590D0EFB181",
+      "reason": "venue blocklisted: Jefferson Theatre"
+    },
+    {
+      "name": "Classic Movie Night At The Jefferson Airplane!",
+      "venue": "Jefferson Theatre",
+      "venue_city": "Beaumont",
+      "date": "2027-03-25",
+      "time": "7:00 PM",
+      "source": "ticketmaster",
+      "genre": "Comedy",
+      "ticket_url": "https://www.ticketmaster.com/classic-movie-night-at-the-jefferson-beaumont-texas-03-25-2027/event/3A006274E4F94E9B",
       "reason": "venue blocklisted: Jefferson Theatre"
     }
   ]
