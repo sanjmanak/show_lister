@@ -905,9 +905,10 @@
       "date": "2027-01-08",
       "posted_at": "2026-12-21T22:44:29.658Z",
       "mode": "image",
-      "ig_media_id": "18043951802650417",
-      "ig_story_id": "18138083545783612",
-      "fb_post_id": "1499764148914992"
+      "ig_media_id": null,
+      "ig_story_id": null,
+      "fb_post_id": null,
+      "pruned_at": "2026-12-27T19:59:38.953Z"
     },
     {
       "id": "f2d9f6d1f7adbcdd",
@@ -932,6 +933,18 @@
       "ig_media_id": "18137064283701355",
       "ig_story_id": "18114974305911908",
       "fb_post_id": "1504758198415587"
+    },
+    {
+      "id": "05716f8e0bf76a51",
+      "name": "Giggly Squad: The Gehls Gehl Tour",
+      "performer_name": "Giggly Squad",
+      "venue": "Hobby Center",
+      "date": "2027-03-26",
+      "posted_at": "2026-12-27T19:58:59.630Z",
+      "mode": "image",
+      "ig_media_id": "18108031916646832",
+      "ig_story_id": "17997881769085678",
+      "fb_post_id": "1505766341648106"
     }
   ],
   "skipped": [

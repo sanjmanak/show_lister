@@ -1,20 +1,3 @@
 {
-  "generated_at": "2026-12-27T19:58:52.719Z",
-  "dry_run": false,
-  "items": [
-    {
-      "id": "05716f8e0bf76a51",
-      "name": "Giggly Squad: The Gehls Gehl Tour",
-      "performer_name": "Giggly Squad",
-      "venue": "Hobby Center",
-      "date": "2027-03-26",
-      "ticket_url": "https://www.ticketmaster.com/giggly-squad-the-gehls-gehl-tour-houston-texas-03-26-2027/event/3A006547A7BECA3D",
-      "files": {
-        "portrait": "2027-03-26-giggly-squad-portrait.png",
-        "story": "2027-03-26-giggly-squad-story.png"
-      },
-      "caption": "Hannah Berner and Paige DeSorbo’s Giggly Squad podcast is touring with The Gehls Gehl Tour.\nGiggly Squad plays the Hobby Center on March 26, 2027. The live podcast features Hannah Berner and Paige DeSorbo. Tickets on sale now. Link in bio.\n\n#houstoncomedy #comedyhouston #standupcomedy #houston",
-      "confidence": 0.98
-    }
-  ]
+  "items": []
 }
