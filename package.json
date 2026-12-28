@@ -8,7 +8,7 @@
     "prices": "node scripts/fetch-events.js --prices-only",
     "prices:publish": "bash update-prices.sh",
     "blog": "node scripts/generate-blog-post.js",
-    "test": "node --test test/",
+    "test": "node --test test/*.test.js",
     "email:preview": "node scripts/build-weekly-email.js",
     "venues": "node scripts/venue-report.js"
   }
