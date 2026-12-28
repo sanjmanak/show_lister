@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Comedy Houston Shows
  * Description: Displays Houston comedy event listings with configurable theme and affiliate click tracking.
- * Version: 2.18.2
+ * Version: 2.19.0
  * Author: Comedy Houston
  *
  * INSTALLATION:
@@ -19,7 +19,7 @@ if (!defined('ABSPATH')) {
 
 class Comedy_Houston_Plugin {
 
-    const VERSION      = '2.18.2';
+    const VERSION      = '2.19.0';
     const SHORTCODE    = 'comedy_houston';
     const OPTION_KEY   = 'comedy_houston_settings';
     const REDIRECT_VAR = 'ch_go';
@@ -38,6 +38,10 @@ class Comedy_Houston_Plugin {
     private $static_render = false;
     /** Set when any static listing rendered: footer emits the click tracker. */
     private $needs_static_tracker = false;
+    /** Set when a signup block or a ticket button rendered: footer emits the signup UI. */
+    private $needs_signup_ui = false;
+    /** One automatic signup block per page, however many listings it embeds. */
+    private $auto_signup_done = false;
     /** Per-request cache of the queried page's performer meta. */
     private $performer_cache = null;
     /** Per-request cache of the performer's upcoming events. */
@@ -205,6 +209,13 @@ class Comedy_Houston_Plugin {
         add_filter('rank_math/frontend/robots', [$this, 'force_noindex_robots'], 20);
         add_filter('wpseo_robots_array', [$this, 'force_noindex_robots_list'], 20);
         add_filter('rank_math/sitemap/entry', [$this, 'exclude_noindexed_from_sitemap'], 20, 3);
+
+        // Email list (2.19.0): signup block, after-ticket-click prompt, the
+        // subscriber screen in WP admin and the click report. See EMAIL LIST.
+        add_action('rest_api_init', [$this, 'register_signup_routes']);
+        add_shortcode('comedy_houston_signup', [$this, 'render_signup_shortcode']);
+        add_action('wp_footer', [$this, 'emit_signup_ui'], 25);
+        add_action('admin_menu', [$this, 'add_subscribers_page']);
 
         // Create clicks table on activation
         register_activation_hook(__FILE__, [$this, 'create_clicks_table']);
@@ -416,6 +427,7 @@ class Comedy_Houston_Plugin {
         echo '<div id="ch-app" class="ch-theme-' . esc_attr($scheme) . ($static_render ? ' ch-static' : '') . '">';
         include plugin_dir_path(__FILE__) . 'comedy-houston-template.php';
         echo '</div>';
+        echo $this->auto_signup_block($static_render ? 'month_page' : 'listing');
         $this->static_render = false;
         return ob_get_clean();
     }
@@ -861,6 +873,11 @@ class Comedy_Houston_Plugin {
         $html .= '</main>';
         $html .= $this->render_also_coming(sanitize_text_field($atts['slug']));
         $html .= '</div>';
+        // No dates: offer the "tell me when they are back" alert. Dates on
+        // sale: the regular Thursday-list block under the cards.
+        $html .= empty($events)
+            ? $this->auto_signup_block('comedian_alert', $name)
+            : $this->auto_signup_block('comedian_page');
         $this->static_render = false;
         return $html;
     }
@@ -1015,6 +1032,441 @@ class Comedy_Houston_Plugin {
     if(typeof gtag==='function')gtag('event','ticket_click',{event_category:'engagement',event_label:name,comedian_name:name,venue_name:venue,price_info:price,outbound_url:d,vendor_domain:vd});
     if(typeof fbq==='function')fbq('trackCustom','TicketClick',{content_name:name,venue_name:venue,price_info:price});
   },true);
+})();
+</script>
+        <?php
+    }
+
+    // =========================================================================
+    // EMAIL LIST (2.19.0)
+    //
+    // The site sent people to buy tickets on someone else's site and kept
+    // nothing. This collects addresses, PHP only (Hostinger's FTP rejects
+    // the JS and CSS files, so everything here ships inline):
+    //
+    //   - a signup block under every listing and on comedian pages
+    //   - a small prompt after a ticket click (the ticket page opens in a new
+    //     tab, so the visitor is still here and has just shown intent)
+    //   - "email me when {comedian} is back" on comedian pages with no dates
+    //   - subscribers stored as private Leads (type "subscriber")
+    //   - Leads, Email subscribers in WP admin: every address (these forms
+    //     plus the Popup Maker list) ready to copy into a BCC line or import
+    //     into Mailchimp, and who asked to hear about which comedian
+    //   - GET /click-report, ticket clicks by vendor and show, for the venue
+    //     conversations (scripts/venue-report.js)
+    //
+    // This plugin does NOT send email to the list. The owner mails it by
+    // hand for now and will move it to an email service later (decided
+    // 2026-12-28). To remove someone, trash their Lead (or delete them in
+    // Popup Maker, Subscribers, if they came from the popup).
+    //
+    // GA4 events: email_signup_prompt, email_signup (params: placement,
+    // interest, page_path). Mark email_signup as a key event in GA4.
+    // =========================================================================
+
+    const SIGNUP_MIN_TOKEN_AGE = 3;
+
+    /** Anyone who can edit others' posts (Editor and up) may run the list. */
+    public function can_manage_list() {
+        return current_user_can('edit_others_posts');
+    }
+
+    public function register_signup_routes() {
+        register_rest_route('comedy-houston/v1', '/subscribe-token', [
+            'methods'  => 'GET',
+            'callback' => function () {
+                return rest_ensure_response(['token' => $this->mint_inquiry_token('ch-subscribe')]);
+            },
+            'permission_callback' => '__return_true',
+        ]);
+        register_rest_route('comedy-houston/v1', '/subscribe', [
+            'methods'  => 'POST',
+            'callback' => [$this, 'handle_subscribe'],
+            'permission_callback' => '__return_true',
+        ]);
+        register_rest_route('comedy-houston/v1', '/subscribers', [
+            'methods'  => 'GET',
+            'callback' => function () {
+                $list = $this->active_subscribers();
+                return rest_ensure_response(['count' => count($list), 'subscribers' => array_values($list)]);
+            },
+            'permission_callback' => [$this, 'can_manage_list'],
+        ]);
+        register_rest_route('comedy-houston/v1', '/click-report', [
+            'methods'  => 'GET',
+            'callback' => [$this, 'handle_click_report'],
+            'permission_callback' => [$this, 'can_manage_list'],
+        ]);
+    }
+
+    private function find_subscriber_post($email) {
+        $ids = get_posts([
+            'post_type'      => 'ch_lead',
+            'post_status'    => 'private',
+            'posts_per_page' => 1,
+            'fields'         => 'ids',
+            'no_found_rows'  => true,
+            'meta_query'     => [
+                ['key' => '_ch_lead_type', 'value' => 'subscriber'],
+                ['key' => '_ch_lead_email', 'value' => strtolower($email)],
+            ],
+        ]);
+        return $ids ? (int) $ids[0] : 0;
+    }
+
+    public function handle_subscribe($request) {
+        // Honeypot: silently accept so bots don't learn they were caught.
+        if (trim((string) $request->get_param('website')) !== '') {
+            return rest_ensure_response(['ok' => true]);
+        }
+        if (!$this->verify_inquiry_token($request->get_param('ch_token'), 'ch-subscribe', self::SIGNUP_MIN_TOKEN_AGE)) {
+            return new WP_Error('ch_sub_token', 'That took too long. Please reload the page and try again.', ['status' => 403]);
+        }
+        $ip = isset($_SERVER['REMOTE_ADDR']) ? sanitize_text_field(wp_unslash($_SERVER['REMOTE_ADDR'])) : '';
+        $rate_key = 'ch_sub_' . md5($ip);
+        $count = (int) get_transient($rate_key);
+        if ($count >= 5) {
+            return new WP_Error('ch_sub_rate', 'Too many tries. Please try again later.', ['status' => 429]);
+        }
+        set_transient($rate_key, $count + 1, HOUR_IN_SECONDS);
+
+        $email = strtolower(sanitize_email((string) $request->get_param('email')));
+        if (!is_email($email)) {
+            return new WP_Error('ch_sub_fields', 'Please enter a valid email address.', ['status' => 400]);
+        }
+        $placement = mb_substr(sanitize_key((string) $request->get_param('placement')), 0, 40);
+        $interest  = mb_substr(sanitize_text_field((string) $request->get_param('interest')), 0, 80);
+        $page      = mb_substr(sanitize_text_field((string) $request->get_param('page')), 0, 200);
+
+        $post_id = $this->find_subscriber_post($email);
+        $is_new  = !$post_id;
+        if ($is_new) {
+            $lines = [
+                'New email subscriber from comedyhouston.com',
+                '',
+                'Email:     ' . $email,
+                'Placement: ' . ($placement !== '' ? $placement : '-'),
+                'Page:      ' . ($page !== '' ? $page : '-'),
+                'Wants:     ' . ($interest !== '' ? 'alert for ' . $interest : 'the Thursday list'),
+                'Consent:   typed their address into the signup form, ' . gmdate('Y-m-d H:i') . ' UTC',
+            ];
+            $post_id = $this->store_lead('subscriber', 'Subscriber: ' . $email, implode("\n", $lines), [
+                'email' => $email, 'placement' => $placement, 'page' => $page,
+            ]);
+            // A notification that fails must never fail the signup.
+            wp_mail($this->inquiry_email(), 'New subscriber: ' . $email, implode("\n", $lines));
+        }
+        if ($post_id && $interest !== '') {
+            $key = $this->normalize_match_text($interest);
+            if ($key !== '' && !in_array($key, (array) get_post_meta($post_id, '_ch_lead_interest'), true)) {
+                add_post_meta($post_id, '_ch_lead_interest', $key);
+            }
+        }
+        return rest_ensure_response(['ok' => true, 'new' => $is_new]);
+    }
+
+    /**
+     * Everyone on the list, keyed by address: our own subscriber Leads plus
+     * the Popup Maker list (the homepage popup has been collecting
+     * addresses since May 2026).
+     */
+    private function active_subscribers() {
+        global $wpdb;
+        $out = [];
+        $ids = get_posts([
+            'post_type'      => 'ch_lead',
+            'post_status'    => 'private',
+            'posts_per_page' => 2000,
+            'fields'         => 'ids',
+            'no_found_rows'  => true,
+            'meta_query'     => [['key' => '_ch_lead_type', 'value' => 'subscriber']],
+        ]);
+        foreach ($ids as $id) {
+            $email = strtolower((string) get_post_meta($id, '_ch_lead_email', true));
+            if (!is_email($email)) continue;
+            $out[$email] = [
+                'email'     => $email,
+                'source'    => (string) get_post_meta($id, '_ch_lead_placement', true),
+                'since'     => get_post_time('Y-m-d', true, $id),
+                'interests' => array_values(array_filter((array) get_post_meta($id, '_ch_lead_interest'))),
+                'post_id'   => (int) $id,
+            ];
+        }
+        $pum = $wpdb->prefix . 'pum_subscribers';
+        if ($wpdb->get_var($wpdb->prepare('SHOW TABLES LIKE %s', $pum)) === $pum) {
+            $suppress = $wpdb->suppress_errors(true);
+            $rows = $wpdb->get_results("SELECT email, created FROM {$pum} WHERE email <> '' LIMIT 5000");
+            $wpdb->suppress_errors($suppress);
+            foreach ((array) $rows as $row) {
+                $email = strtolower(trim((string) $row->email));
+                if (!is_email($email) || isset($out[$email])) continue;
+                $out[$email] = [
+                    'email'     => $email,
+                    'source'    => 'popup',
+                    'since'     => substr((string) $row->created, 0, 10),
+                    'interests' => [],
+                    'post_id'   => 0,
+                ];
+            }
+        }
+        return $out;
+    }
+
+    public function add_subscribers_page() {
+        add_submenu_page(
+            'edit.php?post_type=ch_lead',
+            'Email subscribers',
+            'Email subscribers',
+            'edit_others_posts',
+            'ch-subscribers',
+            [$this, 'render_subscribers_page']
+        );
+    }
+
+    /** Leads, Email subscribers: the whole list, ready to copy. */
+    public function render_subscribers_page() {
+        if (!$this->can_manage_list()) return;
+        $subs   = $this->active_subscribers();
+        $emails = array_keys($subs);
+        sort($emails);
+
+        // Who asked to hear about which comedian, and whether that comedian
+        // has a Houston date on sale right now.
+        $asked = [];
+        foreach ($subs as $s) {
+            foreach ((array) $s['interests'] as $interest) $asked[$interest][] = $s['email'];
+        }
+        ksort($asked);
+        $upcoming = $asked ? $this->upcoming_events() : [];
+
+        echo '<div class="wrap"><h1>Email subscribers (' . count($emails) . ')</h1>';
+        echo '<p>Everyone who signed up through the site forms or the homepage popup. This site does not email them. Copy the list below.</p>';
+
+        echo '<h2>For a BCC line</h2>';
+        echo '<textarea readonly rows="5" class="large-text code" onclick="this.select()">' . esc_textarea(implode(', ', $emails)) . '</textarea>';
+        echo '<h2>One per line (for a Mailchimp or Constant Contact import)</h2>';
+        echo '<textarea readonly rows="8" class="large-text code" onclick="this.select()">' . esc_textarea(implode("\n", $emails)) . '</textarea>';
+
+        echo '<h2>Asked to hear about a comedian</h2>';
+        if (!$asked) {
+            echo '<p>Nobody yet. These come from comedian pages with no Houston dates.</p>';
+        } else {
+            echo '<table class="widefat striped" style="max-width:900px"><thead><tr><th>Comedian</th><th>Houston dates on sale now</th><th>Who asked</th></tr></thead><tbody>';
+            foreach ($asked as $interest => $who) {
+                $dates = count($this->events_matching_terms($upcoming, [$interest]));
+                echo '<tr><td>' . esc_html(ucwords($interest)) . '</td><td>'
+                    . ($dates ? '<strong>Yes, ' . (int) $dates . '</strong>. Tell them.' : 'No')
+                    . '</td><td>' . esc_html(implode(', ', $who)) . '</td></tr>';
+            }
+            echo '</tbody></table>';
+        }
+
+        echo '<h2>Everyone</h2>';
+        echo '<table class="widefat striped" style="max-width:900px"><thead><tr><th>Email</th><th>Signed up via</th><th>Since</th></tr></thead><tbody>';
+        foreach ($emails as $email) {
+            $s = $subs[$email];
+            echo '<tr><td>' . esc_html($email) . '</td><td>' . esc_html($s['source'] !== '' ? $s['source'] : 'site form') . '</td><td>' . esc_html($s['since']) . '</td></tr>';
+        }
+        if (!$emails) echo '<tr><td colspan="3">No subscribers yet.</td></tr>';
+        echo '</tbody></table>';
+        echo '<p>To remove someone: trash their entry under Leads, or delete them under Popup Maker, Subscribers if they signed up via the popup.</p></div>';
+    }
+
+    /** Ticket clicks through ?ch_go= for the last N days, by destination URL. */
+    public function handle_click_report($request) {
+        global $wpdb;
+        $days  = max(1, min(365, (int) ($request->get_param('days') ?: 28)));
+        $table = $wpdb->prefix . self::CLICKS_TABLE;
+        if ($wpdb->get_var($wpdb->prepare('SHOW TABLES LIKE %s', $table)) !== $table) {
+            return rest_ensure_response(['days' => $days, 'total' => 0, 'rows' => [], 'note' => 'clicks table missing']);
+        }
+        $since = gmdate('Y-m-d H:i:s', current_time('timestamp') - $days * DAY_IN_SECONDS);
+        $rows = $wpdb->get_results($wpdb->prepare(
+            "SELECT original_url AS url, COUNT(*) AS clicks, COUNT(DISTINCT user_ip) AS visitors, MAX(clicked_at) AS last_click
+             FROM {$table} WHERE clicked_at >= %s GROUP BY original_url ORDER BY clicks DESC LIMIT 2000",
+            $since
+        ));
+        $total = 0;
+        $out = [];
+        foreach ((array) $rows as $row) {
+            $total += (int) $row->clicks;
+            $out[] = [
+                'url'        => $row->url,
+                'host'       => preg_replace('/^www\./', '', strtolower((string) parse_url($row->url, PHP_URL_HOST))),
+                'clicks'     => (int) $row->clicks,
+                'visitors'   => (int) $row->visitors,
+                'last_click' => $row->last_click,
+            ];
+        }
+        return rest_ensure_response(['days' => $days, 'since' => $since, 'total' => $total, 'rows' => $out]);
+    }
+
+    /**
+     * The signup block. $interest is a comedian name on a comedian page
+     * with no dates ("email me when she is back"); empty everywhere else.
+     */
+    private function render_signup_block($placement, $interest = '', $variant = 'list') {
+        $this->needs_signup_ui = true;
+        if ($interest !== '') {
+            $kicker = 'No Houston dates yet';
+            $head   = 'Want to know when ' . esc_html($interest) . ' is back?';
+            $body   = 'We will email you when a Houston date goes on sale. You also get our Thursday list of the 5 shows worth leaving the house for.';
+            $button = 'Tell me';
+        } elseif ($variant === 'after_click') {
+            $kicker = 'Your tickets opened in a new tab';
+            $head   = 'Want the 5 best shows every Thursday?';
+            $body   = 'One short email a week. The Houston comedy shows worth leaving the house for.';
+            $button = 'Send me the 5';
+        } else {
+            $kicker = 'Houston comedy, sorted';
+            $head   = 'Dozens of shows this week. Which ones are good?';
+            $body   = 'Every Thursday we email you the 5 worth leaving the house for.';
+            $button = 'Send me the 5';
+        }
+        $privacy = function_exists('get_privacy_policy_url') ? get_privacy_policy_url() : '';
+        $id = 'ch-su-' . wp_unique_id();
+        return '<div class="ch-signup" data-placement="' . esc_attr($placement) . '" data-interest="' . esc_attr($interest) . '">'
+            . '<p class="ch-signup-k">' . esc_html($kicker) . '</p>'
+            . '<p class="ch-signup-h">' . $head . '</p>'
+            . '<p class="ch-signup-p">' . esc_html($body) . '</p>'
+            . '<form class="ch-signup-form" novalidate>'
+            . '<label class="ch-signup-sr" for="' . esc_attr($id) . '">Email address</label>'
+            . '<input id="' . esc_attr($id) . '" type="email" name="email" required autocomplete="email" inputmode="email" placeholder="Your email">'
+            . '<input type="text" name="website" class="ch-signup-hp" tabindex="-1" autocomplete="off" aria-hidden="true">'
+            . '<button type="submit">' . esc_html($button) . '</button>'
+            . '</form>'
+            . '<p class="ch-signup-msg" role="status" aria-live="polite"></p>'
+            . '<p class="ch-signup-s">Free. One email a week. Unsubscribe anytime.'
+            . ($privacy ? ' <a href="' . esc_url($privacy) . '">Privacy</a>' : '') . '</p>'
+            . '</div>';
+    }
+
+    /**
+     * The block the listing and comedian shortcodes add on their own: at
+     * most one per page, and never on a page that carries the corporate
+     * booking form (that page has one job). Filter
+     * comedy_houston_auto_signup to switch it off anywhere else.
+     */
+    private function auto_signup_block($placement, $interest = '') {
+        if ($this->auto_signup_done) return '';
+        $post = get_post();
+        if ($post && has_shortcode((string) $post->post_content, 'comedy_houston_inquiry')) return '';
+        if (!apply_filters('comedy_houston_auto_signup', true, $placement, $post)) return '';
+        $this->auto_signup_done = true;
+        return $this->render_signup_block($placement, $interest);
+    }
+
+    /** [comedy_houston_signup] for placing the block by hand on any page. */
+    public function render_signup_shortcode($atts) {
+        $atts = shortcode_atts(['placement' => 'shortcode'], $atts, 'comedy_houston_signup');
+        return $this->render_signup_block(sanitize_key($atts['placement']));
+    }
+
+    /** Footer: styles, the after-click prompt and the submit handler. */
+    public function emit_signup_ui() {
+        if (!$this->needs_signup_ui || is_admin()) return;
+        $api = esc_url_raw(rest_url('comedy-houston/v1/'));
+        ?>
+<style>
+.ch-signup{box-sizing:border-box;max-width:560px;margin:2rem auto;padding:22px 22px 16px;background:#fff;color:#1a1a2e;border:1px solid #dcdce4;border-radius:14px;text-align:center;font-family:inherit}
+.ch-signup *{box-sizing:border-box}
+.ch-signup p{margin:0}
+.ch-signup .ch-signup-k{color:#b01a3a;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;margin:0 0 8px;line-height:1.3}
+.ch-signup .ch-signup-h{font-size:23px;line-height:1.2;font-weight:800;margin:0 0 8px;color:#1a1a2e}
+.ch-signup .ch-signup-p{font-size:16px;line-height:1.45;margin:0 0 14px;color:#3a3a4a}
+.ch-signup-form{display:flex;gap:8px;flex-wrap:wrap}
+.ch-signup-form input[type=email]{flex:1 1 220px;min-width:0;font-size:16px;line-height:1.2;padding:13px 14px;border:2px solid #8d8d9c;border-radius:9px;background:#fff;color:#1a1a2e}
+.ch-signup-form input[type=email]:focus-visible,.ch-signup-form button:focus-visible,.ch-signup-x:focus-visible{outline:3px solid #1a1a2e;outline-offset:2px}
+.ch-signup-form button{flex:0 0 auto;font-size:16px;font-weight:800;padding:13px 18px;min-height:48px;border:0;border-radius:9px;background:#b01a3a;color:#fff;cursor:pointer}
+.ch-signup-form button[disabled]{opacity:.6;cursor:default}
+.ch-signup .ch-signup-s{font-size:13px;line-height:1.4;color:#5c5c6b;margin:10px 0 0}
+.ch-signup .ch-signup-s a{color:#5c5c6b;text-decoration:underline}
+.ch-signup .ch-signup-msg{font-size:15px;line-height:1.4;font-weight:700;margin:10px 0 0;min-height:0}
+.ch-signup .ch-signup-msg.is-error{color:#a3122f}
+.ch-signup.is-done .ch-signup-form,.ch-signup.is-done .ch-signup-s,.ch-signup.is-done .ch-signup-p{display:none}
+.ch-signup-hp,.ch-signup-sr{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+#ch-signup-sheet{position:fixed;left:0;right:0;bottom:0;z-index:99990;padding:0 12px calc(12px + env(safe-area-inset-bottom));pointer-events:none;transform:translateY(110%);transition:transform .28s ease}
+#ch-signup-sheet.is-open{transform:none}
+#ch-signup-sheet .ch-signup{position:relative;margin:0 auto;max-width:460px;pointer-events:auto;box-shadow:0 10px 40px rgba(0,0,0,.35);padding-top:26px}
+.ch-signup-x{position:absolute;top:4px;right:4px;width:44px;height:44px;border:0;background:transparent;color:#3a3a4a;font-size:24px;line-height:1;cursor:pointer;border-radius:8px}
+@media(max-width:480px){.ch-signup .ch-signup-h{font-size:20px}.ch-signup-form button{flex:1 1 100%}}
+@media(prefers-reduced-motion:reduce){#ch-signup-sheet{transition:none}}
+</style>
+<template id="ch-signup-sheet-tpl"><?php echo $this->render_signup_block('after_ticket_click', '', 'after_click'); ?></template>
+<script>
+(function(){
+  var API=<?php echo wp_json_encode($api); ?>,KEY='ch_signup',MIN_AGE=<?php echo (int) self::SIGNUP_MIN_TOKEN_AGE; ?>*1000+500,SNOOZE=14*864e5;
+  var token=null,tokenAt=0,tokenReq=null;
+  function getToken(){
+    if(token&&Date.now()-tokenAt<5*36e5)return Promise.resolve(token);
+    if(tokenReq)return tokenReq;
+    tokenReq=fetch(API+'subscribe-token',{credentials:'omit',cache:'no-store'}).then(function(r){return r.json();}).then(function(d){token=d.token;tokenAt=Date.now();tokenReq=null;return token;},function(){tokenReq=null;return null;});
+    return tokenReq;
+  }
+  function warm(){getToken();}
+  ['pointerdown','keydown','touchstart'].forEach(function(n){document.addEventListener(n,warm,{once:true,passive:true,capture:true});});
+  function state(){try{return JSON.parse(localStorage.getItem(KEY)||'{}')||{};}catch(e){return {};}}
+  function save(o){try{localStorage.setItem(KEY,JSON.stringify(o));}catch(e){}}
+  function track(name,box){
+    var p={placement:box.getAttribute('data-placement')||'',interest:box.getAttribute('data-interest')||'',page_path:location.pathname};
+    if(typeof gtag==='function')gtag('event',name,p);
+    if(name==='email_signup'&&typeof fbq==='function')fbq('trackCustom','EmailSignup',{placement:p.placement});
+  }
+  function closeSheet(snooze){
+    var s=document.getElementById('ch-signup-sheet');if(!s)return;
+    s.classList.remove('is-open');
+    if(snooze){var st=state();st.snooze=Date.now();save(st);}
+    setTimeout(function(){if(s.parentNode)s.parentNode.removeChild(s);},350);
+  }
+  function openSheet(){
+    var tpl=document.getElementById('ch-signup-sheet-tpl');
+    if(!tpl||!tpl.content||document.getElementById('ch-signup-sheet'))return;
+    var s=document.createElement('div');s.id='ch-signup-sheet';s.setAttribute('role','region');s.setAttribute('aria-label','Email signup');
+    s.appendChild(tpl.content.cloneNode(true));
+    var box=s.querySelector('.ch-signup');if(!box)return;
+    var input=box.querySelector('input[type=email]'),label=box.querySelector('label');
+    if(input){input.id='ch-su-sheet';if(label)label.setAttribute('for','ch-su-sheet');}
+    var x=document.createElement('button');x.type='button';x.className='ch-signup-x';x.setAttribute('aria-label','Close');x.textContent='\u00d7';
+    x.addEventListener('click',function(){closeSheet(true);});
+    box.insertBefore(x,box.firstChild);
+    document.body.appendChild(s);
+    requestAnimationFrame(function(){requestAnimationFrame(function(){s.classList.add('is-open');});});
+    track('email_signup_prompt',box);
+  }
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.getElementById('ch-signup-sheet'))closeSheet(true);});
+  document.addEventListener('click',function(e){
+    var a=e.target&&e.target.closest?e.target.closest('#ch-app a.card-cta[href]'):null;if(!a)return;
+    var st=state();if(st.done||(st.snooze&&Date.now()-st.snooze<SNOOZE))return;
+    warm();setTimeout(openSheet,800);
+  },true);
+  function show(box,text,isError){var m=box.querySelector('.ch-signup-msg');if(!m)return;m.textContent=text;m.className='ch-signup-msg'+(isError?' is-error':'');}
+  document.addEventListener('submit',function(e){
+    var form=e.target&&e.target.closest?e.target.closest('.ch-signup-form'):null;if(!form)return;
+    e.preventDefault();
+    var box=form.closest('.ch-signup'),input=form.querySelector('input[type=email]'),btn=form.querySelector('button[type=submit]');
+    var email=(input.value||'').trim();
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)){show(box,'That email address does not look right. Check it and try again.',true);input.focus();return;}
+    btn.disabled=true;show(box,'Sending\u2026',false);
+    getToken().then(function(t){
+      if(!t)throw new Error('token');
+      var wait=Math.max(0,MIN_AGE-(Date.now()-tokenAt));
+      return new Promise(function(res){setTimeout(function(){res(t);},wait);});
+    }).then(function(t){
+      return fetch(API+'subscribe',{method:'POST',credentials:'omit',headers:{'Content-Type':'application/json'},body:JSON.stringify({
+        email:email,website:form.querySelector('[name=website]').value,ch_token:t,
+        placement:box.getAttribute('data-placement')||'',interest:box.getAttribute('data-interest')||'',page:location.pathname})});
+    }).then(function(r){return r.json().then(function(d){return {ok:r.ok,d:d};});}).then(function(res){
+      if(!res.ok)throw new Error(res.d&&res.d.message||'');
+      box.classList.add('is-done');
+      show(box,box.getAttribute('data-interest')?'Got it. We will email you when a date goes on sale.':'You are in. First email lands Thursday.',false);
+      var st=state();st.done=1;save(st);
+      track('email_signup',box);
+      if(box.closest('#ch-signup-sheet'))setTimeout(function(){closeSheet(false);},3500);
+    }).catch(function(err){
+      btn.disabled=false;token=null;
+      show(box,(err&&err.message&&err.message!=='token'?err.message:'That did not go through. Please try again.'),true);
+    });
+  });
 })();
 </script>
         <?php
@@ -1249,6 +1701,12 @@ class Comedy_Houston_Plugin {
             'eventbrite.ca',
             'ticketweb.com',
             'universe.com',
+            // 2.19.0: the venues' own checkout sites. These were 41% of all
+            // ticket links and bypassed the click log entirely, which left
+            // The Riot (the top click destination) out of every report.
+            'theriothtx.com',
+            'riotconroe.com',
+            'donttellcomedy.com',
         ];
         foreach ($allowed_hosts as $allowed) {
             if ($host === $allowed) {
@@ -2335,7 +2793,7 @@ src="https://www.facebook.com/tr?id=<?php echo esc_attr(self::META_PIXEL_ID); ?>
         return $ts . '.' . hash_hmac('sha256', $context . '|' . $ts, wp_salt('nonce'));
     }
 
-    private function verify_inquiry_token($token, $context = 'ch-inquiry') {
+    private function verify_inquiry_token($token, $context = 'ch-inquiry', $min_age = 8) {
         if (!is_string($token) || !preg_match('/^(\d{10,12})\.([0-9a-f]{64})$/', $token, $m)) {
             return false;
         }
@@ -2344,7 +2802,7 @@ src="https://www.facebook.com/tr?id=<?php echo esc_attr(self::META_PIXEL_ID); ?>
             return false;
         }
         $age = time() - $ts;
-        return $age >= 8 && $age <= 6 * HOUR_IN_SECONDS;
+        return $age >= $min_age && $age <= 6 * HOUR_IN_SECONDS;
     }
 
     public function register_inquiry_routes() {
