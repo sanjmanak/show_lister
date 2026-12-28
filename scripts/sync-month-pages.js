@@ -103,10 +103,6 @@ function monthFromSlug(slug) {
   return monthRecord(parseInt(m[2], 10), idx);
 }
 
-function escapeHTML(str) {
-  return String(str || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-}
-
 /** Static copy for a month page. Everything data-driven is rendered by the plugin. */
 function buildMonthPage(rec) {
   const label = `${rec.name} ${rec.year}`;

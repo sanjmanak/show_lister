@@ -9,7 +9,6 @@
  */
 
 const https = require("https");
-const http = require("http");
 const { createWpClient, withRetry: withWpRetryLib } = require("./lib/wp");
 const fs = require("fs");
 const path = require("path");
@@ -28,7 +27,6 @@ const openai = require("./lib/openai");
 // javascript:/data: URLs, and a handful of other injection shapes. Zero npm
 // deps by design. See scripts/lib/sanitize-html.js for the full rationale.
 const { sanitizeAiHtml, addSponsoredRelToTicketLinks } = require("./lib/sanitize-html");
-const { addBlogPostingToGraph, wpGmtToIso } = require("./lib/schema-utils");
 
 // ---------------------------------------------------------------------------
 // Config
@@ -197,9 +195,6 @@ function callOpenAIResponses(input, instructions) {
 // try/catch around the WP publish swallows it, and the script
 // continues to the email step.
 const WP_REQUEST_TIMEOUT_MS = 30_000;
-// Hero PNG upload is the biggest payload (~200KB) and the slowest call —
-// give it a bit more headroom than a JSON POST.
-const WP_UPLOAD_TIMEOUT_MS = 60_000;
 // Hard ceiling so a misbehaving server can't burn the whole job. After
 // this many ms across ALL WP operations in main(), we abort WP publish
 // and let the email step take over.
@@ -271,18 +266,6 @@ function reportWpFailures(wpFailures, context) {
   }
 }
 
-/**
- * Attach a hard timeout to an http(s) ClientRequest. If the response
- * doesn't arrive within `ms` (or the body stalls mid-stream), destroy
- * the socket so the consumer's `error` handler fires with a real
- * Error instead of hanging forever — Node's default behavior.
- */
-function attachRequestTimeout(req, ms, label) {
-  req.setTimeout(ms, () => {
-    req.destroy(new Error(`${label} timed out after ${ms}ms`));
-  });
-}
-
 const wpClient = createWpClient({ userAgent: "ComedyHouston-BlogBot/1.0", timeoutMs: WP_REQUEST_TIMEOUT_MS });
 
 function wpRequest(method, urlPath, body) {
@@ -292,82 +275,6 @@ function wpRequest(method, urlPath, body) {
 function wpRequestOnce(method, urlPath, body) {
   try { checkWpDeadline(`WP ${method} ${urlPath}`); } catch (e) { return Promise.reject(e); }
   return wpClient.request(method, urlPath, body);
-}
-
-function downloadImage(imageUrl, redirectsLeft) {
-  if (redirectsLeft === undefined) redirectsLeft = 3;
-  return new Promise((resolve, reject) => {
-    if (redirectsLeft < 0) return reject(new Error("Image download failed: too many redirects"));
-    const parsed = new URL(imageUrl);
-    const lib = parsed.protocol === "https:" ? https : http;
-    const req = lib.get(imageUrl, { headers: { "User-Agent": "ComedyHouston-BlogBot/1.0" } }, (res) => {
-      if (res.statusCode >= 300 && res.statusCode < 400 && res.headers.location) {
-        res.resume();
-        return downloadImage(res.headers.location, redirectsLeft - 1).then(resolve).catch(reject);
-      }
-      if (res.statusCode >= 400) return reject(new Error(`Image download failed: HTTP ${res.statusCode}`));
-      const chunks = [];
-      res.on("data", (chunk) => chunks.push(chunk));
-      res.on("end", () => resolve({ buffer: Buffer.concat(chunks), contentType: res.headers["content-type"] || "image/jpeg" }));
-      res.on("error", reject);
-    });
-    attachRequestTimeout(req, WP_REQUEST_TIMEOUT_MS, `downloadImage ${imageUrl.slice(0, 60)}`);
-    req.on("error", reject);
-  });
-}
-
-function wpUploadImage(imageBuffer, contentType, filename) {
-  return withWpRetry(`WP media upload ${filename}`, () => wpUploadImageOnce(imageBuffer, contentType, filename));
-}
-
-function wpUploadImageOnce(imageBuffer, contentType, filename) {
-  return new Promise((resolve, reject) => {
-    try { checkWpDeadline(`WP media upload ${filename}`); } catch (e) { return reject(e); }
-    const fullUrl = WP_SITE_URL.replace(/\/$/, "") + "/wp-json/wp/v2/media";
-    const parsed = new URL(fullUrl);
-    const isHttps = parsed.protocol === "https:";
-    const lib = isHttps ? https : http;
-    const auth = Buffer.from(`${WP_APP_USER}:${WP_APP_PASSWORD}`).toString("base64");
-
-    const options = {
-      hostname: parsed.hostname,
-      port: parsed.port || (isHttps ? 443 : 80),
-      path: parsed.pathname,
-      method: "POST",
-      headers: {
-        Authorization: `Basic ${auth}`,
-        "Content-Type": contentType,
-        "Content-Disposition": `attachment; filename="${filename}"`,
-        "Content-Length": imageBuffer.length,
-        "User-Agent": "ComedyHouston-BlogBot/1.0",
-      },
-    };
-
-    const req = lib.request(options, (res) => {
-      let data = "";
-      res.on("data", (chunk) => (data += chunk));
-      res.on("end", () => {
-        if (res.statusCode >= 400) {
-          const e = new Error(`WP media upload ${res.statusCode}: ${data.slice(0, 500)}`);
-          e.statusCode = res.statusCode;
-          return reject(e);
-        }
-        try { resolve(JSON.parse(data).id); } catch (e) { reject(new Error(`Failed to parse WP media response: ${e.message}`)); }
-      });
-    });
-    attachRequestTimeout(req, WP_UPLOAD_TIMEOUT_MS, `WP media upload ${filename}`);
-    req.on("error", (err) => reject(err));
-    req.write(imageBuffer);
-    req.end();
-  });
-}
-
-async function wpGetCategoryBySlug(slug) {
-  try {
-    const categories = await wpRequest("GET", `/wp-json/wp/v2/categories?slug=${encodeURIComponent(slug)}`, null);
-    if (Array.isArray(categories) && categories.length > 0) return categories[0].id;
-  } catch (err) { console.warn(`  Could not look up category "${slug}": ${err.message}`); }
-  return 0;
 }
 
 // ---------------------------------------------------------------------------
@@ -1551,7 +1458,7 @@ async function main() {
     // ALL WP calls in the script, every subsequent call short-circuits with a
     // budget-exceeded error so the email step at the end of the workflow
     // still gets a chance to run. Each individual call also has its own
-    // per-request timeout (WP_REQUEST_TIMEOUT_MS / WP_UPLOAD_TIMEOUT_MS).
+    // per-request timeout (WP_REQUEST_TIMEOUT_MS).
     wpDeadline = Date.now() + WP_TOTAL_BUDGET_MS;
     console.log(`WordPress updates (cumulative budget: ${Math.round(WP_TOTAL_BUDGET_MS / 1000)}s) — dated weekly post retired, updating evergreen pages only.`);
     console.log("");

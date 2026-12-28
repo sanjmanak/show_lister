@@ -70,7 +70,7 @@ function performerShortcode(entry) {
  * times (owner, 2026-10-16). `heroImageUrl` stays in the signature for the
  * schema builder and older callers.
  */
-function buildPageContent(entry, { heroImageUrl = "", heroMediaId = 0 } = {}) { // eslint-disable-line no-unused-vars
+function buildPageContent(entry, { heroImageUrl = "", heroMediaId = 0 } = {}) {
   const parts = [];
   parts.push(performerShortcode(entry));
   if (entry.profile_html) {

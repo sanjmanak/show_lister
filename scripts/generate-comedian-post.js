@@ -66,7 +66,6 @@ const announceRules = require("./lib/announce-rules");
 // ---------------------------------------------------------------------------
 
 const OPENAI_API_KEY = openai.OPENAI_API_KEY;
-const OPENAI_MODEL = openai.OPENAI_MODEL;
 
 // WordPress publishing config (optional — skipped if not set)
 const WP_SITE_URL = process.env.WP_SITE_URL || "";          // e.g. https://www.comedyhouston.com

@@ -1266,7 +1266,6 @@ show_lister/
 ├── events.json                          # Generated event data
 ├── package.json                         # Project metadata (no dependencies)
 ├── README.md                            # Setup guide
-├── CODE_SUMMARY.md                      # Technical summary
 └── ARCHITECTURE.md                      # This file
 ```
 

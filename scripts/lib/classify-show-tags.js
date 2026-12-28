@@ -40,7 +40,6 @@ const fs = require("fs");
 const TAGS = ["black-comedy", "en-espanol", "clean-comedy"];
 const TAXONOMY_VERSION = 2;
 const BATCH_SIZE = 60;
-const TIMEOUT_MS = 90000;
 
 const SYSTEM_PROMPT = [
   "You classify Houston stand-up comedy shows for a listings site with",
