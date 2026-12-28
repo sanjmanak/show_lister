@@ -1,26 +1,11 @@
 {
-  "generated_at": "2026-12-21T22:47:30.603Z",
+  "generated_at": "2026-12-28T23:29:03.223Z",
   "source_manifests": [
-    "manifest-2026-12-21.json",
     "manifest-2026-12-28.json",
     "manifest-2027-01-04.json",
     "manifest-2027-01-11.json"
   ],
   "posts": [
-    {
-      "date": "2026-12-23",
-      "comedianName": "LeMaire Lee",
-      "slug": "lemaire-lee-punch-line-houston-2026-12-23",
-      "wpLink": "https://comedyhouston.com/comedians/lemaire-lee/",
-      "venue": "Punch Line Houston"
-    },
-    {
-      "date": "2026-12-26",
-      "comedianName": "Usama Siddiquee",
-      "slug": "usama-siddiquee-houston-improv-2026-12-26",
-      "wpLink": "https://comedyhouston.com/comedians/usama-siddiquee/",
-      "venue": "Houston Improv"
-    },
     {
       "date": "2026-12-29",
       "comedianName": "Michelle Collins",
