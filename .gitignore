@@ -35,3 +35,6 @@ blog/comedians/images/*.local.png
 # Ephemeral WordPress-failure marker (workflow reads it for the alert email;
 # never meant to be committed)
 blog/wp-publish-status.json
+
+# Draft of the Thursday email (npm run email:preview)
+blog/weekly-email/
