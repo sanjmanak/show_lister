@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Comedy Houston Shows
  * Description: Displays Houston comedy event listings with configurable theme and affiliate click tracking.
- * Version: 2.19.1
+ * Version: 2.19.2
  * Author: Comedy Houston
  *
  * INSTALLATION:
@@ -19,7 +19,7 @@ if (!defined('ABSPATH')) {
 
 class Comedy_Houston_Plugin {
 
-    const VERSION      = '2.19.1';
+    const VERSION      = '2.19.2';
     const SHORTCODE    = 'comedy_houston';
     const OPTION_KEY   = 'comedy_houston_settings';
     const REDIRECT_VAR = 'ch_go';
@@ -217,7 +217,7 @@ class Comedy_Houston_Plugin {
         add_action('wp_footer', [$this, 'emit_signup_ui'], 25);
         add_action('admin_menu', [$this, 'add_subscribers_page']);
         // 2.19.1: form tokens were being served from LiteSpeed's cache.
-        add_action('init', [$this, 'purge_cached_tokens'], 20);
+        add_action('wp_loaded', [$this, 'purge_cache_on_upgrade']);
 
         // Create clicks table on activation
         register_activation_hook(__FILE__, [$this, 'create_clicks_table']);
@@ -2829,13 +2829,19 @@ src="https://www.facebook.com/tr?id=<?php echo esc_attr(self::META_PIXEL_ID); ?>
         return add_query_arg('nc', '1', rest_url('comedy-houston/v1/' . $route));
     }
 
-    /** Once per plugin version: drop any token responses LiteSpeed already cached. */
-    public function purge_cached_tokens() {
-        if (get_option('ch_token_nocache_ver') === self::VERSION) return;
-        foreach (['inquiry-token', 'performer-token', 'subscribe-token'] as $route) {
-            do_action('litespeed_purge_url', rest_url('comedy-houston/v1/' . $route));
-        }
-        update_option('ch_token_nocache_ver', self::VERSION, false);
+    /**
+     * Once per plugin version: clear LiteSpeed's whole cache. A new plugin
+     * version changes the HTML every listing page prints, and until the
+     * cached copies go, visitors keep getting the old markup (after 2.19.1
+     * went live, cached pages still had no signup block and still pointed
+     * the performer form at the stale cached token). Purging single REST
+     * URLs did not evict them, so this clears everything. No-op without
+     * LiteSpeed Cache.
+     */
+    public function purge_cache_on_upgrade() {
+        if (get_option('ch_cache_purged_ver') === self::VERSION) return;
+        do_action('litespeed_purge_all');
+        update_option('ch_cache_purged_ver', self::VERSION, false);
     }
 
     public function register_inquiry_routes() {
