@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Comedy Houston Shows
  * Description: Displays Houston comedy event listings with configurable theme and affiliate click tracking.
- * Version: 2.19.0
+ * Version: 2.19.1
  * Author: Comedy Houston
  *
  * INSTALLATION:
@@ -19,7 +19,7 @@ if (!defined('ABSPATH')) {
 
 class Comedy_Houston_Plugin {
 
-    const VERSION      = '2.19.0';
+    const VERSION      = '2.19.1';
     const SHORTCODE    = 'comedy_houston';
     const OPTION_KEY   = 'comedy_houston_settings';
     const REDIRECT_VAR = 'ch_go';
@@ -216,6 +216,8 @@ class Comedy_Houston_Plugin {
         add_shortcode('comedy_houston_signup', [$this, 'render_signup_shortcode']);
         add_action('wp_footer', [$this, 'emit_signup_ui'], 25);
         add_action('admin_menu', [$this, 'add_subscribers_page']);
+        // 2.19.1: form tokens were being served from LiteSpeed's cache.
+        add_action('init', [$this, 'purge_cached_tokens'], 20);
 
         // Create clicks table on activation
         register_activation_hook(__FILE__, [$this, 'create_clicks_table']);
@@ -354,7 +356,7 @@ class Comedy_Houston_Plugin {
             'venuePages'       => $this->build_venue_pages_map(),
             // Performer-booking MVP endpoints (PERFORMER_REQUESTS.md).
             'performerEndpoint' => esc_url_raw(rest_url('comedy-houston/v1/performer-interest')),
-            'performerTokenUrl' => esc_url_raw(rest_url('comedy-houston/v1/performer-token')),
+            'performerTokenUrl' => esc_url_raw($this->token_url('performer-token')),
         ];
 
         wp_add_inline_script(
@@ -1075,7 +1077,7 @@ class Comedy_Houston_Plugin {
         register_rest_route('comedy-houston/v1', '/subscribe-token', [
             'methods'  => 'GET',
             'callback' => function () {
-                return rest_ensure_response(['token' => $this->mint_inquiry_token('ch-subscribe')]);
+                return $this->token_response('ch-subscribe');
             },
             'permission_callback' => '__return_true',
         ]);
@@ -1400,7 +1402,7 @@ class Comedy_Houston_Plugin {
   function getToken(){
     if(token&&Date.now()-tokenAt<5*36e5)return Promise.resolve(token);
     if(tokenReq)return tokenReq;
-    tokenReq=fetch(API+'subscribe-token',{credentials:'omit',cache:'no-store'}).then(function(r){return r.json();}).then(function(d){token=d.token;tokenAt=Date.now();tokenReq=null;return token;},function(){tokenReq=null;return null;});
+    tokenReq=fetch(API+'subscribe-token?nc=1&t='+Date.now(),{credentials:'omit',cache:'no-store'}).then(function(r){return r.json();}).then(function(d){token=d.token;tokenAt=Date.now();tokenReq=null;return token;},function(){tokenReq=null;return null;});
     return tokenReq;
   }
   function warm(){getToken();}
@@ -2805,11 +2807,42 @@ src="https://www.facebook.com/tr?id=<?php echo esc_attr(self::META_PIXEL_ID); ?>
         return $age >= $min_age && $age <= 6 * HOUR_IN_SECONDS;
     }
 
+    /**
+     * A form token, marked uncacheable. LiteSpeed caches REST GETs: on
+     * 2026-12-28 the live /performer-token was a cached copy 885 minutes
+     * old, and tokens are only accepted for 360, so every performer
+     * submission was being refused with "Session expired" (and reloading
+     * fetched the same stale token). The corporate inquiry form had the
+     * same exposure. Never serve one of these from a cache.
+     */
+    private function token_response($context) {
+        do_action('litespeed_control_set_nocache', 'comedy houston form token');
+        nocache_headers();
+        $res = rest_ensure_response(['token' => $this->mint_inquiry_token($context)]);
+        $res->header('Cache-Control', 'no-store, no-cache, must-revalidate, max-age=0');
+        $res->header('X-LiteSpeed-Cache-Control', 'no-cache');
+        return $res;
+    }
+
+    /** Form token URL. The query string is a cache key the old cached copies never used. */
+    private function token_url($route) {
+        return add_query_arg('nc', '1', rest_url('comedy-houston/v1/' . $route));
+    }
+
+    /** Once per plugin version: drop any token responses LiteSpeed already cached. */
+    public function purge_cached_tokens() {
+        if (get_option('ch_token_nocache_ver') === self::VERSION) return;
+        foreach (['inquiry-token', 'performer-token', 'subscribe-token'] as $route) {
+            do_action('litespeed_purge_url', rest_url('comedy-houston/v1/' . $route));
+        }
+        update_option('ch_token_nocache_ver', self::VERSION, false);
+    }
+
     public function register_inquiry_routes() {
         register_rest_route('comedy-houston/v1', '/inquiry-token', [
             'methods'  => 'GET',
             'callback' => function () {
-                return rest_ensure_response(['token' => $this->mint_inquiry_token()]);
+                return $this->token_response('ch-inquiry');
             },
             'permission_callback' => '__return_true',
         ]);
@@ -2824,7 +2857,7 @@ src="https://www.facebook.com/tr?id=<?php echo esc_attr(self::META_PIXEL_ID); ?>
         register_rest_route('comedy-houston/v1', '/performer-token', [
             'methods'  => 'GET',
             'callback' => function () {
-                return rest_ensure_response(['token' => $this->mint_inquiry_token('ch-performer')]);
+                return $this->token_response('ch-performer');
             },
             'permission_callback' => '__return_true',
         ]);
@@ -3057,7 +3090,7 @@ src="https://www.facebook.com/tr?id=<?php echo esc_attr(self::META_PIXEL_ID); ?>
      */
     public function render_inquiry_form() {
         $endpoint  = esc_url(rest_url('comedy-houston/v1/inquiry'));
-        $token_url = esc_url(rest_url('comedy-houston/v1/inquiry-token'));
+        $token_url = esc_url_raw($this->token_url('inquiry-token'));
         $mailto    = esc_attr($this->inquiry_email());
 
         ob_start();
@@ -3133,7 +3166,7 @@ src="https://www.facebook.com/tr?id=<?php echo esc_attr(self::META_PIXEL_ID); ?>
   // Token minted at page VIEW time (not render time — this page is served
   // from a full-page cache), giving the anti-bot 8s-minimum age a real
   // "time on page" to measure.
-  fetch(<?php echo wp_json_encode($token_url); ?>).then(function(r){return r.json();}).then(function(d){
+  fetch(<?php echo wp_json_encode($token_url); ?>+'&t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json();}).then(function(d){
     if (d && d.token) tokenField.value = d.token;
   }).catch(function(){});
   form.addEventListener('submit', function(e){
