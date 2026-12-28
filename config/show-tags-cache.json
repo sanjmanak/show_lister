@@ -3948,6 +3948,20 @@
       "model": "gpt-5.6-luna",
       "taxonomy": 2,
       "classified_at": "2026-12-28"
+    },
+    "comedian luis lopez (don't tell comedy, amazon tv, sirius xm) headlines the riot houston": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-28"
+    },
+    "valentines weekend with chingo bling at the riot in conroe": {
+      "tags": [
+        "black-comedy"
+      ],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-28"
     }
   }
 }

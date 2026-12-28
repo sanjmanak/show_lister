@@ -3478,7 +3478,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-friday-night-early-standup-comedy-showcase-2027-01-01190000": {
-      "lastmod": "2026-12-27T03:27:00-06:00",
+      "lastmod": "2026-12-28T10:28:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -3527,7 +3527,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-friday-night-standup-comedy-showcase-2027-01-01210000": {
-      "lastmod": "2026-12-27T03:27:00-06:00",
+      "lastmod": "2026-12-28T10:28:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -3580,7 +3580,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-comedy-club-presents-friday-night-standup-comedy-late-showcase-2027-01-01230000": {
-      "lastmod": "2026-12-27T03:27:00-06:00",
+      "lastmod": "2026-12-28T10:28:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -8447,46 +8447,6 @@
         "performer": []
       }
     },
-    "https://www.theriothtx.com/events/the-riot-comedy-club-presents-sunday-night-standup-comedy-showcase-2027-02-28200000": {
-      "lastmod": "2026-12-19T01:47:00-06:00",
-      "node": {
-        "@context": "https://schema.org",
-        "@type": "ComedyEvent",
-        "name": "The Riot Comedy Club Presents Sunday Night Standup Comedy Showcase",
-        "startDate": "2027-02-28T20:00:00-06:00",
-        "location": {
-          "@type": "Place",
-          "name": "The Riot Houston",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "1925 Washington Ave",
-            "addressLocality": "Houston",
-            "postalCode": "77007",
-            "addressRegion": "TX",
-            "addressCountry": "US"
-          }
-        },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.theriothtx.com/events/the-riot-comedy-club-presents-sunday-night-standup-comedy-showcase-2027-02-28200000",
-          "priceCurrency": "USD",
-          "price": "15.00",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-11-24T10:33:29-06:00"
-        },
-        "url": "https://www.theriothtx.com/events/the-riot-comedy-club-presents-sunday-night-standup-comedy-showcase-2027-02-28200000",
-        "image": "/img/shows/Showcase-Templates-15-Saturday-11pm-0fd71212-large-thumb.png",
-        "description": "Join us for a hilarious Sunday night of standup comedy at The Riot! Get ready for nonstop laughs at our new home on 1925 Washington Ave, a 150-seat showroom built just for comedy, with an intimate feel and an energy you can only get from a live room.Kick back with something from our kitchen, a craft cocktail or a cold draught beer, all served right to your table during the show. It&#39;s the perfect way to wind down and end your weekend on a high note.We&#39;re bringing some of the best comedians in the city to the stage for a night full of big laughs, good energy and moments you&#39;ll be quoting all week.Tickets are limited, so grab yours early. This is your Sunday night plan!All shows Ages 21 &amp; Up. Photo ID Required for Entry. Complimentary Valet Parking--Looking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 6000 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
-        "organizer": {
-          "@type": "Organization",
-          "name": "The Riot Houston",
-          "url": "https://www.theriothtx.com"
-        },
-        "performer": []
-      }
-    },
     "https://www.riotconroe.com/events/riot-comedy-club-presents-friday-night-standup-comedy-in-conroe-2027-01-01193000": {
       "lastmod": "2026-12-25T12:46:00-06:00",
       "node": {
@@ -8957,166 +8917,6 @@
           "validFrom": "2026-11-24T10:37:26-06:00"
         },
         "url": "https://www.riotconroe.com/events/riot-comedy-club-presents-saturday-night-standup-comedy-in-conroe-2027-02-06210000",
-        "image": "/img/shows/conroe-saturay-d8160b82-large-thumb.jpg",
-        "description": "Don&rsquo;t miss your chance to catch the best live standup in Downtown Conroe at the city&rsquo;s newest comedy hotspot! Featuring some of the funniest comedians from across Texas and the country.&nbsp;Welcome to Riot Comedy Conroe - Your New Weekend Destination for Laughter!Get ready for an unforgettable night of standup at GuadalaHARRY&rsquo;s Bar &amp; Grill, where Riot Comedy brings top-tier comedians, delicious food, cold drinks, and a vibrant atmosphere to the heart of Downtown Conroe. Enjoy a relaxed, energetic setting perfect for comedy fans, couples, groups, and anyone looking for a great night out.---Our Comedy Showcases feature 4-5 of the funniest comedians from Houston, Conroe, and across Texas, plus surprise drop-ins from national touring acts. You never know who might jump on stage, but you can count on big laughs all night long.Whether you&#39;re planning a date night, meeting up with friends, or discovering a new spot in Downtown Conroe, this is the place to be. Come early for food and drinks at GuadalaHARRY&rsquo;s and stay late for the full Riot Comedy experience.Come for the comedy, stay for the night. ✨---ALL SHOWS ARE AGES 21 &amp; UP. TWO(2) DRINK MINIMUM INCLUSIVE OF NON-ALCOHOLIC DRINKS",
-        "organizer": {
-          "@type": "Organization",
-          "name": "The Riot Conroe",
-          "url": "https://www.riotconroe.com"
-        },
-        "performer": []
-      }
-    },
-    "https://www.riotconroe.com/events/the-riot-comedy-club-presents-thursday-night-standup-comedy-show-live-in-conroe-2027-02-11200000": {
-      "lastmod": "2026-12-25T12:48:00-06:00",
-      "node": {
-        "@context": "https://schema.org",
-        "@type": "ComedyEvent",
-        "name": "The Riot Comedy Club presents Thursday Night Standup Comedy Show LIVE IN CONROE!",
-        "startDate": "2027-02-11T20:00:00-06:00",
-        "location": {
-          "@type": "Place",
-          "name": "The Riot Conroe",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "219 Simonton Street",
-            "addressLocality": "Conroe",
-            "postalCode": "77301",
-            "addressRegion": "TX",
-            "addressCountry": "US"
-          }
-        },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.riotconroe.com/events/the-riot-comedy-club-presents-thursday-night-standup-comedy-show-live-in-conroe-2027-02-11200000",
-          "priceCurrency": "USD",
-          "price": "9.00",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-11-24T10:34:43-06:00"
-        },
-        "url": "https://www.riotconroe.com/events/the-riot-comedy-club-presents-thursday-night-standup-comedy-show-live-in-conroe-2027-02-11200000",
-        "image": "/img/shows/Showcase-Templates-24-31200d5d-large-thumb.png",
-        "description": "Don&rsquo;t miss your chance to catch the best live standup in Downtown Conroe at the city&rsquo;s newest comedy hotspot! Featuring some of the funniest comedians from across Texas and the country.Welcome to Riot Comedy Conroe - Your New Weekend Destination for Laughter!Get ready for an unforgettable night of standup at GuadalaHARRY&rsquo;s Bar &amp; Grill, where Riot Comedy brings top-tier comedians, delicious food, cold drinks, and a vibrant atmosphere to the heart of Downtown Conroe. Enjoy a relaxed, energetic setting perfect for comedy fans, couples, groups, and anyone looking for a great night out.---Our Comedy Showcases feature 4-5 of the funniest comedians from Houston, Conroe, and across Texas, plus surprise drop-ins from national touring acts. You never know who might jump on stage, but you can count on big laughs all night long.Whether you&#39;re planning a date night, meeting up with friends, or discovering a new spot in Downtown Conroe, this is the place to be. Come early for food and drinks at GuadalaHARRY&rsquo;s and stay late for the full Riot Comedy experience.Come for the comedy, stay for the night.✨---ALL SHOWS ARE AGES 21 &amp; UP. TWO(2) DRINK MINIMUM INCLUSIVE OF NON-ALCOHOLIC DRINKS",
-        "organizer": {
-          "@type": "Organization",
-          "name": "The Riot Conroe",
-          "url": "https://www.riotconroe.com"
-        },
-        "performer": []
-      }
-    },
-    "https://www.riotconroe.com/events/riot-comedy-club-presents-friday-night-standup-comedy-in-conroe-2027-02-12193000": {
-      "lastmod": "2026-12-25T12:46:00-06:00",
-      "node": {
-        "@context": "https://schema.org",
-        "@type": "ComedyEvent",
-        "name": "Riot Comedy Club presents Friday Night Standup Comedy in Conroe!",
-        "startDate": "2027-02-12T19:00:00-06:00",
-        "location": {
-          "@type": "Place",
-          "name": "The Riot Conroe",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "219 Simonton Street",
-            "addressLocality": "Conroe",
-            "postalCode": "77301",
-            "addressRegion": "TX",
-            "addressCountry": "US"
-          }
-        },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.riotconroe.com/events/riot-comedy-club-presents-friday-night-standup-comedy-in-conroe-2027-02-12193000",
-          "priceCurrency": "USD",
-          "price": "12.00",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-11-24T10:35:41-06:00"
-        },
-        "url": "https://www.riotconroe.com/events/riot-comedy-club-presents-friday-night-standup-comedy-in-conroe-2027-02-12193000",
-        "image": "/img/shows/friday-conroe-bece0abe-large-thumb.jpg",
-        "description": "Welcome to Riot Comedy Conroe - Your New Weekend Destination for Laughter!Get ready for an unforgettable night of standup at GuadalaHARRY&rsquo;s Bar &amp; Grill, where Riot Comedy brings top-tier comedians, delicious food, cold drinks, and a vibrant atmosphere to the heart of Downtown Conroe. Enjoy a relaxed, energetic setting perfect for comedy fans, couples, groups, and anyone looking for a great night out.---Our Comedy Showcases feature 4-5 of the funniest comedians from Houston, Conroe, and across Texas, plus surprise drop-ins from national touring acts. You never know who might jump on stage, but you can count on big laughs all night long.Whether you&#39;re planning a date night, meeting up with friends, or discovering a new spot in Downtown Conroe, this is the place to be. Come early for food and drinks at GuadalaHARRY&rsquo;s and stay late for the full Riot Comedy experience.Come for the comedy, stay for the night.---ALL SHOWS ARE AGES 21 &amp; UP. 2 ITEM MINIMUM.",
-        "organizer": {
-          "@type": "Organization",
-          "name": "The Riot Conroe",
-          "url": "https://www.riotconroe.com"
-        },
-        "performer": []
-      }
-    },
-    "https://www.riotconroe.com/events/riot-comedy-club-presents-saturday-night-early-standup-comedy-in-conroe-2027-02-13190000": {
-      "lastmod": "2026-12-25T12:47:00-06:00",
-      "node": {
-        "@context": "https://schema.org",
-        "@type": "ComedyEvent",
-        "name": "Riot Comedy Club presents Saturday Night Early Standup Comedy in Conroe!",
-        "startDate": "2027-02-13T19:00:00-06:00",
-        "location": {
-          "@type": "Place",
-          "name": "The Riot Conroe",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "219 Simonton Street",
-            "addressLocality": "Conroe",
-            "postalCode": "77301",
-            "addressRegion": "TX",
-            "addressCountry": "US"
-          }
-        },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.riotconroe.com/events/riot-comedy-club-presents-saturday-night-early-standup-comedy-in-conroe-2027-02-13190000",
-          "priceCurrency": "USD",
-          "price": "36.00",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-11-24T10:36:41-06:00"
-        },
-        "url": "https://www.riotconroe.com/events/riot-comedy-club-presents-saturday-night-early-standup-comedy-in-conroe-2027-02-13190000",
-        "image": "/img/shows/conroe-saturay-d8160b82-large-thumb.jpg",
-        "description": "Don&rsquo;t miss your chance to catch the best live standup in Downtown Conroe at the city&rsquo;s newest comedy hotspot! Featuring some of the funniest comedians from across Texas and the country.&nbsp;Welcome to Riot Comedy Conroe - Your New Weekend Destination for Laughter!Get ready for an unforgettable night of standup at GuadalaHARRY&rsquo;s Bar &amp; Grill, where Riot Comedy brings top-tier comedians, delicious food, cold drinks, and a vibrant atmosphere to the heart of Downtown Conroe. Enjoy a relaxed, energetic setting perfect for comedy fans, couples, groups, and anyone looking for a great night out.---Our Comedy Showcases feature 4-5 of the funniest comedians from Houston, Conroe, and across Texas, plus surprise drop-ins from national touring acts. You never know who might jump on stage, but you can count on big laughs all night long.Whether you&#39;re planning a date night, meeting up with friends, or discovering a new spot in Downtown Conroe, this is the place to be. Come early for food and drinks at GuadalaHARRY&rsquo;s and stay late for the full Riot Comedy experience.Come for the comedy, stay for the night. ✨---ALL SHOWS ARE AGES 21 &amp; UP. TWO ITEM MINIMUM.",
-        "organizer": {
-          "@type": "Organization",
-          "name": "The Riot Conroe",
-          "url": "https://www.riotconroe.com"
-        },
-        "performer": []
-      }
-    },
-    "https://www.riotconroe.com/events/riot-comedy-club-presents-saturday-night-standup-comedy-in-conroe-2027-02-13210000": {
-      "lastmod": "2026-12-25T12:47:00-06:00",
-      "node": {
-        "@context": "https://schema.org",
-        "@type": "ComedyEvent",
-        "name": "Riot Comedy Club presents Saturday Night Standup Comedy in Conroe!",
-        "startDate": "2027-02-13T21:00:00-06:00",
-        "location": {
-          "@type": "Place",
-          "name": "The Riot Conroe",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "219 Simonton Street",
-            "addressLocality": "Conroe",
-            "postalCode": "77301",
-            "addressRegion": "TX",
-            "addressCountry": "US"
-          }
-        },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.riotconroe.com/events/riot-comedy-club-presents-saturday-night-standup-comedy-in-conroe-2027-02-13210000",
-          "priceCurrency": "USD",
-          "price": "15.00",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-11-24T10:37:26-06:00"
-        },
-        "url": "https://www.riotconroe.com/events/riot-comedy-club-presents-saturday-night-standup-comedy-in-conroe-2027-02-13210000",
         "image": "/img/shows/conroe-saturay-d8160b82-large-thumb.jpg",
         "description": "Don&rsquo;t miss your chance to catch the best live standup in Downtown Conroe at the city&rsquo;s newest comedy hotspot! Featuring some of the funniest comedians from across Texas and the country.&nbsp;Welcome to Riot Comedy Conroe - Your New Weekend Destination for Laughter!Get ready for an unforgettable night of standup at GuadalaHARRY&rsquo;s Bar &amp; Grill, where Riot Comedy brings top-tier comedians, delicious food, cold drinks, and a vibrant atmosphere to the heart of Downtown Conroe. Enjoy a relaxed, energetic setting perfect for comedy fans, couples, groups, and anyone looking for a great night out.---Our Comedy Showcases feature 4-5 of the funniest comedians from Houston, Conroe, and across Texas, plus surprise drop-ins from national touring acts. You never know who might jump on stage, but you can count on big laughs all night long.Whether you&#39;re planning a date night, meeting up with friends, or discovering a new spot in Downtown Conroe, this is the place to be. Come early for food and drinks at GuadalaHARRY&rsquo;s and stay late for the full Riot Comedy experience.Come for the comedy, stay for the night. ✨---ALL SHOWS ARE AGES 21 &amp; UP. TWO(2) DRINK MINIMUM INCLUSIVE OF NON-ALCOHOLIC DRINKS",
         "organizer": {
@@ -11824,6 +11624,296 @@
             "name": "Andy Huggins"
           }
         ]
+      }
+    },
+    "https://www.theriothtx.com/events/comedian-luis-lopez-don-t-tell-comedy-amazon-sirius-xm-headlines-the-riot-houston": {
+      "lastmod": "2026-12-28T10:32:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Comedian Luis Lopez (Don't Tell Comedy, Amazon TV, Sirius XM) Headlines The Riot Houston",
+        "startDate": "2027-02-28T20:00:00-06:00",
+        "location": {
+          "@type": "Place",
+          "name": "The Riot Houston",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1925 Washington Ave",
+            "addressLocality": "Houston",
+            "postalCode": "77007",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.theriothtx.com/events/comedian-luis-lopez-don-t-tell-comedy-amazon-sirius-xm-headlines-the-riot-houston",
+          "priceCurrency": "USD",
+          "price": "0.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2026-12-28T10:29:39-06:00"
+        },
+        "url": "https://www.theriothtx.com/events/comedian-luis-lopez-don-t-tell-comedy-amazon-sirius-xm-headlines-the-riot-houston",
+        "image": "/img/events/Screenshot-200-cf570a9a-large-thumb.png",
+        "description": "Luis Lopez is a stand up comedian in New York City. He&rsquo;s a regular at several clubs around the city including New York Comedy Club, The Stand, and more. Luis was a 2023 Comic to Watch for New York Comedy Festival.He has a Don&rsquo;t Tell Comedy Special and was a finalist in the New York Comedy Club Competition and a finalist in the Carolines March Madness Comedy Tournament.He has appeared on Sirius XM, Amazon TV, and was also part of All Things Comedy Presents at Stand Up NY. He tours comedy venues across the country and is very good at it.All shows Ages 21 &amp; Up. Photo ID Required for Entry. Complimentary Valet Parking--Looking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 6000 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Houston",
+          "url": "https://www.theriothtx.com"
+        },
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Luis Lopez"
+          }
+        ]
+      }
+    },
+    "https://www.theriothtx.com/events/comedian-peter-wong-conan-comedy-central-headlines-the-riot-houston": {
+      "lastmod": "2026-12-28T10:27:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Comedian Peter Wong (Tosh.0, Sirius XM) Headlines The Riot Houston",
+        "startDate": "2027-04-18T20:00:00-05:00",
+        "location": {
+          "@type": "Place",
+          "name": "The Riot Houston",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "1925 Washington Ave",
+            "addressLocality": "Houston",
+            "postalCode": "77007",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.theriothtx.com/events/comedian-peter-wong-conan-comedy-central-headlines-the-riot-houston",
+          "priceCurrency": "USD",
+          "price": "0.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2026-12-28T10:23:57-06:00"
+        },
+        "url": "https://www.theriothtx.com/events/comedian-peter-wong-conan-comedy-central-headlines-the-riot-houston",
+        "image": "/img/events/Screenshot-199-ce7d0aa1-large-thumb.png",
+        "description": "From New York City , Peter has appeared on Tosh.0, Funny or Die, Nateland, SiriusXM, and in the 2025 horror film Ick. He&#39;s performed at the New York Comedy Festival and Laughing Skull Comedy Festival and is a regular at New York Comedy Club. His stand-up and comedy sketches have amassed millions of views online, and his comedy special, Don&#39;t Move, is available on YouTube.All shows Ages 21 &amp; Up. Photo ID Required for Entry. Complimentary Valet Parking--Looking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 6000 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Houston",
+          "url": "https://www.theriothtx.com"
+        },
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Peter Wong"
+          }
+        ]
+      }
+    },
+    "https://www.riotconroe.com/events/valentines-weekend-with-chingo-bling-at-the-riot-in-conroe": {
+      "lastmod": "2026-12-28T12:43:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Valentines Weekend with Chingo Bling at The Riot in Conroe",
+        "startDate": "2027-02-11T20:00:00-06:00",
+        "location": {
+          "@type": "Place",
+          "name": "The Riot Conroe",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "219 Simonton Street",
+            "addressLocality": "Conroe",
+            "postalCode": "77301",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.riotconroe.com/events/valentines-weekend-with-chingo-bling-at-the-riot-in-conroe",
+          "priceCurrency": "USD",
+          "price": "30.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2026-12-28T12:30:33-06:00"
+        },
+        "url": "https://www.riotconroe.com/events/valentines-weekend-with-chingo-bling-at-the-riot-in-conroe",
+        "image": "/img/shows/Headliners-91-c1660a44-large-thumb.png",
+        "description": "Cupid called, and he&#39;s sending you straight to Chingo Bling! ❤️Known for his insightful, unapologetic stand-up comedy and multiple viral videos, Chingo Bling is a fearless, cross-platform entertainer who has done it all&mdash;from feature films and MTV shows to comedic web series, musical parodies, and sold-out stand-up shows across the country.Catch his comedy on Ha! Comedy Festival, streaming on HBO Max, and his special &ldquo;They Can&#39;t Deport Us All&rdquo; on Amazon Prime and Tubi.Skip the predictable Valentine&#39;s plans and spend the night laughing with Chingo Bling. Because nothing says romance like a little comedy!ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.--",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Conroe",
+          "url": "https://www.riotconroe.com"
+        },
+        "performer": []
+      }
+    },
+    "https://www.riotconroe.com/events/valentines-weekend-with-chingo-bling-at-the-riot-in-conroe-2027-02-12190000": {
+      "lastmod": "2026-12-28T12:40:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Valentines Weekend with Chingo Bling at The Riot in Conroe",
+        "startDate": "2027-02-12T19:00:00-06:00",
+        "location": {
+          "@type": "Place",
+          "name": "New York Comedy Club",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": " 241 East 24th Street",
+            "addressLocality": "New York",
+            "postalCode": "10010",
+            "addressRegion": "NY",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.riotconroe.com/events/valentines-weekend-with-chingo-bling-at-the-riot-in-conroe-2027-02-12190000",
+          "priceCurrency": "USD",
+          "price": "30.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2026-12-28T12:33:22-06:00"
+        },
+        "url": "https://www.riotconroe.com/events/valentines-weekend-with-chingo-bling-at-the-riot-in-conroe-2027-02-12190000",
+        "image": "/img/shows/Headliners-91-c1660a44-large-thumb.png",
+        "description": "Cupid called, and he&#39;s sending you straight to Chingo Bling! ❤️Known for his insightful, unapologetic stand-up comedy and multiple viral videos, Chingo Bling is a fearless, cross-platform entertainer who has done it all&mdash;from feature films and MTV shows to comedic web series, musical parodies, and sold-out stand-up shows across the country.Catch his comedy on Ha! Comedy Festival, streaming on HBO Max, and his special &ldquo;They Can&#39;t Deport Us All&rdquo; on Amazon Prime and Tubi.Skip the predictable Valentine&#39;s plans and spend the night laughing with Chingo Bling. Because nothing says romance like a little comedy! ????ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.--",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Conroe",
+          "url": "https://www.riotconroe.com"
+        },
+        "performer": []
+      }
+    },
+    "https://www.riotconroe.com/events/valentines-weekend-with-chingo-bling-at-the-riot-in-conroe-2027-02-12210000": {
+      "lastmod": "2026-12-28T12:40:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Valentines Weekend with Chingo Bling at The Riot in Conroe",
+        "startDate": "2027-02-12T21:00:00-06:00",
+        "location": {
+          "@type": "Place",
+          "name": "New York Comedy Club",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": " 241 East 24th Street",
+            "addressLocality": "New York",
+            "postalCode": "10010",
+            "addressRegion": "NY",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.riotconroe.com/events/valentines-weekend-with-chingo-bling-at-the-riot-in-conroe-2027-02-12210000",
+          "priceCurrency": "USD",
+          "price": "30.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2026-12-28T12:33:22-06:00"
+        },
+        "url": "https://www.riotconroe.com/events/valentines-weekend-with-chingo-bling-at-the-riot-in-conroe-2027-02-12210000",
+        "image": "/img/shows/Headliners-91-c1660a44-large-thumb.png",
+        "description": "Cupid called, and he&#39;s sending you straight to Chingo Bling! ❤️Known for his insightful, unapologetic stand-up comedy and multiple viral videos, Chingo Bling is a fearless, cross-platform entertainer who has done it all&mdash;from feature films and MTV shows to comedic web series, musical parodies, and sold-out stand-up shows across the country.Catch his comedy on Ha! Comedy Festival, streaming on HBO Max, and his special &ldquo;They Can&#39;t Deport Us All&rdquo; on Amazon Prime and Tubi.Skip the predictable Valentine&#39;s plans and spend the night laughing with Chingo Bling. Because nothing says romance like a little comedy! ????ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.--",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Conroe",
+          "url": "https://www.riotconroe.com"
+        },
+        "performer": []
+      }
+    },
+    "https://www.riotconroe.com/events/valentines-weekend-with-chingo-bling-at-the-riot-in-conroe-2027-02-13190000": {
+      "lastmod": "2026-12-28T12:40:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Valentines Weekend with Chingo Bling at The Riot in Conroe",
+        "startDate": "2027-02-13T19:00:00-06:00",
+        "location": {
+          "@type": "Place",
+          "name": "New York Comedy Club",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": " 241 East 24th Street",
+            "addressLocality": "New York",
+            "postalCode": "10010",
+            "addressRegion": "NY",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.riotconroe.com/events/valentines-weekend-with-chingo-bling-at-the-riot-in-conroe-2027-02-13190000",
+          "priceCurrency": "USD",
+          "price": "30.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2026-12-28T12:33:23-06:00"
+        },
+        "url": "https://www.riotconroe.com/events/valentines-weekend-with-chingo-bling-at-the-riot-in-conroe-2027-02-13190000",
+        "image": "/img/shows/Headliners-91-c1660a44-large-thumb.png",
+        "description": "Cupid called, and he&#39;s sending you straight to Chingo Bling! ❤️Known for his insightful, unapologetic stand-up comedy and multiple viral videos, Chingo Bling is a fearless, cross-platform entertainer who has done it all&mdash;from feature films and MTV shows to comedic web series, musical parodies, and sold-out stand-up shows across the country.Catch his comedy on Ha! Comedy Festival, streaming on HBO Max, and his special &ldquo;They Can&#39;t Deport Us All&rdquo; on Amazon Prime and Tubi.Skip the predictable Valentine&#39;s plans and spend the night laughing with Chingo Bling. Because nothing says romance like a little comedy! ????ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.--",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Conroe",
+          "url": "https://www.riotconroe.com"
+        },
+        "performer": []
+      }
+    },
+    "https://www.riotconroe.com/events/valentines-weekend-with-chingo-bling-at-the-riot-in-conroe-2027-02-13210000": {
+      "lastmod": "2026-12-28T12:40:00-06:00",
+      "node": {
+        "@context": "https://schema.org",
+        "@type": "ComedyEvent",
+        "name": "Valentines Weekend with Chingo Bling at The Riot in Conroe",
+        "startDate": "2027-02-13T21:00:00-06:00",
+        "location": {
+          "@type": "Place",
+          "name": "New York Comedy Club",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": " 241 East 24th Street",
+            "addressLocality": "New York",
+            "postalCode": "10010",
+            "addressRegion": "NY",
+            "addressCountry": "US"
+          }
+        },
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.riotconroe.com/events/valentines-weekend-with-chingo-bling-at-the-riot-in-conroe-2027-02-13210000",
+          "priceCurrency": "USD",
+          "price": "30.00",
+          "availability": "https://schema.org/InStock",
+          "validFrom": "2026-12-28T12:33:23-06:00"
+        },
+        "url": "https://www.riotconroe.com/events/valentines-weekend-with-chingo-bling-at-the-riot-in-conroe-2027-02-13210000",
+        "image": "/img/shows/Headliners-91-c1660a44-large-thumb.png",
+        "description": "Cupid called, and he&#39;s sending you straight to Chingo Bling! ❤️Known for his insightful, unapologetic stand-up comedy and multiple viral videos, Chingo Bling is a fearless, cross-platform entertainer who has done it all&mdash;from feature films and MTV shows to comedic web series, musical parodies, and sold-out stand-up shows across the country.Catch his comedy on Ha! Comedy Festival, streaming on HBO Max, and his special &ldquo;They Can&#39;t Deport Us All&rdquo; on Amazon Prime and Tubi.Skip the predictable Valentine&#39;s plans and spend the night laughing with Chingo Bling. Because nothing says romance like a little comedy! ????ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.--",
+        "organizer": {
+          "@type": "Organization",
+          "name": "The Riot Conroe",
+          "url": "https://www.riotconroe.com"
+        },
+        "performer": []
       }
     }
   }
