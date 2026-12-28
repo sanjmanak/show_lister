@@ -1,25 +1,26 @@
 {
   "posted": [
     {
-      "slug": "lemaire-lee-punch-line-houston-2026-12-23",
-      "comedianName": "LeMaire Lee",
-      "igFeedMediaId": "18679882528002431",
-      "igStoryMediaId": "18133330597881615",
-      "fbFeedPostId": "1499299642294776",
-      "fbStoryPostId": "1973374107356975",
-      "postedAt": "2026-12-21T12:07:35.817Z"
-    },
-    {
-      "slug": "usama-siddiquee-houston-improv-2026-12-26",
-      "comedianName": "Usama Siddiquee",
-      "igFeedMediaId": "18003900309112484",
-      "igStoryMediaId": "17936405523163480",
-      "fbFeedPostId": "1499777152247025",
-      "fbStoryPostId": "1569517278350457",
-      "postedAt": "2026-12-21T23:10:48.217Z"
+      "slug": "michelle-collins-punch-line-houston-2026-12-29",
+      "comedianName": "Michelle Collins",
+      "igFeedMediaId": "18108092189541423",
+      "igStoryMediaId": "18199091659404071",
+      "fbFeedPostId": "1506607494897324",
+      "fbStoryPostId": "1191825090496230",
+      "postedAt": "2026-12-28T13:32:04.501Z"
     }
   ],
-  "week_range": "December 21 – December 27, 2026",
-  "manifest_version": 1796104412102,
-  "cleanup_queue": []
+  "week_range": "December 28 – January 3, 2027",
+  "manifest_version": 1796704383532,
+  "cleanup_queue": [
+    {
+      "slug": "michelle-collins-punch-line-houston-2026-12-29",
+      "comedianName": "Michelle Collins",
+      "igFeedMediaId": "18108092189541423",
+      "igStoryMediaId": "18199091659404071",
+      "fbFeedPostId": "1506607494897324",
+      "fbStoryPostId": "1191825090496230",
+      "postedAt": "2026-12-28T13:32:04.501Z"
+    }
+  ]
 }
