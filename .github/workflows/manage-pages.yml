@@ -15,6 +15,10 @@ name: Manage WordPress Pages
 #   can add links, copy and images in the WP editor without a workflow run
 #   overwriting them. Existing venue pages are skipped, not updated.
 #
+# To add a venue's questions section (page.faq) to a page that already
+# exists WITHOUT overwriting it, put its slug in the `add_faq` input. Only
+# that section is inserted; a page that already has questions is skipped.
+#
 # To deliberately push repo copy over a venue page that already exists, put
 # its slug in the `overwrite` input below (comma-separated). Use "venues" for
 # the /venues/ parent page and "all" for every venue page.
@@ -26,6 +30,15 @@ on:
         description: 'Venue slugs to overwrite, comma-separated (e.g. houston-improv,punch-line-houston). Leave empty to only create missing pages. "venues" = the /venues/ parent, "all" = every venue page.'
         required: false
         default: ''
+      add_faq:
+        description: 'Venue slugs that should get their questions section (page.faq in config/venues.json) added, comma-separated, or "all". Adds the one section above the show list and leaves the rest of the page alone. Pages that already have questions are skipped.'
+        required: false
+        default: ''
+      dry_run:
+        description: 'Report what would change without writing anything to WordPress'
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: read
@@ -57,4 +70,6 @@ jobs:
           WP_APP_USER: ${{ secrets.WP_APP_USER }}
           WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
           OVERWRITE_SLUGS: ${{ inputs.overwrite }}
+          ADD_FAQ_SLUGS: ${{ inputs.add_faq }}
+          DRY_RUN: ${{ inputs.dry_run == true && '1' || '' }}
         run: node scripts/manage-wp-pages.js

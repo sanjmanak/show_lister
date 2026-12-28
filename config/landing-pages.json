@@ -30,11 +30,66 @@
   {
    "slug": "this-weekend",
    "title": "Comedy Shows in Houston This Weekend",
-   "meta_title": "Comedy Shows in Houston This Weekend — {weekend_range_short}",
-   "h1": "Houston Comedy Shows This Weekend — {weekend_range}",
-   "meta_description": "Every comedy show in Houston this weekend ({weekend_range}) in one place — Friday, Saturday and Sunday shows at every club, with prices, showtimes and ticket links. Updated twice daily.",
-   "intro_html": "<p>Every comedy show happening in Houston this weekend, all in one place. Friday and Saturday nights are when the big touring names roll through the Improv and Punch Line, but the weekend runs deeper than that — late-night showcases, uncensored after-hours shows, Sunday night lineups, and free rooms that don't cost you anything but the drink in your hand. We pull listings from every club and independent room in the city and update twice daily, so you can compare showtimes and prices without opening six different websites. Planning a date night or a group outing? Grab tickets early — weekend headliner shows in Houston sell out more often than you'd think.</p>",
-   "shortcode": "[comedy_houston filter=\"weekend\" show_hero=\"false\" show_controls=\"false\"]"
+   "meta_title": "Comedy Shows in Houston This Weekend: {weekend_range_short}",
+   "h1": "Houston Comedy Shows This Weekend: {weekend_range}",
+   "meta_description": "Every comedy show in Houston this weekend ({weekend_range}) in one place: Friday, Saturday and Sunday shows at every club, with headliners, prices, showtimes and ticket links. Updated twice daily.",
+   "intro_html": "<p>Every comedy show happening in Houston this weekend, all in one place. Friday and Saturday nights are when the big touring names roll through the <a href=\"/venues/houston-improv/\">Improv</a> and <a href=\"/venues/punch-line-houston/\">Punch Line</a>, but the weekend runs deeper than that: late-night showcases, uncensored after-hours shows, Sunday night lineups, and free rooms that cost you nothing but the drink in your hand. We pull listings from every club and independent room in the city and update twice daily, so you can compare showtimes and prices without opening six different websites.</p>",
+   "shortcode": "[comedy_houston filter=\"weekend\" show_summary=\"true\" show_hero=\"false\" show_controls=\"false\"]",
+   "outro_html": "<h2>Planning a comedy night in Houston this weekend</h2><p>Pick the night first, then the room. Friday and Saturday carry the touring headliners and the highest prices. Sunday is the easy one: shorter lines, cheaper tickets and often the same comics working out new material. If you want a name you know from TV, start with the Improv and Punch Line. If you want a cheap, loose night, the showcases at The Secret Group and The Riot are the better bet. Where to park at each club is in our <a href=\"/houston-comedy-club-parking-guide/\">Houston comedy club parking guide</a>, and the whole month is on the <a href=\"/houston-comedy-shows-this-month/\">shows this month</a> page.</p><h2>Frequently asked questions</h2><h3>What comedy shows are in Houston this weekend?</h3><p>The full list is above: every stand-up show, showcase and open mic in Houston this Friday, Saturday and Sunday, from every venue we track, with showtimes, prices and direct ticket links. It updates twice a day. For a single night, see <a href=\"/tonight/\">comedy shows in Houston tonight</a>.</p><h3>Which comedians are in Houston this weekend?</h3><p>The touring headliners are named in the \"Headliners in Houston this weekend\" block at the top of the page, with the club and the nights they are on. A linked name goes to that comedian's Houston page. For later dates, see <a href=\"/comedians/\">every comedian coming to Houston</a>.</p><h3>How much are comedy tickets in Houston on a weekend?</h3><p>It depends on the room. Weekend showcases at the independent clubs mostly run about $15 to $30. Touring headliners at the Houston Improv and Punch Line cost more and vary by act, and the Improv sells tickets by the table. Free shows and open mics run all weekend. Each listing above shows its current price.</p><h3>Are there free comedy shows in Houston this weekend?</h3><p>Most weekends, yes. Free showcases and open mics are marked Free in the list above, and the <a href=\"/free/\">free comedy shows page</a> keeps the current set. Most free rooms are bars, so expect a 21 and up door and plan to buy a drink.</p><h3>Do Houston comedy clubs have a drink minimum?</h3><p>The two big clubs do. The <a href=\"/venues/houston-improv/\">Houston Improv</a> has a two-item minimum per person, food or drink, and <a href=\"/venues/punch-line-houston/\">Punch Line Houston</a> has a two-drink minimum. <a href=\"/venues/the-secret-group/\">The Secret Group</a>, <a href=\"/venues/the-riot-comedy-club/\">The Riot</a> on Washington Ave and <a href=\"/venues/the-den-comedy-club/\">The Den</a> have none.</p><h3>Do I need to buy tickets in advance for a weekend show?</h3><p>For Friday and Saturday headliners, yes. Those shows sell out more often than people expect, and the small rooms sell out on a good lineup. Sunday shows and late shows are easier to get into the same day. If a listing above still has a ticket link, it is still on sale.</p>",
+   "schema_graph": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "What comedy shows are in Houston this weekend?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Every stand-up show, showcase and open mic in Houston this Friday, Saturday and Sunday is listed on this page, from every venue Comedy Houston tracks, with showtimes, prices and direct ticket links. The list updates twice a day."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Which comedians are in Houston this weekend?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "The touring headliners are named in the Headliners in Houston this weekend block at the top of the page, with the club and the nights they are on."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How much are comedy tickets in Houston on a weekend?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Weekend showcases at Houston's independent clubs mostly run about $15 to $30. Touring headliners at the Houston Improv and Punch Line cost more and vary by act. Free shows and open mics run all weekend. Each listing shows its current price."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Are there free comedy shows in Houston this weekend?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Most weekends, yes. Free showcases and open mics are marked Free in the weekend list, and the free comedy shows page keeps the current set."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Do Houston comedy clubs have a drink minimum?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "The two big clubs do. The Houston Improv has a two-item minimum per person, food or drink, and Punch Line Houston has a two-drink minimum. The Secret Group, The Riot on Washington Ave and The Den Comedy Club have no minimum."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Do I need to buy tickets in advance for a weekend show?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "For Friday and Saturday headliners, yes. Those shows sell out more often than people expect, and the small rooms sell out on a good lineup. Sunday shows and late shows are easier to get into the same day."
+      }
+     }
+    ]
+   }
   },
   {
    "slug": "free",

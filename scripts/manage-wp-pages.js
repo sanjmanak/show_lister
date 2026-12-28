@@ -65,6 +65,21 @@ const OVERWRITE_SLUGS = new Set(
     .filter(Boolean)
 );
 
+/**
+ * Venue-page slugs that should get their `page.faq` section inserted this
+ * run (workflow input `add_faq`; "all" for every venue that has one). This is
+ * NOT an overwrite: the live body is read, the section is slotted in above
+ * the show list, and everything already on the page stays as it is. A page
+ * that already has a questions section is skipped.
+ */
+const ADD_FAQ_SLUGS = new Set(
+  (process.env.ADD_FAQ_SLUGS || "")
+    .split(",")
+    .map((s) => s.trim().toLowerCase())
+    .filter(Boolean)
+);
+const DRY_RUN = process.env.DRY_RUN === "1" || process.env.DRY_RUN === "true";
+
 function shouldOverwrite(slug) {
   return OVERWRITE_SLUGS.has("all") || OVERWRITE_SLUGS.has(String(slug).toLowerCase());
 }
@@ -142,6 +157,10 @@ async function syncPage({ slug, title, content, parent = 0, metaTitle, metaDescr
   if (schemaGraph) pageData.ch_schema_graph = JSON.stringify(schemaGraph);
 
   const existing = await findPageBySlug(slug);
+  if (DRY_RUN && !(existing && createOnly)) {
+    console.log(`  Would ${existing ? "update" : "create"} /${slug}/ (dry run, nothing written)`);
+    return { page: existing || { id: 0, link: "" }, action: "skipped" };
+  }
   if (existing && createOnly) {
     console.log(`  Skipped  /${slug}/ (ID ${existing.id}) — WordPress owns this page`);
     return { page: existing, action: "skipped" };
@@ -266,6 +285,190 @@ function buildVenueSchema(venue, priceRange) {
   return schema;
 }
 
+/** The questions section as page HTML: one H2, then H3 + paragraph pairs. */
+function venueFaqHTML(faq) {
+  if (!faq || !Array.isArray(faq.items) || faq.items.length === 0) return "";
+  const pairs = faq.items.map((i) => `<h3>${escapeHTML(i.q)}</h3>\n<p>${i.a_html}</p>`).join("\n");
+  return `<h2 class="ch-venue-faq">${escapeHTML(faq.heading || "Questions people ask")}</h2>\n${pairs}`;
+}
+
+/** FAQPage node for the same section (answers as plain text). */
+function venueFaqSchema(faq) {
+  const text = (html) => String(html).replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
+  return {
+    "@type": "FAQPage",
+    mainEntity: faq.items.map((i) => ({
+      "@type": "Question",
+      name: i.q,
+      acceptedAnswer: { "@type": "Answer", text: text(i.a_html) },
+    })),
+  };
+}
+
+/**
+ * Slot `block` into a page's raw body just above the show list. Returns
+ * { content, where } or null when the page already has a questions section
+ * (ours, or one written by hand in the editor), in which case nothing should
+ * be written.
+ */
+function insertFaqBlock(raw, block) {
+  const body = String(raw || "");
+  if (/ch-venue-faq/.test(body)) return null;
+  if (/<h[23][^>]*>[^<]*(questions people|frequently asked|\bFAQs?\b)/i.test(body)) return null;
+  // A block-editor page keeps each element in comment-delimited blocks; a
+  // Custom HTML block is the one that takes raw markup without rewriting it.
+  const blockEditor = body.includes("<!-- wp:");
+  const piece = blockEditor ? `<!-- wp:html -->\n${block}\n<!-- /wp:html -->` : block;
+  const anchors = [
+    [/(?:<!--\s*wp:heading[^>]*-->\s*)?<h2[^>]*>\s*Upcoming shows at/i, "above the Upcoming shows heading"],
+    [/(?:<!--\s*wp:shortcode\s*-->\s*)?\[comedy_houston[\s\]]/i, "above the show list"],
+  ];
+  for (const [re, where] of anchors) {
+    const m = re.exec(body);
+    if (m) return { content: body.slice(0, m.index) + piece + "\n\n" + body.slice(m.index), where };
+  }
+  return { content: body.replace(/\s*$/, "") + "\n\n" + piece + "\n", where: "at the end of the page" };
+}
+
+const FAQ_HEADING_RE = /<h2[^>]*>[^<]*(questions people|frequently asked|\bFAQs?\b)[^<]*<\/h2>/i;
+
+function plainText(html) {
+  const named = { amp: "&", quot: '"', apos: "'", lt: "<", gt: ">", nbsp: " ", middot: "\u00b7" };
+  return String(html)
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)))
+    .replace(/&([a-z]+);/gi, (m, n) => (n in named ? named[n] : m))
+    .replace(/\s+/g, " ")
+    .replace(/ ([.,;:!?])/g, "$1")
+    .trim();
+}
+
+/**
+ * Read the questions a page ALREADY shows (a hand-written FAQ section) out of
+ * its rendered HTML, so schema can be added for them without touching the
+ * copy. Understands the two shapes in use: an H3 per question followed by
+ * paragraphs, and a paragraph that opens with the question in bold.
+ */
+function faqFromRendered(html) {
+  const body = String(html || "");
+  const head = FAQ_HEADING_RE.exec(body);
+  if (!head) return [];
+  const rest = body.slice(head.index + head[0].length);
+  const next = rest.search(/<h2[\s>]/i);
+  const section = next === -1 ? rest : rest.slice(0, next);
+  const items = [];
+  const h3 = /<h3[^>]*>([\s\S]*?)<\/h3>\s*((?:<p[^>]*>[\s\S]*?<\/p>\s*)+)/gi;
+  let m;
+  while ((m = h3.exec(section))) items.push({ q: plainText(m[1]), a: plainText(m[2]) });
+  if (items.length === 0) {
+    const bold = /<p[^>]*>\s*<(strong|b)>([\s\S]*?)<\/\1>\s*(?:<br\s*\/?>)?([\s\S]*?)<\/p>/gi;
+    while ((m = bold.exec(section))) items.push({ q: plainText(m[2]), a: plainText(m[3]) });
+  }
+  return items.filter((i) => i.q.endsWith("?") && i.a.length >= 20);
+}
+
+/**
+ * Add the FAQPage node to whatever schema the page already stores. Returns
+ * the new JSON string, or null when it already has a FAQPage or the stored
+ * value cannot be read (then the schema is left exactly as it is).
+ */
+function mergeFaqSchema(existingJson, faqNode) {
+  const fresh = { "@context": "https://schema.org", ...faqNode };
+  if (!existingJson) return JSON.stringify(fresh);
+  let parsed;
+  try {
+    parsed = JSON.parse(existingJson);
+  } catch (_) {
+    return null;
+  }
+  if (!parsed || typeof parsed !== "object") return null;
+  if (/"@type"\s*:\s*"FAQPage"/.test(existingJson)) return null;
+  const strip = (node) => {
+    const rest = { ...node };
+    delete rest["@context"];
+    return rest;
+  };
+  const nodes = Array.isArray(parsed) ? parsed.map(strip) : Array.isArray(parsed["@graph"]) ? parsed["@graph"] : [strip(parsed)];
+  return JSON.stringify({ "@context": "https://schema.org", "@graph": [...nodes, faqNode] });
+}
+
+/**
+ * Insert `page.faq` into venue pages that already exist, for the slugs in
+ * ADD_FAQ_SLUGS. Reads the live body, adds the one section, writes it back.
+ */
+async function addVenueFaqs() {
+  if (ADD_FAQ_SLUGS.size === 0) return [];
+  const config = JSON.parse(fs.readFileSync(VENUES_CONFIG, "utf8"));
+  const targets = (config.venues || []).filter(
+    (v) => v.page && v.page.enabled !== false && (ADD_FAQ_SLUGS.has("all") || ADD_FAQ_SLUGS.has(String(v.slug).toLowerCase()))
+  );
+  console.log(`\nAdding the questions section to ${targets.length} venue page(s)${DRY_RUN ? " (dry run, nothing is written)" : ""}...`);
+  const results = [];
+  for (const v of targets) {
+    const slug = `venues/${v.slug}`;
+    try {
+      const found = await findPageBySlug(v.slug);
+      if (!found) {
+        console.log(`  Skipped  /${slug}/ (no such page yet; the section is part of its seed copy)`);
+        results.push({ slug, ok: true, action: "skipped" });
+        continue;
+      }
+      const page = await wpRequest("GET", `/wp-json/wp/v2/pages/${found.id}?context=edit`, null);
+      const raw = page && page.content && typeof page.content.raw === "string" ? page.content.raw : null;
+      if (raw === null) throw new Error("the page body could not be read for editing");
+      const storedSchema = typeof page.ch_schema_graph === "string" ? page.ch_schema_graph : "";
+      const inserted = v.page.faq ? insertFaqBlock(raw, venueFaqHTML(v.page.faq)) : null;
+      if (!inserted) {
+        // The page has its own questions (or none are configured). The copy
+        // is left alone. If those questions carry no FAQPage markup yet,
+        // add it from the questions as they appear on the page.
+        const rendered = (page.content && page.content.rendered) || "";
+        const own = faqFromRendered(rendered);
+        const hasMarkup = /FAQPage/.test(raw) || /FAQPage/.test(storedSchema);
+        const schema = own.length >= 3 && !hasMarkup
+          ? mergeFaqSchema(storedSchema, venueFaqSchema({ items: own.map((i) => ({ q: i.q, a_html: i.a })) }))
+          : null;
+        if (!schema) {
+          const why = own.length === 0 ? "no questions section to add or mark up" : hasMarkup ? "it already has its questions and their markup" : "its questions could not be read reliably";
+          console.log(`  Skipped  /${slug}/ (ID ${found.id}): ${why}`);
+          results.push({ slug, ok: true, action: "skipped" });
+          continue;
+        }
+        console.log(`  ${DRY_RUN ? "Would add" : "Adding  "} FAQ markup for the ${own.length} questions already on /${slug}/ (ID ${found.id}); page copy untouched`);
+        for (const i of own) console.log(`      Q: ${i.q}`);
+        if (!DRY_RUN) await wpRequest("POST", `/wp-json/wp/v2/pages/${found.id}`, { ch_schema_graph: schema });
+        results.push({ slug, ok: true, action: DRY_RUN ? "skipped" : "updated", link: found.link });
+        continue;
+      }
+      const update = { content: inserted.content };
+      const schema = mergeFaqSchema(storedSchema, venueFaqSchema(v.page.faq));
+      if (schema) update.ch_schema_graph = schema;
+      console.log(
+        `  ${DRY_RUN ? "Would add" : "Adding  "} ${v.page.faq.items.length} questions to /${slug}/ (ID ${found.id}) ${inserted.where}; ` +
+          `body ${raw.length} -> ${inserted.content.length} chars; schema ${schema ? "gets a FAQPage node" : "left as is"}`
+      );
+      if (!DRY_RUN) {
+        const saved = await wpRequest("POST", `/wp-json/wp/v2/pages/${found.id}`, update);
+        const after = (saved && saved.content && saved.content.raw) || "";
+        if (!after.includes("ch-venue-faq")) throw new Error("the saved page does not contain the new section");
+        if (after.length < raw.length) throw new Error(`the saved page is shorter than before (${after.length} < ${raw.length})`);
+        // WordPress should store exactly what was sent. If it rewrote
+        // anything, say so, so the page gets a look by hand.
+        const squash = (t) => String(t).replace(/\s+/g, " ").trim();
+        if (squash(after) !== squash(inserted.content)) {
+          console.log(`  NOTE: WordPress altered the body of /${slug}/ on save. Open the page and check it.`);
+        }
+      }
+      results.push({ slug, ok: true, action: DRY_RUN ? "skipped" : "updated", link: found.link });
+    } catch (err) {
+      console.error(`  ERROR adding questions to /${slug}/: ${err.message}`);
+      results.push({ slug, ok: false, error: err.message });
+    }
+  }
+  return results;
+}
+
 async function syncVenuePages() {
   if (!fs.existsSync(VENUES_CONFIG)) {
     console.log("No config/venues.json — skipping venue pages.");
@@ -338,12 +541,17 @@ async function syncVenuePages() {
   for (const v of venues) {
     const p = v.page;
     const shortcode = `[comedy_houston venue="${v.name}" show_hero="false" show_controls="false"]`;
+    const venueSchema = v.address && v.address.street
+      ? buildVenueSchema(v, deriveVenuePriceRange(v, events))
+      : null;
+    const faqHTML = venueFaqHTML(p.faq);
     const content = [
       p.description_html,
+      faqHTML,
       `<h2>Upcoming shows at ${escapeHTML(v.name)}</h2>`,
       shortcode,
       `<p class="ch-landing-crosslinks"><em>More Houston comedy: <a href="/venues/">All venues</a> &middot; <a href="/tonight/">Tonight</a> &middot; <a href="/this-weekend/">This weekend</a> &middot; <a href="/">Every upcoming show</a></em></p>`,
-    ].join("\n\n");
+    ].filter(Boolean).join("\n\n");
 
     try {
       const { page, action } = await syncPage({
@@ -353,9 +561,9 @@ async function syncVenuePages() {
         parent: parent.id,
         metaTitle: p.meta_title || `${v.name} — Shows, Tickets & Info | Comedy Houston`,
         metaDescription: p.meta_description || "",
-        schemaGraph: v.address && v.address.street
-          ? buildVenueSchema(v, deriveVenuePriceRange(v, events))
-          : null,
+        schemaGraph: faqHTML
+          ? JSON.parse(mergeFaqSchema(venueSchema ? JSON.stringify(venueSchema) : "", venueFaqSchema(p.faq)))
+          : venueSchema,
         createOnly: !shouldOverwrite(v.slug),
       });
       results.push({ slug: `venues/${v.slug}`, link: page.link, action, ok: true });
@@ -380,8 +588,9 @@ async function main() {
 
   const landing = await syncLandingPages();
   const venuesRes = await syncVenuePages();
+  const faqRes = await addVenueFaqs();
 
-  const all = [...landing, ...venuesRes];
+  const all = [...landing, ...venuesRes, ...faqRes];
   const failed = all.filter((r) => !r.ok);
   const count = (a) => all.filter((r) => r.ok && r.action === a).length;
   console.log(
@@ -401,4 +610,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { buildVenueSchema, deriveVenuePriceRange, landingCrossLinks };
+module.exports = { buildVenueSchema, deriveVenuePriceRange, landingCrossLinks, venueFaqHTML, venueFaqSchema, insertFaqBlock, mergeFaqSchema, faqFromRendered };

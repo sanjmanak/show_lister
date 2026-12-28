@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Comedy Houston Shows
  * Description: Displays Houston comedy event listings with configurable theme and affiliate click tracking.
- * Version: 2.19.3
+ * Version: 2.20.0
  * Author: Comedy Houston
  *
  * INSTALLATION:
@@ -19,7 +19,7 @@ if (!defined('ABSPATH')) {
 
 class Comedy_Houston_Plugin {
 
-    const VERSION      = '2.19.3';
+    const VERSION      = '2.20.0';
     const SHORTCODE    = 'comedy_houston';
     const OPTION_KEY   = 'comedy_houston_settings';
     const REDIRECT_VAR = 'ch_go';
@@ -40,6 +40,7 @@ class Comedy_Houston_Plugin {
     private $needs_static_tracker = false;
     /** Set when a signup block or a ticket button rendered: footer emits the signup UI. */
     private $needs_signup_ui = false;
+    private $weekend_styles_done = false;
     private $needs_link_patch = false;
     /** One automatic signup block per page, however many listings it embeds. */
     private $auto_signup_done = false;
@@ -290,6 +291,9 @@ class Comedy_Houston_Plugin {
             // only (future dates), server-rendered, no listings JS. With
             // show_summary="true" a count + "Headliners this month" block
             // is prepended. See scripts/sync-month-pages.js.
+            // 2.20.0: show_summary="true" also works with filter="weekend"
+            // (the /this-weekend/ page): a count line and "Headliners this
+            // weekend" above the listings, a day-by-day rundown below them.
             'month'             => '',
             'show_summary'      => 'false',
         ], $atts, self::SHORTCODE);
@@ -375,6 +379,10 @@ class Comedy_Houston_Plugin {
         $ch_ssr_jsonld = '';
         $ch_ssr_count = 0;
         $ch_ssr_updated_at = '';
+        // 2.20.0: weekend summary blocks. Printed OUTSIDE #ch-app because
+        // the listings JS rebuilds everything inside it.
+        $ch_before_app = '';
+        $ch_after_app = '';
 
         if ($events_data && !empty($events_data['events'])) {
             $filtered = $this->filter_events($events_data['events'], $atts);
@@ -404,6 +412,10 @@ class Comedy_Houston_Plugin {
             if ($static_render && strtolower($atts['show_summary']) === 'true') {
                 $ch_ssr_html = $this->render_month_summary($filtered, $month_filter) . $ch_ssr_html;
             }
+            if (!$static_render && $atts['filter'] === 'weekend' && strtolower($atts['show_summary']) === 'true') {
+                $ch_before_app = $this->render_weekend_summary($filtered);
+                $ch_after_app = $this->render_weekend_days($filtered);
+            }
             $ch_ssr_jsonld = $this->render_jsonld($filtered);
             if (!empty($events_data['last_updated'])) {
                 $ts = strtotime($events_data['last_updated']);
@@ -429,11 +441,13 @@ class Comedy_Houston_Plugin {
         }
 
         ob_start();
+        echo $ch_before_app;
         // Output the theme class on the wrapper so CSS can switch palettes
         echo '<div id="ch-app" class="ch-theme-' . esc_attr($scheme) . ($static_render ? ' ch-static' : '') . '">';
         include plugin_dir_path(__FILE__) . 'comedy-houston-template.php';
         echo '</div>';
         echo $this->auto_signup_block($static_render ? 'month_page' : 'listing');
+        echo $ch_after_app;
         $this->static_render = false;
         return ob_get_clean();
     }
@@ -778,6 +792,123 @@ class Comedy_Houston_Plugin {
         }
         $html .= '</div>';
         return $html;
+    }
+
+    // --- /this-weekend/ summary (2.20.0) ---------------------------------------
+
+    /** Inline styles for the weekend blocks, printed once per page. */
+    private function weekend_styles() {
+        if ($this->weekend_styles_done) return '';
+        $this->weekend_styles_done = true;
+        return '<style>.ch-weekend-summary{margin:0 0 1.25rem}.ch-weekend-summary p{margin:0 0 .5rem}'
+            . '.ch-weekend-summary h2,.ch-weekend-days h2{font-size:1.25rem;margin:1rem 0 .4rem}'
+            . '.ch-weekend-days{margin:2rem 0 1rem}.ch-weekend-days h3{font-size:1.05rem;margin:1.1rem 0 .25rem}.ch-weekend-days p{margin:0 0 .5rem;line-height:1.6}'
+            . '.ch-weekend-summary .ch-headliners{margin:0 0 .5rem 1.25rem;padding:0;line-height:1.75}'
+            . '.ch-weekend-summary .ch-dates{opacity:.72;font-size:.9em;white-space:nowrap}</style>';
+    }
+
+    /** Count, venue count, lowest price, free and open mic counts for a set of events. */
+    private function event_set_facts($events) {
+        $venues = [];
+        $free = 0;
+        $mics = 0;
+        $min_price = null;
+        foreach ($events as $ev) {
+            $venues[$this->pretty_venue($ev['venue'] ?? '')] = true;
+            $pm = $ev['price_min'] ?? null;
+            if ($pm !== null && floatval($pm) == 0) $free++;
+            if (!empty($ev['is_open_mic'])) $mics++;
+            if ($pm !== null && floatval($pm) > 0 && ($min_price === null || floatval($pm) < $min_price)) $min_price = floatval($pm);
+        }
+        return ['n' => count($events), 'venues' => count($venues), 'free' => $free, 'mics' => $mics, 'min_price' => $min_price];
+    }
+
+    /**
+     * Above the weekend listings: one count line and "Headliners in Houston
+     * this weekend" (each name linked to the comedian's page where there is
+     * one, each venue to its venue page). Short on purpose: the cards under
+     * it are what earn the ticket clicks.
+     */
+    private function render_weekend_summary($events) {
+        if (empty($events)) return '';
+        $f = $this->event_set_facts($events);
+        $html = $this->weekend_styles() . '<div class="ch-weekend-summary">';
+        $html .= '<p class="ch-month-count"><strong>' . $f['n'] . ' show' . ($f['n'] !== 1 ? 's' : '') . '</strong> at <strong>'
+            . $f['venues'] . ' venue' . ($f['venues'] !== 1 ? 's' : '') . '</strong> in Houston this weekend';
+        if ($f['min_price'] !== null) $html .= ', from $' . number_format($f['min_price'], 0);
+        if ($f['free'] > 0) $html .= ' &middot; ' . $f['free'] . ' free';
+        if ($f['mics'] > 0) $html .= ' &middot; ' . $f['mics'] . ' open mic' . ($f['mics'] !== 1 ? 's' : '');
+        $html .= '. Updated twice daily.</p>';
+
+        $idx = $this->fetch_comedians_index();
+        $groups = array_slice($this->headliner_groups($events, $idx['comedians']), 0, 10);
+        if (!empty($groups)) {
+            $html .= '<h2>Headliners in Houston this weekend</h2><ul class="ch-headliners">';
+            foreach ($groups as $g) $html .= $this->render_group_item($g);
+            $html .= '</ul>';
+        }
+        return $html . '</div>';
+    }
+
+    /**
+     * Below the weekend listings: a short paragraph per day (Friday,
+     * Saturday, Sunday) with how many shows, when the first and last start,
+     * the lowest price and that night's headliners. Plain text for readers
+     * who want one night, and for search engines a dated, day-structured
+     * summary the card list alone does not give them.
+     */
+    private function render_weekend_days($events) {
+        if (empty($events)) return '';
+        $by_day = [];
+        foreach ($events as $ev) {
+            $d = $ev['date'] ?? '';
+            if ($d !== '') $by_day[$d][] = $ev;
+        }
+        if (empty($by_day)) return '';
+        ksort($by_day);
+        $idx = $this->fetch_comedians_index();
+        $html = $this->weekend_styles() . '<div class="ch-weekend-days"><h2>Houston comedy this weekend, day by day</h2>';
+        foreach ($by_day as $date => $evs) {
+            $ts = strtotime($date . ' 12:00:00');
+            $f = $this->event_set_facts($evs);
+            $html .= '<h3>' . esc_html(date('l, F j', $ts)) . '</h3><p>';
+            $html .= $f['n'] . ' show' . ($f['n'] !== 1 ? 's' : '') . ' at ' . $f['venues'] . ' venue' . ($f['venues'] !== 1 ? 's' : '');
+
+            // First and last start time, when the listings carry times.
+            $starts = [];
+            foreach ($evs as $ev) {
+                $t = isset($ev['time']) ? strtotime('2000-01-01 ' . $ev['time']) : false;
+                if ($t !== false && !empty($ev['time'])) $starts[$t] = $ev['time'];
+            }
+            if (count($starts) > 1) {
+                ksort($starts);
+                $times = array_values($starts);
+                $html .= ', the first at ' . esc_html($times[0]) . ' and the last at ' . esc_html($times[count($times) - 1]);
+            } elseif (count($starts) === 1) {
+                $html .= ', at ' . esc_html(array_values($starts)[0]);
+            }
+            if ($f['min_price'] !== null) $html .= '. Tickets from $' . number_format($f['min_price'], 0);
+            $html .= '.';
+
+            $groups = $this->headliner_groups($evs, $idx['comedians']);
+            if (!empty($groups)) {
+                $names = [];
+                foreach (array_slice($groups, 0, 6) as $g) {
+                    $name = $g['url']
+                        ? '<a href="' . esc_url($g['url']) . '">' . esc_html($g['label']) . '</a>'
+                        : esc_html($g['label']);
+                    $names[] = $name . ($g['venue'] !== '' ? ' at ' . esc_html($g['venue']) : '');
+                }
+                $more = count($groups) - count($names);
+                $html .= (count($groups) === 1 ? ' Headliner: ' : ' Headliners: ') . implode(', ', $names) . ($more > 0 ? ', and ' . $more . ' more' : '') . '.';
+            }
+            $extras = [];
+            if ($f['free'] > 0) $extras[] = $f['free'] . ' free show' . ($f['free'] !== 1 ? 's' : '');
+            if ($f['mics'] > 0) $extras[] = $f['mics'] . ' open mic' . ($f['mics'] !== 1 ? 's' : '');
+            if (!empty($extras)) $html .= ' Also ' . implode(' and ', $extras) . '.';
+            $html .= '</p>';
+        }
+        return $html . '</div>';
     }
 
     // --- [comedy_houston_performer] -----------------------------------------
