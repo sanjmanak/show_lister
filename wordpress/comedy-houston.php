@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Comedy Houston Shows
  * Description: Displays Houston comedy event listings with configurable theme and affiliate click tracking.
- * Version: 2.19.2
+ * Version: 2.19.3
  * Author: Comedy Houston
  *
  * INSTALLATION:
@@ -19,7 +19,7 @@ if (!defined('ABSPATH')) {
 
 class Comedy_Houston_Plugin {
 
-    const VERSION      = '2.19.2';
+    const VERSION      = '2.19.3';
     const SHORTCODE    = 'comedy_houston';
     const OPTION_KEY   = 'comedy_houston_settings';
     const REDIRECT_VAR = 'ch_go';
@@ -40,6 +40,7 @@ class Comedy_Houston_Plugin {
     private $needs_static_tracker = false;
     /** Set when a signup block or a ticket button rendered: footer emits the signup UI. */
     private $needs_signup_ui = false;
+    private $needs_link_patch = false;
     /** One automatic signup block per page, however many listings it embeds. */
     private $auto_signup_done = false;
     /** Per-request cache of the queried page's performer meta. */
@@ -215,6 +216,7 @@ class Comedy_Houston_Plugin {
         add_action('rest_api_init', [$this, 'register_signup_routes']);
         add_shortcode('comedy_houston_signup', [$this, 'render_signup_shortcode']);
         add_action('wp_footer', [$this, 'emit_signup_ui'], 25);
+        add_action('wp_footer', [$this, 'emit_ticket_link_patch'], 26);
         add_action('admin_menu', [$this, 'add_subscribers_page']);
         // 2.19.1: form tokens were being served from LiteSpeed's cache.
         add_action('wp_loaded', [$this, 'purge_cache_on_upgrade']);
@@ -351,6 +353,8 @@ class Comedy_Houston_Plugin {
             'trackClicks'      => (bool) $opts['track_clicks'],
             'showSourceBadges' => (bool) $opts['show_source_badges'],
             'redirectBase'     => esc_url($redirect_base),
+            // 2.19.3: see emit_ticket_link_patch().
+            'linkPatch'        => ($this->needs_link_patch = (bool) $opts['track_clicks']),
             'shortcodeParams'  => $shortcode_params,
             'comedianPosts'    => $js_comedian_posts,
             'venuePages'       => $this->build_venue_pages_map(),
@@ -1469,6 +1473,39 @@ class Comedy_Houston_Plugin {
       show(box,(err&&err.message&&err.message!=='token'?err.message:'That did not go through. Please try again.'),true);
     });
   });
+})();
+</script>
+        <?php
+    }
+
+    /**
+     * 2.19.3: route Riot and Don't Tell ticket links through the click log.
+     *
+     * comedy-houston.js rebuilds every card in the browser with its own
+     * host allowlist, and the copy on the server predates those hosts (the
+     * file is too big for Hostinger's FTP, so it only changes by hand in
+     * hPanel). Result: the server-rendered link was tracked, then the
+     * script swapped in a direct link and 41% of ticket links went
+     * unlogged. This rewrites such a link to the tracked form the moment
+     * someone presses, taps, focuses or right-clicks it. Harmless once the
+     * script is updated: links that already carry ch_go are left alone.
+     */
+    public function emit_ticket_link_patch() {
+        if (!$this->needs_link_patch || is_admin()) return;
+        $base = home_url('/') . '?' . self::REDIRECT_VAR . '=';
+        ?>
+<script>
+(function(){
+  var H=/(^|\.)(theriothtx\.com|riotconroe\.com|donttellcomedy\.com)$/i,B=<?php echo wp_json_encode($base); ?>;
+  function fix(e){
+    var a=e.target&&e.target.closest?e.target.closest('#ch-app a[href]'):null;if(!a)return;
+    try{
+      var u=new URL(a.href);
+      if((u.protocol!=='https:'&&u.protocol!=='http:')||!H.test(u.hostname))return;
+      a.href=B+btoa(u.href).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+    }catch(_){}
+  }
+  ['pointerdown','mousedown','touchstart','focusin','click','auxclick','contextmenu'].forEach(function(t){document.addEventListener(t,fix,true);});
 })();
 </script>
         <?php
