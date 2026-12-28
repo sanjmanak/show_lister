@@ -605,7 +605,9 @@ async function main() {
 
 if (require.main === module) {
   main().catch((err) => {
-    console.error("Fatal error:", err.message);
+    // A refused or dropped connection arrives as an AggregateError with an
+    // empty message, so fall back to its code rather than printing nothing.
+    console.error("Fatal error:", err.message || err.code || String(err));
     process.exit(1);
   });
 }
