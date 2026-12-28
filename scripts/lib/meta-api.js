@@ -37,6 +37,25 @@ const GRAPH_API_VERSION = "v25.0";
 // HTTP: graphRequest
 // ---------------------------------------------------------------------------
 
+const SECRET_PARAM = /token|secret|password|signature/i;
+
+/** Copy of params that is safe to print. */
+function redactParams(params) {
+  const safe = {};
+  for (const [k, v] of Object.entries(params || {})) {
+    safe[k] = SECRET_PARAM.test(k) ? "REDACTED" : v;
+  }
+  return safe;
+}
+
+/** Blank out any token a Graph API response body echoes back. */
+function redactBody(text) {
+  return String(text).replace(
+    /("(?:access_token|input_token|token)"\s*:\s*")[^"]+(")/gi,
+    "$1REDACTED$2"
+  );
+}
+
 /**
  * Make an HTTPS request and return parsed JSON.
  * Retries up to 2 times on transient errors (5xx, network).
@@ -46,11 +65,11 @@ function graphRequest(method, urlPath, params) {
   return new Promise((resolve, reject) => {
     const url = new URL(`https://graph.facebook.com/${GRAPH_API_VERSION}${urlPath}`);
 
-    // Build safe params for logging (redact access_token)
-    const safeParams = params ? { ...params } : {};
-    if (safeParams.access_token) {
-      safeParams.access_token = safeParams.access_token.slice(0, 10) + "…REDACTED";
-    }
+    // Build safe params for logging. Every credential-shaped param is
+    // redacted in full: /debug_token sends the token a second time as
+    // input_token, which the old access_token-only check let through, and
+    // even a 10-character prefix is more than a public log needs.
+    const safeParams = redactParams(params);
 
     if ((method === "GET" || method === "DELETE") && params) {
       Object.entries(params).forEach(([k, v]) => url.searchParams.set(k, v));
@@ -111,7 +130,7 @@ function graphRequest(method, urlPath, params) {
               console.log(
                 `  [API] Server error ${res.statusCode} — retrying in ${delay}ms (${retries} left)…`
               );
-              console.log(`  [API] Response body: ${data.slice(0, 500)}`);
+              console.log(`  [API] Response body: ${redactBody(data.slice(0, 500))}`);
               return setTimeout(() => attempt(retries - 1, Math.min(backoffMs * 2, 30000)), delay);
             }
 
@@ -125,7 +144,7 @@ function graphRequest(method, urlPath, params) {
               console.error(`  [API]   Type: ${errType}`);
               console.error(`  [API]   Code: ${errCode}, Subcode: ${errSubcode}`);
               console.error(`  [API]   Message: ${errMsg}`);
-              console.error(`  [API]   Full response: ${data.slice(0, 1000)}`);
+              console.error(`  [API]   Full response: ${redactBody(data.slice(0, 1000))}`);
 
               // Common error diagnosis
               if (errCode === 190) {
@@ -161,10 +180,10 @@ function graphRequest(method, urlPath, params) {
               );
             }
 
-            console.log(`  [API] Success: ${JSON.stringify(parsed).slice(0, 200)}`);
+            console.log(`  [API] Success: ${redactBody(JSON.stringify(parsed)).slice(0, 200)}`);
             resolve(parsed);
           } catch (e) {
-            console.error(`  [API] Failed to parse response: ${data.slice(0, 500)}`);
+            console.error(`  [API] Failed to parse response: ${redactBody(data.slice(0, 500))}`);
             reject(new Error(`Failed to parse Graph API response: ${e.message}`));
           }
         });
@@ -793,6 +812,8 @@ function shutdown(code) {
 }
 
 module.exports = {
+  redactParams,
+  redactBody,
   IG_ACCESS_TOKEN,
   IG_USER_ID,
   GRAPH_API_VERSION,

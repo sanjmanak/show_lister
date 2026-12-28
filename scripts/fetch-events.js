@@ -88,6 +88,12 @@ const PAGE_FETCH_DELAY_MS = 350;
 // Re-verify page-scraped prices this often; between refreshes the cached
 // price is reused so resolved events cost zero fetches per run.
 const PRICE_CACHE_TTL_DAYS = 7;
+// A lookup that found no price is not retried for this many days on the
+// scheduled runs. Every Ticketmaster lookup failed for all of December 2026
+// (141 events x 2 runs a day), so retrying each one twice daily only burned
+// API calls and about two minutes of waiting per run. `npm run prices` (the
+// local run from a home connection, which is the one that works) ignores this.
+const PRICE_MISS_RETRY_DAYS = 7;
 
 // ---------------------------------------------------------------------------
 // HTTP helper with retries
@@ -111,6 +117,18 @@ const DEFAULT_HEADERS = {
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
+/**
+ * Strip credentials from a URL before it reaches a log line, an Error
+ * message or a committed file. This repo is public and its Action logs are
+ * public, so a key in a query string is a leaked key.
+ */
+function redactUrl(url) {
+  return String(url).replace(
+    /([?&](?:apikey|api_key|key|token|access_token|input_token|client_secret)=)[^&#\s]+/gi,
+    "$1REDACTED"
+  );
+}
+
 function fetchJSON(url, headers = {}, retries = 3) {
   return new Promise((resolve, reject) => {
     const mod = url.startsWith("https") ? https : http;
@@ -130,18 +148,18 @@ function fetchJSON(url, headers = {}, retries = 3) {
         }
         if (res.statusCode >= 400) {
           return reject(
-            new Error(`HTTP ${res.statusCode} for ${url}\n${body.slice(0, 500)}`)
+            new Error(`HTTP ${res.statusCode} for ${redactUrl(url)}\n${body.slice(0, 500)}`)
           );
         }
         try {
           resolve(JSON.parse(body));
         } catch (e) {
-          reject(new Error(`JSON parse error for ${url}: ${e.message}`));
+          reject(new Error(`JSON parse error for ${redactUrl(url)}: ${e.message}`));
         }
       });
     });
     req.setTimeout(FETCH_TIMEOUT_MS, () => {
-      req.destroy(new Error(`Request timed out after ${FETCH_TIMEOUT_MS}ms: ${url}`));
+      req.destroy(new Error(`Request timed out after ${FETCH_TIMEOUT_MS}ms: ${redactUrl(url)}`));
     });
     req.on("error", (err) => {
       if (retries > 0) {
@@ -192,10 +210,10 @@ function fetchPage(url, redirectsLeft = 5) {
     try {
       parsed = new URL(url);
     } catch (e) {
-      return reject(new Error(`Bad URL: ${url}`));
+      return reject(new Error(`Bad URL: ${redactUrl(url)}`));
     }
     if (parsed.protocol !== "https:" && parsed.protocol !== "http:") {
-      return reject(new Error(`Unsupported protocol: ${url}`));
+      return reject(new Error(`Unsupported protocol: ${redactUrl(url)}`));
     }
     const mod = parsed.protocol === "https:" ? https : http;
     const req = mod.get(url, { headers: PAGE_HEADERS }, (res) => {
@@ -211,7 +229,7 @@ function fetchPage(url, redirectsLeft = 5) {
       }
       if (res.statusCode >= 400) {
         res.resume();
-        return reject(new Error(`HTTP ${res.statusCode} for ${url}`));
+        return reject(new Error(`HTTP ${res.statusCode} for ${redactUrl(url)}`));
       }
       const chunks = [];
       res.on("data", (c) => chunks.push(c));
@@ -236,7 +254,7 @@ function fetchPage(url, redirectsLeft = 5) {
       res.on("error", reject);
     });
     req.setTimeout(FETCH_TIMEOUT_MS, () => {
-      req.destroy(new Error(`Request timed out after ${FETCH_TIMEOUT_MS}ms: ${url}`));
+      req.destroy(new Error(`Request timed out after ${FETCH_TIMEOUT_MS}ms: ${redactUrl(url)}`));
     });
     req.on("error", reject);
   });
@@ -375,7 +393,7 @@ async function fetchPageWithBrowser(url) {
           console.log(`  [prices] CIRCUIT BREAKER: ${_browserUnavailableReason}`);
         }
       }
-      throw new Error(`HTTP ${status} (browser) for ${url}`);
+      throw new Error(`HTTP ${status} (browser) for ${redactUrl(url)}`);
     }
     _browserConsecutive4xx = 0;
     // Wait for the client-rendered price slider (where the price range
@@ -525,6 +543,9 @@ function loadPriceCache() {
 }
 
 function savePriceCache(entries) {
+  for (const entry of Object.values(entries || {})) {
+    if (entry && typeof entry.url === "string") entry.url = redactUrl(entry.url);
+  }
   const payload = {
     _readme:
       "Prices recovered by scripts/fetch-events.js price enrichment (API detail endpoint or ticket-page JSON-LD), keyed by event id. source:'page' prices include fees. Safe to delete — it will be rebuilt over the next runs.",
@@ -553,7 +574,8 @@ function applyPrice(ev, min, max, currency, source) {
  * We NEVER fabricate a price. Every step logs per-event success/failure and
  * a summary so the Action log shows exactly what was recovered from where.
  */
-async function enrichPrices(events) {
+async function enrichPrices(events, opts = {}) {
+  const force = !!opts.force;
   const isMissing = (e) => e.price_min === null || e.price_min === undefined;
   const cache = loadPriceCache();
   const cacheSnapshot = JSON.stringify(cache);
@@ -563,9 +585,13 @@ async function enrichPrices(events) {
   const missing = events.filter(isMissing);
   const currentIds = new Set(events.map((e) => e.id));
 
+  const missRetryMs = PRICE_MISS_RETRY_DAYS * 24 * 60 * 60 * 1000;
   let fromCache = 0;
   let fromApi = 0;
   let fromPage = 0;
+  let skippedRecentMiss = 0;
+  let skippedNoBrowser = 0;
+  const attempted = new Set();
 
   if (missing.length > 0) {
     console.log(`[prices] ${missing.length} event(s) missing a price.`);
@@ -582,9 +608,22 @@ async function enrichPrices(events) {
       if (fresh) {
         applyPrice(e, c.price_min, c.price_max, c.currency, c.source || "page");
         fromCache++;
+      } else if (!force && c && nowMs - (Date.parse(c.missed_at) || 0) < missRetryMs) {
+        // Looked recently, found nothing. Reuse an old price if we have one.
+        if (typeof c.price_min === "number" && c.price_min > 0) {
+          applyPrice(e, c.price_min, c.price_max, c.currency, c.source || "page");
+          fromCache++;
+        }
+        skippedRecentMiss++;
       } else {
         uncached.push(e);
       }
+    }
+    if (skippedRecentMiss > 0) {
+      console.log(
+        `[prices] Skipping ${skippedRecentMiss} event(s) with no price found in the last ` +
+          `${PRICE_MISS_RETRY_DAYS} days.`
+      );
     }
 
     // Pass 2: Ticketmaster detail endpoint.
@@ -595,6 +634,7 @@ async function enrichPrices(events) {
       );
     }
     for (const e of detailTargets) {
+      attempted.add(e.id);
       await sleep(API_DETAIL_DELAY_MS);
       const url =
         `https://app.ticketmaster.com/discovery/v2/events/` +
@@ -615,7 +655,9 @@ async function enrichPrices(events) {
             price_max: e.price_max,
             currency: e.currency,
             source: "api",
-            url,
+            // The ticket page, NOT the detail-endpoint URL: that one carries
+            // the API key and this file is committed to a public repo.
+            url: e.ticket_url || null,
             fetched_at: new Date().toISOString(),
           };
           fromApi++;
@@ -638,7 +680,15 @@ async function enrichPrices(events) {
       );
     }
     for (const e of pageTargets) {
+      // No Chrome on this runner means every Ticketmaster/TicketWeb page is
+      // a guaranteed skip. Don't wait in line for it, and don't count it as
+      // a miss, so the local run with Chrome still tries it.
+      if (_browserUnavailableReason && urlNeedsBrowser(e.ticket_url)) {
+        skippedNoBrowser++;
+        continue;
+      }
       await sleep(PAGE_FETCH_DELAY_MS);
+      attempted.add(e.id);
       const stale = cache[e.id];
       try {
         let html;
@@ -698,6 +748,20 @@ async function enrichPrices(events) {
   }
 
   await closePriceBrowser();
+  if (skippedNoBrowser > 0) {
+    console.log(`[prices] ${skippedNoBrowser} vendor page(s) skipped: no headless Chrome on this machine.`);
+  }
+
+  // Remember what we tried and failed so the next scheduled runs leave it
+  // alone for PRICE_MISS_RETRY_DAYS. Skipped on the forced local run so a
+  // run that recovers nothing still leaves the file untouched.
+  if (!force) {
+    const stamp = new Date().toISOString();
+    for (const e of events) {
+      if (!attempted.has(e.id) || !isMissing(e)) continue;
+      cache[e.id] = { ...(cache[e.id] || {}), missed_at: stamp };
+    }
+  }
 
   // Prune cache entries for events no longer in the feed, then persist —
   // but only when the entries actually changed, so a run that recovers
@@ -1894,24 +1958,99 @@ function timeToMinutes(t) {
   return h * 60 + parseInt(m[2], 10);
 }
 
-function deduplicateEvents(events) {
-  const seen = new Map();
-  for (const ev of events) {
-    if (!seen.has(ev.id)) {
-      seen.set(ev.id, ev);
-    } else {
-      // Keep the record with more/better data as the winner, then backfill
-      // any fields it's missing from the loser (same as the fuzzy pass) —
-      // previously the loser's fields were simply discarded, so a TM listing
-      // with a price could lose it to an EB duplicate with a better image.
-      const existing = seen.get(ev.id);
-      const winner = mergePreferenceScore(ev) > mergePreferenceScore(existing) ? ev : existing;
-      const loser = winner === ev ? existing : ev;
-      backfillEvent(winner, loser);
-      seen.set(ev.id, winner);
-    }
+/**
+ * Id for the 2nd, 3rd... performance of the same show on the same night.
+ * The first (earliest) performance keeps makeId() so every ledger keyed on
+ * the old ids (seen-announcements, show-tags, price cache) stays valid.
+ */
+function makePerformanceId(seriesId, ordinal) {
+  return crypto
+    .createHash("sha256")
+    .update(`${seriesId}|show${ordinal}`)
+    .digest("hex")
+    .slice(0, 16);
+}
+
+/** Collapse listings of ONE performance into the best record. */
+function mergeSamePerformance(listings) {
+  let winner = listings[0];
+  for (let i = 1; i < listings.length; i++) {
+    const ev = listings[i];
+    // Keep the record with more/better data as the winner, then backfill
+    // any fields it's missing from the loser (same as the fuzzy pass) —
+    // previously the loser's fields were simply discarded, so a TM listing
+    // with a price could lose it to an EB duplicate with a better image.
+    const next = mergePreferenceScore(ev) > mergePreferenceScore(winner) ? ev : winner;
+    const loser = next === ev ? winner : ev;
+    backfillEvent(next, loser);
+    winner = next;
   }
-  return Array.from(seen.values());
+  return winner;
+}
+
+function deduplicateEvents(events) {
+  // makeId() hashes name + date + venue, with no start time. That is right
+  // for matching one show across vendors, but it also gave the 7 PM and the
+  // 9 PM show of the same act one id, and this pass then kept only one of
+  // them (14 late shows at The Riot were missing from the site when this was
+  // found, 2026-12-28). So: listings sharing an id are split into
+  // performances by start time first, and only listings of the SAME
+  // performance are merged.
+  const groups = new Map();
+  for (const ev of events) {
+    if (!groups.has(ev.id)) groups.set(ev.id, []);
+    groups.get(ev.id).push(ev);
+  }
+
+  const MISSING_TIME = 24 * 60 + 1; // timeToMinutes() sentinel
+  const out = [];
+  let extraPerformances = 0;
+  for (const [seriesId, group] of groups) {
+    if (group.length === 1) {
+      out.push(group[0]);
+      continue;
+    }
+    const timed = group
+      .filter((e) => timeToMinutes(e.time) !== MISSING_TIME)
+      .sort(
+        (a, b) =>
+          timeToMinutes(a.time) - timeToMinutes(b.time) ||
+          String(a.ticket_url || "").localeCompare(String(b.ticket_url || ""))
+      );
+    const untimed = group.filter((e) => timeToMinutes(e.time) === MISSING_TIME);
+
+    // Start times within FUZZY_TIME_WINDOW_MIN of the first listing in a
+    // slot are the same performance (TM lists showtime, EB lists doors).
+    const slots = [];
+    for (const ev of timed) {
+      const t = timeToMinutes(ev.time);
+      const last = slots[slots.length - 1];
+      if (last && t - last.start <= FUZZY_TIME_WINDOW_MIN) last.listings.push(ev);
+      else slots.push({ start: t, listings: [ev] });
+    }
+    // A listing with no time can't be placed on a two-show night. Fold it
+    // into the first performance rather than publish a phantom extra show.
+    if (slots.length === 0) slots.push({ start: MISSING_TIME, listings: [] });
+    slots[0].listings.push(...untimed);
+
+    slots.forEach((slot, i) => {
+      const merged = mergeSamePerformance(slot.listings);
+      if (i > 0) {
+        merged.series_id = seriesId;
+        merged.id = makePerformanceId(seriesId, i + 1);
+        extraPerformances++;
+        console.log(
+          `  [dedupe] kept separate performance: "${merged.name}" @ ${merged.venue} ` +
+            `${merged.date} ${merged.time}`
+        );
+      }
+      out.push(merged);
+    });
+  }
+  if (extraPerformances > 0) {
+    console.log(`Dedup kept ${extraPerformances} additional same-night performance(s).`);
+  }
+  return out;
 }
 
 function scoreCompleteness(ev) {
@@ -2618,7 +2757,7 @@ async function pricesOnlyMain() {
     JSON.stringify([e.price_min, e.price_max, e.currency, e.price_source]);
   const before = new Map(events.map((e) => [e.id, priceKey(e)]));
 
-  await enrichPrices(events);
+  await enrichPrices(events, { force: true });
 
   const changed = events.filter((e) => before.get(e.id) !== priceKey(e));
   if (changed.length === 0) {
@@ -2655,7 +2794,9 @@ if (require.main === module) {
 // main() as before; require()-ing the module does not.
 module.exports = {
   normalizeVenueName,
+  redactUrl,
   makeId,
+  makePerformanceId,
   deduplicateEvents,
   fuzzyDeduplicateEvents,
   titlesLookLikeSameShow,

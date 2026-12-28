@@ -122,7 +122,7 @@
   // Keep in sync with is_allowed_ticket_url() in comedy-houston.php. The
   // redirect endpoint only forwards to these vendors, so anything else must
   // link directly — otherwise the click bounces back to the homepage.
-  var ALLOWED_TICKET_HOSTS = /(^|\.)(ticketmaster\.(com|ca)|livenation\.com|eventbrite\.(com|ca)|ticketweb\.com|universe\.com)$/i;
+  var ALLOWED_TICKET_HOSTS = /(^|\.)(ticketmaster\.(com|ca)|livenation\.com|eventbrite\.(com|ca)|ticketweb\.com|universe\.com|theriothtx\.com|riotconroe\.com|donttellcomedy\.com)$/i;
 
   function isAllowedTicketUrl(url) {
     try {
