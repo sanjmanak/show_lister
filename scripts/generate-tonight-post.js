@@ -72,6 +72,18 @@ function todayInHouston() {
   return fmt.format(new Date()); // "YYYY-MM-DD"
 }
 
+/** Minutes since midnight in Houston right now. */
+function nowMinutesInHouston() {
+  const parts = new Intl.DateTimeFormat("en-GB", {
+    timeZone: "America/Chicago",
+    hour: "2-digit",
+    minute: "2-digit",
+    hour12: false,
+  }).formatToParts(new Date());
+  const get = (type) => parseInt(parts.find((p) => p.type === type).value, 10);
+  return (get("hour") % 24) * 60 + get("minute");
+}
+
 function prettyDate(dateStr) {
   const d = new Date(dateStr + "T12:00:00");
   const weekday = d.toLocaleDateString("en-US", { weekday: "long" });
@@ -168,12 +180,25 @@ function loadTonightsEvents(today) {
   const raw = JSON.parse(fs.readFileSync(EVENTS_PATH, "utf8"));
   const events = Array.isArray(raw) ? raw : raw.events || [];
 
+  // GitHub delivers this cron hours late some days (it ran at 5:14 PM on
+  // 2026-12-27 and the creative still listed a 1 PM brunch). When building
+  // today's creative, leave out anything that has already started. A show
+  // with no listed time stays in. Replays of another date are untouched.
+  const isToday = today === todayInHouston();
+  const nowMin = nowMinutesInHouston();
+  const NO_TIME = 24 * 60 + 1; // timeToMinutes() sentinel
+  const alreadyStarted = (ev) => {
+    const start = timeToMinutes(ev.time);
+    return isToday && start !== NO_TIME && start < nowMin;
+  };
+
   const tonight = events.filter(
     (ev) =>
       ev.date === today &&
       ev.status !== "cancelled" &&
       ev.status !== "postponed" &&
-      isComedyish(ev)
+      isComedyish(ev) &&
+      !alreadyStarted(ev)
   );
 
   // Dedupe by name (same show can appear with minor venue-string drift)

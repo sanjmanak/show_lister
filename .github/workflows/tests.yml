@@ -1,0 +1,28 @@
+name: Tests
+
+# Fast checks for the fetcher, the Thursday email and credential redaction.
+# Runs on code changes only, so it never sits between a data refresh and the
+# site. No secrets, no network, no publishing.
+
+on:
+  pull_request:
+    paths: ['scripts/**', 'test/**', 'wordpress/**', 'package.json']
+  push:
+    branches: [main]
+    paths: ['scripts/**', 'test/**', 'wordpress/**', 'package.json']
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - run: node --test test/
+      - name: PHP syntax
+        run: php -l wordpress/comedy-houston.php

@@ -88,6 +88,10 @@ for (const ev of events) {
   if (!ev.id || seen.has(ev.id)) continue;
   seen.add(ev.id);
   if (firstRun) continue; // seed silently — don't flag the whole backlog
+  // A second or third performance of a show that is already listed (the
+  // 9 PM after the 7 PM) is not a new announcement. fetch-events.js marks
+  // those with series_id.
+  if (ev.series_id) continue;
   const perennial = rules.perennialReason(ev, ctx);
   if (perennial) {
     const key = perennial.replace(/ \(\d+ weeks\)$/, "");
