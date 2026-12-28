@@ -453,7 +453,7 @@ async function main() {
 
   console.log(`Config:`);
   console.log(`  IG User ID: ${IG_USER_ID || "(not set)"}`);
-  console.log(`  Token: ${IG_ACCESS_TOKEN.slice(0, 10)}…(${IG_ACCESS_TOKEN.length} chars)`);
+  console.log(`  Token: set (${IG_ACCESS_TOKEN.length} chars)`);
   console.log(`  Manifest: ${MANIFEST_PATH}`);
   console.log(`  State: ${STATE_PATH}`);
   console.log(`  Images base URL: ${IMAGES_BASE_URL}`);

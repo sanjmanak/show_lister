@@ -39,3 +39,20 @@ test("committed data files carry no credential-bearing URLs", () => {
     assert.ok(!/[?&](apikey|access_token|input_token)=(?!REDACTED)/i.test(text), `${f} contains a credential parameter`);
   }
 });
+
+test("no script prints part of a token, key or password", () => {
+  const dir = path.join(__dirname, "..", "scripts");
+  const files = [];
+  (function walk(d) {
+    for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+      const p = path.join(d, e.name);
+      if (e.isDirectory()) walk(p);
+      else if (e.name.endsWith(".js")) files.push(p);
+    }
+  })(dir);
+  const partial = /(TOKEN|API_KEY|PASSWORD|SECRET)\w*\s*\.\s*(slice|substring|substr)\s*\(/;
+  for (const f of files) {
+    const hits = fs.readFileSync(f, "utf8").split("\n").filter((l) => partial.test(l));
+    assert.deepEqual(hits, [], `${path.relative(dir, f)} prints part of a credential`);
+  }
+});
