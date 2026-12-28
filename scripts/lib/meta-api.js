@@ -653,6 +653,43 @@ async function postIgFeedImage(imageUrl, caption, userTags = []) {
   return result.id;
 }
 
+/**
+ * Post a multi-image carousel to the Instagram feed. All images must share
+ * one aspect ratio (Instagram crops the rest to the first slide's).
+ *
+ * `userTags` go on the FIRST slide only: Meta rejects user_tags on the
+ * carousel parent. Child containers are not polled: a status GET on a
+ * carousel child returns code 100 / subcode 33 even though the create call
+ * succeeded (see isContainerNotReadable); the parent's status, which is
+ * pollable, reflects the children.
+ */
+async function postIgFeedCarousel(imageUrls, caption, userTags = []) {
+  const urls = (imageUrls || []).filter(Boolean);
+  if (urls.length < 2) throw new Error("postIgFeedCarousel needs at least two images");
+  const childIds = [];
+  for (let i = 0; i < urls.length; i++) {
+    console.log(`   Creating carousel slide ${i + 1}/${urls.length}…`);
+    const child = await createTaggedContainer(
+      { image_url: urls[i], is_carousel_item: true, access_token: IG_ACCESS_TOKEN },
+      i === 0 ? userTags : []
+    );
+    childIds.push(child.id);
+  }
+  console.log("   Creating carousel container…");
+  const carousel = await graphRequest("POST", `/${IG_USER_ID}/media`, {
+    media_type: "CAROUSEL",
+    caption,
+    children: childIds.join(","),
+    access_token: IG_ACCESS_TOKEN,
+  });
+  console.log(`   Carousel container: ${carousel.id}`);
+  await waitForContainer(carousel.id);
+  console.log("   Publishing carousel…");
+  const result = await publishWithRetry(carousel.id, "Carousel");
+  console.log(`   IG Feed posted as a ${urls.length}-slide carousel! Media ID: ${result.id}`);
+  return result.id;
+}
+
 async function postIgStoryImage(imageUrl) {
   console.log("   Creating story container…");
   const container = await graphRequest("POST", `/${IG_USER_ID}/media`, {
@@ -682,6 +719,33 @@ async function postFbFeedPhoto(pageId, imageUrl, caption) {
   });
   console.log(`   FB Feed posted! Post ID: ${result.id || result.post_id}`);
   return result.id || result.post_id;
+}
+
+/**
+ * Post several photos as ONE Facebook Page post: each photo is uploaded
+ * unpublished, then attached to a single feed post. Returns the post id.
+ */
+async function postFbFeedPhotos(pageId, imageUrls, caption) {
+  const urls = (imageUrls || []).filter(Boolean);
+  if (urls.length < 2) throw new Error("postFbFeedPhotos needs at least two images");
+  const attached = [];
+  for (let i = 0; i < urls.length; i++) {
+    console.log(`   Uploading photo ${i + 1}/${urls.length} (unpublished)…`);
+    const photo = await graphRequest("POST", `/${pageId}/photos`, {
+      url: urls[i],
+      published: false,
+      access_token: IG_ACCESS_TOKEN,
+    });
+    attached.push({ media_fbid: photo.id });
+  }
+  console.log("   Creating the Facebook post…");
+  const post = await graphRequest("POST", `/${pageId}/feed`, {
+    message: caption,
+    attached_media: attached,
+    access_token: IG_ACCESS_TOKEN,
+  });
+  console.log(`   FB Feed posted with ${urls.length} photos! Post ID: ${post.id}`);
+  return post.id;
 }
 
 async function postFbStoryPhoto(pageId, imageUrl) {
@@ -829,8 +893,10 @@ module.exports = {
   validateTokenAndGuards,
   createTaggedContainer,
   postIgFeedImage,
+  postIgFeedCarousel,
   postIgStoryImage,
   postFbFeedPhoto,
+  postFbFeedPhotos,
   postFbStoryPhoto,
   isObjectGoneError,
   isPermissionError,

@@ -9,6 +9,14 @@
  *   1. Instagram Feed — hero square + caption  (anchor: failure = exit 1)
  *   2. Facebook Feed  — hero square + caption  (best-effort)
  *
+ * Since 2026-12-28 the post is a two-slide carousel when there is something
+ * to announce: slide 1 is the hero (who is here this week), slide 2 is
+ * blog/weekly-announced.png (who was announced since the last roundup, for
+ * later dates), built by build-announced-slide.js earlier in the workflow.
+ * This replaced the daily one-card-per-announcement posts. If the slide is
+ * missing, stale, unreachable, or Meta rejects the carousel, the roundup
+ * goes out as the single hero image exactly as before.
+ *
  * No story variants — the weekly hero is a 1080×1080 asset, and the daily
  * "Tonight in Houston" posts already keep stories warm seven days a week.
  *
@@ -30,12 +38,15 @@ const {
   resolveFacebookPageId,
   validateTokenAndGuards,
   postIgFeedImage,
+  postIgFeedCarousel,
   postFbFeedPhoto,
+  postFbFeedPhotos,
   deleteGraphObject,
   shutdown,
 } = require("./lib/meta-api");
 
 const { venueHandlesForEvents, toUserTags } = require("./lib/social-handles");
+const { addCaptionLine } = require("./lib/announced-slide");
 
 const ROOT = path.resolve(__dirname, "..");
 const BLOG_DIR = path.join(ROOT, "blog");
@@ -47,6 +58,7 @@ const EVENTS_PATH = path.join(ROOT, "events.json");
 // receiving end are the ones who decide which it looks like.
 const MAX_VENUE_TAGS = 6;
 const META_PATH = path.join(BLOG_DIR, "weekly-meta.json");
+const ANNOUNCED_PATH = path.join(BLOG_DIR, "weekly-announced.json");
 // How many weekly roundup posts stay live on IG/FB. Owner decision 2026-11-24:
 // a roundup sells one week; once that week is over it is a stale listing on
 // the grid. Posting a new one takes down the oldest beyond this. Entries live
@@ -146,6 +158,34 @@ async function pruneLiveRoundups(state) {
   state.cleanup_queue = queue.filter((e) => e.igFeedMediaId || e.fbFeedPostId);
 }
 
+/**
+ * The "just announced" slide for this week, or null. Anything that is not
+ * unmistakably this week's slide (wrong week, no items, no file) is null, so
+ * a stale slide can never ride along with a fresh hero.
+ */
+function announcedSlide(weekMonday) {
+  try {
+    if (!fs.existsSync(ANNOUNCED_PATH)) return null;
+    const a = JSON.parse(fs.readFileSync(ANNOUNCED_PATH, "utf8"));
+    if (a.week_monday !== weekMonday || !a.image || !Array.isArray(a.items) || a.items.length === 0) return null;
+    if (!fs.existsSync(path.join(BLOG_DIR, a.image))) return null;
+    return {
+      url: `https://raw.githubusercontent.com/sanjmanak/show_lister/main/blog/${a.image}?v=${weekMonday}`,
+      captionLine: String(a.caption_line || ""),
+      names: a.items.map((i) => i.name),
+    };
+  } catch (err) {
+    console.warn(`  ⚠ Could not read the just-announced slide: ${err.message}. Posting the hero alone.`);
+    return null;
+  }
+}
+
+/** A failure after which trying again could double-post or make things worse. */
+function mustNotRetry(err) {
+  const msg = String((err && err.message) || err);
+  return msg.startsWith("RATE_LIMITED") || /timed out after/.test(msg);
+}
+
 async function main() {
   console.log("=== Comedy Houston — Weekly Roundup Poster ===");
   console.log(`    Time: ${new Date().toISOString()}\n`);
@@ -175,9 +215,11 @@ async function main() {
   }
 
   const captionPath = path.join(BLOG_DIR, meta.caption || "instagram-caption.txt");
-  const caption = fs.existsSync(captionPath)
-    ? fs.readFileSync(captionPath, "utf8").trim()
-    : "";
+  // Owner rule: no em dashes in reader-facing copy. The caption is
+  // model-written, so enforce it here, at the last step before it is public.
+  const caption = (fs.existsSync(captionPath) ? fs.readFileSync(captionPath, "utf8") : "")
+    .replace(/\s*\u2014\s*/g, ", ")
+    .trim();
   if (!caption) {
     throw new Error(`Caption file missing or empty: ${captionPath}`);
   }
@@ -190,8 +232,11 @@ async function main() {
 
   const userTags = toUserTags(weekVenueTags(weekMonday));
 
+  let slide = announcedSlide(weekMonday);
+
   console.log(`Week: ${meta.week_range} (Monday ${weekMonday})`);
   console.log(`Hero: ${heroUrl}`);
+  console.log(`Just announced: ${slide ? slide.names.join(", ") : "(no slide this week)"}`);
   console.log(`Caption: ${caption.length} chars`);
   console.log(
     `Venue tags: ${userTags.length ? userTags.map((t) => "@" + t.username).join(", ") : "(none)"}`
@@ -204,17 +249,46 @@ async function main() {
   // --- Wait for the freshly pushed hero to be reachable ---
   console.log("\nVerifying hero image is publicly reachable…");
   await waitForImageUrl(heroUrl, 12, 10_000);
+  if (slide) {
+    try {
+      await waitForImageUrl(slide.url, 6, 10_000);
+    } catch (err) {
+      console.warn(`  ⚠ Just-announced slide is not reachable (${String(err.message).split("\n")[0]}). Posting the hero alone.`);
+      slide = null;
+    }
+  }
+  const carouselCaption = slide ? addCaptionLine(caption, slide.captionLine) : caption;
+  // Nobody swipes a Facebook photo post, so the same line reads as a list there.
+  const fbCaption = slide
+    ? addCaptionLine(caption, slide.captionLine.replace(/^Swipe for who was just announced:/, "Just announced:"))
+    : caption;
 
   const results = { igFeed: null, fbFeed: null, errors: [] };
 
   // --- Instagram Feed (anchor — must succeed) ---
   console.log("\n  IG FEED — Weekly Roundup");
   try {
-    results.igFeed = await withTimeout(
-      postIgFeedImage(heroUrl, caption, userTags),
-      "IG Feed",
-      CHANNEL_TIMEOUT_MS
-    );
+    if (slide) {
+      try {
+        results.igFeed = await withTimeout(
+          postIgFeedCarousel([heroUrl, slide.url], carouselCaption, userTags),
+          "IG Feed carousel",
+          CHANNEL_TIMEOUT_MS
+        );
+        results.carousel = true;
+      } catch (err) {
+        if (mustNotRetry(err)) throw err;
+        console.warn(`\n  WARNING: carousel failed (${String(err.message).split("\n")[0]}). Posting the hero alone.`);
+        results.errors.push(`IG carousel: ${String(err.message).split("\n")[0]}`);
+      }
+    }
+    if (!results.igFeed) {
+      results.igFeed = await withTimeout(
+        postIgFeedImage(heroUrl, caption, userTags),
+        "IG Feed",
+        CHANNEL_TIMEOUT_MS
+      );
+    }
   } catch (err) {
     console.error(`\n  ERROR: IG Feed failed — ${err.message}`);
     // State NOT advanced — re-running the workflow retries this week, and
@@ -226,11 +300,27 @@ async function main() {
   if (fbPageId) {
     console.log("\n  FB FEED — Weekly Roundup");
     try {
-      results.fbFeed = await withTimeout(
-        postFbFeedPhoto(fbPageId, heroUrl, caption),
-        "FB Feed",
-        CHANNEL_TIMEOUT_MS
-      );
+      // Facebook mirrors what Instagram actually got: two photos only when
+      // the Instagram carousel went out.
+      if (slide && results.carousel) {
+        try {
+          results.fbFeed = await withTimeout(
+            postFbFeedPhotos(fbPageId, [heroUrl, slide.url], fbCaption),
+            "FB Feed photos",
+            CHANNEL_TIMEOUT_MS
+          );
+        } catch (err) {
+          if (mustNotRetry(err)) throw err;
+          console.warn(`\n  WARNING: FB two-photo post failed (${String(err.message).split("\n")[0]}). Posting the hero alone.`);
+        }
+      }
+      if (!results.fbFeed) {
+        results.fbFeed = await withTimeout(
+          postFbFeedPhoto(fbPageId, heroUrl, results.carousel ? fbCaption : caption),
+          "FB Feed",
+          CHANNEL_TIMEOUT_MS
+        );
+      }
     } catch (err) {
       console.error(`\n  WARNING: FB Feed failed — ${err.message}`);
       results.errors.push(`FB Feed: ${err.message}`);
@@ -262,7 +352,7 @@ async function main() {
 
   console.log(`\n${"=".repeat(60)}`);
   console.log(`RESULTS — Weekly Roundup (week of ${weekMonday})`);
-  console.log(`  IG Feed: ${results.igFeed ? "POSTED (ID: " + results.igFeed + ")" : "FAILED"}`);
+  console.log(`  IG Feed: ${results.igFeed ? "POSTED" + (results.carousel ? " as a 2-slide carousel" : "") + " (ID: " + results.igFeed + ")" : "FAILED"}`);
   console.log(`  FB Feed: ${results.fbFeed ? "POSTED (ID: " + results.fbFeed + ")" : "SKIPPED/FAILED"}`);
   if (results.errors.length > 0) {
     results.errors.forEach((e) => console.log(`    - ${e}`));

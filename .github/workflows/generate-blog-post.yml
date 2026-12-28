@@ -63,6 +63,18 @@ jobs:
           WP_APP_PASSWORD: ${{ secrets.WP_APP_PASSWORD }}
         run: node scripts/generate-blog-post.js
 
+      # Slide 2 of the weekly roundup: who was announced since the last
+      # roundup, for later dates. Replaces the daily just-announced cards
+      # (post-announcements.yml, paused 2026-12-28). Never fails the job: with
+      # no slide the roundup posts the single hero image as before.
+      - name: Build the just-announced slide
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        timeout-minutes: 4
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: node scripts/build-announced-slide.js
+
       # `if: !cancelled()` on the next four steps means: even if the
       # generate step exited non-zero (e.g. WordPress publishing blew up),
       # we still commit the partial output, send the Instagram email, and
@@ -80,7 +92,7 @@ jobs:
           # top-comedians.json is the handoff file consumed by generate-comedian-post.js;
           # if it's not committed, the comedian workflow can't reuse the strict-gated
           # displayImage and re-runs identifyTopComedians() unnecessarily.
-          for f in blog/weekly-hero.html blog/weekly-hero.png blog/instagram-caption.txt blog/top-comedians.json blog/weekly-meta.json; do
+          for f in blog/weekly-hero.html blog/weekly-hero.png blog/instagram-caption.txt blog/top-comedians.json blog/weekly-meta.json blog/weekly-announced.html blog/weekly-announced.png blog/weekly-announced.json; do
             [ -f "$f" ] && git add "$f"
           done
           # Only commit if there are changes
