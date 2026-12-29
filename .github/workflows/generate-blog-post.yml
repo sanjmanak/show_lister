@@ -65,7 +65,7 @@ jobs:
 
       # Slide 2 of the weekly roundup: who was announced since the last
       # roundup, for later dates. Replaces the daily just-announced cards
-      # (post-announcements.yml, paused 2026-12-28). Never fails the job: with
+      # (post-announcements.yml, retired 2026-12-28). Never fails the job: with
       # no slide the roundup posts the single hero image as before.
       - name: Build the just-announced slide
         if: ${{ !cancelled() }}

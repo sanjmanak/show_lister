@@ -4,7 +4,8 @@
  * Renders the branded announcement card as HTML for Puppeteer. Two sizes:
  *   portrait 1080x1350 (IG feed / FB feed)
  *   story    1080x1920 (IG story, and the still frame behind a reel)
- * Used by scripts/post-announcements.js (CI autoposter).
+ * Used by the weekly roundup slide (scripts/build-announced-slide.js). The
+ * daily card poster that also used it was retired 2026-12-28.
  */
 
 "use strict";

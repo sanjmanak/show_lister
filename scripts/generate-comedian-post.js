@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 
 /**
- * Comedy Houston — comedian pages + weekly spotlight assets.
+ * Comedy Houston — comedian pages.
  *
  * Reads events.json for the week LEAD_WEEKS ahead, identifies headliners,
  * and for each one:
@@ -11,23 +11,27 @@
  *   2. writes the evergreen profile ONLY if the registry has none, or it is
  *      older than REWRITE_AFTER_DAYS: research (web search) → write →
  *      fact-check → polish (lib/comedian-profile-writer.js). A returning
- *      comedian costs no OpenAI spend beyond the Instagram caption;
+ *      comedian costs no OpenAI spend at all;
  *   3. publishes or updates the evergreen PAGE /comedians/{slug}/
  *      (lib/comedian-page.js) — upcoming shows render live from events.json
  *      through the plugin's performer shortcode, so the page stays current
  *      between runs and after the show without being republished;
- *   4. writes the per-show Instagram graphics + caption to blog/comedians/
- *      and the week-keyed manifest the IG poster, the graphics self-heal and
- *      the reaper consume (unchanged contract: slug/date/venue/caption/
- *      graphicFiles; wpLink now points at the comedian page).
+ *   4. writes the week-keyed manifest (slug/date/venue/wpLink per show) that
+ *      lib/spotlight-index.js turns into the "More info" links on the event
+ *      cards.
+ *
+ * The Instagram side of this job (per-show graphics, captions, the Monday
+ * assets email and the poster that used them) was removed in December 2026
+ * when the spotlight posts were retired. To bring it back, revert the commit
+ * named in ARCHITECTURE.md under "Retired jobs".
  *
  * The old per-show spotlight POSTS (name-venue-date slugs, deleted the week
  * after the show) are retired. Their slugs are recorded as legacy_slugs on
  * the comedian so the plugin 301s them to the page; the reaper deletes the
  * posts themselves (scripts/delete-comedian-blog-posts.js).
  *
- * Images: the event's own ticket image is the page's featured image and the
- * photo on the Instagram graphics. No headshot scraping.
+ * Images: the event's own ticket image is the page's featured image. No
+ * headshot scraping.
  *
  * Zero npm dependencies — uses only built-in Node modules.
  */
@@ -37,17 +41,9 @@ const fs = require("fs");
 const path = require("path");
 const http = require("http");
 
-// Cheap URL-shape check that keeps social-CDN glyphs and vector files out
-// of the rendered graphics. See scripts/lib/image-utils.js.
-const { isUsableImageUrl } = require("./lib/image-utils");
-
 // Shared OpenAI plumbing (model policy, parameter shapes per model family,
 // web-search research call). See scripts/lib/openai.js.
 const openai = require("./lib/openai");
-
-// Instagram graphic templates (square / portrait / story), shared with the
-// self-heal script ensure-comedian-graphics.js.
-const { writeComedianGraphics } = require("./lib/comedian-graphics");
 
 // Regex-based scrub for LLM-produced HTML. Runs after the fact-check and
 // polish passes, right before we wrap the body in the final template.
@@ -124,16 +120,6 @@ function timeToMinutes(t) {
   let h = parseInt(m[1], 10) % 12;
   if (/pm/i.test(m[3])) h += 12;
   return h * 60 + parseInt(m[2], 10);
-}
-
-function formatDateForDisplay(dateStr) {
-  const d = new Date(dateStr + "T12:00:00");
-  return d.toLocaleDateString("en-US", {
-    weekday: "long",
-    month: "long",
-    day: "numeric",
-    year: "numeric",
-  });
 }
 
 function formatWeekRange(monday, sunday) {
@@ -341,55 +327,6 @@ Return ONLY the JSON object, no other text.`;
     "You are a comedy research assistant. Search the web thoroughly to find accurate, current information about this comedian. Return ONLY verified facts in valid JSON format. Never fabricate credits, special titles, or appearances. If something cannot be verified, omit it.";
 
   return callOpenAIResponses(input, instructions);
-}
-
-// Instagram graphic templates live in scripts/lib/comedian-graphics.js
-// (shared with ensure-comedian-graphics.js so a rebuilt PNG matches).
-
-// ---------------------------------------------------------------------------
-// Per-comedian Instagram caption
-// ---------------------------------------------------------------------------
-
-function generateComedianCaption(comedianName, venue, dateStr, instagramHandle, research) {
-  const displayDate = formatDateForDisplay(dateStr);
-
-  const prompt = `Write an Instagram caption promoting a single comedian's upcoming show.
-
-COMEDIAN: ${comedianName}
-VENUE: ${venue}
-DATE: ${displayDate}
-INSTAGRAM: ${instagramHandle || "(not found)"}
-
-RESEARCH (use ONLY verified details from this):
-${research}
-
-STRUCTURE:
-1. HOOK (1 sentence): Lead with one specific, real credit — a special title, a show they were on, a podcast they host. Make it feel like insider knowledge. Address Houston directly.
-
-2. THE PITCH (2-3 sentences): Why this comedian is worth seeing live. Use 1-2 concrete details from the research. Describe their style or energy in plain language. Frame it as a personal recommendation.
-
-3. SHOW DETAILS (1 line): ${venue} · ${displayDate}
-
-4. CTA (1 sentence): Link in bio for tickets. Tag someone you'd bring.
-
-5. HASHTAGS (new line): #HoustonComedy #StandUp #LiveComedy #DateNightHouston #ThingsToDoInHouston #${comedianName.replace(/[^a-zA-Z0-9]/g, "")}
-
-6. TAGS (new line): ${instagramHandle ? instagramHandle : "(skip — no handle available)"}
-
-RULES:
-- Total caption body (sections 1-4): 80-120 words
-- NO emojis except 🎤 once (optional). Zero is also fine.
-- Every claim must come from the research. No invented credits.
-- NO hyperbole. No "masterclass." No "redefine comedy."
-- NO AI filler: "But wait," "This isn't just X," "Don't just hear about it"
-- Write at a 6th grade reading level. Short sentences. Plain words.
-- The voice is a friend who follows comedy recommending a show.
-- If an Instagram handle is provided, include it EXACTLY as given. Never invent handles.`;
-
-  return callOpenAI(
-    prompt,
-    "You are writing an Instagram caption for a local comedy publication. Your influences are Seth Godin (minimal, say less, mean more) and Roy H. Williams aka the Wizard of Ads (speak to one person, be honest, earn trust). Clean, modern copy that converts because it's genuine — not because it's loud. No AI voice. No marketing fluff."
-  );
 }
 
 /**
@@ -711,14 +648,9 @@ async function main() {
     fs.mkdirSync(COMEDIANS_DIR, { recursive: true });
   }
 
-  // Prune files that belong to shows that have already happened. Nothing
-  // for the current or future weeks is touched: with the 3-week lead this
-  // run writes week N+3 while post-to-instagram.js is still serving weeks
-  // N, N+1 and N+2 from the same images/ directory. (Wiping the whole
-  // directory here, as an earlier version did, deleted the current week's
-  // PNGs every Monday and the next IG run 404'd on them: 2026-09-07.)
-  // delete-comedian-blog-posts.js is the real reaper; this is a backstop
-  // for orphans it never saw (re-runs that swapped comedians, etc.).
+  // Prune dated leftovers from shows that have already happened (caption
+  // files and markers written before the Instagram side was removed).
+  // delete-comedian-blog-posts.js is the real reaper; this is a backstop.
   console.log("Pruning files for past shows...");
   {
     const yesterday = new Date();
@@ -740,8 +672,7 @@ async function main() {
     }
     console.log(`  Removed ${pruned} file(s) for shows before ${cutoff}.`);
   }
-  // Email summary files are rewritten every run; drop stale copies so a
-  // run that generates nothing cannot email last week's assets.
+  // Leftovers of the retired Monday assets email.
   for (const f of ["email-subject.txt", "email-body.txt", "email-attachments.txt"]) {
     const p = path.join(COMEDIANS_DIR, f);
     if (fs.existsSync(p)) fs.unlinkSync(p);
@@ -953,8 +884,8 @@ async function main() {
     let research = entry.research_json || "";
     let instagramHandle = entry.instagramHandle || "";
     // The page is published only with a usable profile. A new comedian whose
-    // research or writing fails this week still gets graphics, caption and
-    // a manifest row (the IG post must ship); the page waits for next week.
+    // research or writing fails this week still gets a manifest row; the
+    // page waits for next week.
     let publishPage = !!entry.profile_html;
 
     if (needsProfile) {
@@ -1041,7 +972,7 @@ async function main() {
         console.warn(`  No usable new profile (${(finalContent || "").length} chars) — keeping the existing one.`);
         research = entry.research_json || research;
       } else {
-        console.warn(`  No usable profile for ${headliner.name} (${(finalContent || "").length} chars) — page not published this run; IG assets still ship.`);
+        console.warn(`  No usable profile for ${headliner.name} (${(finalContent || "").length} chars) — page not published this run.`);
         publishPage = false;
       }
 
@@ -1056,36 +987,12 @@ async function main() {
       }
       entry.instagramHandle = instagramHandle;
     } else {
-      console.log("  Profile is current — reused (research reused for the caption, no OpenAI spend).");
+      console.log("  Profile is current — reused (no OpenAI spend).");
     }
     registry.saveRegistry(COMEDIANS_DIR, reg);
 
-    // ── Instagram assets (per show, unchanged contract) ───────────────────
-    const graphicImageUrl = isUsableImageUrl(eventImageUrl) ? eventImageUrl : "";
-    if (!graphicImageUrl) console.log("  No usable event image — graphics will render text-only.");
-
-    // Slug: name + venue + show date. Names the graphics and the caption
-    // file; the IG poster and the graphics self-heal key on it.
+    // Slug: name + venue + show date. Keys the manifest row.
     const postSlug = `${slugify(headliner.name)}-${slugify(venue)}-${date}`;
-
-    console.log("  Step 5: Generating Instagram graphic templates...");
-    let graphicFiles = [];
-    try {
-      graphicFiles = writeComedianGraphics(headliner.name, venue, date, graphicImageUrl, postSlug);
-      for (const gf of graphicFiles) console.log(`    Wrote: blog/comedians/images/${path.basename(gf.htmlPath)}`);
-    } catch (err) {
-      console.warn(`  Instagram graphics failed: ${err.message}`);
-    }
-
-    console.log("  Step 6: Generating Instagram caption...");
-    let caption = "";
-    try {
-      caption = await generateComedianCaption(headliner.name, venue, date, instagramHandle, research);
-      fs.writeFileSync(path.join(COMEDIANS_DIR, `${postSlug}-caption.txt`), caption);
-      console.log(`  Wrote: blog/comedians/${postSlug}-caption.txt`);
-    } catch (err) {
-      console.warn(`  Caption generation failed: ${err.message}`);
-    }
 
     // ── Page ──────────────────────────────────────────────────────────────
     let wpLink = entry.wpLink || "";
@@ -1100,7 +1007,7 @@ async function main() {
         if (migrated) console.log(`  ${migrated} legacy spotlight post(s) now redirect to the page (reaper deletes them).`);
       } catch (err) {
         console.error(`  Page publish failed: ${err.message}`);
-        console.log("  Graphics and caption still ship; the page is retried next run.");
+        console.log("  The page is retried next run.");
       }
       registry.saveRegistry(COMEDIANS_DIR, reg);
     }
@@ -1112,14 +1019,11 @@ async function main() {
       venue: venue,
       date: date,
       imageUrl: eventImageUrl,
-      graphicImageUrl: graphicImageUrl,
       ticketUrl: ticketUrl,
       slug: postSlug,
       wpLink: wpLink,
       wpType: "page",
-      caption: caption,
-      instagramHandle: instagramHandle, // "@name" or "" — poster uses this to tag the comedian in the IG photo
-      graphicFiles: graphicFiles.map((gf) => gf.pngFile),
+      instagramHandle: instagramHandle,
     });
   }
 
@@ -1128,63 +1032,21 @@ async function main() {
   registry.saveRegistry(COMEDIANS_DIR, reg);
 
   if (generatedPosts.length > 0) {
-    // Write manifest JSON (consumed by post-to-instagram.js, the reaper,
-    // and ensure-comedian-graphics.js)
-    // `manifest_version` is a monotonic stamp that changes every time this
-    // script runs — the IG poster uses it to detect mid-week manifest
-    // regeneration and prune state entries whose slugs no longer exist.
+    // Write the manifest JSON (consumed by lib/spotlight-index.js and the
+    // reaper).
     const manifest = {
       generated_at: new Date().toISOString(),
       manifest_version: Date.now(),
       week_range: weekRange,
       posts: generatedPosts,
     };
-    // Week-keyed filename so several future weeks can be in flight at once;
-    // post-to-instagram.js resolves the file matching the CURRENT week.
+    // Week-keyed filename so several future weeks can be in flight at once.
     const manifestName = `manifest-${toLocalDateStr(monday)}.json`;
     fs.writeFileSync(
       path.join(COMEDIANS_DIR, manifestName),
       JSON.stringify(manifest, null, 2)
     );
     console.log(`Wrote: blog/comedians/${manifestName}`);
-
-    // Write email summary for the workflow email step
-    const names = generatedPosts.map((p) => p.comedianName);
-    const totalImages = generatedPosts.reduce((n, p) => n + (p.graphicFiles || []).length, 0);
-    const subject = `Comedy Houston — Comedian Spotlights: ${names.join(", ")} (${totalImages} posts)`;
-
-    let emailBody = `Here are this week's comedian spotlight assets — ready to post on Instagram.\n\n`;
-
-    for (const post of generatedPosts) {
-      emailBody += `━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n`;
-      emailBody += `${post.comedianName} — ${post.venue}, ${formatDateForDisplay(post.date)}\n`;
-      if (post.wpLink) {
-        emailBody += `Comedian page: ${post.wpLink}\n`;
-      } else {
-        emailBody += `Comedian page: NOT PUBLISHED (WordPress publish failed — see the run log)\n`;
-      }
-      emailBody += `━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n\n`;
-      if (post.caption) {
-        emailBody += `INSTAGRAM CAPTION (copy & paste):\n\n${post.caption}\n\n`;
-      }
-      emailBody += `Images attached: ${(post.graphicFiles || []).join(", ") || "none"}\n\n`;
-    }
-
-    emailBody += `━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n`;
-    emailBody += `All ${totalImages} images are attached — 3 sizes per comedian (square, portrait, story).\n`;
-    emailBody += `Browse all shows: https://comedyhouston.com\n`;
-
-    fs.writeFileSync(path.join(COMEDIANS_DIR, "email-subject.txt"), subject);
-    fs.writeFileSync(path.join(COMEDIANS_DIR, "email-body.txt"), emailBody);
-    // Exact attachment list for THIS run. images/ now holds three weeks of
-    // graphics at once, so the workflow must not glob the whole directory.
-    const attachments = generatedPosts
-      .flatMap((p) => (p.graphicFiles || []).map((f) => `blog/comedians/images/${f}`))
-      .join(",");
-    fs.writeFileSync(path.join(COMEDIANS_DIR, "email-attachments.txt"), attachments + "\n");
-    console.log(`Wrote: blog/comedians/email-subject.txt`);
-    console.log(`Wrote: blog/comedians/email-body.txt`);
-    console.log(`Wrote: blog/comedians/email-attachments.txt`);
   }
 
   // Rebuild the plugin's indexes from disk. Always, even when nothing was

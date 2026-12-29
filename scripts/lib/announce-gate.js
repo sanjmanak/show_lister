@@ -3,7 +3,7 @@
  *
  * Decides whether a new listing is a headline show by a named, recognizable
  * comedian and returns the name as fans write it. Used by
- * scripts/post-announcements.js (daily cards, paused 2026-12-28) and
+ * scripts/post-announcements.js (daily cards, retired 2026-12-28) and
  * scripts/build-announced-slide.js (second slide of the weekly roundup).
  */
 

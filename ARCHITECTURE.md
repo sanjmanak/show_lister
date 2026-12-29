@@ -225,7 +225,8 @@ The blog body is the longest single generation (60–70 events in, a full HTML p
 > retired. The same Monday run, headliner selection, research and editing
 > passes now feed one evergreen PAGE per comedian at `/comedians/{slug}/`
 > (see [§3c](#3c-comedian-pages--month-pages-october-2026)); the Instagram
-> graphics, captions and week-keyed manifests are unchanged. The prompt
+> graphics and captions were removed in December 2026 (see "Retired jobs"); the
+> week-keyed manifests are unchanged. The prompt
 > details below that mention a title, a ticket link in the prose or show
 > facts no longer apply; the research call and the fact-check/polish roles
 > do.
@@ -289,12 +290,10 @@ The blog body is the longest single generation (60–70 events in, a full HTML p
 |------|---------|
 | (WordPress) `/{slug}/` | The comedian post itself lives only on comedyhouston.com |
 | `blog/comedians/manifest-YYYY-MM-DD.json` | Post metadata + `manifest_version` stamp, keyed by the Monday of the week it covers (used by the IG poster, the self-heal script and the reaper) |
-| `blog/comedians/images/{slug}-{square,portrait,story}.{html,png}` | Designed Instagram graphics (event image + name / date / venue) |
-| `blog/comedians/email-attachments.txt` | Exact PNG list for this run's email (images/ holds three weeks of graphics at once) |
 | `blog/top-comedians.json` | Headliner handoff written by the weekly blog generator and consumed by this script so both workflows agree on the comedian list |
 
 #### Cost per run:
-~$0.15–0.35 per comedian (research with web search, write, fact-check, polish, caption). Typical weekly run with 3–5 comedians: **$0.60–1.75**.
+About $0.18 per NEW comedian (research with web search, write, fact-check, polish). Returning comedians cost nothing. Typical weekly run with 3 to 5 new comedians: **$0.55 to $0.90**.
 
 #### Show-details guarantee (retired October 2026)
 
@@ -668,107 +667,37 @@ Logs every ticket click with: timestamp, original URL, final URL (with affiliate
 |-------|-------|
 | **Schedule** | Weekly: `0 16 * * 1` UTC (Monday ~10–11 AM Central, 1 hour after blog post) |
 | **Manual trigger** | Yes (`workflow_dispatch`) |
-| **What it runs** | `generate-comedian-post.js`, then `screenshot-comedian-graphics.js` (Puppeteer renders the square / portrait / story HTML to PNG) |
-| **Secrets used** | `OPENAI_API_KEY`, `WP_*`, SMTP |
-| **Commits** | `blog/comedians/manifest-YYYY-MM-DD.json`, `blog/comedians/*-caption.txt`, `blog/comedians/images/*` |
-| **Cost** | ~$0.60–1.75 per run (5 API calls per comedian, typically 3–5 comedians) |
+| **What it runs** | `generate-comedian-post.js` (comedian pages + the week-keyed manifest behind the event cards' "More info" links) |
+| **Secrets used** | `OPENAI_API_KEY`, `WP_*`, SMTP (failure alert only) |
+| **Commits** | `blog/comedians/manifest-YYYY-MM-DD.json`, `registry.json`, `comedians-index.json`, `spotlight-index.json` |
+| **Cost** | About $0.18 per NEW comedian (web-search research, write, fact-check, polish). A returning comedian costs nothing: the profile is reused for 180 days. |
 
-#### Workflow 4: Social Media Auto-Poster (`.github/workflows/post-to-instagram.yml`)
+#### Retired jobs (December 2026)
 
-| Field | Value |
-|-------|-------|
-| **Schedule** | Every 6 hours: `0 4,10,16,22 * * *` UTC (covers Mon 4pm CT onward) |
-| **Manual trigger** | Yes (`workflow_dispatch`) |
-| **What it runs** | `ensure-comedian-graphics.js` (rebuilds any missing designed PNG for the current week), `refresh-live-creative.js` (one 1080×1080 screenshot of each published post, the week of the show, as the carousel's second slide), then `post-to-instagram.js` — posts the next comedian across 4 channels |
-| **Secrets used** | `INSTAGRAM_ACCESS_TOKEN`, `INSTAGRAM_USER_ID` |
-| **Commits** | `blog/comedians/ig-post-state.json` |
-| **Cost** | Free (Meta Graph API has no per-call cost) |
+Three social jobs were paused and then removed on 2026-12-28, because their
+posts reached almost nobody and earned no ticket clicks. Nothing is archived
+in the tree: git history is the archive.
 
-#### Workflow 5: Tonight in Houston (`.github/workflows/post-tonight.yml`)
+| Job | What it did | Files removed |
+|-----|-------------|---------------|
+| Comedian spotlight posts | Instagram carousel/story + Facebook post per visiting comedian, every 6 hours | `post-to-instagram.yml`, `post-to-instagram.js`, `ensure-comedian-graphics.js`, `screenshot-comedian-graphics.js`, `lib/comedian-graphics.js`, `blog/comedians/images/`, the Monday assets email |
+| Tonight in Houston | Daily Instagram/Facebook story of that night's lineup | `post-tonight.yml`, `post-tonight.js`, `generate-tonight-post.js`, `delete-old-tonight-posts.yml`, `delete-tonight-posts.js`, `lib/tonight-state.js`, `blog/tonight/` |
+| Just-announced cards | Daily card for a newly listed headliner | `post-announcements.yml`, `post-announcements.js`, `blog/announce/` |
 
-| Field | Value |
-|-------|-------|
-| **Schedule** | Daily: `0 20 * * *` UTC (~3 PM CDT / 2 PM CST) |
-| **Manual trigger** | Yes (`workflow_dispatch`) |
-| **What it runs** | `generate-tonight-post.js` (graphic + caption) → commit/push → `post-tonight.js` (IG story + FB story; stories only since 2026-09-30, the feed square was retired) |
-| **Secrets used** | `INSTAGRAM_ACCESS_TOKEN`, `INSTAGRAM_USER_ID` |
-| **Commits** | `blog/tonight/tonight-{date}-*.png/.txt`, `tonight-meta.json`, `tonight-post-state.json` |
-| **Cost** | $0 — no OpenAI calls; the creative is a deterministic typographic lineup card |
+What stayed, on purpose:
 
-The daily post guarantees at least one Instagram post per day regardless of
-how many recognizable comedians the weekly pipeline found. Key design points:
+- **Just-announced detection** (`just-announced.js`, `config/just-announced.json`,
+  `config/announced-posted.json`, `lib/announce-gate.js`, `lib/announce-card.js`):
+  the weekly roundup's second slide is built from it.
+- **Comedian pages** (`generate-comedian-post.js`): still written every Monday.
+  Only the Instagram graphics, captions and assets email were cut from that job.
+- **Spotlight cleanup** (Workflow 7): keeps running until the last spotlight
+  posted before the pause has been taken down, then it can lose its first step.
 
-- **The card is an open loop, not a schedule** (rewritten August 2026). It
-  leads with the *count* ("11 SHOWS TONIGHT."), adds one data-derived hook
-  line, shows 4 rows, and names what it withholds ("+ 7 more, with prices &
-  tickets →"). The previous six-row card answered the question in-feed —
-  a reader had the whole night's lineup and no reason to click, which is
-  why a growing follower count wasn't moving site traffic. `rowCountFor()`
-  guarantees something is always held back: ≤5 shows drops to 2–3 rows, and
-  at ≤3 the CTA switches to selling prices instead of shows.
-- **The hook line** (`buildHook`) is picked from tonight's data, no AI:
-  `N of them are free` → `One of them is free` → `Cheapest ticket: $X` →
-  `N venues. One list.` → the weekday tagline as fallback. Both free rules
-  MUST outrank the price rule — quoting a cheapest paid ticket on a night
-  that has a free show is simply false. "Free" is strictly
-  `price_min === 0`; a null price means UNKNOWN (most Ticketmaster rows)
-  and is never advertised as free. Prices are quoted rounded UP, so a
-  quoted number can never undercut the real one.
-- **Caption structure** mirrors that: line one carries the count and the
-  hook, because Instagram truncates at ~125 characters and most readers
-  never expand. Teaser rows drop to 3, and the weekday tagline moves to the
-  bottom as a sign-off. A comment-to-DM prompt is wired behind
-  `TONIGHT_DM_KEYWORD` and stays off until an auto-DM tool exists — an
-  unattended cron job can't answer the comments the prompt invites.
-- **Story creative** reserves an empty band in the lower third with a
-  "TAP THE LINK FOR ALL N ↓" pointer. The Content Publishing API cannot
-  attach link stickers, so the sticker is placed by hand; the band is where
-  it goes.
-- **Row selection** prefers headliner-named shows ("Rob Schneider", "Tumua")
-  over generic showcases — show-name shape is the ranking signal, NOT ticket
-  price (Eventbrite `price_max` includes VIP tables; TM headliners are often
-  null) and NOT start time (which buries 7:30 headliners under 6 PM showcases).
-- **Show-name cleaning** (`cleanShowName`) strips a trailing venue however
-  it's attached — "at The Den", "en Den Comedy Club", "Headlines The Riot
-  Comedy Club" — plus trailing showtime tokens and dangling connectors. The
-  venue has its own line underneath, so repeating it there forced mid-word
-  ellipses on the card.
-- **Non-comedy filtering**: name patterns (dance party, karaoke, …) plus a
-  `genre` DENY-list. Genre used to be a require-`/comedy/` test, which
-  silently dropped every Ticketmaster headliner filed under "Miscellaneous"
-  or "Theatre" — Mark Normand, Jay Pharoah, Jo Koy, Kill Tony — i.e.
-  exactly the names that stop a scroll, and it understated the nightly
-  count too. Both feeds are already scoped to comedy upstream, so anything
-  not explicitly another segment (music, sports, film, family, fair,
-  festival) now stays in.
-- Images are served to Meta from **raw.githubusercontent.com** (no GitHub
-  Pages build to wait on) with date-stamped filenames (no CDN staleness).
-- `tonight-post-state.json` records the last posted date so re-runs can't
-  double-post, plus a `posted` array of each night's channel IDs (shape in
-  `scripts/lib/tonight-state.js`) that the cleanup workflow below consumes.
-  State only advances after the anchor channel (IG feed) succeeds. Old
-  artifacts are deleted daily so the repo doesn't grow.
-- Shares ALL Meta plumbing with the comedian poster via
-  `scripts/lib/meta-api.js` (graphRequest rate-limit handling, container
-  status workaround, 9007 publish retry, token expiry guards, socket-leak
-  shutdown). Fix bugs in the lib once, both posters get it.
-
-**Per comedian, 4 posts go out:**
-
-| Channel | Image | Caption | Comedian Tag |
-|---------|-------|---------|-------------|
-| Instagram Feed | **Carousel**: slide 1 = designed square graphic (event image + name / date / venue), slide 2 = live screenshot of the top of the published post (falls back to a single image if the screenshot never happened) | Full caption + hashtags | Tagged in photo via `user_tags` |
-| Instagram Story | Story (1080×1920) | None (API limitation) | Not supported in Stories API |
-| Facebook Page Feed | Square (1080×1080) | Full caption + hashtags | N/A |
-| Facebook Page Story | Story (1080×1920) | None | N/A |
-
-The Instagram Feed post is the primary channel — if it fails, the run fails and state is NOT advanced, so the next scheduled cron retries the same comedian. The other 3 channels are **best-effort**: if any fail, the error is logged but the run still succeeds and state is saved. The Facebook Page ID is resolved automatically at runtime from the Page Access Token (no extra secret needed); if that resolution fails the error is now logged loudly (not silent) and FB posting is skipped for that run while IG posting continues.
-
-**Rate limiting.** `graphRequest` parses the `Retry-After` header and treats any 429 or Meta rate-limit error code (4, 17, 32, 613) as a `RATE_LIMITED` condition. When that happens the run exits 0 without advancing state, so the next cron picks up cleanly instead of burning job minutes in-process. Network/5xx retries use exponential backoff capped at 30s.
-
-**Exit handling / socket leak guard.** Both the success and error paths go through a single `exit(code)` helper that calls `https.globalAgent.destroy()` and gives Node 150 ms to tear down keep-alive sockets before `process.exit`. This prevents the post-success hang that used to cause the state-commit step to be cancelled by the job timeout, which in turn caused duplicate comedian posts on the following run.
-
-**Manifest / state reconciliation.** The manifest written by `generate-comedian-post.js` includes a `manifest_version` timestamp. The IG poster compares it against `state.manifest_version`: if the week matches but the version changed (mid-week manifest regeneration), it prunes state entries whose slugs no longer appear in the new manifest so orphaned comedians can't resurface.
+To bring a job back: `git log --oneline --grep="Retire the paused social jobs"`
+finds the commit; `git revert` it (or check the files out of its parent), then
+re-enable the workflow in the Actions tab. Expect to re-test against whatever
+has changed in `lib/meta-api.js` since.
 
 **Tagging policy.** Three posts, three different answers, and the
 differences are deliberate:
@@ -798,85 +727,6 @@ Mechanics, in `scripts/lib/social-handles.js` and `createTaggedContainer()`:
 - **A missing or broken handle config is never fatal.** Worst case a post
   goes out untagged, exactly as it did before tagging existed.
 
-**Carousel teasers** (`{slug}-teaser-1.png`) are taken by `refresh-live-creative.js` in the poster workflow, the week of the show, so the screenshot shows the post as it looks after three weeks of indexing rather than the day it was written. One 1080×1080 shot of the top of the post (hero + intro); a second mid-article shot gave away too much. The page is loaded with third-party requests (pixel, analytics, popups) blocked and the popup overlay hidden, waiting on the `load` event rather than network idle: waiting for idle on the full page timed out three times in a row on 2026-09-07. A `{slug}.live-refreshed` marker makes it run once per comedian. If the screenshot never happens the feed post falls back to the single designed image.
-
-**Self-heal.** `ensure-comedian-graphics.js` runs first in the same step and rebuilds any missing square / portrait / story PNG for the current week from the manifest (name, venue, date, event image) using the shared template, so a deleted or never-rendered graphic cannot 404 the post. `--all` does every manifest (used once locally after the 2026-09-07 wipe).
-
-#### Workflow 5b: Post Just-Announced Shows (`.github/workflows/post-announcements.yml`)
-
-| Field | Value |
-|-------|-------|
-| **Schedule** | Daily: `37 15 * * *` UTC (10:37 AM CT), after the morning events refresh has landed new listings |
-| **Manual trigger** | Yes (`dry_run`, `max`, `window_hours` inputs; a dry run uploads the rendered cards as an artifact and changes nothing) |
-| **What it runs** | `post-announcements.js --render` then `--post` |
-| **Gate** | `just-announced.js` flags "notable" listings via `lib/announce-rules.js` + `config/announce-venues.json`: the show must be ≥ 14 days out, the title must not look like a showcase / open mic / themed night, the same title must not repeat at that venue across 3+ weeks (series detection; a Thu–Sat headliner run is one week), and the venue must be a **big room** (arenas, stadiums, theaters, music halls) or a **headliner room** (Improv, Punch Line, Riot main room, MATCH), or an unlisted venue whose face-value floor `price_min` ≥ $45. `price_max` is never consulted (VIP tables inflated The Den's $19 showcases to $227 and flagged them, 2026-09-08). Every feed entry is re-scored on each events run. The 200-entry window never holds showcases, open mics or recurring house shows (`perennialReason`): they are marked seen and skipped at ingest, past-dated shows are dropped, and when the window is still full the oldest non-notable entries leave before any notable one (2026-12-03, after one StandUpTix refresh of 140 Riot house shows evicted 24 unposted notable names on 2026-11-24). Then gpt-5.6-terra answers: is this a headline show by a named, recognizable comedian? Only `qualifies` with confidence ≥ 0.75 goes out, at most `ANNOUNCE_MAX` (1) per day, never the same performer twice in 45 days. Skips are recorded in `config/announced-posted.json` so a listing is judged once. |
-| **Creative** | `lib/announce-card.js` renders the branded card (show's own image) at 1080×1350 for the feed and 1080×1920 for the story. If `assets/music/` holds a track and ffmpeg is present, the story card becomes a 10 s Reel (slow push-in, faded audio) and is posted as `media_type: REELS` with `share_to_feed`; otherwise the feed gets the image. Assets live in `blog/announce/` (served via raw.githubusercontent, pruned after 14 days). |
-| **Caption** | Model-written: a credential hook line plus venue/date, ending "Tickets on sale now. Link in bio." Venue tagged via `social-handles.json`. |
-| **Secrets used** | `OPENAI_API_KEY`, `INSTAGRAM_ACCESS_TOKEN`, `INSTAGRAM_USER_ID` |
-| **Commits** | `blog/announce/*`, `config/announced-posted.json` |
-
-The local launchd job (`~/showList/growth-loop/daily-announce.sh`) still renders preview cards and notifies; it is no longer the posting path. It has no LLM gate, so it renders exactly what the rules flag; tighten `config/announce-venues.json` rather than the script if the previews drift.
-
-#### Workflow 6: Delete Old Tonight Posts (`.github/workflows/delete-old-tonight-posts.yml`)
-
-| Field | Value |
-|-------|-------|
-| **Schedule** | Daily: `0 17 * * *` UTC — 3 h before post-tonight and ~20 h after its last push, so the two never race the state commit |
-| **Manual trigger** | Yes (`workflow_dispatch` with `dry_run` and `retention_days` inputs) |
-| **What it runs** | `delete-tonight-posts.js` — deletes IG/FB posts recorded in the state's `posted` array once they age past `TONIGHT_RETENTION_DAYS` (default 1) |
-| **Secrets used** | `INSTAGRAM_ACCESS_TOKEN`, `INSTAGRAM_USER_ID` |
-| **Commits** | `blog/tonight/tonight-post-state.json` (entries removed as their posts are deleted) |
-| **Cost** | Free (Graph API `DELETE /{id}`; deletes don't count against the IG publish quota) |
-
-The daily lineup card is stale the morning after, so posts are taken down
-after 1 day. The window is a *grid* decision, not a data decision: posts go
-out at 20:00 UTC and cleanup runs at 17:00 UTC, so a post from N days ago is
-N×24−3 hours old when cleanup sees it. At the old default of 3 that cleared
-day −4 and older, leaving −1, −2, −3 plus tonight's — four near-identical
-TONIGHT cards filling the profile a first-time visitor scrolls before
-deciding whether to tap the bio link. At 1 the grid holds two (briefly one,
-between cleanup and the 15:00 CT post) and each post still lives ~44 hours.
-Design points:
-
-- **Forward-only by decision**: only posts recorded in the `posted` array
-  (i.e., made after this feature shipped) are ever deleted. The legacy
-  single `last_results` state entry is discarded on migration, not deleted
-  from Meta — the pre-existing backlog stays up.
-- **Shares the `post-tonight` concurrency group** with Workflow 5 to
-  serialize state-file pushes to main.
-- Feed posts (IG media, FB photo/post) are the real targets. Stories
-  auto-expire after 24 h, so story IDs are pruned with a warning on any
-  delete error. "Object doesn't exist" errors count as success
-  (`isObjectGoneError` in `meta-api.js` — deliberately narrower than
-  `isContainerNotReadable`, since an Authorization Error on a delete is a
-  real token problem that must retry).
-- **IG feed media deletes need the `instagram_manage_contents` scope.**
-  Meta added IG media deletion to the Graph API in Dec 2025, gated behind
-  that permission (Instagram-API-with-Facebook-Login apps only, which is
-  what this app is). A token without the scope gets OAuthException `(#10)
-  Insufficient permissions` on every `DELETE /{ig-media-id}` — that was
-  the state of things through at least 2026-07-27, because the stored
-  Page token predates the scope. (An earlier note here claimed no
-  permission unlocks IG deletes, verified 2026-07-21; that verification
-  predated the scope being visible/grantable for this app and is
-  superseded.) The script now checks the token's scopes at startup
-  (`tokenHasManageContents` in `meta-api.js`): a `(#10)` with the scope
-  MISSING keeps the ID in state and exits 1 so the notify email says
-  exactly how to fix the token; a `(#10)` with the scope PRESENT means
-  Meta genuinely refuses, so the ID is pruned with a warning (manual
-  takedown if wanted) rather than keeping the workflow red forever. FB
-  deletes work (`pages_manage_posts`) and still alert on real failures.
-  **To enable IG deletes:** Graph API Explorer → select the app → add
-  `instagram_manage_contents` to the granted permissions → generate a
-  long-lived Page token → update the `INSTAGRAM_ACCESS_TOKEN` secret.
-- A failed feed delete keeps its ID in state (tomorrow retries) and exits 1
-  to fire the SMTP notifier; entries stuck > 14 days are dropped loudly so
-  the workflow can't stay red forever. State is written BEFORE the exit
-  code is chosen, and the commit step runs `if: always()`, so partial
-  progress always lands.
-- Rate limits follow the posting convention: `RATE_LIMITED` stops the run
-  with exit 0 and the next cron picks up where it left off.
-
 #### Workflow 7: Delete Old Comedian Posts (`.github/workflows/delete-old-comedian-posts.yml`)
 
 | Field | Value |
@@ -903,9 +753,8 @@ the day after the show week ends, along with its local files and graphics.
 - **Shared delete rules.** The per-channel logic (scope-dependent `(#10)`
   handling, story pruning, rate-limit halt, force-drop horizon) lives in
   `scripts/lib/post-cleanup.js` and is shared verbatim with the Tonight
-  cleanup — see Workflow 6 for the reasoning behind each rule. Only the
-  retry horizon differs: 21 days here vs. 14, since spotlights are posted
-  weekly rather than nightly.
+  cleanup that used to run beside it; the reasoning behind each rule is in
+  that file's comments.
 - **Forward-only**, with one seeded exception: the two spotlights live when
   the feature shipped (Mark Normand, Josh Wolf — August 2026) were copied
   into `cleanup_queue` by hand so the first run would clear them. Anything
@@ -1163,7 +1012,7 @@ Health check any time (needs only the token itself): run the `debug_token` call 
 
 ## Posting reliability — known Meta quirks & a debugging runbook
 
-`scripts/post-to-instagram.js` has accreted defenses against real, observed Meta behaviors. **Read this before "fixing" the poster** so you don't re-diagnose from scratch (we burned several cycles relearning the items below).
+`scripts/lib/meta-api.js` (used by the weekly roundup poster; it began life inside the retired `post-to-instagram.js`) has accreted defenses against real, observed Meta behaviors. **Read this before "fixing" the poster** so you don't re-diagnose from scratch (we burned several cycles relearning the items below).
 
 ### Incident: container status reads break (May 2026)
 Between **2026-05-18 and 2026-05-26**, `GET /{ig-container-id}?fields=status_code` started returning `GraphMethodException code 100 / subcode 33 ("Authorization Error")` on **every** call — for single-image, carousel child, *and* carousel parent containers. Everything else kept working with the same token: token validation, `debug_token`, `GET /me`, **creating** containers (`POST /media`), and **publishing** (`POST /media_publish`). The container *status* endpoint was the only broken piece.
@@ -1209,12 +1058,8 @@ show_lister/
 │   └── workflows/
 │       ├── update-events.yml            # Cron: fetch events 2x daily
 │       ├── generate-blog-post.yml       # Cron: weekly blog + email
-│       ├── generate-comedian-posts.yml  # Cron: weekly comedian pages + IG spotlight assets
+│       ├── generate-comedian-posts.yml  # Cron: weekly comedian pages
 │       ├── sync-month-pages.yml         # Cron: daily rolling month pages (/comedy-shows-houston-{month}-{year}/)
-│       ├── post-to-instagram.yml       # Cron: staggered IG posting (every 6h)
-│       ├── post-tonight.yml            # Cron: daily "Tonight in Houston" post (3 PM CT)
-│       ├── post-announcements.yml      # Cron: daily LLM-gated "Just announced" post (10:37 AM CT)
-│       ├── delete-old-tonight-posts.yml # Cron: delete Tonight posts older than 1 day
 │       ├── delete-old-comedian-posts.yml # Cron: IG spotlight cleanup + content reaper (legacy posts, finished weeks, stale comedian pages)
 │       ├── price-reminder.yml           # Cron: Monday email when a local price refresh is due
 │       └── manage-pages.yml             # Manual: seed/overwrite evergreen WP pages from config
@@ -1222,28 +1067,21 @@ show_lister/
 ├── scripts/
 │   ├── lib/
 │   │   ├── openai.js                    # Shared OpenAI plumbing + model policy
-│   │   ├── comedian-graphics.js         # Spotlight square/portrait/story HTML templates
 │   │   ├── comedian-registry.js         # registry.json: one record per comedian (profile, dates, page, legacy slugs)
 │   │   ├── comedian-page.js             # Builds + publishes /comedians/{slug}/ pages
 │   │   ├── comedian-profile-writer.js   # Evergreen profile: write / fact-check / polish prompts
-│   │   ├── announce-card.js             # Just-announced card template (portrait + story)
+│   │   ├── announce-card.js             # Just-announced helpers (name cleaning, photo embed)
+│   │   ├── announce-gate.js             # LLM name screen for just-announced listings
+│   │   ├── announced-slide.js           # Weekly roundup slide 2: selection, caption line, HTML
 │   │   ├── image-utils.js               # URL-shape check + initials placeholder
 │   │   ├── meta-api.js                  # Shared Meta Graph API plumbing (both posters)
 │   │   ├── post-cleanup.js              # Shared aged-post delete rules (both cleanups)
-│   │   ├── sanitize-html.js             # AI-output HTML sanitizer
-│   │   └── tonight-state.js             # Shared tonight-post-state.json load/save/migrate
+│   │   └── sanitize-html.js             # AI-output HTML sanitizer
 │   ├── fetch-events.js                  # Core fetcher (~550 lines, venue normalization + genre)
 │   ├── generate-blog-post.js            # AI blog generator (~2,300 lines, 6-tile hero w/ event backfill)
-│   ├── generate-comedian-post.js        # Comedian pages + weekly IG spotlight assets
+│   ├── generate-comedian-post.js        # Comedian pages + week-keyed manifests
 │   ├── sync-month-pages.js              # Rolling dated month pages + evergreen this-month post
-│   ├── delete-tonight-posts.js          # Deletes Tonight posts past retention (1 day)
 │   ├── delete-comedian-posts.js         # Deletes comedian spotlights past retention (5 days)
-│   ├── generate-tonight-post.js         # Daily lineup graphic + caption (no AI, ~$0)
-│   ├── post-to-instagram.js             # Weekly comedian poster: IG carousel/story + FB feed/story
-│   ├── post-tonight.js                  # Daily Tonight-in-Houston poster (4 channels)
-│   ├── screenshot-comedian-graphics.js  # Puppeteer: spotlight HTML → PNG (Monday)
-│   ├── ensure-comedian-graphics.js      # Puppeteer: rebuild missing spotlight PNGs (before posting)
-│   ├── refresh-live-creative.js         # Puppeteer: week-of screenshot of the post (carousel slide 2)
 │   └── screenshot-hero.js               # Puppeteer PNG screenshotter (weekly hero)
 │
 ├── wordpress/
@@ -1258,7 +1096,6 @@ show_lister/
 │   ├── instagram-caption.txt            # Generated Instagram caption
 │   └── comedians/                       # Per-comedian spotlight posts
 │       ├── manifest-YYYY-MM-DD.json     # Post metadata per week (three weeks in flight)
-│       ├── images/                      # Designed graphics + week-of teaser screenshots
 │       ├── ig-post-state.json           # Tracks which comedians have been posted to IG
 │
 ├── events.json                          # Generated event data
