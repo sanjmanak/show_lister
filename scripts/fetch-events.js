@@ -856,14 +856,10 @@ async function fetchTicketmaster() {
       });
       const data = await fetchJSON(`${TM_BASE}?${vp}`);
       if (data._embedded && data._embedded.events) {
-        let added = 0;
-        for (const ev of data._embedded.events) {
-          const normalized = normalizeTM(ev);
-          if (!events.find((e) => e.id === normalized.id)) {
-            events.push(normalized);
-            added++;
-          }
-        }
+        const added = addNewTmListings(
+          events,
+          data._embedded.events.map((ev) => normalizeTM(ev))
+        );
         console.log(`[Ticketmaster] +${added} events from ${venue.name}.`);
       }
     } catch (err) {
@@ -885,6 +881,32 @@ async function fetchTicketmaster() {
   // no requests are spent on events that won't be published. _tmId rides
   // along until then and is stripped before events.json is written.
   return txEvents;
+}
+
+/**
+ * Add the venue lookup's listings that the geo search did not already return.
+ *
+ * "Already returned" means the same Ticketmaster event, not the same id. Our
+ * id hashes name + date + venue, so a 7 PM and a 9:45 PM show share one. The
+ * old check compared ids, so when the geo search had the early show and only
+ * the venue lookup had the late one, the late show was thrown away here,
+ * before the performance-aware dedup in deduplicateEvents ever saw it.
+ * Returns how many were added.
+ */
+function addNewTmListings(events, incoming) {
+  const sameListing = (a, b) => {
+    if (a._tmId && b._tmId) return a._tmId === b._tmId;
+    if (a.ticket_url && b.ticket_url) return a.ticket_url === b.ticket_url;
+    return a.id === b.id && (a.time || "") === (b.time || "");
+  };
+  let added = 0;
+  for (const ev of incoming) {
+    if (!events.some((e) => sameListing(e, ev))) {
+      events.push(ev);
+      added++;
+    }
+  }
+  return added;
 }
 
 function normalizeTM(ev) {
@@ -2793,6 +2815,7 @@ if (require.main === module) {
 // Exported for tests — running `node scripts/fetch-events.js` still executes
 // main() as before; require()-ing the module does not.
 module.exports = {
+  addNewTmListings,
   normalizeVenueName,
   redactUrl,
   makeId,

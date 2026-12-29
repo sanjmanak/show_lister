@@ -276,6 +276,39 @@ function whenLabel(act) {
     .join(" · ");
 }
 
+function timeLabel(t) {
+  return String(t || "").replace(":00", "").replace(/\s/g, "").toLowerCase();
+}
+
+/**
+ * One tracked ticket link per performance. An act with a Friday and a
+ * Saturday show used to get a single button that went to the first show
+ * only, so a reader who wanted Saturday landed on Friday's checkout.
+ */
+function showLinks(act) {
+  const multiDay = new Set(act.shows.map((s) => s.date)).size > 1;
+  return act.shows.map((s) => {
+    const day = multiDay ? shortDate(s.date) : DAY_NAMES[weekday(s.date)];
+    return { label: [day, timeLabel(s.time)].filter(Boolean).join(" "), url: trackedTicketUrl(s.ticket_url) };
+  });
+}
+
+const LONG_DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+
+/**
+ * Where "all shows" points, and what the issue calls its dates. The site's
+ * /this-weekend/ page is Friday to Sunday. An issue that starts earlier (the
+ * usual Thursday send) covers a day that page leaves out, so it links to the
+ * full listings, which start today, and says "Thursday through Sunday".
+ */
+function allShows(window, issue) {
+  const startDow = weekday(window.start);
+  const isWeekend = startDow === 5 || startDow === 6 || startDow === 0;
+  return isWeekend
+    ? { url: utm(`${SITE}/this-weekend/`, issue, "all-shows"), span: "this weekend" }
+    : { url: utm(`${SITE}/`, issue, "all-shows"), span: `${LONG_DAYS[startDow]} through Sunday` };
+}
+
 function buildEmail({ issue, window, picks, totalShows, note }) {
   const names = picks.slice(0, 3).map((p) => p.name);
   const subject = noDashes(
@@ -283,13 +316,20 @@ function buildEmail({ issue, window, picks, totalShows, note }) {
       ? `${names.slice(0, 2).join(", ")}${picks.length > 2 ? " + " + (picks.length - 2) + " more" : ""}: Houston comedy this weekend`
       : "Houston comedy this weekend"
   );
-  const allUrl = utm(`${SITE}/this-weekend/`, issue, "all-shows");
+  const { url: allUrl, span } = allShows(window, issue);
   const range = `${shortDate(window.start)} to ${shortDate(window.end)}`;
 
   const rows = picks
     .map((p, i) => {
-      const first = p.shows[0];
-      const ticket = trackedTicketUrl(first.ticket_url);
+      const links = showLinks(p);
+      const BTN = "display:inline-block;background:#b01a3a;color:#ffffff;font-weight:800;text-decoration:none;border-radius:8px";
+      const tickets =
+        links.length === 1
+          ? `<a href="${esc(links[0].url)}" style="${BTN};padding:10px 16px">Get tickets</a>`
+          : `<span style="display:block;margin:0 0 6px;font-size:13px;font-weight:700;color:#3a3a4a">Tickets by showtime</span>` +
+            links
+              .map((l) => `<a href="${esc(l.url)}" style="${BTN};padding:12px 13px;margin:0 8px 8px 0;font-size:14px">${esc(l.label)}</a>`)
+              .join("");
       const price = priceLabel({ price_min: p.priceMin });
       const meta = [whenLabel(p), p.venue, price].filter(Boolean).join(" | ");
       const sub = p.credits ? `Seen on ${p.credits}.` : "";
@@ -302,7 +342,7 @@ function buildEmail({ issue, window, picks, totalShows, note }) {
   <p style="margin:0 0 4px;font-size:20px;line-height:1.25;font-weight:800;color:#1a1a2e">${esc(p.name)}</p>
   <p style="margin:0 0 8px;font-size:15px;line-height:1.45;color:#3a3a4a">${esc(meta)}</p>
   ${sub ? `<p style="margin:0 0 10px;font-size:15px;line-height:1.45;color:#3a3a4a">${esc(sub)}</p>` : ""}
-  <p style="margin:0;font-size:15px"><a href="${esc(ticket)}" style="display:inline-block;background:#b01a3a;color:#ffffff;font-weight:800;text-decoration:none;padding:10px 16px;border-radius:8px">Get tickets</a>${more ? " &nbsp; " + more : ""}</p>
+  <p style="margin:0;font-size:15px">${tickets}${more ? (links.length === 1 ? " &nbsp; " : `<span style="display:block;margin-top:2px">`) + more + (links.length === 1 ? "" : "</span>") : ""}</p>
 </td></tr>`;
     })
     .join("");
@@ -315,12 +355,12 @@ function buildEmail({ issue, window, picks, totalShows, note }) {
 <tr><td style="padding:24px 24px 6px">
   <p style="margin:0 0 6px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#b01a3a">Comedy Houston · ${esc(range)}</p>
   <p style="margin:0 0 10px;font-size:25px;line-height:1.2;font-weight:800;color:#1a1a2e">The ${picks.length} worth leaving the house for</p>
-  <p style="margin:0 0 6px;font-size:15px;line-height:1.5;color:#3a3a4a">${totalShows} comedy shows are on sale in Houston this weekend. These are the ones we would pick.</p>
+  <p style="margin:0 0 6px;font-size:15px;line-height:1.5;color:#3a3a4a">${totalShows} comedy shows are on sale in Houston ${span}. These are the ones we would pick.</p>
   ${note ? `<p style="margin:10px 0 6px;font-size:15px;line-height:1.5;color:#1a1a2e;border-left:3px solid #b01a3a;padding-left:12px">${esc(noDashes(note))}</p>` : ""}
 </td></tr>
 <tr><td style="padding:0 24px"><table role="presentation" width="100%" cellpadding="0" cellspacing="0">${rows}</table></td></tr>
 <tr><td style="padding:18px 24px 24px;border-top:1px solid #e6e6ec">
-  <p style="margin:0 0 4px;font-size:15px;line-height:1.5;color:#3a3a4a"><a href="${esc(allUrl)}" style="color:#b01a3a;font-weight:700">See all ${totalShows} shows this weekend</a></p>
+  <p style="margin:0 0 4px;font-size:15px;line-height:1.5;color:#3a3a4a"><a href="${esc(allUrl)}" style="color:#b01a3a;font-weight:700">See all ${totalShows} shows ${span}</a></p>
   <p style="margin:0;font-size:13px;line-height:1.5;color:#5c5c6b">Know someone who needs a night out? Forward this.</p>
   <p style="font-size:12px;line-height:1.5;color:#777;margin:22px 0 0">You are getting this because you signed up at comedyhouston.com. To stop, reply with the word stop.</p>
 </td></tr>
@@ -336,11 +376,13 @@ function buildEmail({ issue, window, picks, totalShows, note }) {
           `${i + 1}. ${p.name}${p.label ? " (" + p.label + ")" : ""}\n` +
           `   ${[whenLabel(p), p.venue, price].filter(Boolean).join(" | ")}\n` +
           (p.credits ? `   Seen on ${p.credits}.\n` : "") +
-          `   Tickets: ${trackedTicketUrl(p.shows[0].ticket_url)}`
+          (showLinks(p).length === 1
+            ? `   Tickets: ${showLinks(p)[0].url}`
+            : `   Tickets by showtime:\n` + showLinks(p).map((l) => `     ${l.label}: ${l.url}`).join("\n"))
         );
       })
       .join("\n\n") +
-    `\n\nAll ${totalShows} shows this weekend: ${allUrl}\n\nYou are getting this because you signed up at comedyhouston.com. To stop, reply with the word stop.`;
+    `\n\nAll ${totalShows} shows ${span}: ${allUrl}\n\nYou are getting this because you signed up at comedyhouston.com. To stop, reply with the word stop.`;
 
   return { subject, html, text };
 }
@@ -378,4 +420,4 @@ function main() {
 
 if (require.main === module) main();
 
-module.exports = { compose, buildActs, pickActs, buildEmail, cleanTitle, weekendWindow, trackedTicketUrl, noDashes, todayInHouston };
+module.exports = { compose, buildActs, pickActs, buildEmail, cleanTitle, weekendWindow, trackedTicketUrl, showLinks, allShows, noDashes, todayInHouston };

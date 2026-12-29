@@ -1,6 +1,6 @@
 const test = require("node:test");
 const assert = require("node:assert");
-const { compose, cleanTitle, weekendWindow, trackedTicketUrl } = require("../scripts/build-weekly-email.js");
+const { compose, cleanTitle, weekendWindow, trackedTicketUrl, showLinks, allShows } = require("../scripts/build-weekly-email.js");
 
 function show(over) {
   return {
@@ -77,4 +77,57 @@ test("ticket links go through the site's click counter and decode back", () => {
 test("cleanTitle strips listing noise", () => {
   assert.strictEqual(cleanTitle("ISMO: Live!").name, "ISMO");
   assert.strictEqual(cleanTitle("Comedian Steve Byrne (The Late Show &amp; Jimmy Kimmel) Live in Conroe").name, "Steve Byrne");
+});
+
+const decode = (tracked) =>
+  Buffer.from(new URL(tracked).searchParams.get("ch_go").replace(/-/g, "+").replace(/_/g, "/"), "base64").toString("utf8");
+
+test("every performance gets its own ticket link, never just the first show's", () => {
+  const out = run();
+  const caleb = out.picks.find((p) => /Caleb Synan/.test(p.name));
+  const links = showLinks(caleb);
+  assert.deepStrictEqual(links.map((l) => l.label), ["Fri 7pm", "Fri 9pm"]);
+  assert.deepStrictEqual(links.map((l) => decode(l.url)), [
+    "https://www.theriothtx.com/events/caleb",
+    "https://www.theriothtx.com/events/caleb-1",
+  ]);
+  for (const l of links) {
+    assert.ok(out.html.includes(l.url.replace(/&/g, "&amp;")), "html is missing " + l.label);
+    assert.ok(out.text.includes(l.url), "text is missing " + l.label);
+  }
+  assert.ok(out.html.includes("Tickets by showtime"));
+});
+
+test("an act playing several days labels each link with its date", () => {
+  const tony = [
+    show({ name: "Tony Roberts", date: "2027-01-08", time: "7:30 PM", ticket_url: "https://t.example/fri" }),
+    show({ name: "Tony Roberts", date: "2027-01-09", time: "9:30 PM", ticket_url: "https://t.example/sat" }),
+  ];
+  const out = compose(new Date(), { issue: "2027-01-07", events: tony, indexComedians: [], steer: {} });
+  const links = showLinks(out.picks[0]);
+  assert.deepStrictEqual(links.map((l) => l.label), ["Fri Jan 8 7:30pm", "Sat Jan 9 9:30pm"]);
+  assert.deepStrictEqual(links.map((l) => decode(l.url)), ["https://t.example/fri", "https://t.example/sat"]);
+});
+
+test("a single show keeps the one Get tickets button", () => {
+  const out = run();
+  const ali = out.picks.find((p) => p.name === "Ali Siddiq");
+  assert.strictEqual(showLinks(ali).length, 1);
+  assert.ok(out.html.includes(">Get tickets</a>"));
+});
+
+test("the all-shows link never points at a page that leaves out the issue's first day", () => {
+  // Thursday issue: /this-weekend/ starts Friday, so link the full listings.
+  const thu = allShows(weekendWindow("2027-01-07"), "2027-01-07");
+  assert.ok(thu.url.startsWith("https://comedyhouston.com/?utm_source=newsletter"), thu.url);
+  assert.strictEqual(thu.span, "Thursday through Sunday");
+  const out = run();
+  assert.ok(out.html.includes("shows Thursday through Sunday</a>"));
+  assert.ok(!out.html.includes("/this-weekend/"));
+  // Friday, Saturday and Sunday issues match the weekend page exactly.
+  for (const day of ["2027-01-08", "2027-01-09", "2027-01-10"]) {
+    const w = allShows(weekendWindow(day), day);
+    assert.ok(w.url.includes("/this-weekend/"), day);
+    assert.strictEqual(w.span, "this weekend");
+  }
 });

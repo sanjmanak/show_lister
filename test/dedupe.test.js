@@ -5,6 +5,7 @@ const test = require("node:test");
 const assert = require("node:assert");
 const {
   makeId,
+  addNewTmListings,
   deduplicateEvents,
   fuzzyDeduplicateEvents,
 } = require("../scripts/fetch-events.js");
@@ -82,4 +83,32 @@ test("two vendors each listing both shows gives two events, not four or one", ()
     ev({ source: "eventbrite", time: "9:00 PM", ticket_url: "https://www.eventbrite.com/e/2" }),
   ]);
   assert.strictEqual(out.length, 2);
+});
+
+test("venue lookup keeps a late show the geo search missed", () => {
+  const tm = (over) => ev({ name: "Tony Roberts", venue: "Houston Improv", date: "2027-01-01", source: "ticketmaster", ...over });
+  const early = tm({ time: "7:30 PM", _tmId: "A1", ticket_url: "https://www.ticketmaster.com/e/A1" });
+  const late = tm({ time: "9:45 PM", _tmId: "B2", ticket_url: "https://www.ticketmaster.com/e/B2" });
+  assert.strictEqual(early.id, late.id, "the two shows share a name+date+venue id");
+
+  // Geo search returned only the early show; the venue lookup returns both.
+  const events = [early];
+  const added = addNewTmListings(events, [{ ...early }, late]);
+  assert.strictEqual(added, 1);
+  assert.deepStrictEqual(events.map((e) => e.time), ["7:30 PM", "9:45 PM"]);
+
+  // Both survive the later dedup as separate performances.
+  const out = run(events);
+  assert.deepStrictEqual(out.map((e) => e.time).sort(), ["7:30 PM", "9:45 PM"]);
+  assert.strictEqual(new Set(out.map((e) => e.id)).size, 2);
+});
+
+test("venue lookup does not double a listing both searches returned", () => {
+  const a = ev({ source: "ticketmaster", _tmId: "A1" });
+  const events = [a];
+  assert.strictEqual(addNewTmListings(events, [{ ...a }]), 0);
+  assert.strictEqual(events.length, 1);
+  // Without a Ticketmaster id, fall back to the ticket link, then id + time.
+  const b = ev({ source: "ticketmaster", time: "9:00 PM", ticket_url: null });
+  assert.strictEqual(addNewTmListings(events, [b, { ...b }]), 1);
 });

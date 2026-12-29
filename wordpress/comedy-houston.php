@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Comedy Houston Shows
  * Description: Displays Houston comedy event listings with configurable theme and affiliate click tracking.
- * Version: 2.20.0
+ * Version: 2.20.1
  * Author: Comedy Houston
  *
  * INSTALLATION:
@@ -19,7 +19,7 @@ if (!defined('ABSPATH')) {
 
 class Comedy_Houston_Plugin {
 
-    const VERSION      = '2.20.0';
+    const VERSION      = '2.20.1';
     const SHORTCODE    = 'comedy_houston';
     const OPTION_KEY   = 'comedy_houston_settings';
     const REDIRECT_VAR = 'ch_go';
@@ -1290,6 +1290,16 @@ class Comedy_Houston_Plugin {
             $post_id = $this->store_lead('subscriber', 'Subscriber: ' . $email, implode("\n", $lines), [
                 'email' => $email, 'placement' => $placement, 'page' => $page,
             ]);
+            if (!$post_id) {
+                // The address was NOT saved. Say so: the form shows this
+                // message and does not count a signup, so the visitor can
+                // try again instead of believing they are on the list. The
+                // owner still gets the address, flagged, so it is not lost.
+                $lines[0] = 'A signup from comedyhouston.com could NOT be saved to the subscriber list.';
+                array_splice($lines, 1, 0, ['The visitor was told it failed and asked to try again. If they do not, add them by hand.']);
+                wp_mail($this->inquiry_email(), 'Signup NOT saved: ' . $email, implode("\n", $lines));
+                return new WP_Error('ch_sub_store', 'We could not save that just now. Please try again in a minute.', ['status' => 500]);
+            }
             // A notification that fails must never fail the signup.
             wp_mail($this->inquiry_email(), 'New subscriber: ' . $email, implode("\n", $lines));
         }
