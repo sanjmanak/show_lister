@@ -1,0 +1,264 @@
+{
+  "week_monday": "2026-12-28",
+  "generated_at": "2026-12-29T00:13:59.441Z",
+  "image": "weekly-announced.png",
+  "items": [
+    {
+      "name": "Giggly Squad",
+      "venue": "Hobby Center",
+      "dates": [
+        "2027-03-26"
+      ],
+      "label": "Mar 26"
+    },
+    {
+      "name": "Nate Jackson",
+      "venue": "Smart Financial Centre at Sugar Land",
+      "dates": [
+        "2027-03-27"
+      ],
+      "label": "Mar 27"
+    },
+    {
+      "name": "Ben Bankas",
+      "venue": "Houston Improv",
+      "dates": [
+        "2027-03-25",
+        "2027-03-26",
+        "2027-03-27"
+      ],
+      "label": "Mar 25 to 27"
+    },
+    {
+      "name": "Johnny Pemberton",
+      "venue": "Punch Line Houston",
+      "dates": [
+        "2027-03-25",
+        "2027-03-26",
+        "2027-03-27"
+      ],
+      "label": "Mar 25 to 27"
+    },
+    {
+      "name": "Luis Lopez",
+      "venue": "The Riot Comedy Club",
+      "dates": [
+        "2027-02-28"
+      ],
+      "label": "Feb 28"
+    },
+    {
+      "name": "Rogelio Ramos",
+      "venue": "Houston Improv",
+      "dates": [
+        "2027-03-24"
+      ],
+      "label": "Mar 24"
+    }
+  ],
+  "caption_line": "Swipe for who was just announced: Giggly Squad (Mar 26), Nate Jackson (Mar 27), Ben Bankas (Mar 25 to 27), Johnny Pemberton (Mar 25 to 27), Luis Lopez (Feb 28), Rogelio Ramos (Mar 24).",
+  "featured_ids": [
+    "05716f8e0bf76a51",
+    "4f4ff7f7543eb4f2",
+    "abe8c730ade34700",
+    "3f0ba76430ca6fec",
+    "f7584420405a5010",
+    "137708ca4c0171a6",
+    "fd19d2f9f8f77186",
+    "d96929d0fd6726c6",
+    "4b8aa7aea1692435",
+    "251ef8d9ee501be5",
+    "f2d9f6d1f7adbcdd"
+  ],
+  "featured_before": [],
+  "decisions": {
+    "1984f4ee4acfc1ae": {
+      "qualifies": false,
+      "performer_name": null
+    },
+    "e99926c2e77beb48": {
+      "qualifies": false,
+      "performer_name": null
+    },
+    "771a274e854ce589": {
+      "qualifies": false,
+      "performer_name": null
+    },
+    "5ec181936239f934": {
+      "qualifies": false,
+      "performer_name": null
+    },
+    "27d3e95ac2f1e55f": {
+      "qualifies": false,
+      "performer_name": null
+    },
+    "d689f89e2f42e2bb": {
+      "qualifies": false,
+      "performer_name": null
+    },
+    "2d34c8bdfd4ceb92": {
+      "qualifies": false,
+      "performer_name": null
+    },
+    "c9dbc11b5be5c612": {
+      "qualifies": false,
+      "performer_name": null
+    },
+    "7df96c48738a25b8": {
+      "qualifies": false,
+      "performer_name": null
+    },
+    "91524a7f7606a035": {
+      "qualifies": false,
+      "performer_name": null
+    },
+    "992909f80ed57277": {
+      "qualifies": false,
+      "performer_name": null
+    },
+    "6e31619923a79c89": {
+      "qualifies": false,
+      "performer_name": null
+    },
+    "2103a13047999d1d": {
+      "qualifies": false,
+      "performer_name": null
+    },
+    "bbc7ca60e7a7ebeb": {
+      "qualifies": false,
+      "performer_name": null
+    },
+    "8e2d19f1fb73427f": {
+      "qualifies": false,
+      "performer_name": null
+    },
+    "aee5844efe918e52": {
+      "qualifies": false,
+      "performer_name": null
+    },
+    "bee9fafac407a9f3": {
+      "qualifies": false,
+      "performer_name": null
+    },
+    "6606061ae695239a": {
+      "qualifies": true,
+      "performer_name": "Ray Lau"
+    },
+    "cb7bd391d1414dc3": {
+      "qualifies": true,
+      "performer_name": "Armando Anto"
+    },
+    "b1bba9d0e82cfed0": {
+      "qualifies": true,
+      "performer_name": "Caleb Synan"
+    },
+    "61220d830470c20b": {
+      "qualifies": true,
+      "performer_name": "Ify Nwadiwe"
+    },
+    "045b528e53626cae": {
+      "qualifies": true,
+      "performer_name": "Eagle Witt"
+    },
+    "b9efab729ceb5229": {
+      "qualifies": true,
+      "performer_name": "Will Burkart"
+    },
+    "65cbf3377d18e13b": {
+      "qualifies": true,
+      "performer_name": "Stephan Dyer"
+    },
+    "37f1fb9d9171b18c": {
+      "qualifies": true,
+      "performer_name": "Margaret Cho"
+    },
+    "5fb601ffa24e1d16": {
+      "qualifies": true,
+      "performer_name": "Frank Caliendo"
+    },
+    "f49ad48e47089562": {
+      "qualifies": true,
+      "performer_name": "Godfrey"
+    },
+    "da45b353c29621b1": {
+      "qualifies": true,
+      "performer_name": "Eric André"
+    },
+    "784250919e5d8fda": {
+      "qualifies": true,
+      "performer_name": "Josh Johnson"
+    },
+    "c97d2416639f229e": {
+      "qualifies": true,
+      "performer_name": "Ben Palmer"
+    },
+    "bb072c89ca1959ed": {
+      "qualifies": true,
+      "performer_name": "Gabriel Iglesias"
+    },
+    "168cb6001119e633": {
+      "qualifies": true,
+      "performer_name": "Jorge Cremades"
+    },
+    "8051baed57163852": {
+      "qualifies": true,
+      "performer_name": "Bill Bellamy"
+    },
+    "e7a9a195ba7ffb02": {
+      "qualifies": true,
+      "performer_name": "Jeff Arcuri"
+    },
+    "c22a911b505ce626": {
+      "qualifies": true,
+      "performer_name": "Danny Jolles"
+    },
+    "740e2c5ea74f5d13": {
+      "qualifies": true,
+      "performer_name": "Lace Larrabee"
+    },
+    "f2d9f6d1f7adbcdd": {
+      "qualifies": true,
+      "performer_name": "Rogelio Ramos"
+    },
+    "fd19d2f9f8f77186": {
+      "qualifies": true,
+      "performer_name": "Johnny Pemberton"
+    },
+    "05716f8e0bf76a51": {
+      "qualifies": true,
+      "performer_name": "Giggly Squad"
+    },
+    "4f4ff7f7543eb4f2": {
+      "qualifies": true,
+      "performer_name": "Nate Jackson"
+    },
+    "abe8c730ade34700": {
+      "qualifies": true,
+      "performer_name": "Ben Bankas"
+    },
+    "3f0ba76430ca6fec": {
+      "qualifies": true,
+      "performer_name": "Ben Bankas"
+    },
+    "f7584420405a5010": {
+      "qualifies": true,
+      "performer_name": "Ben Bankas"
+    },
+    "137708ca4c0171a6": {
+      "qualifies": true,
+      "performer_name": "Ben Bankas"
+    },
+    "163137ad0052cf27": {
+      "qualifies": false,
+      "performer_name": null
+    },
+    "9c958114b1bc03e0": {
+      "qualifies": false,
+      "performer_name": null
+    },
+    "251ef8d9ee501be5": {
+      "qualifies": true,
+      "performer_name": "Luis Lopez"
+    }
+  }
+}
