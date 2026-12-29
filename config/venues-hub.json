@@ -1,7 +1,7 @@
 {
  "_readme": [
   "The /venues/ page: the Houston comedy clubs guide.",
-  "Body copy lives in venues-hub.html; <!--MAP--> is replaced with venues-hub-map.svg and <!--FAQ--> with the questions below (the same items feed the FAQPage markup, so the page and the markup cannot drift apart).",
+  "Body copy lives in venues-hub.html; <!--MAP--> is replaced with venues-hub-map.html and <!--FAQ--> with the questions below (the same items feed the FAQPage markup, so the page and the markup cannot drift apart).",
   "Like the venue pages this page is create-only: push it with the Manage WordPress Pages workflow's overwrite=venues input. After that WordPress owns the copy until the next deliberate overwrite.",
   "The map is drawn by scripts/build-venues-map.py from OpenStreetMap geometry and each club's geocoded address. To add a club: add it to CLUBS in that script, re-run it, and add its row, section and key entry in venues-hub.html."
  ],
@@ -10,7 +10,7 @@
  "meta_title": "Houston Comedy Clubs: Map and Guide | Comedy Houston",
  "meta_description": "Seven Houston comedy clubs on one map, compared: who is on stage, ticket prices, drink minimums, parking and age rules at the Improv, Punch Line and more.",
  "body_file": "venues-hub.html",
- "map_file": "venues-hub-map.svg",
+ "map_file": "venues-hub-map.html",
  "extra_clubs": [
   {
    "name": "The Pink Flamingo Comedy Club",

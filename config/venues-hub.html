@@ -1,5 +1,5 @@
 <style>
-.chg{max-width:880px;color:#1a1a2e}
+.chg,.entry-content[data-ast-blocks-layout]>.chg{max-width:880px;margin-left:0;margin-right:auto;color:#1a1a2e}
 .chg p,.chg li,.chg dd{line-height:1.65}
 .chg p,.chg dl,.chg-more{max-width:44rem}
 .chg h2{font-size:1.6rem;line-height:1.25;margin:2.75rem 0 .75rem;scroll-margin-top:96px}
@@ -13,16 +13,13 @@
 .chm-scale text,.chm-north text{font-size:11px;fill:#8a8aa3;font-weight:600}
 .chm-lead{stroke:#ff4d6a;stroke-width:1.5;fill:none}
 .chm-dot{fill:#ff4d6a;stroke:#12121a;stroke-width:1.5}
-.chm-b{transform-box:fill-box;transform-origin:center;transition:transform .15s ease}
-.chm-b circle{fill:#ff4d6a;stroke:#12121a;stroke-width:2}
-.chm-b .chm-hit{fill:transparent;stroke:none}
-.chm-b text{font-size:14px;font-weight:800;fill:#fff}
 .chm-label{font-size:15px;font-weight:700;fill:#fff;paint-order:stroke;stroke:#12121a;stroke-width:4px;stroke-linejoin:round}
 .chm-sub{font-size:12px;fill:#b9b9cc;paint-order:stroke;stroke:#12121a;stroke-width:3px}
-.chm-pin{cursor:pointer;text-decoration:none}
-.chm-pin:hover .chm-b,.chm-pin:focus-visible .chm-b{transform:scale(1.25)}
-.chm-pin:focus-visible{outline:none}
-.chm-pin:focus-visible .chm-b circle:not(.chm-hit){stroke:#fff;stroke-width:3}
+.chm-map{position:relative}
+.chm a.chm-pin{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:#ff4d6a;border:2px solid #12121a;color:#fff!important;font-size:14px;font-weight:800;line-height:1;text-decoration:none!important;transition:transform .15s ease}
+.chm a.chm-pin::after{content:"";position:absolute;inset:-9px;border-radius:50%}
+.chm a.chm-pin:hover,.chm a.chm-pin:focus-visible{transform:translate(-50%,-50%) scale(1.2)}
+.chm a.chm-pin:focus-visible{outline:2px solid #fff;outline-offset:2px}
 .chm figcaption{font-size:.85rem;color:#5c5c6b;margin-top:.6rem;line-height:1.5}
 .chg ol.chg-key{list-style:none;margin:0 0 2rem;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.15rem 1.5rem;counter-reset:chg}
 .chg-key li{counter-increment:chg;display:grid;grid-template-columns:1.6rem 1fr;column-gap:.7rem;align-items:start;padding:.55rem 0;border-bottom:1px solid #ececf2;line-height:1.35}
@@ -51,7 +48,8 @@
 .chg-more li{margin:.35rem 0}
 @media (max-width:640px){
  .chm-label,.chm-sub,.chm-area,.chm-scale,.chm-north{display:none}
- .chm-b,.chm-pin:hover .chm-b{transform:scale(1.75)}
+ .chm a.chm-pin{width:24px;height:24px;font-size:12.5px;border-width:1.5px}
+ .chm a.chm-pin::after{inset:-11px}
  .chm-shield{transform-box:fill-box;transform-origin:center;transform:scale(1.7)}
  .chg ol.chg-key{grid-template-columns:1fr}
  .chg h2{font-size:1.35rem}
@@ -62,7 +60,7 @@
  .chg-table td{border:0;padding:.2rem 0 .2rem 6.2rem;position:relative;min-height:1.5rem}
  .chg-table td::before{content:attr(data-label);position:absolute;left:0;top:.2rem;width:5.8rem;color:#5c5c6b;font-size:.82rem;font-weight:600}
 }
-@media (prefers-reduced-motion:reduce){.chm-b{transition:none}}
+@media (prefers-reduced-motion:reduce){.chm a.chm-pin{transition:none}}
 </style>
 <div class="chg">
 <p class="chg-lede">Houston's comedy clubs are less alike than the word "club" suggests. One seats about 450 at dinner tables and sells the tables whole. One has no sign on the door. One puts on a show every night of the week for about the price of a cocktail.</p>

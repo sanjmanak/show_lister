@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Draw the map on the Houston comedy clubs guide (/venues/).
 
-Writes config/venues-hub-map.svg, an inline SVG that manage-wp-pages.js drops
+Writes config/venues-hub-map.html (an inline SVG with the pin links laid over
+it) that manage-wp-pages.js drops
 into config/venues-hub.html. Freeways, bayous and parks are real OpenStreetMap
 geometry; each club is placed from its geocoded street address, so the map is
 to scale. Map data (c) OpenStreetMap contributors (ODbL); the page credits it.
@@ -34,7 +35,7 @@ import json, math, os, sys, collections
 if len(sys.argv) < 2:
     sys.exit("usage: build-venues-map.py path/to/osm.json")
 OSM_PATH = sys.argv[1]
-OUT_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "config", "venues-hub-map.svg")
+OUT_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "config", "venues-hub-map.html")
 L0, L1 = -95.505, -95.250          # west, east
 LAT0, LAT1 = 29.668, 29.848        # south, north
 W = 800
@@ -163,7 +164,7 @@ CLUBS = [  # n, name, anchor id, lon, lat, badge offset (dx, dy), label anchor, 
 FULL = {1: "Houston Improv", 2: "Punch Line Houston", 3: "The Secret Group", 4: "The Riot Comedy Club", 5: "The Den Comedy Club", 6: "The Pink Flamingo Comedy Club"}
 o = []
 A = o.append
-A(f'<svg class="chm-svg" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg" aria-labelledby="chm-t chm-d">')
+A(f'<svg class="chm-svg" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="chm-t chm-d">')
 A('<title id="chm-t">Map of Houston comedy clubs</title>')
 A('<desc id="chm-d">Houston Improv sits on the Katy Freeway just west of the 610 Loop. Punch Line Houston is downtown, The Secret Group is in EaDo, The Pink Flamingo Comedy Club is also downtown, The Riot Comedy Club is on Washington Avenue and The Den Comedy Club is in Lindale Park north of downtown. The Riot also has a room in Conroe, about 40 miles north on I-45.</desc>')
 A('<defs><radialGradient id="chm-glow"><stop offset="0" stop-color="#ff4d6a" stop-opacity=".55"/><stop offset="1" stop-color="#ff4d6a" stop-opacity="0"/></radialGradient>'
@@ -199,26 +200,36 @@ A(f'<g class="chm-scale"><path d="M28,{H - 30}v6h{2 * mile:.0f}v-6" fill="none" 
   f'<text x="{28 + mile:.0f}" y="{H - 34}" text-anchor="middle">2 miles</text></g>')
 A(f'<g class="chm-north"><path d="M{W - 40},{H - 28}l7,-22l7,22l-7,-5z" fill="#8a8aa3"/><text x="{W - 33}" y="{H - 56}" text-anchor="middle">N</text></g>')
 
+# Pins are plain HTML links laid over the SVG (percent positions), not SVG
+# <a> elements: the theme's smooth-scroll script calls href.split() on every
+# link, and an SVG link's href is not a string, so it threw on page load.
+# HTML pins also stay a readable size on a phone instead of shrinking with
+# the map.
+pins = []
+
+def pin(n, anchor, label, x, y):
+    pins.append(f'<a class="chm-pin" href="#{anchor}" aria-label="{n}. {label}" style="left:{x / W * 100:.2f}%;top:{y / H * 100:.2f}%">{n}</a>')
+
 # Conroe: off the top of the map, up I-45.
 cx, cy = on_road("i45", 420, 6)
-A(f'<a class="chm-pin" href="#the-riot-comedy-club-conroe" aria-label="7. The Riot Comedy Club in Conroe, about 40 miles north on I-45">'
-  f'<path class="chm-lead" d="M{cx:.0f},4V30"/><path d="M{cx:.0f},2l-7,11h14z" fill="#ff4d6a"/>'
-  f'<g class="chm-badge" transform="translate({cx:.0f},44)"><g class="chm-b"><circle class="chm-hit" r="30"/><circle r="13"/><text y="5" text-anchor="middle">7</text></g></g>'
-  f'<text class="chm-label" x="{cx + 20:.0f}" y="42">The Riot Conroe</text><text class="chm-sub" x="{cx + 20:.0f}" y="58">40 miles north on I-45</text></a>')
+A(f'<path class="chm-lead" d="M{cx:.0f},4V30"/><path d="M{cx:.0f},2l-7,11h14z" fill="#ff4d6a"/>'
+  f'<text class="chm-label" x="{cx + 22:.0f}" y="42">The Riot Conroe</text><text class="chm-sub" x="{cx + 22:.0f}" y="58">40 miles north on I-45</text>')
+conroe = (cx, 44)
 
 for n, name, anchor, lon, lat, (bx, by), ta, (lx, ly) in CLUBS:
     x, y = P(lon, lat)
-    gx, gy = x + bx, y + by
     A(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="46" fill="url(#chm-glow)"/>')
 for n, name, anchor, lon, lat, (bx, by), ta, (lx, ly) in CLUBS:
     x, y = P(lon, lat)
     gx, gy = x + bx, y + by
-    lead = f'<path class="chm-lead" d="M{x:.0f},{y:.0f}L{gx:.0f},{gy:.0f}"/><circle class="chm-dot" cx="{x:.0f}" cy="{y:.0f}" r="4"/>' if (bx or by) else ""
-    A(f'<a class="chm-pin" href="#{anchor}" aria-label="{n}. {FULL[n]}">{lead}'
-      f'<g class="chm-badge" transform="translate({gx:.0f},{gy:.0f})"><g class="chm-b"><circle class="chm-hit" r="30"/><circle r="13"/><text y="5" text-anchor="middle">{n}</text></g></g>'
-      f'<text class="chm-label" x="{gx + lx:.0f}" y="{gy + ly:.0f}" text-anchor="{ta}">{name}</text></a>')
+    if bx or by:
+        A(f'<path class="chm-lead" d="M{x:.0f},{y:.0f}L{gx:.0f},{gy:.0f}"/><circle class="chm-dot" cx="{x:.0f}" cy="{y:.0f}" r="4"/>')
+    lx = 22 if lx > 0 else (-22 if lx < 0 else 0)
+    A(f'<text class="chm-label" x="{gx + lx:.0f}" y="{gy + ly:.0f}" text-anchor="{ta}">{name}</text>')
+    pin(n, anchor, FULL[n], gx, gy)
+pin(7, "the-riot-comedy-club-conroe", "The Riot Comedy Club in Conroe, about 40 miles north on I-45", *conroe)
 A('</g></svg>')
-svg = "".join(o)
+svg = '<div class="chm-map">' + "".join(o) + "".join(pins) + "</div>"
 open(OUT_PATH, "w").write(svg + "\n")
 print("H", H, "bytes", len(svg), {k: len(v) for k, v in road_d.items()}, {k: len(v) for k, v in water_d.items()}, {k: len(v) for k, v in park_d.items()})
 for n, name, anchor, lon, lat, *_ in CLUBS:

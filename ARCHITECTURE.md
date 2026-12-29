@@ -680,7 +680,7 @@ listings and a questions section with FAQPage and ItemList markup.
 
 - **Files.** `config/venues-hub.json` (title, meta, questions),
   `config/venues-hub.html` (body copy and its scoped styles) and
-  `config/venues-hub-map.svg` (drawn by `scripts/build-venues-map.py`).
+  `config/venues-hub-map.html` (drawn by `scripts/build-venues-map.py`).
   `buildVenuesHub()` in `manage-wp-pages.js` assembles them into one Custom
   HTML block, so WordPress does not run `wpautop` over the inline SVG.
 - **Publishing.** The page is create-only like the venue pages. Run Manage
@@ -1113,7 +1113,7 @@ show_lister/
 │   ├── generate-comedian-post.js        # Comedian pages + week-keyed manifests
 │   ├── sync-month-pages.js              # Rolling dated month pages + evergreen this-month post
 │   ├── manage-wp-pages.js               # Landing pages, venue pages and the /venues/ clubs guide → WordPress
-│   ├── build-venues-map.py              # Draws config/venues-hub-map.svg (the clubs guide map) from OpenStreetMap geometry
+│   ├── build-venues-map.py              # Draws config/venues-hub-map.html (the clubs guide map) from OpenStreetMap geometry
 │   ├── delete-comedian-posts.js         # Deletes comedian spotlights past retention (5 days)
 │   └── screenshot-hero.js               # Puppeteer PNG screenshotter (weekly hero)
 │
@@ -1121,7 +1121,7 @@ show_lister/
 │   ├── venues.json                      # Venue pages (create-only seed copy, questions, schema)
 │   ├── venues-hub.json                  # /venues/ clubs guide: title, meta, questions
 │   ├── venues-hub.html                  # /venues/ clubs guide: body copy and styles (<!--MAP--> and <!--FAQ--> slots)
-│   └── venues-hub-map.svg               # /venues/ clubs guide: the map (generated, do not hand-edit)
+│   └── venues-hub-map.html               # /venues/ clubs guide: the map (generated, do not hand-edit)
 │
 ├── wordpress/
 │   ├── comedy-houston.php               # Main plugin file (~900 lines) — includes click analytics dashboard

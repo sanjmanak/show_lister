@@ -24,7 +24,7 @@ name: Manage WordPress Pages
 # the /venues/ parent page and "all" for every venue page.
 #
 # /venues/ is the Houston comedy clubs guide (config/venues-hub.json, .html and
-# -map.svg). It is create-only too: overwrite=venues pushes the repo copy.
+# -map.html). It is create-only too: overwrite=venues pushes the repo copy.
 
 on:
   workflow_dispatch:
