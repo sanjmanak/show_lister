@@ -128,6 +128,10 @@ dated post per show, and `sync-month-pages.yml` keeps dated month pages
 (`/comedy-shows-houston-november-2026/`) live for the next two months. The
 full design, lifecycle and cleanup rules are in ARCHITECTURE.md §3c.
 
+The Monday comedian run was turned off on 2026-12-28: no new comedian pages
+are created, the existing ones stay live, and the workflow can still be run by
+hand from the Actions tab.
+
 ## WordPress Page Caching (important)
 
 The `[comedy_houston]` listings are **date-dependent** — `/tonight/` and

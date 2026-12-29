@@ -1,11 +1,12 @@
 name: Generate Comedian Blog Posts
 
 on:
-  # Run weekly — Monday at 10am Central (1 hour after the weekly blog post)
-  # 10am CDT = 15:00 UTC, 10am CST = 16:00 UTC
-  # Using 16:00 UTC to cover both
-  schedule:
-    - cron: '19 15 * * 1'  # Mondays ~10:19am CDT (off :00)
+  # No schedule. The Monday run was turned off on 2026-12-28 (owner decision:
+  # the pages rank around position 10 and bring about 10 ticket clicks a
+  # month). Existing pages stay live and keep listing shows from events.json
+  # on their own. To turn the weekly run back on, restore:
+  #   schedule:
+  #     - cron: '19 15 * * 1'  # Mondays ~10:19am CDT (off :00)
 
   # Manual trigger from the Actions tab. lead_weeks lets a backfill run
   # target a nearer week during the 3-week-lead transition (0 = this week).
@@ -30,7 +31,7 @@ concurrency:
 
 env:
   TZ: America/Chicago
-  # Cron runs use the 3-week lead; manual runs can override via input.
+  # Default is the 3-week lead; a manual run can override via input.
   LEAD_WEEKS: ${{ inputs.lead_weeks || '3' }}
 
 jobs:

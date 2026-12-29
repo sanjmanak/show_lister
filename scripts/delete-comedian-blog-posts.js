@@ -24,6 +24,9 @@
  *   3. STALE COMEDIAN PAGES. A comedian with no upcoming Houston date and
  *      no date in the last COMEDIAN_STALE_DAYS (default 365) has their page
  *      moved to the WordPress trash and their registry record archived.
+ *      "Upcoming" is checked against the registry AND the live listings
+ *      (events.json), because the Monday generator that recorded dates on
+ *      the registry is manual-only since December 2026.
  *      Profile and history are kept in the registry, so if they come back
  *      the Monday run republishes the page at the same URL with no OpenAI
  *      spend. Nothing stale stays indexable; nothing is lost.
@@ -204,11 +207,22 @@ function removeLocalFiles(slug) {
   staleCutoff.setDate(staleCutoff.getDate() - COMEDIAN_STALE_DAYS);
   const staleStr = localDateStr(staleCutoff);
   let archived = 0;
-  for (const c of reg.comedians) {
+  // The Monday generator no longer runs on a schedule (December 2026), so
+  // the registry stops learning about return visits. Ask the live listings
+  // too: a page with a show on sale is never stale. If the listings cannot
+  // be read, trash nothing today.
+  let listings = null;
+  try {
+    listings = JSON.parse(fs.readFileSync(path.join(OUTPUT_DIR, "events.json"), "utf8")).events;
+  } catch (err) {
+    console.log(`  events.json unreadable (${err.message}) — skipping the stale check today.`);
+  }
+  for (const c of Array.isArray(listings) ? reg.comedians : []) {
     if (c.status !== "live") continue;
     const last = registry.lastShowDate(c);
     if (!last || last >= staleStr) continue; // recent, or upcoming (dates in the future are >= today > staleStr)
     if (registry.upcomingShows(c, today).length > 0) continue;
+    if (registry.listedShows(c, listings, today).length > 0) continue;
     console.log(`  ${c.name} (/comedians/${c.slug}/) — last show ${last}`);
     try {
       const trashed = await comedianPage.trashComedianPage(c, { wpRequest, dryRun: DRY_RUN });

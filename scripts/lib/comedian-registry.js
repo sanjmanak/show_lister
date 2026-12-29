@@ -167,6 +167,20 @@ function upcomingShows(entry, today = todayChicago()) {
   return (entry.shows || []).filter((s) => s.date >= today);
 }
 
+/**
+ * Upcoming shows for this comedian in the live listings (events.json),
+ * matched on the same terms the plugin's performer filter uses. The Monday
+ * generator was the only thing that recorded dates on the record; its
+ * schedule was turned off in December 2026, so the reaper asks the listings
+ * directly before it calls a page stale.
+ */
+function listedShows(entry, events, today = todayChicago()) {
+  const terms = entry.match && entry.match.length ? entry.match : [normalizeName(entry.name)];
+  return (events || []).filter(
+    (ev) => ev && ev.date >= today && terms.some((t) => containsTerm(normalizeName(ev.name), t))
+  );
+}
+
 function lastShowDate(entry) {
   const dates = (entry.shows || []).map((s) => s.date).sort();
   return dates.length ? dates[dates.length - 1] : null;
@@ -222,6 +236,7 @@ module.exports = {
   recordShow,
   pastShows,
   upcomingShows,
+  listedShows,
   lastShowDate,
   profileAgeDays,
   writeComediansIndex,

@@ -357,7 +357,7 @@ headliner's show title does not contain their name ("Kill Tony" for Tony
 Hinchcliffe) the generator adds the whole title as a term, so the page lists
 it without matching anything broader.
 
-**Monday run, per headliner** (`generate-comedian-post.js`):
+**Per headliner** (`generate-comedian-post.js`; ran every Monday until 2026-12-28, manual only since):
 
 1. find or create the registry record; record every night of the run;
 2. if the profile is missing or older than `REWRITE_AFTER_DAYS`: research,
@@ -665,8 +665,8 @@ Logs every ticket click with: timestamp, original URL, final URL (with affiliate
 
 | Field | Value |
 |-------|-------|
-| **Schedule** | Weekly: `0 16 * * 1` UTC (Monday ~10–11 AM Central, 1 hour after blog post) |
-| **Manual trigger** | Yes (`workflow_dispatch`) |
+| **Schedule** | None since 2026-12-28. The Monday run was turned off (owner decision: the pages rank around position 10 and bring about 10 ticket clicks a month). The cron line is kept as a comment in the workflow file. |
+| **Manual trigger** | Yes (`workflow_dispatch`): still works, for a one-off page or a backfill |
 | **What it runs** | `generate-comedian-post.js` (comedian pages + the week-keyed manifest behind the event cards' "More info" links) |
 | **Secrets used** | `OPENAI_API_KEY`, `WP_*`, SMTP (failure alert only) |
 | **Commits** | `blog/comedians/manifest-YYYY-MM-DD.json`, `registry.json`, `comedians-index.json`, `spotlight-index.json` |
@@ -689,8 +689,15 @@ What stayed, on purpose:
 - **Just-announced detection** (`just-announced.js`, `config/just-announced.json`,
   `config/announced-posted.json`, `lib/announce-gate.js`, `lib/announce-card.js`):
   the weekly roundup's second slide is built from it.
-- **Comedian pages** (`generate-comedian-post.js`): still written every Monday.
-  Only the Instagram graphics, captions and assets email were cut from that job.
+- **Comedian pages** (`generate-comedian-post.js`): the Instagram graphics,
+  captions and assets email were cut from that job, and later the same day its
+  Monday schedule was removed too. No new comedian pages are created. The
+  pages that exist stay live: each lists its shows from `events.json` through
+  the plugin, so it stays current without the job. Event cards lose their
+  "More info" link as each week-keyed manifest is reaped (the last one covers
+  the week of 2027-01-18). The reaper's stale rule (no Houston date in 365
+  days) now also checks `events.json`, since the registry no longer learns
+  about return visits.
 - **Spotlight cleanup** (Workflow 7): keeps running until the last spotlight
   posted before the pause has been taken down, then it can lose its first step.
 
@@ -1058,7 +1065,7 @@ show_lister/
 │   └── workflows/
 │       ├── update-events.yml            # Cron: fetch events 2x daily
 │       ├── generate-blog-post.yml       # Cron: weekly blog + email
-│       ├── generate-comedian-posts.yml  # Cron: weekly comedian pages
+│       ├── generate-comedian-posts.yml  # Manual only since 2026-12-28: comedian pages
 │       ├── sync-month-pages.yml         # Cron: daily rolling month pages (/comedy-shows-houston-{month}-{year}/)
 │       ├── delete-old-comedian-posts.yml # Cron: IG spotlight cleanup + content reaper (legacy posts, finished weeks, stale comedian pages)
 │       ├── price-reminder.yml           # Cron: Monday email when a local price refresh is due
