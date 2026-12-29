@@ -3962,6 +3962,12 @@
       "model": "gpt-5.6-luna",
       "taxonomy": 2,
       "classified_at": "2026-12-28"
+    },
+    "jeff klein / wigs and wit": {
+      "tags": [],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2026-12-29"
     }
   }
 }

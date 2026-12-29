@@ -1,119 +1,5 @@
 {
   "pages": {
-    "https://www.theriothtx.com/events/the-riot-presents-monday-night-standup-comedy-showcase-19": {
-      "lastmod": "2026-12-28T01:03:00-06:00",
-      "node": {
-        "@context": "https://schema.org",
-        "@type": "ComedyEvent",
-        "name": "The Riot Presents Monday Night Standup Comedy Showcase!",
-        "startDate": "2026-12-28T19:00:00-06:00",
-        "location": {
-          "@type": "Place",
-          "name": "The Riot Houston",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "1925 Washington Ave",
-            "addressLocality": "Houston",
-            "postalCode": "77007",
-            "addressRegion": "TX",
-            "addressCountry": "US"
-          }
-        },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.theriothtx.com/events/the-riot-presents-monday-night-standup-comedy-showcase-19",
-          "priceCurrency": "USD",
-          "price": "12.00",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-08-09T10:00:00-05:00"
-        },
-        "url": "https://www.theriothtx.com/events/the-riot-presents-monday-night-standup-comedy-showcase-19",
-        "image": "/img/shows/HTX-Houston-s-Funniest-Showcase-2-1-1afe120b-large-thumb.png",
-        "description": "Start your week with a night of standup comedy and plenty of laughs at The Riot Comedy Club!Join us Monday night at The Riot on Washington for a hilarious lineup of some of the best comedians in the city. Our new home at 1925 Washington Ave is a 150-seat showroom built just for comedy, intimate and full of energy, the perfect place to shake off the Monday blues.Grab a craft cocktail, a cold draught beer or something from our kitchen, and get it served right to your table during the show. There&#39;s no better way to start the week than with good food, good drinks and big laughs.Tickets are limited, so grab yours in advance and make Monday night something to look forward to. Come hang out and kick off your week with The Riot!All shows Ages 21 &amp; Up. Photo ID Required for Entry. Complimentary Valet Parking--Looking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 6000 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
-        "organizer": {
-          "@type": "Organization",
-          "name": "The Riot Houston",
-          "url": "https://www.theriothtx.com"
-        },
-        "performer": [
-          {
-            "@type": "Person",
-            "name": "Ebad Jann"
-          },
-          {
-            "@type": "Person",
-            "name": "James Vogt"
-          },
-          {
-            "@type": "Person",
-            "name": "Ku Egenti"
-          },
-          {
-            "@type": "Person",
-            "name": "Mason James"
-          },
-          {
-            "@type": "Person",
-            "name": "Myke Dede"
-          },
-          {
-            "@type": "Person",
-            "name": "JCann"
-          },
-          {
-            "@type": "Person",
-            "name": "Andy Huggins"
-          }
-        ]
-      }
-    },
-    "https://www.theriothtx.com/events/riot-comedy-club-presents-monday-night-standup-comedy-open-mic-2026-12-28210000": {
-      "lastmod": "2026-12-28T03:03:00-06:00",
-      "node": {
-        "@context": "https://schema.org",
-        "@type": "ComedyEvent",
-        "name": "Riot Comedy Club presents Monday Night Standup Comedy Open Mic",
-        "startDate": "2026-12-28T21:00:00-06:00",
-        "location": {
-          "@type": "Place",
-          "name": "The Riot Houston",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "1925 Washington Ave",
-            "addressLocality": "Houston",
-            "postalCode": "77007",
-            "addressRegion": "TX",
-            "addressCountry": "US"
-          }
-        },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.theriothtx.com/events/riot-comedy-club-presents-monday-night-standup-comedy-open-mic-2026-12-28210000",
-          "priceCurrency": "USD",
-          "price": "0.00",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-08-12T11:08:33-05:00"
-        },
-        "url": "https://www.theriothtx.com/events/riot-comedy-club-presents-monday-night-standup-comedy-open-mic-2026-12-28210000",
-        "image": "/img/shows/Open-Mic-July-19-2023-at-14-42-02-8-da410ef7-large-thumb.png",
-        "description": "Random Bucket Pulls from 9&ndash;11PM | List Goes Out at 8:30PM ✏️ | $3 Lone Stars All Night ????The Riot Comedy Club hosts one of the best open mic nights in Houston, and you never know who might drop in.&nbsp;What you can count on is seasoned comics working out their newest bits and new comics finding their voice, first-timers included. The first half of the show is all names pulled at random from the bucket, and the second half is booked comedians.In the audience, you get a front-row seat to the creative process and the raw talent of Houston&#39;s up-and-coming comics, with $3 Lone Stars all night and food from our kitchen at our new home on 1925 Washington Ave.How to get on the mic: The sign-up list goes out at 8:30PM, 30 minutes before showtime. Every name goes into a bucket, and 12 names are drawn at random during the first hour for 3-minute sets.All shows Ages 21 &amp; Up. Photo ID Required for Entry. Complimentary Valet Parking--Looking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 6000 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
-        "organizer": {
-          "@type": "Organization",
-          "name": "The Riot Houston",
-          "url": "https://www.theriothtx.com"
-        },
-        "performer": [
-          {
-            "@type": "Person",
-            "name": "Mackenzie jewell"
-          }
-        ]
-      }
-    },
     "https://www.theriothtx.com/events/riot-comedy-club-presents-tuesday-night-standup-comedy-open-mic-2026-12-29210000": {
       "lastmod": "2026-12-26T02:22:00-06:00",
       "node": {
@@ -11717,7 +11603,7 @@
       }
     },
     "https://www.riotconroe.com/events/valentines-weekend-with-chingo-bling-at-the-riot-in-conroe": {
-      "lastmod": "2026-12-28T12:43:00-06:00",
+      "lastmod": "2026-12-28T10:22:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -11747,7 +11633,7 @@
         },
         "url": "https://www.riotconroe.com/events/valentines-weekend-with-chingo-bling-at-the-riot-in-conroe",
         "image": "/img/shows/Headliners-91-c1660a44-large-thumb.png",
-        "description": "Cupid called, and he&#39;s sending you straight to Chingo Bling! ❤️Known for his insightful, unapologetic stand-up comedy and multiple viral videos, Chingo Bling is a fearless, cross-platform entertainer who has done it all&mdash;from feature films and MTV shows to comedic web series, musical parodies, and sold-out stand-up shows across the country.Catch his comedy on Ha! Comedy Festival, streaming on HBO Max, and his special &ldquo;They Can&#39;t Deport Us All&rdquo; on Amazon Prime and Tubi.Skip the predictable Valentine&#39;s plans and spend the night laughing with Chingo Bling. Because nothing says romance like a little comedy!ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.--",
+        "description": "Cupid called, and he's sending you straight to Chingo Bling! ❤️Known for his insightful, unapologetic stand-up comedy and multiple viral videos, Chingo Bling is a fearless, cross-platform entertainer who has done it all—from feature films and MTV shows to comedic web series, musical parodies, and sold-out stand-up shows across the country.Catch his comedy on Ha! Comedy Festival, streaming on HBO Max, and his special “They Can't Deport Us All” on Amazon Prime and Tubi.Skip the predictable Valentine's plans and spend the night laughing with Chingo Bling. Because nothing says romance like a little comedy!ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.--",
         "organizer": {
           "@type": "Organization",
           "name": "The Riot Conroe",
@@ -11757,7 +11643,7 @@
       }
     },
     "https://www.riotconroe.com/events/valentines-weekend-with-chingo-bling-at-the-riot-in-conroe-2027-02-12190000": {
-      "lastmod": "2026-12-28T12:40:00-06:00",
+      "lastmod": "2026-12-28T10:23:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -11765,13 +11651,13 @@
         "startDate": "2027-02-12T19:00:00-06:00",
         "location": {
           "@type": "Place",
-          "name": "New York Comedy Club",
+          "name": "The Riot Conroe",
           "address": {
             "@type": "PostalAddress",
-            "streetAddress": " 241 East 24th Street",
-            "addressLocality": "New York",
-            "postalCode": "10010",
-            "addressRegion": "NY",
+            "streetAddress": "219 Simonton Street",
+            "addressLocality": "Conroe",
+            "postalCode": "77301",
+            "addressRegion": "TX",
             "addressCountry": "US"
           }
         },
@@ -11787,7 +11673,7 @@
         },
         "url": "https://www.riotconroe.com/events/valentines-weekend-with-chingo-bling-at-the-riot-in-conroe-2027-02-12190000",
         "image": "/img/shows/Headliners-91-c1660a44-large-thumb.png",
-        "description": "Cupid called, and he&#39;s sending you straight to Chingo Bling! ❤️Known for his insightful, unapologetic stand-up comedy and multiple viral videos, Chingo Bling is a fearless, cross-platform entertainer who has done it all&mdash;from feature films and MTV shows to comedic web series, musical parodies, and sold-out stand-up shows across the country.Catch his comedy on Ha! Comedy Festival, streaming on HBO Max, and his special &ldquo;They Can&#39;t Deport Us All&rdquo; on Amazon Prime and Tubi.Skip the predictable Valentine&#39;s plans and spend the night laughing with Chingo Bling. Because nothing says romance like a little comedy! ????ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.--",
+        "description": "Cupid called, and he&#39;s sending you straight to Chingo Bling! ❤️Known for his insightful, unapologetic stand-up comedy and multiple viral videos, Chingo Bling is a fearless, cross-platform entertainer who has done it all&mdash;from feature films and MTV shows to comedic web series, musical parodies, and sold-out stand-up shows across the country.Catch his comedy on Ha! Comedy Festival, streaming on HBO Max, and his special &ldquo;They Can&#39;t Deport Us All&rdquo; on Amazon Prime and Tubi.Skip the predictable Valentine&#39;s plans and spend the night laughing with Chingo Bling. Because nothing says romance like a little comedy!ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.--",
         "organizer": {
           "@type": "Organization",
           "name": "The Riot Conroe",
@@ -11797,7 +11683,7 @@
       }
     },
     "https://www.riotconroe.com/events/valentines-weekend-with-chingo-bling-at-the-riot-in-conroe-2027-02-12210000": {
-      "lastmod": "2026-12-28T12:40:00-06:00",
+      "lastmod": "2026-12-28T10:23:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -11805,13 +11691,13 @@
         "startDate": "2027-02-12T21:00:00-06:00",
         "location": {
           "@type": "Place",
-          "name": "New York Comedy Club",
+          "name": "The Riot Conroe",
           "address": {
             "@type": "PostalAddress",
-            "streetAddress": " 241 East 24th Street",
-            "addressLocality": "New York",
-            "postalCode": "10010",
-            "addressRegion": "NY",
+            "streetAddress": "219 Simonton Street",
+            "addressLocality": "Conroe",
+            "postalCode": "77301",
+            "addressRegion": "TX",
             "addressCountry": "US"
           }
         },
@@ -11827,7 +11713,7 @@
         },
         "url": "https://www.riotconroe.com/events/valentines-weekend-with-chingo-bling-at-the-riot-in-conroe-2027-02-12210000",
         "image": "/img/shows/Headliners-91-c1660a44-large-thumb.png",
-        "description": "Cupid called, and he&#39;s sending you straight to Chingo Bling! ❤️Known for his insightful, unapologetic stand-up comedy and multiple viral videos, Chingo Bling is a fearless, cross-platform entertainer who has done it all&mdash;from feature films and MTV shows to comedic web series, musical parodies, and sold-out stand-up shows across the country.Catch his comedy on Ha! Comedy Festival, streaming on HBO Max, and his special &ldquo;They Can&#39;t Deport Us All&rdquo; on Amazon Prime and Tubi.Skip the predictable Valentine&#39;s plans and spend the night laughing with Chingo Bling. Because nothing says romance like a little comedy! ????ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.--",
+        "description": "Cupid called, and he&#39;s sending you straight to Chingo Bling! ❤️Known for his insightful, unapologetic stand-up comedy and multiple viral videos, Chingo Bling is a fearless, cross-platform entertainer who has done it all&mdash;from feature films and MTV shows to comedic web series, musical parodies, and sold-out stand-up shows across the country.Catch his comedy on Ha! Comedy Festival, streaming on HBO Max, and his special &ldquo;They Can&#39;t Deport Us All&rdquo; on Amazon Prime and Tubi.Skip the predictable Valentine&#39;s plans and spend the night laughing with Chingo Bling. Because nothing says romance like a little comedy!ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.--",
         "organizer": {
           "@type": "Organization",
           "name": "The Riot Conroe",
@@ -11837,7 +11723,7 @@
       }
     },
     "https://www.riotconroe.com/events/valentines-weekend-with-chingo-bling-at-the-riot-in-conroe-2027-02-13190000": {
-      "lastmod": "2026-12-28T12:40:00-06:00",
+      "lastmod": "2026-12-28T10:24:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -11845,13 +11731,13 @@
         "startDate": "2027-02-13T19:00:00-06:00",
         "location": {
           "@type": "Place",
-          "name": "New York Comedy Club",
+          "name": "The Riot Conroe",
           "address": {
             "@type": "PostalAddress",
-            "streetAddress": " 241 East 24th Street",
-            "addressLocality": "New York",
-            "postalCode": "10010",
-            "addressRegion": "NY",
+            "streetAddress": "219 Simonton Street",
+            "addressLocality": "Conroe",
+            "postalCode": "77301",
+            "addressRegion": "TX",
             "addressCountry": "US"
           }
         },
@@ -11867,7 +11753,7 @@
         },
         "url": "https://www.riotconroe.com/events/valentines-weekend-with-chingo-bling-at-the-riot-in-conroe-2027-02-13190000",
         "image": "/img/shows/Headliners-91-c1660a44-large-thumb.png",
-        "description": "Cupid called, and he&#39;s sending you straight to Chingo Bling! ❤️Known for his insightful, unapologetic stand-up comedy and multiple viral videos, Chingo Bling is a fearless, cross-platform entertainer who has done it all&mdash;from feature films and MTV shows to comedic web series, musical parodies, and sold-out stand-up shows across the country.Catch his comedy on Ha! Comedy Festival, streaming on HBO Max, and his special &ldquo;They Can&#39;t Deport Us All&rdquo; on Amazon Prime and Tubi.Skip the predictable Valentine&#39;s plans and spend the night laughing with Chingo Bling. Because nothing says romance like a little comedy! ????ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.--",
+        "description": "Cupid called, and he&#39;s sending you straight to Chingo Bling! ❤️Known for his insightful, unapologetic stand-up comedy and multiple viral videos, Chingo Bling is a fearless, cross-platform entertainer who has done it all&mdash;from feature films and MTV shows to comedic web series, musical parodies, and sold-out stand-up shows across the country.Catch his comedy on Ha! Comedy Festival, streaming on HBO Max, and his special &ldquo;They Can&#39;t Deport Us All&rdquo; on Amazon Prime and Tubi.Skip the predictable Valentine&#39;s plans and spend the night laughing with Chingo Bling. Because nothing says romance like a little comedy!ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.--",
         "organizer": {
           "@type": "Organization",
           "name": "The Riot Conroe",
@@ -11877,7 +11763,7 @@
       }
     },
     "https://www.riotconroe.com/events/valentines-weekend-with-chingo-bling-at-the-riot-in-conroe-2027-02-13210000": {
-      "lastmod": "2026-12-28T12:40:00-06:00",
+      "lastmod": "2026-12-28T10:24:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -11885,13 +11771,13 @@
         "startDate": "2027-02-13T21:00:00-06:00",
         "location": {
           "@type": "Place",
-          "name": "New York Comedy Club",
+          "name": "The Riot Conroe",
           "address": {
             "@type": "PostalAddress",
-            "streetAddress": " 241 East 24th Street",
-            "addressLocality": "New York",
-            "postalCode": "10010",
-            "addressRegion": "NY",
+            "streetAddress": "219 Simonton Street",
+            "addressLocality": "Conroe",
+            "postalCode": "77301",
+            "addressRegion": "TX",
             "addressCountry": "US"
           }
         },
@@ -11907,7 +11793,7 @@
         },
         "url": "https://www.riotconroe.com/events/valentines-weekend-with-chingo-bling-at-the-riot-in-conroe-2027-02-13210000",
         "image": "/img/shows/Headliners-91-c1660a44-large-thumb.png",
-        "description": "Cupid called, and he&#39;s sending you straight to Chingo Bling! ❤️Known for his insightful, unapologetic stand-up comedy and multiple viral videos, Chingo Bling is a fearless, cross-platform entertainer who has done it all&mdash;from feature films and MTV shows to comedic web series, musical parodies, and sold-out stand-up shows across the country.Catch his comedy on Ha! Comedy Festival, streaming on HBO Max, and his special &ldquo;They Can&#39;t Deport Us All&rdquo; on Amazon Prime and Tubi.Skip the predictable Valentine&#39;s plans and spend the night laughing with Chingo Bling. Because nothing says romance like a little comedy! ????ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.--",
+        "description": "Cupid called, and he&#39;s sending you straight to Chingo Bling! ❤️Known for his insightful, unapologetic stand-up comedy and multiple viral videos, Chingo Bling is a fearless, cross-platform entertainer who has done it all&mdash;from feature films and MTV shows to comedic web series, musical parodies, and sold-out stand-up shows across the country.Catch his comedy on Ha! Comedy Festival, streaming on HBO Max, and his special &ldquo;They Can&#39;t Deport Us All&rdquo; on Amazon Prime and Tubi.Skip the predictable Valentine&#39;s plans and spend the night laughing with Chingo Bling. Because nothing says romance like a little comedy!ALL SHOWS ARE AGES 21 &amp; UP. NO DRINK MINIMUMS.--",
         "organizer": {
           "@type": "Organization",
           "name": "The Riot Conroe",
