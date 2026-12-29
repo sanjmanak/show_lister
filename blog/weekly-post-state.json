@@ -1,22 +1,22 @@
 {
-  "last_posted_week": "2026-12-21",
+  "last_posted_week": "2026-12-28",
   "last_results": {
-    "igFeedMediaId": "18121095293324242",
-    "fbFeedPostId": "1499759315582142",
-    "postedAt": "2026-12-21T22:35:58.917Z"
+    "igFeedMediaId": "18103890104664622",
+    "fbFeedPostId": "106079377823114_1507064161518324",
+    "postedAt": "2026-12-29T00:14:59.814Z"
   },
   "cleanup_queue": [
-    {
-      "week": "2026-12-14",
-      "igFeedMediaId": "18183199510443411",
-      "fbFeedPostId": "1493219486236125",
-      "postedAt": "2026-12-15T12:02:50.032Z"
-    },
     {
       "week": "2026-12-21",
       "igFeedMediaId": "18121095293324242",
       "fbFeedPostId": "1499759315582142",
       "postedAt": "2026-12-21T22:35:58.917Z"
+    },
+    {
+      "week": "2026-12-28",
+      "igFeedMediaId": "18103890104664622",
+      "fbFeedPostId": "106079377823114_1507064161518324",
+      "postedAt": "2026-12-29T00:14:59.814Z"
     }
   ]
 }
