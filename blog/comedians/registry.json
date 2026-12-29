@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T23:29:03.211Z",
+  "updated_at": "2026-12-29T00:23:10.428Z",
   "comedians": [
     {
       "slug": "abby-govindan",
@@ -841,6 +841,77 @@
       "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/10/ellen-skrmetti-houston.jpg"
     },
     {
+      "slug": "evan-lopez",
+      "name": "Evan Lopez",
+      "match": [
+        "evan lopez"
+      ],
+      "status": "live",
+      "created_at": "2026-12-29T00:18:03.041Z",
+      "profile_written_at": "2026-12-29T00:19:12.014Z",
+      "profile_html": "<p>In December 2026, Evan Lopez joined Anjelah Johnson-Reyes on <a href=\"https://podcasts.apple.com/ca/podcast/for-the-birds-with-evan-lopez/id1750047932?i=1000805072662\"><i>Funjelah</i></a> to discuss birds, unsolicited visitors, fatherhood, and finding a comic voice. He grew up with pigeons. Bird-watching recurs in material that also draws on homeschooling and his upbringing in Quartz Hill, California.</p>\n\n<p>Lopez works in light, personal stories, with a practical view of the trade: “Evan believes laughter is the best medicine. Unless you have good insurance.”</p>\n\n<p>In 2023, Lopez was one of four comics in OFTV’s <a href=\"https://www.imdb.com/title/tt28053765/\"><i>LMAOF 8: Austin</i></a>. Based in Austin, he founded Top Flight Comedy and produces and hosts its weekly Daywalkers Comedy Show. His <a href=\"https://podcasts.apple.com/us/podcast/seven-minutes-in-evan/id1494001499\"><i>Seven Minutes in Evan</i></a> podcast listed episodes in 2026.</p>",
+      "research_json": "{\n  \"full_name\": \"Evan Lopez\",\n  \"hometown\": \"Quartz Hill, California\",\n  \"career_start_year\": null,\n  \"specials\": [\n    {\n      \"title\": \"LMAOF 8: Austin\",\n      \"platform\": \"OFTV\",\n      \"year\": 2023\n    }\n  ],\n  \"podcast_appearances\": [\n    {\n      \"show\": \"The Canoecast\",\n      \"year_approx\": 2022\n    },\n    {\n      \"show\": \"Funjelah with Anjelah Johnson-Reyes\",\n      \"year_approx\": 2026\n    }\n  ],\n  \"tv_appearances\": [\n    {\n      \"show\": \"LMAOF 8: Austin\",\n      \"context\": \"Performed as one of four comedians in the OFTV stand-up episode, which aired May 25, 2023.\"\n    }\n  ],\n  \"comedy_style\": {\n    \"tone\": \"Lighthearted\",\n    \"structure\": \"Playful, personal storytelling\",\n    \"recurring_themes\": [\n      \"Birds and bird-watching\",\n      \"Homeschooling and his upbringing\",\n      \"Everyday observations\",\n      \"Parenting\",\n      \"Movies\"\n    ],\n    \"comparable_to\": \"\"\n  },\n  \"live_reputation\": \"He is an Austin-based stand-up comedian who produces and hosts the weekly Daywalkers Comedy Show through Top Flight Comedy, and has scheduled headlining dates in Texas.\",\n  \"recent_activity_2025_2026\": \"Lopez appeared on the December 1, 2026 episode of Funjelah with Anjelah Johnson-Reyes, discussing birds, unsolicited visitors, fatherhood, and developing his comedic voice. His own weekly podcast, Seven Minutes in Evan, listed new episodes in 2026.\",\n  \"recent_hook\": {\n    \"summary\": \"Lopez was the guest on Anjelah Johnson-Reyes's Funjelah podcast in an episode centered on his viral bird-focused comedy, his failures, and how he found his voice.\",\n    \"quote\": \"Once Evan realized it was more important to do what he thought was funny instead of worrying about what others thought was funny, he found his groove in comedy and made some super viral videos.\",\n    \"source_publication\": \"Funjelah with Anjelah Johnson-Reyes\",\n    \"source_url\": \"https://podcasts.apple.com/ca/podcast/for-the-birds-with-evan-lopez/id1750047932?i=1000805072662\",\n    \"date\": \"2026-12-01\"\n  },\n  \"instagram_handle\": \"@iamevanlopez\",\n  \"notable_bits_or_quotes\": [\n    \"“Evan believes laughter is the best medicine. Unless you have good insurance.”\"\n  ],\n  \"unverifiable_claims_to_avoid\": [\n    \"That his LMAOF episode was OFTV's most-watched episode; this is stated in his promotional biography but viewership data was not independently verified.\",\n    \"That his bird videos and other social clips have received millions of views; this is stated in promotional materials but was not independently verified through platform analytics.\",\n    \"That he was a semifinalist in the 2026 Funniest Person in Austin competition; this appeared in a ranking-site profile but was not independently verified through competition records.\",\n    \"Claims describing him as half Irish and half Puerto Rican; an older booking profile uses this wording, while his current site says half white and half Puerto Rican.\"\n  ],\n  \"background_story\": \"Lopez is based in Austin, Texas and is from Quartz Hill, California. His biography says he was raised in a small California desert town in a mixed household, is half white and half Puerto Rican, and was homeschooled. He has also said that he grew up with pigeons. He founded the Austin comedy production company Top Flight Comedy and hosts the podcast Seven Minutes in Evan.\",\n  \"source_urls\": [\n    {\n      \"label\": \"Evan Lopez official press kit\",\n      \"url\": \"https://evanlopez.com/about/\"\n    },\n    {\n      \"label\": \"IMDb — LMAOF 8: Austin\",\n      \"url\": \"https://www.imdb.com/title/tt28053765/\"\n    },\n    {\n      \"label\": \"Apple Podcasts — Seven Minutes In Evan\",\n      \"url\": \"https://podcasts.apple.com/us/podcast/seven-minutes-in-evan/id1494001499\"\n    },\n    {\n      \"label\": \"Apple Podcasts — Funjelah: For the Birds with Evan Lopez\",\n      \"url\": \"https://podcasts.apple.com/ca/podcast/for-the-birds-with-evan-lopez/id1750047932?i=1000805072662\"\n    },\n    {\n      \"label\": \"Apple Podcasts — The Canoecast: Evan Lopez\",\n      \"url\": \"https://podcasts.apple.com/us/podcast/the-canoecast/id1503226872\"\n    },\n    {\n      \"label\": \"The Riot Houston — Evan Lopez headlining listing\",\n      \"url\": \"https://www.theriothtx.com/events/evan-lopez-headlines-the-riot-houston\"\n    }\n  ]\n}",
+      "sameAs": [
+        "https://www.imdb.com/title/tt28053765/",
+        "https://www.instagram.com/iamevanlopez/"
+      ],
+      "instagramHandle": "@iamevanlopez",
+      "imageUrl": "https://www.theriothtx.com/img/events/Evan-Lopez-a0390971-large-thumb.jpg",
+      "wpPageId": 2445,
+      "wpLink": "https://comedyhouston.com/comedians/evan-lopez/",
+      "wpImageMediaId": 2444,
+      "legacy_slugs": [],
+      "shows": [
+        {
+          "date": "2027-01-21",
+          "venue": "The Riot Comedy Club",
+          "time": "7:00 PM",
+          "name": "Evan Lopez Headlines The Riot Houston",
+          "ticket_url": "https://www.theriothtx.com/events/evan-lopez-headlines-the-riot-houston",
+          "event_id": "24cd74eb61175f45",
+          "image_url": "https://www.theriothtx.com/img/events/Evan-Lopez-a0390971-large-thumb.jpg"
+        }
+      ],
+      "archived_at": null,
+      "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/12/evan-lopez-houston.jpg"
+    },
+    {
+      "slug": "flo-hernandez",
+      "name": "Flo Hernandez",
+      "match": [
+        "flo hernandez"
+      ],
+      "status": "live",
+      "created_at": "2026-12-29T00:14:03.242Z",
+      "profile_written_at": "2026-12-29T00:15:40.413Z",
+      "profile_html": "<p>Dallas-born Mexican-American comedian Flo Hernandez appeared in the 2010 Showtime stand-up special <a href=\"https://www.imdb.com/title/tt1707378/\">Chris Spencer's Minority Report</a>.</p>\n\n<p>Hernandez calls his approach “Aggressive, in your face, no apologies, No F*cks given.” He leans on act-outs and facial expressions in stories about parenting, personal struggles, and Tex-Mex observations. In a <a href=\"https://weownthelaughs.com/2025/03/comedian-of-the-day-3-11-25-flo-hernandez/\">March 2025 interview</a>, he said he had been doing comedy for 22 years and first got interested at 12 after watching <em>Eddie Murphy Raw</em> with his cousin. “I have two kids, and they get on my nerves on a daily,” he said. “This tour is my vacation.”</p>\n\n<p>His credits include <em>Bill Bellamy's Who's Got Jokes?</em> and <em>America's Got Talent</em>, where he said in March 2025 that he received three Xs. In 2018, he appeared on <a href=\"https://podcast.app/dasportzcave-p362553\">DaSportzCave</a>. He was a finalist in the 2024 <a href=\"https://www.abffpopup.com/category/because-theyre-funny/\">Because They're Funny Breakout Comedian of the Year</a> competition and was later identified by festival organizers as one of that year’s winners.</p>",
+      "research_json": "{\n  \"full_name\": \"Flo Hernandez\",\n  \"hometown\": \"Dallas, Texas\",\n  \"career_start_year\": null,\n  \"specials\": [\n    {\n      \"title\": \"Chris Spencer's Minority Report\",\n      \"platform\": \"Showtime\",\n      \"year\": 2010\n    }\n  ],\n  \"podcast_appearances\": [\n    {\n      \"show\": \"DaSportzCave\",\n      \"year_approx\": 2018\n    }\n  ],\n  \"tv_appearances\": [\n    {\n      \"show\": \"Chris Spencer's Minority Report\",\n      \"context\": \"Appeared as himself in the 2010 stand-up comedy television special.\"\n    },\n    {\n      \"show\": \"America's Got Talent\",\n      \"context\": \"Hernandez said in a 2025 interview that he received three Xs on the show.\"\n    },\n    {\n      \"show\": \"Bill Bellamy's Who's Got Jokes?\",\n      \"context\": \"Listed as a past appearance in a 2025 interview and in comedy-club biographies.\"\n    }\n  ],\n  \"comedy_style\": {\n    \"tone\": \"Hernandez described his own style as \\\"Aggressive, in your face, no apologies, No F*cks given.\\\"\",\n    \"structure\": \"He says he commits to act-outs and facial expressions to add layers and make a set more vivid.\",\n    \"recurring_themes\": [\n      \"Personal struggles\",\n      \"Family and parenting\",\n      \"Tex-Mex and cultural observations\"\n    ],\n    \"comparable_to\": \"\"\n  },\n  \"live_reputation\": \"Comedy-club and event biographies consistently describe his stand-up as high-energy and fast-paced; Hernandez has said he emphasizes act-outs and facial expressions in performance.\",\n  \"recent_activity_2025_2026\": \"In 2026, he was billed as a co-headliner with Valente Rodriguez on the Los Tíos Comedy Tour in Fort Stockton, Texas, on September 24. Event listings also advertised Flo Hernandez and Homies at Big Laugh Comedy Club in Fort Worth on December 12, 2026.\",\n  \"recent_hook\": null,\n  \"instagram_handle\": \"@_flo_hernandez\",\n  \"notable_bits_or_quotes\": [\n    \"\\\"You don't gotta fry every god damn thing!\\\"\",\n    \"\\\"Aggressive, in your face, no apologies, No F*cks given.\\\"\",\n    \"\\\"I have two kids, and they get on my nerves on a daily. This tour is my vacation.\\\"\"\n  ],\n  \"unverifiable_claims_to_avoid\": [\n    \"That he has released a completed solo HBO or HBO Latino special titled \\\"Entre Nos\\\"; venue bios say he taped it, but a completed release and its date could not be independently confirmed.\",\n    \"That he was the \\\"funniest man in America\\\" in 2010; this wording appears on a low-quality contest site and was not independently verified.\",\n    \"That he is a radio personality; this appears in promotional venue copy without corroborating credits.\",\n    \"That he is the creator and voice of the TikTok hand-puppet character Moonshine, including specific follower and likes totals; this was found in promotional event copy but not independently verified through a primary account or reporting source.\",\n    \"Claims that every show sells out or that he has a \\\"cult following\\\"; these appear in promotional event language rather than independently verifiable reporting.\"\n  ],\n  \"background_story\": \"Hernandez is a Dallas-born Mexican-American comedian. In a 2025 interview, he said he became interested in comedy at age 12 after watching Eddie Murphy Raw with his cousin. He reported 22 years in comedy as of March 2025. He was a finalist in the 2024 Because They're Funny Breakout Comedian of the Year competition and was subsequently identified by the festival's organizers as one of that year's winners.\",\n  \"source_urls\": [\n    {\n      \"label\": \"IMDb — Chris Spencer's Minority Report\",\n      \"url\": \"https://www.imdb.com/title/tt1707378/\"\n    },\n    {\n      \"label\": \"We Own The Laughs — Flo Hernandez interview\",\n      \"url\": \"https://weownthelaughs.com/2025/03/comedian-of-the-day-3-11-25-flo-hernandez/\"\n    },\n    {\n      \"label\": \"DaSportzCave — Episode #30\",\n      \"url\": \"https://podcast.app/dasportzcave-p362553\"\n    },\n    {\n      \"label\": \"ABFF Pop Up — Because They're Funny 2024 finalists\",\n      \"url\": \"https://www.abffpopup.com/category/because-theyre-funny/\"\n    },\n    {\n      \"label\": \"MassiveTix — Los Tíos Comedy Tour, Fort Stockton\",\n      \"url\": \"https://events.massivetix.com/e/los-tios-comedy-tour-show-fort-stockton\"\n    },\n    {\n      \"label\": \"YouTube — Flo Hernandez: Stand-Up: Rednecks\",\n      \"url\": \"https://www.youtube.com/watch?v=G_3lZLZYhCQ\"\n    }\n  ]\n}",
+      "sameAs": [
+        "https://www.imdb.com/title/tt1707378/",
+        "https://www.youtube.com/watch?v=G_3lZLZYhCQ",
+        "https://www.instagram.com/_flo_hernandez/"
+      ],
+      "instagramHandle": "@_flo_hernandez",
+      "imageUrl": "https://s1.ticketm.net/dam/a/3b3/e88c06d4-816c-45b4-aeae-e7b72931a3b3_SOURCE",
+      "wpPageId": 2439,
+      "wpLink": "https://comedyhouston.com/comedians/flo-hernandez/",
+      "wpImageMediaId": 2438,
+      "legacy_slugs": [],
+      "shows": [
+        {
+          "date": "2027-01-20",
+          "venue": "Punch Line Houston",
+          "time": "7:30 PM",
+          "name": "Los Tíos Comedy Tour headlined by Flo Hernandez",
+          "ticket_url": "https://www.ticketmaster.com/los-tios-comedy-tour-headlined-by-houston-texas-01-20-2027/event/3A00655A9DE17777",
+          "event_id": "6d0e530a3830e5e8",
+          "image_url": "https://s1.ticketm.net/dam/a/3b3/e88c06d4-816c-45b4-aeae-e7b72931a3b3_SOURCE"
+        }
+      ],
+      "archived_at": null,
+      "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/12/flo-hernandez-houston.jpg"
+    },
+    {
       "slug": "foos-gone-wild",
       "name": "FOOS GONE WILD",
       "match": [
@@ -987,6 +1058,50 @@
       "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/12/godfrey-houston.jpg"
     },
     {
+      "slug": "harland-williams",
+      "name": "Harland Williams",
+      "match": [
+        "harland williams"
+      ],
+      "status": "live",
+      "created_at": "2026-12-29T00:21:08.187Z",
+      "profile_written_at": "2026-12-29T00:22:56.289Z",
+      "profile_html": "<p>In November 2026, Andrew Santino appeared on <a href=\"https://podcasts.apple.com/us/podcast/andrew-santino-returns-globetrotters-ozempic-a-damn/id321980603?i=1000803734028\">The Harland Highway</a>, Harland Williams’s interview-and-comedy podcast. Williams has said, “I like to just fly by the seat of my pants.”</p>\n\n<p>Williams began performing stand-up in Toronto in 1984 after studying animation and media arts at Sheridan College. He worked the Toronto scene for about seven years, moved to Los Angeles in 1992, and has called a 1993 <em>Late Show with David Letterman</em> appearance a breakthrough.</p>\n\n<p>His screen credits include the state trooper in <a href=\"https://en.wikipedia.org/wiki/Harland_Williams\"><em>Dumb and Dumber</em></a>, as well as <em>RocketMan</em>, <em>Half Baked</em>, and <em>There’s Something About Mary</em>. On television, he played Simon Himple on <em>Simon</em> and Alan on <em>The Geena Davis Show</em>.</p>\n\n<p>Williams mixes prepared material with spontaneous invention and crowd work. Dating, food, and everyday observations recur. His specials include 2005’s <a href=\"https://www.comedydynamics.com/catalog/harland-williams-what-a-treat/\"><em>Harland Williams: What A Treat</em></a> and 2011’s <a href=\"https://www.comedydynamics.com/catalog/harland-williams-a-force-of-nature/\"><em>Harland Williams: A Force of Nature</em></a>. He won Best Improviser on NBC’s <em>Thank God You’re Here</em> in 2007.</p>",
+      "research_json": "{\n  \"full_name\": \"Harland Reesor Williams\",\n  \"hometown\": \"Toronto, Ontario, Canada\",\n  \"career_start_year\": 1984,\n  \"specials\": [\n    {\n      \"title\": \"HBO Comedy Half-Hour\",\n      \"platform\": \"HBO\",\n      \"year\": 1997\n    },\n    {\n      \"title\": \"Harland Williams: What A Treat\",\n      \"platform\": \"Comedy Dynamics\",\n      \"year\": 2005\n    },\n    {\n      \"title\": \"Harland Williams: A Force of Nature\",\n      \"platform\": \"Comedy Dynamics\",\n      \"year\": 2011\n    }\n  ],\n  \"podcast_appearances\": [\n    {\n      \"show\": \"Bein' Ian with Jordan\",\n      \"year_approx\": 2025\n    },\n    {\n      \"show\": \"Off Limits with Bryan Callen\",\n      \"year_approx\": 2025\n    },\n    {\n      \"show\": \"Whiskey Ginger with Andrew Santino\",\n      \"year_approx\": 2025\n    },\n    {\n      \"show\": \"We Might Be Drunk\",\n      \"year_approx\": 2025\n    },\n    {\n      \"show\": \"Howie Mandel Does Stuff\",\n      \"year_approx\": 2026\n    },\n    {\n      \"show\": \"First Date with Lauren Compton\",\n      \"year_approx\": 2026\n    },\n    {\n      \"show\": \"Kill Tony\",\n      \"year_approx\": 2026\n    }\n  ],\n  \"tv_appearances\": [\n    {\n      \"show\": \"Late Show with David Letterman\",\n      \"context\": \"Guest appearances; Williams has cited a 1993 Letterman appearance as a career breakthrough.\"\n    },\n    {\n      \"show\": \"The Tonight Show Starring Jimmy Fallon\",\n      \"context\": \"Guest appearances in 2016 and 2018.\"\n    },\n    {\n      \"show\": \"Thank God You're Here\",\n      \"context\": \"Won the Best Improviser award on an episode of the NBC improv-comedy series in 2007.\"\n    },\n    {\n      \"show\": \"Simon\",\n      \"context\": \"Played lead character Simon Himple in the 1995-1996 sitcom.\"\n    },\n    {\n      \"show\": \"The Geena Davis Show\",\n      \"context\": \"Played Alan in the 2000-2001 sitcom.\"\n    }\n  ],\n  \"comedy_style\": {\n    \"tone\": \"Absurd, playful, wacky, and improvisational.\",\n    \"structure\": \"Mixes planned written material with spontaneous invention and direct crowd interaction.\",\n    \"recurring_themes\": [\n      \"Dating\",\n      \"Everyday observations\",\n      \"Food\",\n      \"Physical and verbal absurdity\",\n      \"Audience interaction\"\n    ],\n    \"comparable_to\": \"\"\n  },\n  \"live_reputation\": \"Williams is especially associated with quick improvisation and crowd work. He has said that he likes to make material up, talk to the crowd, and combine that with prepared material; a 2025 review of his Dania Beach Improv set likewise highlighted sustained audience interaction.\",\n  \"recent_activity_2025_2026\": \"Williams remained active as a touring comic and podcast host. In 2025 he appeared on podcasts including Whiskey Ginger, Off Limits, We Might Be Drunk, and Bein' Ian with Jordan. In 2026, he appeared on Kill Tony #787 with Jeremiah Watkins, discussed his animated project The Artvengers on First Date with Lauren Compton, and continued releasing episodes of The Harland Highway. His comedy film Wingman, which he directed and stars in, is listed by Apple TV and Prime Video; MVD Visual lists a December 15, 2026 Blu-ray release date.\",\n  \"recent_hook\": {\n    \"summary\": \"On November 24, 2026, Williams released a new episode of his own podcast, The Harland Highway, featuring Andrew Santino. The episode is a current, verified example of Williams continuing his weekly interview-and-comedy podcast output.\",\n    \"quote\": \"\",\n    \"source_publication\": \"Apple Podcasts\",\n    \"source_url\": \"https://podcasts.apple.com/us/podcast/andrew-santino-returns-globetrotters-ozempic-a-damn/id321980603?i=1000803734028\",\n    \"date\": \"2026-11-24\"\n  },\n  \"instagram_handle\": \"@harlandwilliams\",\n  \"notable_bits_or_quotes\": [\n    \"“I got started by being born.”\",\n    \"“I like to improvise a lot during my stand-up.”\",\n    \"“I like to just fly by the seat of my pants.”\",\n    \"“Bring me some more cough medicine!”\",\n    \"“At the end of the day, comedy is about being funny.”\"\n  ],\n  \"unverifiable_claims_to_avoid\": [\n    \"That his middle name is Michael. A biographical reference gives this name, but other sources identify him as Harland Reesor Williams.\",\n    \"That he began stand-up in 1982. This conflicts with sources stating that he began in 1984 while attending Sheridan College.\",\n    \"That he won a formal “Best Guest of 2024” award from Kill Tony. Promotional copy makes this claim, but an authoritative award source was not located.\",\n    \"Unspecified claims that he released solo stand-up specials for HBO, CTV, and CBC. Sources confirm appearances and specials, but not enough title-and-release detail to list additional standalone specials reliably.\"\n  ],\n  \"background_story\": \"Williams was born and raised in Toronto. He studied animation and media arts at Sheridan College, began performing stand-up in 1984, worked the Toronto comedy scene for about seven years, and relocated to Los Angeles in 1992. He has identified a 1993 Late Night with David Letterman appearance as a breakthrough. His early film role as a state trooper in Dumb and Dumber helped establish his screen profile; later work includes RocketMan, Half Baked, There’s Something About Mary, and voice work. He also created the Disney Junior animated series Puppy Dog Pals.\",\n  \"source_urls\": [\n    {\n      \"label\": \"Wikipedia biography and filmography\",\n      \"url\": \"https://en.wikipedia.org/wiki/Harland_Williams\"\n    },\n    {\n      \"label\": \"Comedy Dynamics: Harland Williams: What A Treat\",\n      \"url\": \"https://www.comedydynamics.com/catalog/harland-williams-what-a-treat/\"\n    },\n    {\n      \"label\": \"Comedy Dynamics: Harland Williams: A Force of Nature\",\n      \"url\": \"https://www.comedydynamics.com/catalog/harland-williams-a-force-of-nature/\"\n    },\n    {\n      \"label\": \"Creative Loafing interview\",\n      \"url\": \"https://creativeloafing.com/content-218756-q-a-harland-williams-on-playing-by-his-own\"\n    },\n    {\n      \"label\": \"Apple Podcasts: Harland Williams on Whiskey Ginger\",\n      \"url\": \"https://podcasts.apple.com/us/podcast/harland-williams/id1440300401?i=1000717948840\"\n    },\n    {\n      \"label\": \"Apple Podcasts: The Harland Highway with Andrew Santino\",\n      \"url\": \"https://podcasts.apple.com/us/podcast/andrew-santino-returns-globetrotters-ozempic-a-damn/id321980603?i=1000803734028\"\n    }\n  ]\n}",
+      "sameAs": [
+        "https://en.wikipedia.org/wiki/Harland_Williams",
+        "https://www.instagram.com/harlandwilliams/"
+      ],
+      "instagramHandle": "@harlandwilliams",
+      "imageUrl": "https://s1.ticketm.net/dam/a/520/b928a572-dbf2-43f3-b1a0-b73330456520_SOURCE",
+      "wpPageId": 2451,
+      "wpLink": "https://comedyhouston.com/comedians/harland-williams/",
+      "wpImageMediaId": 2450,
+      "legacy_slugs": [],
+      "shows": [
+        {
+          "date": "2027-01-22",
+          "venue": "Punch Line Houston",
+          "time": "7:00 PM",
+          "name": "Harland Williams",
+          "ticket_url": "https://www.ticketmaster.com/harland-williams-houston-texas-01-22-2027/event/3A00653CB157B799",
+          "event_id": "46e98c1e925b2cbb",
+          "image_url": "https://s1.ticketm.net/dam/a/520/b928a572-dbf2-43f3-b1a0-b73330456520_SOURCE"
+        },
+        {
+          "date": "2027-01-23",
+          "venue": "Punch Line Houston",
+          "time": "7:00 PM",
+          "name": "Harland Williams",
+          "ticket_url": "https://www.ticketmaster.com/harland-williams-houston-texas-01-23-2027/event/3A00653CB171B7EC",
+          "event_id": "27314ba5ba239da1",
+          "image_url": "https://s1.ticketm.net/dam/a/520/b928a572-dbf2-43f3-b1a0-b73330456520_SOURCE"
+        }
+      ],
+      "archived_at": null,
+      "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/12/harland-williams-houston.jpg"
+    },
+    {
       "slug": "ify-nwadiwe",
       "name": "Ify Nwadiwe",
       "match": [
@@ -1128,6 +1243,40 @@
       ],
       "archived_at": null,
       "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/12/jaime-garcia-houston.png"
+    },
+    {
+      "slug": "jamie-wolf",
+      "name": "Jamie Wolf",
+      "match": [
+        "jamie wolf"
+      ],
+      "status": "live",
+      "created_at": "2026-12-29T00:19:25.647Z",
+      "profile_written_at": "2026-12-29T00:20:53.722Z",
+      "profile_html": "<p>In December 2026, Jamie Wolf taped his debut special, <i>Psycho</i>, in Portland. The hour takes on loss, grief, and the meaning of life, drawing from his grandmother’s death, a call to a suicide hotline, and an involuntary psychiatric admission. He discussed the show in an <a href=\"https://www.beyondthejoke.co.uk/content/17665/fringe-jamie-wolf\">interview</a>.</p>\n\n<p>Wolf started stand-up after moving from Philadelphia to New York in 2017 and became a Comedy Cellar regular. He won New York’s Funniest Standup at the 2024 New York Comedy Festival, closing with “Why God’s a Woman.” In August 2026, he won the audience-voted Edinburgh Fringe Comedian of the Year competition, as <a href=\"https://beyondthejoke.co.uk/content/17817/jamie-wolf-fringe\">Beyond the Joke</a> reported. Time Out named him a Comic to Watch in 2025.</p>\n\n<p>His material covers family loss, social anxiety, addiction, American health care, and dating. The jokes are personal and tightly written. His official YouTube channel includes “Social Anxiety Makes You Worse Socially” and “RACE Filters on Dating Apps??” His 2026 YouTube special, <a href=\"https://www.jamiewolfcomedy.com/\"><i>0.5: Half Empty - Half-Hour Stand Up Comedy Special</i></a>, is available on YouTube.</p>\n\n<p>Wolf has appeared on The Adam Ferrara Podcast and Jordan Jensen’s <i>RIP Jordan Jensen</i>.</p>",
+      "research_json": "{\n  \"full_name\": \"Jamie Wolf\",\n  \"hometown\": \"Philadelphia, Pennsylvania\",\n  \"career_start_year\": 2017,\n  \"specials\": [\n    {\n      \"title\": \"0.5: Half Empty - Half-Hour Stand Up Comedy Special\",\n      \"platform\": \"YouTube\",\n      \"year\": 2026\n    }\n  ],\n  \"podcast_appearances\": [\n    {\n      \"show\": \"The Kat Bird Pod, Episode 27: Still Sleeping on Couches with Jamie Wolf\",\n      \"year_approx\": 2026\n    },\n    {\n      \"show\": \"The Adam Ferrara Podcast, Episode 358\",\n      \"year_approx\": 2026\n    },\n    {\n      \"show\": \"RIP Jordan Jensen, Episode 11: Origami vs. Mashy\",\n      \"year_approx\": 2024\n    },\n    {\n      \"show\": \"Please Clap with Sean Millea: Drake Followed Jamie Wolf on Christmas\",\n      \"year_approx\": 2022\n    }\n  ],\n  \"tv_appearances\": [],\n  \"comedy_style\": {\n    \"tone\": \"Dark, taboo, personal, and joke-driven.\",\n    \"structure\": \"Stand-up and storytelling that uses personal experiences as the basis for tightly written jokes.\",\n    \"recurring_themes\": [\n      \"Grief and family loss\",\n      \"Social anxiety and mental health\",\n      \"Addiction and recovery\",\n      \"American health care\",\n      \"Sex, relationships, and dating\"\n    ],\n    \"comparable_to\": \"\"\n  },\n  \"live_reputation\": \"A regular at New York City's Comedy Cellar who won New York's Funniest Standup at the 2024 New York Comedy Festival and Edinburgh Fringe Comedian of the Year in 2026, an audience-voted competition.\",\n  \"recent_activity_2025_2026\": \"Wolf was named a Time Out Comic to Watch in 2025. In 2026, he made his Edinburgh Fringe debut with Psycho, won Edinburgh Fringe Comedian of the Year on August 30, appeared on The Kat Bird Pod in November, and taped Psycho as his debut special in Portland on December 10.\",\n  \"recent_hook\": {\n    \"summary\": \"On December 10, 2026, Jamie Wolf taped Psycho in Portland as his debut special. The live hour centers on loss, grief, and the meaning of life.\",\n    \"quote\": \"“Come watch him tape his debut special here in Portland!”\",\n    \"source_publication\": \"Clinton Street Theater\",\n    \"source_url\": \"https://cstpdx.com/event/jamie-wolf-live-taping/\",\n    \"date\": \"2026-12-10\"\n  },\n  \"instagram_handle\": \"@jamiewolfcomedy\",\n  \"notable_bits_or_quotes\": [\n    \"“Why God’s a Woman” was identified as the closing bit in his winning set at the 2024 New York Comedy Festival.\",\n    \"His official YouTube channel includes videos titled “Social Anxiety Makes You Worse Socially,” “RACE Filters on Dating Apps??,” and “Art Students, Lesbians, and White Friends, oh my!”\"\n  ],\n  \"unverifiable_claims_to_avoid\": [\n    \"That he has appeared on Amazon Prime or in a named television program; no specific, independently verifiable screen credit was found.\",\n    \"That his acting shorts screened at the Houston Comedy Film Festival, Vancouver International Film Festival, and Portland Comedy Film Festival; this appeared on a low-quality biographical site but was not independently verified.\",\n    \"That he opened for Tim Dillon; this appeared on a low-quality biographical site but was not independently verified.\",\n    \"That Dave Attell told him “Funny stuff, Josh”; this anecdote appeared in a comedy-club bio but was not independently verified.\",\n    \"Specific claims about his birth date or age from celebrity-biography sites.\"\n  ],\n  \"background_story\": \"Wolf is a Philadelphia native who moved to New York in 2017 and began doing stand-up there. A 2026 interview says he is a fraternal twin and that his parents divorced when he was five. His 2026 Fringe show Psycho drew on the death of his grandmother, a call to a suicide hotline, and an involuntary psychiatric admission.\",\n  \"source_urls\": [\n    {\n      \"label\": \"Official website\",\n      \"url\": \"https://www.jamiewolfcomedy.com/\"\n    },\n    {\n      \"label\": \"Notable interview or article\",\n      \"url\": \"https://www.beyondthejoke.co.uk/content/17665/fringe-jamie-wolf\"\n    },\n    {\n      \"label\": \"Edinburgh Fringe award article\",\n      \"url\": \"https://beyondthejoke.co.uk/content/17817/jamie-wolf-fringe\"\n    },\n    {\n      \"label\": \"Podcast episode or appearance\",\n      \"url\": \"https://www.adamferrara.com/podcasts/ep-358-jamie-wolf\"\n    },\n    {\n      \"label\": \"Podcast episode or appearance\",\n      \"url\": \"https://art19.com/shows/please-clap/episodes/d47dcc01-5efb-41f6-9c0f-1b97f05788ee\"\n    },\n    {\n      \"label\": \"Recent special taping announcement\",\n      \"url\": \"https://cstpdx.com/event/jamie-wolf-live-taping/\"\n    }\n  ]\n}",
+      "sameAs": [
+        "https://www.instagram.com/jamiewolfcomedy/"
+      ],
+      "instagramHandle": "@jamiewolfcomedy",
+      "imageUrl": "https://s1.ticketm.net/dam/a/b39/a2b8ad09-bfe9-4cde-b54c-2e33c2981b39_SOURCE",
+      "wpPageId": 2448,
+      "wpLink": "https://comedyhouston.com/comedians/jamie-wolf/",
+      "wpImageMediaId": 2447,
+      "legacy_slugs": [],
+      "shows": [
+        {
+          "date": "2027-01-21",
+          "venue": "Punch Line Houston",
+          "time": "7:30 PM",
+          "name": "Jamie Wolf",
+          "ticket_url": "https://www.ticketmaster.com/jamie-wolf-houston-texas-01-21-2027/event/3A00655203D5B517",
+          "event_id": "8198b7fb38ecbc30",
+          "image_url": "https://s1.ticketm.net/dam/a/b39/a2b8ad09-bfe9-4cde-b54c-2e33c2981b39_SOURCE"
+        }
+      ],
+      "archived_at": null,
+      "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/12/jamie-wolf-houston.jpg"
     },
     {
       "slug": "janeane-garofalo",
@@ -2743,6 +2892,41 @@
       ],
       "archived_at": null,
       "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/12/usama-siddiquee-houston.jpg"
+    },
+    {
+      "slug": "yurie-collins",
+      "name": "Yurie Collins",
+      "match": [
+        "yurie collins"
+      ],
+      "status": "live",
+      "created_at": "2026-12-29T00:15:52.766Z",
+      "profile_written_at": "2026-12-29T00:17:48.082Z",
+      "profile_html": "<p>Yurie Collins’s first full English-language stand-up special, <em>TOKYO GLITCH</em>, is on YouTube. It followed the Japanese-language special <a href=\"https://www.youtube.com/watch?v=enzNpyRK_zI\"><em>This is Me.</em></a> and an international tour.</p>\n\n<p>Raised in Wakayama City, Japan, Collins studied acting and literature at Emerson College. She moved to New York City for acting, then relocated her professional base to Tokyo in 2023 to begin stand-up. Her <a href=\"https://yuriecollins.com/about.php\">official biography</a> traces her English- and Japanese-language comedy content to 2021. The material draws on mixed-race identity, Japanese culture, culture shock between Japan and the United States, dating, cosmetic surgery, and personal vulnerability.</p>\n\n<p>“I try not to play it safe,” Collins has said. “I’m OK if not everyone laughs; it would mean more to me if they left with new insight.” In a <a href=\"https://www.tokyoweekender.com/entertainment/comedian-yurie-collins-on-disarming-with-humor/\">Tokyo Weekender interview</a>, she described turning a traumatic experience at a girls’ bar into a story with a funny spin. <em>The Japan Times</em> reported in December 2024 that she regularly sold out Tokyo Comedy Bar and had won its roast competition in September 2024. Tokyo Weekender reported that her first solo show sold out in February 2024.</p>\n\n<p>Her agency profile lists acting credits including <em>Orange Is the New Black</em>, <em>Gotham</em>, <em>Bull</em>, <em>The Flight Attendant</em>, <em>The Enemy Within</em>, and <em>The OA</em>. In 2025, she appeared on <a href=\"https://podcasts.apple.com/jp/podcast/tokyo-hoe-tales-how-yurie-collins-is-bringing-stand/id1684639413?i=1000738438730\"><em>Unpacking Japan</em></a> for “Tokyo Hoe Tales: How Yurie Collins is bringing stand-up comedy to Japan.”</p>",
+      "research_json": "{\n  \"full_name\": \"Yurié Collins\",\n  \"hometown\": \"Wakayama City, Wakayama, Japan\",\n  \"career_start_year\": 2023,\n  \"specials\": [\n    {\n      \"title\": \"This is Me.\",\n      \"platform\": \"YouTube\",\n      \"year\": 2026\n    },\n    {\n      \"title\": \"TOKYO GLITCH\",\n      \"platform\": \"YouTube\",\n      \"year\": 2026\n    }\n  ],\n  \"podcast_appearances\": [\n    {\n      \"show\": \"Unpacking Japan — \\\"Tokyo Hoe Tales: How Yurie Collins is bringing stand-up comedy to Japan\\\"\",\n      \"year_approx\": 2025\n    }\n  ],\n  \"tv_appearances\": [\n    {\n      \"show\": \"Orange Is the New Black\",\n      \"context\": \"Listed as an acting credit on Collins' agency profile.\"\n    },\n    {\n      \"show\": \"Gotham\",\n      \"context\": \"Listed as an acting credit on Collins' agency profile.\"\n    },\n    {\n      \"show\": \"Bull\",\n      \"context\": \"Listed as an acting credit on Collins' agency profile.\"\n    },\n    {\n      \"show\": \"The Flight Attendant\",\n      \"context\": \"Listed as an acting credit on Collins' agency profile.\"\n    },\n    {\n      \"show\": \"The Enemy Within\",\n      \"context\": \"Listed as an acting credit on Collins' agency profile.\"\n    },\n    {\n      \"show\": \"The OA\",\n      \"context\": \"Listed as an acting credit on Collins' agency profile.\"\n    }\n  ],\n  \"comedy_style\": {\n    \"tone\": \"Candid, culturally aware, edgy, and willing to address uncomfortable subjects.\",\n    \"structure\": \"Bilingual stand-up performed in both English and Japanese.\",\n    \"recurring_themes\": [\n      \"Mixed-race identity\",\n      \"Japanese culture\",\n      \"Culture shock between Japan and the United States\",\n      \"Dating and romance\",\n      \"Cosmetic surgery\",\n      \"Personal vulnerability\"\n    ],\n    \"comparable_to\": null\n  },\n  \"live_reputation\": \"The Japan Times reported in December 2024 that Collins regularly sold out Tokyo Comedy Bar and had won the venue's roast competition that September. Tokyo Weekender also reported that her first solo show, in February 2024, was sold out.\",\n  \"recent_activity_2025_2026\": \"In 2025, Collins appeared on Unpacking Japan and was represented as a 2025 New York Comedy Festival \\\"Comedians to Watch\\\" selection by her agency. In 2026, she released the Japanese-language YouTube special \\\"This is Me.\\\", toured internationally according to the special's description, released the English-language YouTube special \\\"TOKYO GLITCH,\\\" and listed a January–February 2027 U.S. tour titled \\\"People Different\\\" on her official website.\",\n  \"recent_hook\": {\n    \"summary\": \"Collins released her first full English-language stand-up special, \\\"TOKYO GLITCH,\\\" on YouTube in December 2026.\",\n    \"quote\": \"Thank you so much for watching my very first full stand-up comedy special in English 💖\",\n    \"source_publication\": \"Yutura, indexing Yurié Collins' YouTube channel\",\n    \"source_url\": \"https://yutura.net/channel/149198/latest/?p=1\",\n    \"date\": null\n  },\n  \"instagram_handle\": \"@babypinkhaus\",\n  \"notable_bits_or_quotes\": [\n    \"“I try not to play it safe. I’m OK if not everyone laughs; it would mean more to me if they left with new insight.”\",\n    \"“I didn’t have any jokes written, but I had a funny story to tell from when I used to work at a girls’ bar. It was actually kind of traumatic, but I put a funny spin on it.”\"\n  ],\n  \"unverifiable_claims_to_avoid\": [\n    \"The exact December 2026 publication date of \\\"TOKYO GLITCH\\\": third-party video indexes displayed conflicting dates, so an exact day should not be stated without a direct official video-page confirmation.\",\n    \"That Collins was officially selected as a 2025 New York Comedy Festival \\\"Comedians to Watch\\\" honoree: this appears on her agency profile and venue bios, but a corresponding official New York Comedy Festival archive page was not independently located.\",\n    \"That \\\"This is Me.\\\" surpassed 100,000 YouTube views in its first two days: this appears in venue promotional copy, but its first-two-days view count was not independently verified.\",\n    \"That the Monsters of Tokyo U.S. tour sold out multiple cities: this appears in venue promotional copy, but city-by-city sellout records were not independently verified.\"\n  ],\n  \"background_story\": \"Collins was born and raised in Wakayama, Japan. She studied acting and literature at Emerson College, moved to New York City to pursue acting, began publishing original comedy content in English and Japanese on social media in 2021, and relocated her professional base to Tokyo in 2023 to launch her stand-up career there. She performs in both Japanese and English.\",\n  \"source_urls\": [\n    {\n      \"label\": \"Official biography\",\n      \"url\": \"https://yuriecollins.com/about.php\"\n    },\n    {\n      \"label\": \"Tokyo Weekender interview\",\n      \"url\": \"https://www.tokyoweekender.com/entertainment/comedian-yurie-collins-on-disarming-with-humor/\"\n    },\n    {\n      \"label\": \"Japanese stand-up special on YouTube\",\n      \"url\": \"https://www.youtube.com/watch?v=enzNpyRK_zI\"\n    },\n    {\n      \"label\": \"Unpacking Japan podcast episode\",\n      \"url\": \"https://podcasts.apple.com/jp/podcast/tokyo-hoe-tales-how-yurie-collins-is-bringing-stand/id1684639413?i=1000738438730\"\n    },\n    {\n      \"label\": \"Official U.S. tour page\",\n      \"url\": \"https://punchup.live/yuriecollins/tour\"\n    },\n    {\n      \"label\": \"Agency profile and acting credits\",\n      \"url\": \"https://www.ezmpros.com/yuriecollins\"\n    }\n  ]\n}",
+      "sameAs": [
+        "https://www.youtube.com/watch?v=enzNpyRK_zI",
+        "https://www.instagram.com/babypinkhaus/"
+      ],
+      "instagramHandle": "@babypinkhaus",
+      "imageUrl": "https://s1.ticketm.net/dam/a/475/6de3070b-50ad-4f1c-a702-9ff83dad8475_EVENT_DETAIL_PAGE_16_9.jpg",
+      "wpPageId": 2442,
+      "wpLink": "https://comedyhouston.com/comedians/yurie-collins/",
+      "wpImageMediaId": 2441,
+      "legacy_slugs": [],
+      "shows": [
+        {
+          "date": "2027-01-20",
+          "venue": "Houston Improv",
+          "time": "7:30 PM",
+          "name": "Yurie Collins",
+          "ticket_url": "https://www.ticketweb.com/event/yurie-collins-houston-improv-tickets/14372684?REFERRAL_ID=tmfeed",
+          "event_id": "d59268d44444c589",
+          "image_url": "https://s1.ticketm.net/dam/a/475/6de3070b-50ad-4f1c-a702-9ff83dad8475_EVENT_DETAIL_PAGE_16_9.jpg"
+        }
+      ],
+      "archived_at": null,
+      "wpImageUrl": "https://comedyhouston.com/wp-content/uploads/2026/12/yurie-collins-houston.jpg"
     }
   ]
 }

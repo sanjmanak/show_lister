@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T23:29:03.227Z",
+  "generated_at": "2026-12-29T00:23:10.440Z",
   "comedians": [
     {
       "slug": "abby-govindan",
@@ -214,6 +214,26 @@
       "next_show": null
     },
     {
+      "slug": "evan-lopez",
+      "name": "Evan Lopez",
+      "match": [
+        "evan lopez"
+      ],
+      "wpLink": "https://comedyhouston.com/comedians/evan-lopez/",
+      "legacy_slugs": [],
+      "next_show": "2027-01-21"
+    },
+    {
+      "slug": "flo-hernandez",
+      "name": "Flo Hernandez",
+      "match": [
+        "flo hernandez"
+      ],
+      "wpLink": "https://comedyhouston.com/comedians/flo-hernandez/",
+      "legacy_slugs": [],
+      "next_show": "2027-01-20"
+    },
+    {
       "slug": "foos-gone-wild",
       "name": "FOOS GONE WILD",
       "match": [
@@ -244,6 +264,16 @@
       "wpLink": "https://comedyhouston.com/comedians/godfrey/",
       "legacy_slugs": [],
       "next_show": "2027-01-15"
+    },
+    {
+      "slug": "harland-williams",
+      "name": "Harland Williams",
+      "match": [
+        "harland williams"
+      ],
+      "wpLink": "https://comedyhouston.com/comedians/harland-williams/",
+      "legacy_slugs": [],
+      "next_show": "2027-01-22"
     },
     {
       "slug": "ify-nwadiwe",
@@ -286,6 +316,16 @@
       "wpLink": "https://comedyhouston.com/comedians/jaime-garcia/",
       "legacy_slugs": [],
       "next_show": "2027-01-07"
+    },
+    {
+      "slug": "jamie-wolf",
+      "name": "Jamie Wolf",
+      "match": [
+        "jamie wolf"
+      ],
+      "wpLink": "https://comedyhouston.com/comedians/jamie-wolf/",
+      "legacy_slugs": [],
+      "next_show": "2027-01-21"
     },
     {
       "slug": "janeane-garofalo",
@@ -701,6 +741,16 @@
       "wpLink": "https://comedyhouston.com/comedians/usama-siddiquee/",
       "legacy_slugs": [],
       "next_show": null
+    },
+    {
+      "slug": "yurie-collins",
+      "name": "Yurie Collins",
+      "match": [
+        "yurie collins"
+      ],
+      "wpLink": "https://comedyhouston.com/comedians/yurie-collins/",
+      "legacy_slugs": [],
+      "next_show": "2027-01-20"
     }
   ],
   "archived_legacy_slugs": []
