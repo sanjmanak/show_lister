@@ -1,0 +1,62 @@
+{
+ "_readme": [
+  "The /venues/ page: the Houston comedy clubs guide.",
+  "Body copy lives in venues-hub.html; <!--MAP--> is replaced with venues-hub-map.svg and <!--FAQ--> with the questions below (the same items feed the FAQPage markup, so the page and the markup cannot drift apart).",
+  "Like the venue pages this page is create-only: push it with the Manage WordPress Pages workflow's overwrite=venues input. After that WordPress owns the copy until the next deliberate overwrite.",
+  "The map is drawn by scripts/build-venues-map.py from OpenStreetMap geometry and each club's geocoded address. To add a club: add it to CLUBS in that script, re-run it, and add its row, section and key entry in venues-hub.html."
+ ],
+ "title": "Houston Comedy Clubs",
+ "h1": "Houston Comedy Clubs: A Map and Guide",
+ "meta_title": "Houston Comedy Clubs: Map and Guide | Comedy Houston",
+ "meta_description": "Seven Houston comedy clubs on one map, compared: who is on stage, ticket prices, drink minimums, parking and age rules at the Improv, Punch Line and more.",
+ "body_file": "venues-hub.html",
+ "map_file": "venues-hub-map.svg",
+ "extra_clubs": [
+  {
+   "name": "The Pink Flamingo Comedy Club",
+   "address": {
+    "street": "1008 Prairie St",
+    "locality": "Houston",
+    "region": "TX",
+    "postal": "77002"
+   }
+  }
+ ],
+ "faq": {
+  "heading": "Houston comedy clubs: common questions",
+  "items": [
+   {
+    "q": "How many comedy clubs are there in Houston?",
+    "a_html": "Comedy Houston tracks seven stand-up clubs with a regular calendar: Houston Improv, Punch Line Houston, The Secret Group, The Riot Comedy Club, The Den Comedy Club and The Pink Flamingo Comedy Club in Houston, plus The Riot's second room in Conroe. Stand-up also runs every week in bars, a barbershop and pop-up rooms around the city."
+   },
+   {
+    "q": "What is the biggest comedy club in Houston?",
+    "a_html": "Houston Improv, which seats around 450 at tables in the Marq*E center on the Katy Freeway. Punch Line Houston downtown seats about 250, and The Riot's showroom on Washington Avenue seats 150."
+   },
+   {
+    "q": "Which Houston comedy clubs have no drink minimum?",
+    "a_html": "The Secret Group, The Riot Comedy Club and The Den Comedy Club have no drink minimum. Houston Improv has a two-item minimum, and food or a non-alcoholic drink counts. Punch Line Houston has a two-beverage minimum, and non-alcoholic drinks count."
+   },
+   {
+    "q": "Where do famous comedians perform in Houston?",
+    "a_html": "Touring headliners mostly play Houston Improv and Punch Line Houston, usually for a weekend run. Comics who sell more seats than a club holds play theaters and arenas such as Toyota Center, Smart Financial Centre in Sugar Land, 713 Music Hall, Bayou Music Center and the Hobby Center."
+   },
+   {
+    "q": "Which comedy club is best for a first visit?",
+    "a_html": "Pick by what you want from the night. For a comedian you already know, choose Houston Improv or Punch Line Houston. For an inexpensive night with no minimum, choose The Riot or The Secret Group. For a small room and a date, choose The Den. Our <a href=\"/first-comedy-show-houston-guide/\">first comedy show guide</a> covers what to expect."
+   },
+   {
+    "q": "Is there stand-up comedy in Houston on a Monday or Tuesday?",
+    "a_html": "Yes. The Riot Comedy Club and The Secret Group both run comedy every night of the week, including open mics early in the week. The larger clubs mostly run Wednesday through Sunday."
+   },
+   {
+    "q": "Which Houston comedy clubs have free parking?",
+    "a_html": "Houston Improv has a free lot, The Riot Comedy Club has free parking on site, and The Den has free parking that fills early. Street parking near The Secret Group is free after 6 pm. Downtown, Punch Line Houston has valet and a garage with a flat $10 rate. The <a href=\"/houston-comedy-club-parking-guide/\">parking guide</a> has the details for each club."
+   },
+   {
+    "q": "Can you go to a Houston comedy club if you are under 21?",
+    "a_html": "At several of them, yes. Houston Improv is 18 and up. Punch Line Houston is 18 and up, or younger with a parent or legal guardian. At The Secret Group, shows that start before 10 pm are 18 and up and later shows are 21 and up. Other clubs set the age show by show, so check the ticket page for your date."
+   }
+  ]
+ }
+}

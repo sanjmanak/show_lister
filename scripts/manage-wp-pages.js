@@ -48,6 +48,7 @@ const WP_APP_PASSWORD = process.env.WP_APP_PASSWORD || "";
 const ROOT = path.resolve(__dirname, "..");
 const LANDING_CONFIG = path.join(ROOT, "config", "landing-pages.json");
 const VENUES_CONFIG = path.join(ROOT, "config", "venues.json");
+const VENUES_HUB_CONFIG = path.join(ROOT, "config", "venues-hub.json");
 const EVENTS_JSON = path.join(ROOT, "events.json");
 
 const REQUEST_TIMEOUT_MS = 30_000;
@@ -285,6 +286,66 @@ function buildVenueSchema(venue, priceRange) {
   return schema;
 }
 
+/**
+ * The /venues/ page: the Houston comedy clubs guide (config/venues-hub.json).
+ * Body copy is one HTML file with two slots, <!--MAP--> (the inline SVG map)
+ * and <!--FAQ--> (the questions, rendered from the same items that feed the
+ * FAQPage markup). The whole body is one Custom HTML block so WordPress does
+ * not run wpautop over the inline SVG and style rules.
+ *
+ * Returns null when the config is missing, so the old plain list still works.
+ */
+function buildVenuesHub(venues, configPath = VENUES_HUB_CONFIG) {
+  if (!fs.existsSync(configPath)) return null;
+  const hub = JSON.parse(fs.readFileSync(configPath, "utf8"));
+  const dir = path.dirname(configPath);
+  let body = fs.readFileSync(path.join(dir, hub.body_file), "utf8");
+  const map = hub.map_file ? fs.readFileSync(path.join(dir, hub.map_file), "utf8").trim() : "";
+  body = body.replace("<!--MAP-->", map).replace("<!--FAQ-->", venueFaqHTML(hub.faq));
+  // A blank line inside the block would still be safe, but there is no reason
+  // to ship them: collapse so the stored body is as small as it can be.
+  body = body.replace(/\n\s*\n/g, "\n").trim();
+
+  const clubNode = (v, url) => {
+    const node = { "@type": "ComedyClub", name: v.name };
+    if (v.address && v.address.street) {
+      node.address = {
+        "@type": "PostalAddress",
+        streetAddress: v.address.street,
+        addressLocality: v.address.locality || "Houston",
+        addressRegion: v.address.region || "TX",
+        addressCountry: "US",
+      };
+      if (v.address.postal) node.address.postalCode = v.address.postal;
+    }
+    if (url) node.url = url;
+    return node;
+  };
+  const site = WP_SITE_URL || "https://comedyhouston.com";
+  const clubs = [
+    ...venues.map((v) => clubNode(v, `${site}/venues/${v.slug}/`)),
+    ...(hub.extra_clubs || []).map((v) => clubNode(v, null)),
+  ];
+  const graph = [
+    {
+      "@type": "ItemList",
+      name: "Comedy clubs in Houston",
+      numberOfItems: clubs.length,
+      itemListElement: clubs.map((item, i) => ({ "@type": "ListItem", position: i + 1, item })),
+    },
+  ];
+  if (hub.faq && Array.isArray(hub.faq.items) && hub.faq.items.length > 0) graph.push(venueFaqSchema(hub.faq));
+
+  return {
+    title: hub.title,
+    h1: hub.h1,
+    metaTitle: hub.meta_title,
+    metaDescription: hub.meta_description,
+    content: `<!-- wp:html -->\n${body}\n<!-- /wp:html -->`,
+    schemaGraph: { "@context": "https://schema.org", "@graph": graph },
+  };
+}
+
 /** The questions section as page HTML: one H2, then H3 + paragraph pairs. */
 function venueFaqHTML(faq) {
   if (!faq || !Array.isArray(faq.items) || faq.items.length === 0) return "";
@@ -508,14 +569,20 @@ async function syncVenuePages() {
   const venueLinks = venues
     .map((v) => `<li><a href="/venues/${v.slug}/">${escapeHTML(v.name)}</a></li>`)
     .join("\n");
+  // The clubs guide when config/venues-hub.json exists, else the plain list.
+  const hub = buildVenuesHub(venues);
   const { page: parent, action: parentAction } = await syncPage({
     slug: "venues",
-    title: "Houston Comedy Venues",
-    content:
-      `<p>Every comedy club and venue we track in Houston — showtimes, ticket links, and what to know before you go.</p>\n<ul>\n${venueLinks}\n</ul>`,
-    metaTitle: "Houston Comedy Clubs & Venues | Comedy Houston",
-    metaDescription:
-      "Guides to every comedy club in Houston — Houston Improv, Punch Line, The Secret Group, The Riot, The Den — with upcoming shows, tickets, and venue info.",
+    title: hub ? hub.title : "Houston Comedy Venues",
+    content: hub
+      ? hub.content
+      : `<p>Every comedy club and venue we track in Houston, with showtimes, ticket links, and what to know before you go.</p>\n<ul>\n${venueLinks}\n</ul>`,
+    metaTitle: hub ? hub.metaTitle : "Houston Comedy Clubs & Venues | Comedy Houston",
+    metaDescription: hub
+      ? hub.metaDescription
+      : "Guides to every comedy club in Houston: Houston Improv, Punch Line, The Secret Group, The Riot, The Den. Upcoming shows, tickets, and venue info.",
+    h1: hub ? hub.h1 : undefined,
+    schemaGraph: hub ? hub.schemaGraph : undefined,
     createOnly: !shouldOverwrite("venues"),
   });
 
@@ -612,4 +679,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { buildVenueSchema, deriveVenuePriceRange, landingCrossLinks, venueFaqHTML, venueFaqSchema, insertFaqBlock, mergeFaqSchema, faqFromRendered };
+module.exports = { buildVenuesHub, buildVenueSchema, deriveVenuePriceRange, landingCrossLinks, venueFaqHTML, venueFaqSchema, insertFaqBlock, mergeFaqSchema, faqFromRendered };

@@ -672,6 +672,30 @@ Logs every ticket click with: timestamp, original URL, final URL (with affiliate
 | **Commits** | `blog/comedians/manifest-YYYY-MM-DD.json`, `registry.json`, `comedians-index.json`, `spotlight-index.json` |
 | **Cost** | About $0.18 per NEW comedian (web-search research, write, fact-check, polish). A returning comedian costs nothing: the profile is reused for 180 days. |
 
+#### The clubs guide at `/venues/` (December 2026)
+
+`/venues/` used to be a six-link list. It is now the Houston comedy clubs
+guide: a to-scale map, a comparison table, a section per club, tonight's
+listings and a questions section with FAQPage and ItemList markup.
+
+- **Files.** `config/venues-hub.json` (title, meta, questions),
+  `config/venues-hub.html` (body copy and its scoped styles) and
+  `config/venues-hub-map.svg` (drawn by `scripts/build-venues-map.py`).
+  `buildVenuesHub()` in `manage-wp-pages.js` assembles them into one Custom
+  HTML block, so WordPress does not run `wpautop` over the inline SVG.
+- **Publishing.** The page is create-only like the venue pages. Run Manage
+  WordPress Pages with `overwrite=venues` to push the repo copy; a normal run
+  leaves the live page alone.
+- **Facts.** Every fact in the guide came from the live venue pages, the
+  parking guide or `events.json` on the day it was written. Prices and show
+  times drift, so re-check the table against the listings when a club changes
+  its schedule. Where a club publishes no rule (age limits at The Riot, The
+  Den and The Pink Flamingo), the guide says "On the listing" on purpose.
+- **Adding a club.** Add the pin in `build-venues-map.py` and re-run it, then
+  add the key entry, table row and section in `venues-hub.html` in the same
+  order. `test/venues-hub.test.js` fails if the four disagree or if a venue
+  page loses its link from the guide.
+
 #### Retired jobs (December 2026)
 
 Three social jobs were paused and then removed on 2026-12-28, because their
@@ -1088,8 +1112,16 @@ show_lister/
 │   ├── generate-blog-post.js            # AI blog generator (~2,300 lines, 6-tile hero w/ event backfill)
 │   ├── generate-comedian-post.js        # Comedian pages + week-keyed manifests
 │   ├── sync-month-pages.js              # Rolling dated month pages + evergreen this-month post
+│   ├── manage-wp-pages.js               # Landing pages, venue pages and the /venues/ clubs guide → WordPress
+│   ├── build-venues-map.py              # Draws config/venues-hub-map.svg (the clubs guide map) from OpenStreetMap geometry
 │   ├── delete-comedian-posts.js         # Deletes comedian spotlights past retention (5 days)
 │   └── screenshot-hero.js               # Puppeteer PNG screenshotter (weekly hero)
+│
+├── config/
+│   ├── venues.json                      # Venue pages (create-only seed copy, questions, schema)
+│   ├── venues-hub.json                  # /venues/ clubs guide: title, meta, questions
+│   ├── venues-hub.html                  # /venues/ clubs guide: body copy and styles (<!--MAP--> and <!--FAQ--> slots)
+│   └── venues-hub-map.svg               # /venues/ clubs guide: the map (generated, do not hand-edit)
 │
 ├── wordpress/
 │   ├── comedy-houston.php               # Main plugin file (~900 lines) — includes click analytics dashboard
