@@ -6,10 +6,10 @@ name: Tests
 
 on:
   pull_request:
-    paths: ['scripts/**', 'test/**', 'wordpress/**', 'package.json']
+    paths: ['scripts/**', 'test/**', 'wordpress/**', 'config/**', 'package.json', '.github/workflows/tests.yml']
   push:
     branches: [main]
-    paths: ['scripts/**', 'test/**', 'wordpress/**', 'package.json']
+    paths: ['scripts/**', 'test/**', 'wordpress/**', 'config/**', 'package.json', '.github/workflows/tests.yml']
 
 permissions:
   contents: read
