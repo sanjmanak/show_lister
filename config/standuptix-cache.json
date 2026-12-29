@@ -181,7 +181,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-charles-haycock-headlines-the-riot-comedy-club": {
-      "lastmod": "2026-12-28T01:36:00-06:00",
+      "lastmod": "2026-12-29T11:58:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -221,7 +221,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-charles-haycock-headlines-the-riot-comedy-club-the-riot-houston": {
-      "lastmod": "2026-12-28T01:38:00-06:00",
+      "lastmod": "2026-12-29T11:59:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -2209,7 +2209,7 @@
       }
     },
     "https://www.riotconroe.com/events/the-riot-comedy-club-presents-thursday-night-standup-comedy-show-live-in-conroe-2026-12-31200000": {
-      "lastmod": "2026-12-25T12:48:00-06:00",
+      "lastmod": "2026-12-29T10:14:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -2245,7 +2245,28 @@
           "name": "The Riot Conroe",
           "url": "https://www.riotconroe.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Hannah Abney"
+          },
+          {
+            "@type": "Person",
+            "name": "Rich Williams"
+          },
+          {
+            "@type": "Person",
+            "name": "Blake Jones"
+          },
+          {
+            "@type": "Person",
+            "name": "Will Loden"
+          },
+          {
+            "@type": "Person",
+            "name": "A.D. Hodge"
+          }
+        ]
       }
     },
     "https://www.theriothtx.com/events/comedian-cristina-mariani-kill-tony-comedy-mothership-headlines-the-riot-comedy-club": {
@@ -2704,7 +2725,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-chris-cope-jimmy-kimmel-don-t-tell-comedy-conan-headlines-the-riot-houston": {
-      "lastmod": "2026-11-17T08:38:00-06:00",
+      "lastmod": "2026-12-29T01:24:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -3364,7 +3385,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-friday-night-early-standup-comedy-showcase-2027-01-01190000": {
-      "lastmod": "2026-12-28T10:28:00-06:00",
+      "lastmod": "2026-12-29T10:10:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -3408,12 +3429,28 @@
           {
             "@type": "Person",
             "name": "Myke Dede"
+          },
+          {
+            "@type": "Person",
+            "name": "Mason James"
+          },
+          {
+            "@type": "Person",
+            "name": "Luis Dejesus"
+          },
+          {
+            "@type": "Person",
+            "name": "Connor Nutt"
+          },
+          {
+            "@type": "Person",
+            "name": "JCann"
           }
         ]
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-friday-night-standup-comedy-showcase-2027-01-01210000": {
-      "lastmod": "2026-12-28T10:28:00-06:00",
+      "lastmod": "2026-12-29T10:11:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -3461,12 +3498,24 @@
           {
             "@type": "Person",
             "name": "Myke Dede"
+          },
+          {
+            "@type": "Person",
+            "name": "Matt B.C."
+          },
+          {
+            "@type": "Person",
+            "name": "Keisha Hunt"
+          },
+          {
+            "@type": "Person",
+            "name": "Son Tran"
           }
         ]
       }
     },
     "https://www.theriothtx.com/events/the-riot-comedy-club-presents-friday-night-standup-comedy-late-showcase-2027-01-01230000": {
-      "lastmod": "2026-12-28T10:28:00-06:00",
+      "lastmod": "2026-12-29T10:13:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -3510,6 +3559,26 @@
           {
             "@type": "Person",
             "name": "Myke Dede"
+          },
+          {
+            "@type": "Person",
+            "name": "Joshua Jordan"
+          },
+          {
+            "@type": "Person",
+            "name": "Will Loden"
+          },
+          {
+            "@type": "Person",
+            "name": "Will Owens"
+          },
+          {
+            "@type": "Person",
+            "name": "Onkar Singh"
+          },
+          {
+            "@type": "Person",
+            "name": "JCann"
           }
         ]
       }
@@ -3609,7 +3678,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-saturday-night-standup-comedy-showcase-2027-01-02210000": {
-      "lastmod": "2026-12-26T05:12:00-06:00",
+      "lastmod": "2026-12-29T10:38:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -3653,12 +3722,28 @@
           {
             "@type": "Person",
             "name": "Adam Fynke"
+          },
+          {
+            "@type": "Person",
+            "name": "Lotto Marie"
+          },
+          {
+            "@type": "Person",
+            "name": "Will Loden"
+          },
+          {
+            "@type": "Person",
+            "name": "Keisha Hunt"
+          },
+          {
+            "@type": "Person",
+            "name": "Janan"
           }
         ]
       }
     },
     "https://www.theriothtx.com/events/the-riot-comedy-club-presents-saturday-night-standup-comedy-late-show-2027-01-02230000": {
-      "lastmod": "2026-12-26T05:12:00-06:00",
+      "lastmod": "2026-12-29T10:40:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -3694,11 +3779,40 @@
           "name": "The Riot Houston",
           "url": "https://www.theriothtx.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Onkar Singh"
+          },
+          {
+            "@type": "Person",
+            "name": "Cody Greenlee"
+          },
+          {
+            "@type": "Person",
+            "name": "Collin sledge"
+          },
+          {
+            "@type": "Person",
+            "name": "Matt B.C."
+          },
+          {
+            "@type": "Person",
+            "name": "Dylan Kendrick"
+          },
+          {
+            "@type": "Person",
+            "name": "Joshua Jordan"
+          },
+          {
+            "@type": "Person",
+            "name": "Christian Alexander"
+          }
+        ]
       }
     },
     "https://www.theriothtx.com/events/yolks-jokes-sunday-funday-brunch-comedy-show-2027-01-03130000": {
-      "lastmod": "2026-12-19T01:25:00-06:00",
+      "lastmod": "2026-12-29T10:45:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -3734,11 +3848,36 @@
           "name": "The Riot Houston",
           "url": "https://www.theriothtx.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Shane Tucker"
+          },
+          {
+            "@type": "Person",
+            "name": "Dylan Kendrick"
+          },
+          {
+            "@type": "Person",
+            "name": "T. Sean Shannon"
+          },
+          {
+            "@type": "Person",
+            "name": "Ebad Jann"
+          },
+          {
+            "@type": "Person",
+            "name": "Lotto Marie"
+          },
+          {
+            "@type": "Person",
+            "name": "Son Tran"
+          }
+        ]
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-houston-s-funniest-sunday-comedy-showcase-2027-01-03180000": {
-      "lastmod": "2026-12-19T01:26:00-06:00",
+      "lastmod": "2026-12-29T10:45:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -3778,6 +3917,26 @@
           {
             "@type": "Person",
             "name": "Reuben Egan"
+          },
+          {
+            "@type": "Person",
+            "name": "Lotto Marie"
+          },
+          {
+            "@type": "Person",
+            "name": "Will Loden"
+          },
+          {
+            "@type": "Person",
+            "name": "Christian Alexander"
+          },
+          {
+            "@type": "Person",
+            "name": "Francisco Rincon"
+          },
+          {
+            "@type": "Person",
+            "name": "Adam Fynke"
           }
         ]
       }
@@ -5249,7 +5408,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-friday-night-standup-comedy-showcase-2027-01-22210000": {
-      "lastmod": "2026-12-19T02:15:00-06:00",
+      "lastmod": "2026-12-29T11:58:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -5294,7 +5453,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-comedy-club-presents-friday-night-standup-comedy-late-showcase-2027-01-22230000": {
-      "lastmod": "2026-12-19T02:16:00-06:00",
+      "lastmod": "2026-12-29T11:58:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -5334,12 +5493,16 @@
           {
             "@type": "Person",
             "name": "Bianca Parato"
+          },
+          {
+            "@type": "Person",
+            "name": "Jake Baker"
           }
         ]
       }
     },
     "https://www.theriothtx.com/events/yolks-jokes-saturday-brunch-comedy-show-2027-01-23130000": {
-      "lastmod": "2026-12-17T12:12:00-06:00",
+      "lastmod": "2026-12-29T11:59:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -5375,11 +5538,16 @@
           "name": "The Riot Houston",
           "url": "https://www.theriothtx.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Jake Baker"
+          }
+        ]
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-saturday-night-standup-comedy-showcase-2027-01-23210000": {
-      "lastmod": "2026-12-19T01:22:00-06:00",
+      "lastmod": "2026-12-29T11:59:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -5419,12 +5587,16 @@
           {
             "@type": "Person",
             "name": "Bianca Parato"
+          },
+          {
+            "@type": "Person",
+            "name": "Jake Baker"
           }
         ]
       }
     },
     "https://www.theriothtx.com/events/the-riot-comedy-club-presents-saturday-night-standup-comedy-late-show-2027-01-23230000": {
-      "lastmod": "2026-12-19T01:24:00-06:00",
+      "lastmod": "2026-12-29T11:59:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -5469,7 +5641,7 @@
       }
     },
     "https://www.theriothtx.com/events/yolks-jokes-sunday-funday-brunch-comedy-show-2027-01-24130000": {
-      "lastmod": "2026-12-19T01:25:00-06:00",
+      "lastmod": "2026-12-29T01:24:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -5505,11 +5677,16 @@
           "name": "The Riot Houston",
           "url": "https://www.theriothtx.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Jake Baker"
+          }
+        ]
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-houston-s-funniest-sunday-comedy-showcase-2027-01-24180000": {
-      "lastmod": "2026-12-19T01:26:00-06:00",
+      "lastmod": "2026-12-29T01:24:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -5545,7 +5722,12 @@
           "name": "The Riot Houston",
           "url": "https://www.theriothtx.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Jake Baker"
+          }
+        ]
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-monday-night-standup-comedy-showcase-2027-01-25190000": {
@@ -8334,7 +8516,7 @@
       }
     },
     "https://www.riotconroe.com/events/riot-comedy-club-presents-friday-night-standup-comedy-in-conroe-2027-01-01193000": {
-      "lastmod": "2026-12-25T12:46:00-06:00",
+      "lastmod": "2026-12-29T10:16:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -8370,11 +8552,32 @@
           "name": "The Riot Conroe",
           "url": "https://www.riotconroe.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Dylan Kendrick"
+          },
+          {
+            "@type": "Person",
+            "name": "Drew Blues"
+          },
+          {
+            "@type": "Person",
+            "name": "Ali Musa"
+          },
+          {
+            "@type": "Person",
+            "name": "Jeremy Lawrence"
+          },
+          {
+            "@type": "Person",
+            "name": "A.D. Hodge"
+          }
+        ]
       }
     },
     "https://www.riotconroe.com/events/riot-comedy-club-presents-saturday-night-early-standup-comedy-in-conroe-2027-01-02190000": {
-      "lastmod": "2026-12-25T12:47:00-06:00",
+      "lastmod": "2026-12-29T10:34:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -8410,11 +8613,32 @@
           "name": "The Riot Conroe",
           "url": "https://www.riotconroe.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Blake Jones"
+          },
+          {
+            "@type": "Person",
+            "name": "Grady Pruitt"
+          },
+          {
+            "@type": "Person",
+            "name": "A.D. Hodge"
+          },
+          {
+            "@type": "Person",
+            "name": "Genivive Clinton"
+          },
+          {
+            "@type": "Person",
+            "name": "Bob Biggerstaff"
+          }
+        ]
       }
     },
     "https://www.riotconroe.com/events/riot-comedy-club-presents-saturday-night-standup-comedy-in-conroe-2027-01-02210000": {
-      "lastmod": "2026-12-25T12:47:00-06:00",
+      "lastmod": "2026-12-29T10:34:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -8450,7 +8674,28 @@
           "name": "The Riot Conroe",
           "url": "https://www.riotconroe.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Daniel Contreras"
+          },
+          {
+            "@type": "Person",
+            "name": "Genivive Clinton"
+          },
+          {
+            "@type": "Person",
+            "name": "Lilredthecomedian"
+          },
+          {
+            "@type": "Person",
+            "name": "Natia Simon"
+          },
+          {
+            "@type": "Person",
+            "name": "Bob Biggerstaff"
+          }
+        ]
       }
     },
     "https://www.riotconroe.com/events/the-riot-comedy-club-presents-thursday-night-standup-comedy-show-live-in-conroe-2027-01-07200000": {
@@ -8934,7 +9179,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-caleb-synan-conan-comedy-central-headlines-the-riot-houston": {
-      "lastmod": "2026-12-19T03:09:00-06:00",
+      "lastmod": "2026-12-29T10:45:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -10648,7 +10893,7 @@
       }
     },
     "https://www.theriothtx.com/events/new-years-eve-with-comedian-chinedu-hulu-fox-headlines-the-riot-comedy-club": {
-      "lastmod": "2026-12-19T03:04:00-06:00",
+      "lastmod": "2026-12-29T10:01:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -10948,7 +11193,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-tuesday-nights-sweatpants-standup-comedy-showcase": {
-      "lastmod": "2026-12-21T10:31:00-06:00",
+      "lastmod": "2026-12-29T02:07:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -10987,10 +11232,6 @@
         "performer": [
           {
             "@type": "Person",
-            "name": "Christian Alexander"
-          },
-          {
-            "@type": "Person",
             "name": "Chelby Morgan"
           },
           {
@@ -11008,12 +11249,16 @@
           {
             "@type": "Person",
             "name": "Andy Huggins"
+          },
+          {
+            "@type": "Person",
+            "name": "Onkar Singh"
           }
         ]
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-wednesday-night-s-hump-day-resolutions-edition-comedy-showcase": {
-      "lastmod": "2026-12-26T02:26:00-06:00",
+      "lastmod": "2026-12-29T09:54:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -11056,10 +11301,6 @@
           },
           {
             "@type": "Person",
-            "name": "Quinton Jones"
-          },
-          {
-            "@type": "Person",
             "name": "Jeremy Lawrence"
           },
           {
@@ -11073,12 +11314,16 @@
           {
             "@type": "Person",
             "name": "A.D. Hodge"
+          },
+          {
+            "@type": "Person",
+            "name": "Mason James"
           }
         ]
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-thursday-s-new-year-s-eve-countdown-comedy-showcase": {
-      "lastmod": "2026-12-21T10:34:00-06:00",
+      "lastmod": "2026-12-29T10:01:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -11114,7 +11359,32 @@
           "name": "The Riot Houston",
           "url": "https://www.theriothtx.com"
         },
-        "performer": []
+        "performer": [
+          {
+            "@type": "Person",
+            "name": "Joshua Jordan"
+          },
+          {
+            "@type": "Person",
+            "name": "Stacy Anderson"
+          },
+          {
+            "@type": "Person",
+            "name": "Matt B.C."
+          },
+          {
+            "@type": "Person",
+            "name": "Mason James"
+          },
+          {
+            "@type": "Person",
+            "name": "Christian Alexander"
+          },
+          {
+            "@type": "Person",
+            "name": "Keisha Hunt"
+          }
+        ]
       }
     },
     "https://www.theriothtx.com/events/lukas-mccrary-headlines-the-riot-comedy-festival-in-houston": {
