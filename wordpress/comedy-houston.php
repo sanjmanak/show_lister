@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Comedy Houston Shows
  * Description: Displays Houston comedy event listings with configurable theme and affiliate click tracking.
- * Version: 2.20.1
+ * Version: 2.20.3
  * Author: Comedy Houston
  *
  * INSTALLATION:
@@ -19,7 +19,7 @@ if (!defined('ABSPATH')) {
 
 class Comedy_Houston_Plugin {
 
-    const VERSION      = '2.20.1';
+    const VERSION      = '2.20.3';
     const SHORTCODE    = 'comedy_houston';
     const OPTION_KEY   = 'comedy_houston_settings';
     const REDIRECT_VAR = 'ch_go';
@@ -1538,6 +1538,13 @@ class Comedy_Houston_Plugin {
 .ch-signup-x{position:absolute;top:4px;right:4px;width:44px;height:44px;border:0;background:transparent;color:#3a3a4a;font-size:24px;line-height:1;cursor:pointer;border-radius:8px}
 @media(max-width:480px){.ch-signup .ch-signup-h{font-size:20px}.ch-signup-form button{flex:1 1 100%}}
 @media(prefers-reduced-motion:reduce){#ch-signup-sheet{transition:none}}
+/* Inside the listing, "#ch-app *" zeroes margin and padding: put them back. */
+#chMain .ch-signup{margin:2rem auto 2.5rem;padding:22px 22px 16px}
+#chMain .ch-signup .ch-signup-k,#chMain .ch-signup .ch-signup-h{margin:0 0 8px}
+#chMain .ch-signup .ch-signup-p{margin:0 0 14px}
+#chMain .ch-signup .ch-signup-s,#chMain .ch-signup .ch-signup-msg{margin:10px 0 0}
+#chMain .ch-signup input[type=email]{padding:13px 14px}
+#chMain .ch-signup button{padding:13px 18px}
 </style>
 <template id="ch-signup-sheet-tpl"><?php echo $this->render_signup_block('after_ticket_click', '', 'after_click'); ?></template>
 <script>
@@ -1554,6 +1561,17 @@ class Comedy_Houston_Plugin {
   ['pointerdown','keydown','touchstart'].forEach(function(n){document.addEventListener(n,warm,{once:true,passive:true,capture:true});});
   function state(){try{return JSON.parse(localStorage.getItem(KEY)||'{}')||{};}catch(e){return {};}}
   function save(o){try{localStorage.setItem(KEY,JSON.stringify(o));}catch(e){}}
+  // 2.20.3: Popup Maker popup 555 makes the same offer on a timer. It looks
+  // for its cookie at the moment it would open, so leaving that cookie here
+  // stops it asking someone who has just seen, or taken, this offer.
+  function quietPopup(days){document.cookie='pum-555=true;path=/;max-age='+days*86400+';SameSite=Lax';}
+  // And the other way round: signed up in popup 555, no ticket-click prompt.
+  document.addEventListener('DOMContentLoaded',function(){
+    if(window.PUM&&PUM.hooks&&PUM.hooks.addAction)PUM.hooks.addAction('pum.integration.form.success',function(f,a){
+      if(!a||a.formProvider!=='pumsubform')return;
+      var st=state();st.done=1;save(st);quietPopup(365);
+    });
+  });
   function track(name,box){
     var p={placement:box.getAttribute('data-placement')||'',interest:box.getAttribute('data-interest')||'',page_path:location.pathname};
     if(typeof gtag==='function')gtag('event',name,p);
@@ -1578,6 +1596,7 @@ class Comedy_Houston_Plugin {
     box.insertBefore(x,box.firstChild);
     document.body.appendChild(s);
     requestAnimationFrame(function(){requestAnimationFrame(function(){s.classList.add('is-open');});});
+    quietPopup(14);
     track('email_signup_prompt',box);
   }
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&document.getElementById('ch-signup-sheet'))closeSheet(true);});
@@ -1586,6 +1605,22 @@ class Comedy_Houston_Plugin {
     var st=state();if(st.done||(st.snooze&&Date.now()-st.snooze<SNOOZE))return;
     warm();setTimeout(openSheet,800);
   },true);
+  // 2.20.2: the listing's signup block sits right after the first day's
+  // shows instead of under all of them. comedy-houston.js rebuilds #chMain on
+  // every filter or sort, so the same node goes back in after each rebuild
+  // (a half-typed address survives). No shows left: back below the listing.
+  (function(){
+    var app=document.getElementById('ch-app'),main=document.getElementById('chMain');
+    var box=document.querySelector('.ch-signup[data-placement="listing"],.ch-signup[data-placement="month_page"]');
+    if(!app||!main||!box)return;
+    function place(){
+      var day=main.querySelector('.date-group');
+      if(day){if(day.nextElementSibling!==box)day.parentNode.insertBefore(box,day.nextSibling);}
+      else if(app.nextElementSibling!==box)app.parentNode.insertBefore(box,app.nextSibling);
+    }
+    place();
+    if(window.MutationObserver)new MutationObserver(place).observe(main,{childList:true});
+  })();
   function show(box,text,isError){var m=box.querySelector('.ch-signup-msg');if(!m)return;m.textContent=text;m.className='ch-signup-msg'+(isError?' is-error':'');}
   document.addEventListener('submit',function(e){
     var form=e.target&&e.target.closest?e.target.closest('.ch-signup-form'):null;if(!form)return;
@@ -1606,7 +1641,7 @@ class Comedy_Houston_Plugin {
       if(!res.ok)throw new Error(res.d&&res.d.message||'');
       box.classList.add('is-done');
       show(box,box.getAttribute('data-interest')?'Got it. We will email you when a date goes on sale.':'You are in. First email lands Thursday.',false);
-      var st=state();st.done=1;save(st);
+      var st=state();st.done=1;save(st);quietPopup(365);
       track('email_signup',box);
       if(box.closest('#ch-signup-sheet'))setTimeout(function(){closeSheet(false);},3500);
     }).catch(function(err){
