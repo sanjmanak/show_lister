@@ -47,9 +47,10 @@ docs to a private repo while code stays public.
 - **Cross-link sanjaycomedy.com**: still zero links between the two sites
   (flagged in the July 2026 audit). Face behind the corporate funnel; essay
   content on both sides should feed each other.
-- **"For comedians" block on the open-mic page**: highest-intent comedian
-  traffic on the site currently has no route to the essays or the performer
-  feature.
+- **"For comedians" block on the open-mic page**: written Dec 30, 2026. It sits
+  below the listings (`outro_html` in `config/landing-pages.json`), explains the
+  "Interested in performing?" button and links the six essays. It goes live the
+  next time someone runs the "Manage WordPress Pages" workflow.
 - **Data moat content**: recurring data-backed pieces only we can write (what
   sold in Houston, price trends). Candidate: annual "State of Houston Comedy"
   report as a press magnet.
