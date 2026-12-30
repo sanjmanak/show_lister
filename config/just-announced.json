@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:46:18.461Z",
+ "updated": "2026-12-30T20:15:20.518Z",
  "announcements": [
   {
    "id": "e436f420d332ecf4",
@@ -1984,6 +1984,22 @@
    "tier": null,
    "notable_reason": "small room",
    "first_seen": "2026-12-29T20:48:18.428Z"
+  },
+  {
+   "id": "d60d6213f665c528",
+   "name": "Don't Tell Comedy: Midtown (8:00 PM Show)",
+   "venue": "Don't Tell Comedy (Secret Location)",
+   "date": "2027-01-22",
+   "time": "8:00 PM",
+   "price_min": 27,
+   "price_max": 27,
+   "image_url": "https://dont-tell-comedy.mo.cloudinary.net/private/bar-malecomic-backaudience_MQFgykM.webp",
+   "ticket_url": "https://www.donttellcomedy.com/shows/houston-23291/",
+   "source": "donttellcomedy",
+   "notable": false,
+   "tier": null,
+   "notable_reason": "small room",
+   "first_seen": "2026-12-30T20:15:20.518Z"
   }
  ]
 }
