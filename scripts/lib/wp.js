@@ -23,6 +23,9 @@
  *   - 2xx bodies are JSON-parsed; an empty body resolves to null; a non-JSON
  *     2xx body rejects ("Failed to parse WP response") because that is almost
  *     always a cache/WAF page, not a result.
+ *   - A connection that fails on every address rejects with
+ *     "... could not connect (<code>: <per-address errors>)", not Node's
+ *     blank-message AggregateError.
  *   - No retries here. Retrying a write after a timeout can double-post, so
  *     the caller decides: wrap calls in `withRetry` when the operation is safe
  *     to repeat (slug-deduped publishes, idempotent PATCHes, reads).
@@ -34,6 +37,27 @@ const http = require("http");
 const https = require("https");
 
 const DEFAULT_TIMEOUT_MS = 30_000;
+
+// The host answers on two IPv4 and two IPv6 addresses. Node tries them in
+// turn and by default gives each one only 250ms to connect; GitHub's runners
+// have no IPv6, so two slow IPv4 connects in a row fail the whole request in
+// about half a second. Give each address a few seconds instead.
+const CONNECT_ATTEMPT_TIMEOUT_MS = 5_000;
+
+/**
+ * When every address fails, Node rejects with an AggregateError whose own
+ * message is blank (the detail is in `.code` and `.errors`), which printed as
+ * "failed: " with nothing after it. Give it a message that says what happened.
+ */
+function describeRequestError(err, label) {
+  if (!err || err.message) return err;
+  const inner = Array.isArray(err.errors) ? err.errors.map((e) => e && e.message).filter(Boolean) : [];
+  const detail = [err.code, inner.join("; ")].filter(Boolean).join(": ") || "no detail from Node";
+  const out = new Error(`${label} could not connect (${detail})`);
+  out.code = err.code;
+  out.cause = err;
+  return out;
+}
 
 function createWpClient(opts = {}) {
   const siteUrl = String(opts.siteUrl ?? process.env.WP_SITE_URL ?? "").replace(/\/+$/, "");
@@ -73,6 +97,7 @@ function createWpClient(opts = {}) {
           path: parsed.pathname + parsed.search,
           method,
           headers,
+          autoSelectFamilyAttemptTimeout: CONNECT_ATTEMPT_TIMEOUT_MS,
         },
         (res) => {
           let data = "";
@@ -105,7 +130,7 @@ function createWpClient(opts = {}) {
         }
       );
       req.setTimeout(ms, () => req.destroy(new Error(`${label} timed out after ${ms}ms`)));
-      req.on("error", (err) => reject(err));
+      req.on("error", (err) => reject(describeRequestError(err, label)));
       if (bodyStr != null) req.write(bodyStr);
       req.end();
     });
@@ -126,7 +151,7 @@ function isRetryableWpError(err) {
   if (!code) {
     const m = (err && err.message) || "";
     if (/cumulative WP budget/i.test(m)) return false;
-    if (/timed out|ECONNRESET|ETIMEDOUT|EAI_AGAIN|ENOTFOUND|ECONNREFUSED|EPIPE|socket hang up|network/i.test(m)) {
+    if (/timed out|ECONNRESET|ETIMEDOUT|EAI_AGAIN|ENOTFOUND|ECONNREFUSED|ENETUNREACH|EHOSTUNREACH|EPIPE|socket hang up|network/i.test(m)) {
       return true;
     }
   }
@@ -162,4 +187,11 @@ async function withRetry(label, fn, opts = {}) {
   throw lastErr;
 }
 
-module.exports = { createWpClient, withRetry, isRetryableWpError, DEFAULT_TIMEOUT_MS };
+module.exports = {
+  createWpClient,
+  withRetry,
+  isRetryableWpError,
+  describeRequestError,
+  DEFAULT_TIMEOUT_MS,
+  CONNECT_ATTEMPT_TIMEOUT_MS,
+};
