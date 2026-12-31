@@ -2119,7 +2119,7 @@
       }
     },
     "https://www.riotconroe.com/events/the-riot-comedy-club-presents-thursday-night-standup-comedy-show-live-in-conroe-2026-12-31200000": {
-      "lastmod": "2026-12-30T07:22:00-06:00",
+      "lastmod": "2026-12-31T11:07:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -3758,7 +3758,7 @@
       }
     },
     "https://www.theriothtx.com/events/yolks-jokes-sunday-funday-brunch-comedy-show-2027-01-03130000": {
-      "lastmod": "2026-12-30T07:02:00-06:00",
+      "lastmod": "2026-12-31T01:08:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -3823,7 +3823,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-houston-s-funniest-sunday-comedy-showcase-2027-01-03180000": {
-      "lastmod": "2026-12-29T10:45:00-06:00",
+      "lastmod": "2026-12-31T01:08:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -3878,11 +3878,11 @@
           },
           {
             "@type": "Person",
-            "name": "Francisco Rincon"
+            "name": "Adam Fynke"
           },
           {
             "@type": "Person",
-            "name": "Adam Fynke"
+            "name": "Jordan Cavarrubio"
           }
         ]
       }
@@ -9143,7 +9143,7 @@
       }
     },
     "https://www.theriothtx.com/events/comedian-caleb-synan-conan-comedy-central-headlines-the-riot-houston": {
-      "lastmod": "2026-12-30T07:04:00-06:00",
+      "lastmod": "2026-12-31T01:08:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -10861,7 +10861,7 @@
       }
     },
     "https://www.theriothtx.com/events/new-years-eve-with-comedian-chinedu-hulu-fox-headlines-the-riot-comedy-club": {
-      "lastmod": "2026-12-30T03:11:00-06:00",
+      "lastmod": "2026-12-31T01:09:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
@@ -10901,6 +10901,14 @@
           {
             "@type": "Person",
             "name": "Chinedu Ogu"
+          },
+          {
+            "@type": "Person",
+            "name": "Lotto Marie"
+          },
+          {
+            "@type": "Person",
+            "name": "Canice Nnanna"
           }
         ]
       }
@@ -11161,7 +11169,7 @@
       }
     },
     "https://www.theriothtx.com/events/the-riot-presents-thursday-s-new-year-s-eve-countdown-comedy-showcase": {
-      "lastmod": "2026-12-29T10:01:00-06:00",
+      "lastmod": "2026-12-31T01:10:00-06:00",
       "node": {
         "@context": "https://schema.org",
         "@type": "ComedyEvent",
