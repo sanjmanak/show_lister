@@ -15,8 +15,17 @@
   "  {today} {today_long} {today_short} {month_year} {year}",
   "`h1` overrides the on-page heading only; the WP post title stays clean",
   "for nav menus and breadcrumbs. Omit h1 to leave the heading alone.",
-  "SEO plugin is active. Edit copy here, then re-run the workflow."
+  "SEO plugin is active. Edit copy here, then re-run the workflow.",
+  "homepage.meta_title / homepage.meta_description are written to WordPress",
+  "page 7 as _ch_meta_title / _ch_meta_description. The plugin also falls",
+  "back to those strings on the front page when the meta is empty."
  ],
+ "homepage": {
+  "page_id": 7,
+  "slug": "home",
+  "meta_title": "Comedy Shows in Houston: Every Show, Every Venue | Comedy Houston",
+  "meta_description": "Every comedy show in Houston tonight, this weekend and this month: headliners, free shows and open mics at the Improv, Punch Line, The Riot and Secret Group. Updated daily."
+ },
  "pages": [
   {
    "slug": "tonight",
@@ -95,7 +104,7 @@
    "slug": "free",
    "title": "Free Comedy Shows in Houston",
    "meta_title": "Free Comedy Shows in Houston | Comedy Houston",
-   "meta_description": "Every free comedy show in Houston — weekly showcases, bar shows, and open mics that cost nothing to attend. Updated twice daily with times and locations.",
+   "meta_description": "Free comedy shows in Houston tonight and this week: free showcases, bar shows and open mics with no cover, with times, venues and sign-up details. Updated twice daily.",
    "intro_html": "<p>Houston has one of the best free comedy scenes in the country — you just have to know where to look. Every week there are free shows and open mics across the city: bar showcases where working comics sharpen their best material, and open mics where you might catch a future headliner's first great set. Free doesn't mean an afterthought, either; several of these rooms are run by the same comics and producers behind the ticketed shows downtown. This page tracks every free comedy show in Houston, updated twice daily. Most are 21+, most want you to buy a drink, and all of them want you in a seat laughing.</p>",
    "shortcode": "[comedy_houston type=\"free\" show_hero=\"false\" show_controls=\"false\"]"
   },
