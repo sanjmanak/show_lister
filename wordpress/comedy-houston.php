@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Comedy Houston Shows
  * Description: Displays Houston comedy event listings with configurable theme and affiliate click tracking.
- * Version: 2.20.3
+ * Version: 2.20.4
  * Author: Comedy Houston
  *
  * INSTALLATION:
@@ -19,7 +19,7 @@ if (!defined('ABSPATH')) {
 
 class Comedy_Houston_Plugin {
 
-    const VERSION      = '2.20.3';
+    const VERSION      = '2.20.4';
     const SHORTCODE    = 'comedy_houston';
     const OPTION_KEY   = 'comedy_houston_settings';
     const REDIRECT_VAR = 'ch_go';
@@ -1461,9 +1461,11 @@ class Comedy_Houston_Plugin {
             $button = 'Tell me';
         } elseif ($variant === 'after_click') {
             $kicker = 'Your tickets opened in a new tab';
-            $head   = 'Want the 5 best shows every Thursday?';
-            $body   = 'One short email a week. The Houston comedy shows worth leaving the house for.';
-            $button = 'Send me the 5';
+            // Free tickets are promised only for weeks a club hands us some
+            // ("When they hand us..."); the weekly 5 is what always arrives.
+            $head   = 'Want free tickets to last-minute comedy shows?';
+            $body   = 'Clubs would rather fill a seat than leave it empty. When they hand us free tickets, they go out in our Thursday email with the week\'s 5 best shows.';
+            $button = 'Put me on the list';
         } else {
             $kicker = 'Houston comedy, sorted';
             $head   = 'Dozens of shows this week. Which ones are good?';
