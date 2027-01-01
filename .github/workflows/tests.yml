@@ -25,4 +25,8 @@ jobs:
           node-version: '22'
       - run: node --test test/*.test.js
       - name: PHP syntax
-        run: php -l wordpress/comedy-houston.php
+        run: |
+          php -l wordpress/comedy-houston.php
+          php -l wordpress/ch-seo.php
+      - name: PHP SEO helpers
+        run: php test/plugin-seo.php

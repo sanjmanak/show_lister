@@ -1539,10 +1539,16 @@ async function main() {
  */
 const internalUrlCache = new Map();
 
+function canonicalSiteUrl(url) {
+  const raw = String(url || "");
+  if (!raw) return "https://comedyhouston.com";
+  return raw.replace(/^https?:\/\/(?:www\.)?comedyhouston\.com/i, "https://comedyhouston.com");
+}
+
 async function resolveInternalUrl(slug, fallbackPath) {
   if (internalUrlCache.has(slug)) return internalUrlCache.get(slug);
 
-  const base = WP_SITE_URL.replace(/\/$/, "") || "https://comedyhouston.com";
+  const base = canonicalSiteUrl(WP_SITE_URL.replace(/\/$/, "") || "https://comedyhouston.com");
   let url = `${base}${fallbackPath}`;
 
   try {
@@ -1554,15 +1560,28 @@ async function resolveInternalUrl(slug, fallbackPath) {
     if (Array.isArray(pages) && pages.length > 0 && pages[0].link) {
       url = pages[0].link;
     } else {
-      console.warn(
-        `  Link target /${slug}/ not found — falling back to ${fallbackPath}. ` +
-        `If that page was renamed, update the slug in updateThisWeekLandingPage().`
+      // The evergreen month calendar is a POST, not a page, so a pages-only
+      // lookup missed it and fell back to WP_SITE_URL — which has been the
+      // www host, and /this-week/ then linked visitors at the 301.
+      const posts = await wpRequest(
+        "GET",
+        `/wp-json/wp/v2/posts?slug=${encodeURIComponent(slug)}&status=publish`,
+        null
       );
+      if (Array.isArray(posts) && posts.length > 0 && posts[0].link) {
+        url = posts[0].link;
+      } else {
+        console.warn(
+          `  Link target /${slug}/ not found — falling back to ${fallbackPath}. ` +
+          `If that page was renamed, update the slug in updateThisWeekLandingPage().`
+        );
+      }
     }
   } catch (err) {
     console.warn(`  Could not resolve /${slug}/ (${err.message}) — using ${fallbackPath}.`);
   }
 
+  url = canonicalSiteUrl(url);
   internalUrlCache.set(slug, url);
   return url;
 }
@@ -1644,7 +1663,7 @@ async function updateThisWeekLandingPage(topComedians, weekRange, monday, sunday
   <div class="cta-block">
     <h2>Going out this weekend?</h2>
     <p>Friday, Saturday and Sunday shows at every club in the city, with prices and ticket links.</p>
-    <a class="btn" href="${weekendUrl}">See this weekend's shows →</a>
+    <a class="btn" href="${canonicalSiteUrl(weekendUrl)}">See this weekend's shows →</a>
   </div>
 
   <div class="secondary-cta">
@@ -1654,7 +1673,7 @@ async function updateThisWeekLandingPage(topComedians, weekRange, monday, sunday
 
   <h2>Browse every show in Houston</h2>
   <p>Looking for something specific? Our live event tracker pulls comedy shows from every venue in Houston — Improv, Riot, Secret Group, and more — twice a day.</p>
-  <p><a href="${allShowsUrl}"><strong>See every Houston comedy show →</strong></a></p>
+  <p><a href="${canonicalSiteUrl(allShowsUrl)}"><strong>See every Houston comedy show →</strong></a></p>
 
   <p style="margin-top: 3rem; color: #888; font-size: 0.85rem; text-align: center;">Last updated: ${escapeHTML(new Date().toLocaleDateString("en-US", { weekday: "long", month: "long", day: "numeric", year: "numeric" }))}</p>
 
@@ -1715,4 +1734,5 @@ module.exports = {
   eventTileName,
   groupComediansByEvent,
   buildHeroBackfillEntries,
+  canonicalSiteUrl,
 };

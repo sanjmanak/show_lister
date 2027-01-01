@@ -31,7 +31,12 @@ const fs = require("fs");
 const path = require("path");
 const registry = require("./comedian-registry");
 
-const SITE_URL = (process.env.WP_SITE_URL || "https://comedyhouston.com").replace(/\/+$/, "");
+function canonicalSiteUrl(url) {
+  const raw = String(url || "https://comedyhouston.com");
+  return raw.replace(/^https?:\/\/(?:www\.)?comedyhouston\.com/i, "https://comedyhouston.com");
+}
+
+const SITE_URL = canonicalSiteUrl(process.env.WP_SITE_URL || "https://comedyhouston.com").replace(/\/+$/, "");
 const HUB_SLUG = "comedians";
 const LANDING_CONFIG = path.join(__dirname, "..", "..", "config", "landing-pages.json");
 
@@ -98,7 +103,7 @@ function buildPageContent(entry, { heroImageUrl = "", heroMediaId = 0 } = {}) {
 
 /** ProfilePage → Person, plus breadcrumbs. Events come from the live shortcode. */
 function buildSchemaGraph(entry, { pageUrl, imageUrl = "", dateModified = null, datePublished = null } = {}) {
-  const url = pageUrl || pageUrlFor(entry);
+  const url = canonicalSiteUrl(pageUrl || pageUrlFor(entry));
   const person = {
     "@type": "Person",
     "@id": `${url}#person`,
@@ -111,21 +116,22 @@ function buildSchemaGraph(entry, { pageUrl, imageUrl = "", dateModified = null, 
 
   const page = {
     "@type": "ProfilePage",
-    "@id": `${url}#webpage`,
+    "@id": `${url}#profilepage`,
     url,
     name: `${entry.name} in Houston`,
     mainEntity: { "@id": `${url}#person` },
-    isPartOf: { "@type": "WebSite", url: `${SITE_URL}/`, name: "Comedy Houston" },
+    isPartOf: { "@type": "WebSite", "@id": `${SITE_URL}/#website`, url: `${SITE_URL}/`, name: "Comedy Houston" },
   };
   if (datePublished) page.datePublished = datePublished;
   if (dateModified) page.dateModified = dateModified;
 
   const crumbs = {
     "@type": "BreadcrumbList",
+    "@id": `${url}#comedian-breadcrumb`,
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Comedy Houston", item: `${SITE_URL}/` },
-      { "@type": "ListItem", position: 2, name: "Comedians coming to Houston", item: `${SITE_URL}/${HUB_SLUG}/` },
-      { "@type": "ListItem", position: 3, name: entry.name, item: url },
+      { "@type": "ListItem", position: 1, name: "Comedy Houston", item: { "@type": "WebPage", "@id": `${SITE_URL}/`, name: "Comedy Houston" } },
+      { "@type": "ListItem", position: 2, name: "Comedians coming to Houston", item: { "@type": "WebPage", "@id": `${SITE_URL}/${HUB_SLUG}/`, name: "Comedians coming to Houston" } },
+      { "@type": "ListItem", position: 3, name: entry.name, item: { "@type": "WebPage", "@id": url, name: entry.name } },
     ],
   };
   return { "@context": "https://schema.org", "@graph": [page, person, crumbs] };
@@ -222,7 +228,7 @@ async function publishComedianPage(entry, { wpRequest, uploadHero = null, heroIm
     }
   }
 
-  const pageUrl = existing && existing.link ? existing.link : pageUrlFor(entry);
+  const pageUrl = canonicalSiteUrl(existing && existing.link ? existing.link : pageUrlFor(entry));
   const seo = seoFields(entry);
   const content = buildPageContent(entry, { heroImageUrl: mediaUrl || heroImageUrl || entry.imageUrl, heroMediaId: mediaId });
   const graph = buildSchemaGraph(entry, {
@@ -263,7 +269,7 @@ async function publishComedianPage(entry, { wpRequest, uploadHero = null, heroIm
     // The graph was built with the predicted URL; if WordPress chose a
     // different permalink (slug collision), rewrite it with the real one.
     if (page.link && page.link !== pageUrl) {
-      const fixed = buildSchemaGraph(entry, { pageUrl: page.link, imageUrl: mediaUrl || heroImageUrl || "", dateModified: new Date().toISOString() });
+      const fixed = buildSchemaGraph(entry, { pageUrl: canonicalSiteUrl(page.link), imageUrl: mediaUrl || heroImageUrl || "", dateModified: new Date().toISOString() });
       await wpRequest("POST", `/wp-json/wp/v2/pages/${page.id}`, { ch_schema_graph: JSON.stringify(fixed) });
     }
   }
@@ -291,6 +297,7 @@ async function trashComedianPage(entry, { wpRequest, dryRun = false }) {
 module.exports = {
   HUB_SLUG,
   SITE_URL,
+  canonicalSiteUrl,
   pageUrlFor,
   performerShortcode,
   buildPageContent,

@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Comedy Houston Shows
  * Description: Displays Houston comedy event listings with configurable theme and affiliate click tracking.
- * Version: 2.20.5
+ * Version: 2.20.6
  * Author: Comedy Houston
  *
  * INSTALLATION:
@@ -17,9 +17,11 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
+require_once __DIR__ . '/ch-seo.php';
+
 class Comedy_Houston_Plugin {
 
-    const VERSION      = '2.20.5';
+    const VERSION      = '2.20.6';
     const SHORTCODE    = 'comedy_houston';
     const OPTION_KEY   = 'comedy_houston_settings';
     const REDIRECT_VAR = 'ch_go';
@@ -72,7 +74,7 @@ class Comedy_Houston_Plugin {
         'org_name'            => 'Comedy Houston',
         'org_logo'            => '',
         // One URL per line — social profiles for Organization sameAs.
-        'org_sameas'          => "https://www.instagram.com/comedyhoustontx/",
+        'org_sameas'          => "https://www.facebook.com/comedyHouston\nhttps://www.instagram.com/comedyhoustontx/",
     ];
 
     public function __construct() {
@@ -100,6 +102,9 @@ class Comedy_Houston_Plugin {
         add_action('init', [$this, 'register_redirect_endpoint']);
         add_action('init', [$this, 'register_lead_cpt']);
         add_action('template_redirect', [$this, 'handle_redirect']);
+        // 640px card-image proxy (?ch_img=). Runs before listing cache
+        // headers so image responses are cached as images, not HTML.
+        add_action('template_redirect', [$this, 'serve_card_image'], 0);
 
         // Cache-Control for pages containing the shortcode: the listings are
         // date-dependent ("Tonight"/"Tomorrow" labels, today/weekend filters
@@ -199,6 +204,7 @@ class Comedy_Houston_Plugin {
 
         // "This show has already happened" banner on dated event posts.
         add_filter('the_content', [$this, 'prepend_past_event_notice'], 20);
+        add_filter('the_content', [$this, 'canonicalize_content_urls'], 21);
         add_filter('wpseo_title', [$this, 'filter_seo_plugin_title'], 20);
         add_filter('rank_math/frontend/title', [$this, 'filter_seo_plugin_title'], 20);
         add_filter('aioseo_title', [$this, 'filter_seo_plugin_title'], 20);
@@ -211,6 +217,10 @@ class Comedy_Houston_Plugin {
         add_filter('rank_math/frontend/robots', [$this, 'force_noindex_robots'], 20);
         add_filter('wpseo_robots_array', [$this, 'force_noindex_robots_list'], 20);
         add_filter('rank_math/sitemap/entry', [$this, 'exclude_noindexed_from_sitemap'], 20, 3);
+        // Rank Math owns Organization JSON-LD and breadcrumbs on this site.
+        // Normalize those graphs: canonical host, breadcrumb item @type,
+        // and both social profiles in sameAs.
+        add_filter('rank_math/json_ld', [$this, 'filter_rank_math_jsonld'], 99, 2);
 
         // Email list (2.19.0): signup block, after-ticket-click prompt, the
         // subscriber screen in WP admin and the click report. See EMAIL LIST.
@@ -2255,6 +2265,11 @@ class Comedy_Houston_Plugin {
         // past show never advertises availability — see
         // strip_past_event_offers() for why this can't live in the generator.
         $decoded = $this->strip_past_event_offers($decoded);
+        // Stored comedian graphs were written with WP_SITE_URL, which has
+        // been the www host. Rewrite at render so live pages pick up the
+        // canonical domain without a republish, and repair breadcrumb /
+        // ProfilePage @id collisions with Rank Math.
+        $decoded = ch_normalize_jsonld($decoded);
         // JSON_HEX_TAG: encode < and > as </> so a "</script>" inside
         // any string value can't terminate the script block (XSS breakout).
         $clean = wp_json_encode($decoded, JSON_UNESCAPED_SLASHES | JSON_HEX_TAG);
@@ -2398,6 +2413,9 @@ class Comedy_Houston_Plugin {
             return $title;
         }
         $custom = get_post_meta($post->ID, '_ch_meta_title', true);
+        if ((!is_string($custom) || $custom === '') && $this->is_front_page_query()) {
+            $custom = self::HOME_META_TITLE;
+        }
         return (is_string($custom) && $custom !== '')
             ? $this->expand_date_tokens($custom)
             : $title;
@@ -2427,13 +2445,31 @@ class Comedy_Houston_Plugin {
      */
     public function filter_seo_plugin_title($title) {
         $custom = $this->queried_post_meta('_ch_meta_title');
+        if ($custom === '' && $this->is_front_page_query()) {
+            $custom = self::HOME_META_TITLE;
+        }
         return $this->expand_date_tokens($custom !== '' ? $custom : $title);
     }
 
     /** Same arrangement for the meta description. */
     public function filter_seo_plugin_description($desc) {
         $custom = $this->queried_post_meta('_ch_meta_description');
+        if ($custom === '' && $this->is_front_page_query()) {
+            $custom = self::HOME_META_DESCRIPTION;
+        }
         return $this->expand_date_tokens($custom !== '' ? $custom : $desc);
+    }
+
+    /** Homepage is WordPress page 7 (slug home). */
+    const HOME_META_TITLE = 'Comedy Shows in Houston: Every Show, Every Venue | Comedy Houston';
+    const HOME_META_DESCRIPTION = 'Every comedy show in Houston tonight, this weekend and this month: headliners, free shows and open mics at the Improv, Punch Line, The Riot and Secret Group. Updated daily.';
+
+    private function is_front_page_query() {
+        if (function_exists('is_front_page') && is_front_page()) {
+            return true;
+        }
+        $post = get_queried_object();
+        return $post && !empty($post->ID) && (int) $post->ID === 7;
     }
 
     /** Post meta of the currently queried singular page/post, or ''. */
@@ -2497,10 +2533,37 @@ class Comedy_Houston_Plugin {
      * sitemap and the robots tag contradict each other on 15 URLs.
      */
     public function exclude_noindexed_from_sitemap($url, $type = '', $object = null) {
-        if ($type !== 'post' || !is_object($object) || empty($object->ID)) {
+        $loc = '';
+        if (is_array($url) && !empty($url['loc'])) {
+            $loc = (string) $url['loc'];
+        } elseif (is_string($url)) {
+            $loc = $url;
+        }
+        if ($loc !== '') {
+            $path = wp_parse_url($loc, PHP_URL_PATH);
+            if (is_string($path) && ch_sitemap_path_redirects($path, $this->houston_date('Y-m'))) {
+                return false;
+            }
+        }
+        if (!is_object($object) || empty($object->ID)) {
+            return $url;
+        }
+        if (!in_array($type, ['post', 'page'], true)) {
             return $url;
         }
         return $this->post_is_noindexed($object->ID) ? false : $url;
+    }
+
+    /**
+     * Rank Math JSON-LD: canonical host, valid breadcrumb items, both
+     * social profiles. Rank Math suppresses this plugin's Organization
+     * block, so this filter is what actually reaches Search Console.
+     */
+    public function filter_rank_math_jsonld($data, $jsonld = null) {
+        if (!is_array($data)) {
+            return $data;
+        }
+        return ch_normalize_jsonld($data);
     }
 
     /**
@@ -2599,6 +2662,9 @@ src="https://www.facebook.com/tr?id=<?php echo esc_attr(self::META_PIXEL_ID); ?>
             return;
         }
         $desc = get_post_meta($post->ID, '_ch_meta_description', true);
+        if ((!is_string($desc) || $desc === '') && $this->is_front_page_query()) {
+            $desc = self::HOME_META_DESCRIPTION;
+        }
         if (is_string($desc) && $desc !== '') {
             echo '<meta name="description" content="' . esc_attr($this->expand_date_tokens($desc)) . '">' . "\n";
         }
@@ -2651,6 +2717,18 @@ src="https://www.facebook.com/tr?id=<?php echo esc_attr(self::META_PIXEL_ID); ?>
             $line = trim($line);
             if ($line !== '' && preg_match('~^https?://~i', $line)) {
                 $same_as[] = esc_url_raw($line);
+            }
+        }
+        foreach (['https://www.facebook.com/comedyHouston', 'https://www.instagram.com/comedyhoustontx/'] as $required) {
+            $found = false;
+            foreach ($same_as as $existing) {
+                if (strcasecmp(rtrim($existing, '/'), rtrim($required, '/')) === 0) {
+                    $found = true;
+                    break;
+                }
+            }
+            if (!$found) {
+                $same_as[] = $required;
             }
         }
         if (!empty($same_as)) {
@@ -3639,6 +3717,204 @@ src="https://www.facebook.com/tr?id=<?php echo esc_attr(self::META_PIXEL_ID); ?>
         return home_url('/venues/' . $v['slug'] . '/');
     }
 
+    /** Card image URL: smaller Ticketmaster variant, or the 640px proxy. */
+    private function card_image_url($url) {
+        return ch_card_image_url($url, home_url('/'));
+    }
+
+    /**
+     * Event JSON-LD url: comedian page when one exists, otherwise the
+     * venue page, otherwise this listing page. Never a ?ch_go= redirect.
+     */
+    private function event_schema_url($ev) {
+        $comedian = $this->comedian_page_url_for_event($ev);
+        if ($comedian !== '') {
+            return $comedian;
+        }
+        $venue = $this->venue_page_url($ev['venue'] ?? '');
+        if ($venue !== '') {
+            return ch_canonicalize_site_url($venue);
+        }
+        $fallback = '';
+        if (function_exists('get_permalink')) {
+            $permalink = get_permalink();
+            if (is_string($permalink) && $permalink !== '') {
+                $fallback = $permalink;
+            }
+        }
+        if ($fallback === '') {
+            $fallback = home_url('/');
+        }
+        $fallback = ch_canonicalize_site_url($fallback);
+        return ch_is_ticket_redirect_url($fallback) ? ch_canonical_origin() . '/' : $fallback;
+    }
+
+    /** /comedians/{slug}/ when the event title matches a live comedian page. */
+    private function comedian_page_url_for_event($ev) {
+        if (empty($ev['name'])) {
+            return '';
+        }
+        $idx = $this->fetch_comedians_index();
+        foreach ($idx['comedians'] as $c) {
+            $terms = !empty($c['match']) && is_array($c['match']) ? $c['match'] : [$c['name'] ?? ''];
+            if (!empty($this->events_matching_terms([$ev], $terms))) {
+                $slug = sanitize_title($c['slug'] ?? '');
+                if ($slug !== '') {
+                    return ch_canonicalize_site_url(home_url('/comedians/' . $slug . '/'));
+                }
+                if (!empty($c['wpLink'])) {
+                    return ch_canonicalize_site_url($c['wpLink']);
+                }
+            }
+        }
+        return '';
+    }
+
+    /** Rewrite www.comedyhouston.com links in rendered page content. */
+    public function canonicalize_content_urls($content) {
+        if (!is_string($content) || $content === '' || is_admin()) {
+            return $content;
+        }
+        return str_ireplace(
+            ['https://www.comedyhouston.com', 'http://www.comedyhouston.com', 'http://comedyhouston.com'],
+            ['https://comedyhouston.com', 'https://comedyhouston.com', 'https://comedyhouston.com'],
+            $content
+        );
+    }
+
+    /**
+     * Serve a ~640px WebP (or JPEG) card image for allowlisted remotes.
+     * Cached under uploads/ch-card-images. Failures fall back to the
+     * original URL so a GD or fetch error never blanks the card.
+     */
+    public function serve_card_image() {
+        if (empty($_GET['ch_img'])) {
+            return;
+        }
+        $url = esc_url_raw(wp_unslash($_GET['ch_img']));
+        $host = is_string($url) ? parse_url($url, PHP_URL_HOST) : '';
+        $scheme = is_string($url) ? parse_url($url, PHP_URL_SCHEME) : '';
+        if ($url === '' || !in_array(strtolower((string) $scheme), ['http', 'https'], true) || !ch_card_image_host_allowed($host)) {
+            status_header(400);
+            exit;
+        }
+
+        $uploads = wp_upload_dir();
+        $dir = trailingslashit($uploads['basedir']) . 'ch-card-images';
+        if (!wp_mkdir_p($dir)) {
+            wp_redirect($url, 302);
+            exit;
+        }
+
+        $want_webp = function_exists('imagewebp');
+        $ext = $want_webp ? 'webp' : 'jpg';
+        $cache = $dir . '/' . md5($url . '|640|' . $ext) . '.' . $ext;
+        if (!file_exists($cache) || filesize($cache) < 32) {
+            $tmp = $this->download_card_image($url, $dir);
+            if ($tmp === '') {
+                wp_redirect($url, 302);
+                exit;
+            }
+            $ok = $this->resize_card_image($tmp, $cache, $want_webp);
+            @unlink($tmp);
+            if (!$ok) {
+                wp_redirect($url, 302);
+                exit;
+            }
+        }
+
+        if (!headers_sent()) {
+            header('Content-Type: ' . ($want_webp ? 'image/webp' : 'image/jpeg'));
+            header('Cache-Control: public, max-age=604800');
+            header('X-Robots-Tag: noindex, nofollow');
+            header('Content-Length: ' . (string) filesize($cache));
+        }
+        readfile($cache);
+        exit;
+    }
+
+    private function download_card_image($url, $dir) {
+        $response = wp_remote_get($url, [
+            'timeout' => 12,
+            'redirection' => 3,
+            'user-agent' => 'ComedyHouston-card-image/1.0',
+        ]);
+        if (is_wp_error($response) || (int) wp_remote_retrieve_response_code($response) !== 200) {
+            return '';
+        }
+        $final = wp_remote_retrieve_header($response, 'location');
+        unset($final);
+        $body = wp_remote_retrieve_body($response);
+        if (!is_string($body) || strlen($body) < 32 || strlen($body) > 12 * 1024 * 1024) {
+            return '';
+        }
+        $tmp = $dir . '/tmp-' . md5($url . microtime(true)) . '.bin';
+        if (file_put_contents($tmp, $body) === false) {
+            return '';
+        }
+        return $tmp;
+    }
+
+    private function resize_card_image($src_path, $dest_path, $want_webp) {
+        if (!function_exists('imagecreatetruecolor')) {
+            return false;
+        }
+        $info = @getimagesize($src_path);
+        if (!is_array($info) || empty($info[0]) || empty($info[1])) {
+            return false;
+        }
+        $src_w = (int) $info[0];
+        $src_h = (int) $info[1];
+        $mime = $info['mime'] ?? '';
+        switch ($mime) {
+            case 'image/jpeg':
+                $src = @imagecreatefromjpeg($src_path);
+                break;
+            case 'image/png':
+                $src = @imagecreatefrompng($src_path);
+                break;
+            case 'image/webp':
+                $src = function_exists('imagecreatefromwebp') ? @imagecreatefromwebp($src_path) : false;
+                break;
+            case 'image/gif':
+                $src = @imagecreatefromgif($src_path);
+                break;
+            default:
+                $src = false;
+        }
+        if (!$src) {
+            return false;
+        }
+
+        $dst_w = 640;
+        $dst_h = max(1, (int) round($src_h * ($dst_w / max(1, $src_w))));
+        if ($src_w <= 640) {
+            $dst_w = $src_w;
+            $dst_h = $src_h;
+        }
+        $dst = imagecreatetruecolor($dst_w, $dst_h);
+        if (!$dst) {
+            imagedestroy($src);
+            return false;
+        }
+        imagealphablending($dst, false);
+        imagesavealpha($dst, true);
+        $transparent = imagecolorallocatealpha($dst, 0, 0, 0, 127);
+        imagefilledrectangle($dst, 0, 0, $dst_w, $dst_h, $transparent);
+        imagecopyresampled($dst, $src, 0, 0, 0, 0, $dst_w, $dst_h, $src_w, $src_h);
+
+        $ok = false;
+        if ($want_webp) {
+            $ok = imagewebp($dst, $dest_path, 78);
+        } else {
+            imagealphablending($dst, true);
+            $ok = imagejpeg($dst, $dest_path, 82);
+        }
+        imagedestroy($src);
+        imagedestroy($dst);
+        return (bool) $ok;
+    }
+
     /**
      * Find the comedian post matching an event, if one exists. Used by both
      * the SSR card renderer and passed into JS for client-side render. Match
@@ -3859,7 +4135,7 @@ src="https://www.facebook.com/tr?id=<?php echo esc_attr(self::META_PIXEL_ID); ?>
             // width/height are intrinsic-size hints (the CSS 16:9 box with
             // object-fit:cover controls display size) — they let the browser
             // reserve space before the image loads.
-            $image_html = '<img src="' . esc_url($image) . '" alt="' . esc_attr($ev['name'] ?? '') . '" loading="lazy" decoding="async" width="640" height="360">';
+            $image_html = '<img src="' . esc_url($this->card_image_url($image)) . '" alt="' . esc_attr($ev['name'] ?? '') . '" loading="lazy" decoding="async" width="640" height="360">';
         } else {
             $image_html = '<div class="card-image-placeholder"><span class="venue-icon">&#127908;</span><span class="venue-label">' . $venue . '</span></div>';
         }
@@ -4064,6 +4340,11 @@ src="https://www.facebook.com/tr?id=<?php echo esc_attr(self::META_PIXEL_ID); ?>
                     '@type' => 'Person',
                     'name' => $performer_name,
                 ];
+            }
+
+            $event_url = $this->event_schema_url($ev);
+            if ($event_url !== '') {
+                $event_item['url'] = $event_url;
             }
 
             if (!empty($ev['image_url'])) {

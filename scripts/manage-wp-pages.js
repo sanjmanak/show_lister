@@ -194,6 +194,38 @@ function escapeHTML(str) {
     .replace(/"/g, "&quot;");
 }
 
+async function syncHomepageMeta() {
+  if (!fs.existsSync(LANDING_CONFIG)) {
+    return [];
+  }
+  const config = JSON.parse(fs.readFileSync(LANDING_CONFIG, "utf8"));
+  const home = config.homepage;
+  if (!home || (!home.meta_title && !home.meta_description)) {
+    return [];
+  }
+  const pageId = Number(home.page_id) || 7;
+  console.log(`\nSyncing homepage SEO meta (page ${pageId})...`);
+  try {
+    const existing = await wpRequest("GET", `/wp-json/wp/v2/pages/${pageId}?context=edit`, null);
+    if (!existing || !existing.id) {
+      throw new Error(`homepage page ${pageId} not found`);
+    }
+    const pageData = {};
+    if (home.meta_title) pageData.ch_meta_title = home.meta_title;
+    if (home.meta_description) pageData.ch_meta_description = home.meta_description;
+    if (DRY_RUN) {
+      console.log(`  Would update homepage meta on /${existing.slug}/ (ID ${existing.id}) (dry run)`);
+      return [{ slug: existing.slug || "home", link: existing.link, action: "skipped", ok: true }];
+    }
+    const page = await wpRequest("POST", `/wp-json/wp/v2/pages/${existing.id}`, pageData);
+    console.log(`  Updated  homepage meta (ID ${page.id}): ${page.link}`);
+    return [{ slug: page.slug || "home", link: page.link, action: "updated", ok: true }];
+  } catch (err) {
+    console.error(`  ERROR syncing homepage meta: ${err.message}`);
+    return [{ slug: "home", ok: false, error: err.message }];
+  }
+}
+
 async function syncLandingPages() {
   if (!fs.existsSync(LANDING_CONFIG)) {
     console.log("No config/landing-pages.json — skipping landing pages.");
@@ -621,18 +653,34 @@ async function syncVenuePages() {
     ].filter(Boolean).join("\n\n");
 
     try {
+      const metaTitle = p.meta_title || `${v.name} — Shows, Tickets & Info | Comedy Houston`;
+      const metaDescription = p.meta_description || "";
       const { page, action } = await syncPage({
         slug: v.slug,
         title: p.title || `${v.name} — Shows, Tickets & Info`,
         content,
         parent: parent.id,
-        metaTitle: p.meta_title || `${v.name} — Shows, Tickets & Info | Comedy Houston`,
-        metaDescription: p.meta_description || "",
+        metaTitle,
+        metaDescription,
         schemaGraph: faqHTML
           ? JSON.parse(mergeFaqSchema(venueSchema ? JSON.stringify(venueSchema) : "", venueFaqSchema(p.faq)))
           : venueSchema,
         createOnly: !shouldOverwrite(v.slug),
       });
+      // Body copy stays WordPress-owned, but SEO titles live in this repo.
+      // Push title/description even when the page itself is skipped, so a
+      // Search Console title fix does not require a full overwrite.
+      if (action === "skipped" && page && page.id && !DRY_RUN) {
+        const seoPatch = {};
+        if (metaTitle) seoPatch.ch_meta_title = metaTitle;
+        if (metaDescription) seoPatch.ch_meta_description = metaDescription;
+        if (Object.keys(seoPatch).length > 0) {
+          await wpRequest("POST", `/wp-json/wp/v2/pages/${page.id}`, seoPatch);
+          console.log(`  Updated  SEO meta for /venues/${v.slug}/ (ID ${page.id})`);
+        }
+      } else if (action === "skipped" && DRY_RUN) {
+        console.log(`  Would update SEO meta for /venues/${v.slug}/ (dry run)`);
+      }
       results.push({ slug: `venues/${v.slug}`, link: page.link, action, ok: true });
     } catch (err) {
       console.error(`  ERROR syncing /venues/${v.slug}/: ${err.message}`);
@@ -653,11 +701,12 @@ async function main() {
 
   await preflight();
 
+  const homepage = await syncHomepageMeta();
   const landing = await syncLandingPages();
   const venuesRes = await syncVenuePages();
   const faqRes = await addVenueFaqs();
 
-  const all = [...landing, ...venuesRes, ...faqRes];
+  const all = [...homepage, ...landing, ...venuesRes, ...faqRes];
   const failed = all.filter((r) => !r.ok);
   const count = (a) => all.filter((r) => r.ok && r.action === a).length;
   console.log(

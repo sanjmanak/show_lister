@@ -140,6 +140,31 @@
     return typeof url === "string" && /^https?:\/\//i.test(url.trim());
   }
 
+  // Keep listing cards near 640–1024px. Ticketmaster _SOURCE files are often
+  // multi-megabyte PNGs; Eventbrite originals are signed and cannot be
+  // resized by query string, so those go through the plugin proxy.
+  function cardImageUrl(url) {
+    if (!isSafeHttpUrl(url)) return url;
+    var tm = url.match(/^(https:\/\/s1\.ticketm\.net\/dam\/[ace]\/[^?\s]+)_SOURCE$/i);
+    if (tm) return tm[1] + "_TABLET_LANDSCAPE_16_9.jpg";
+    try {
+      var host = new URL(url).hostname.toLowerCase();
+      var proxyHosts = {
+        "img.evbuc.com": 1,
+        "cdn.evbuc.com": 1,
+        "www.theriothtx.com": 1,
+        "theriothtx.com": 1,
+        "www.riotconroe.com": 1,
+        "riotconroe.com": 1,
+        "dont-tell-comedy.mo.cloudinary.net": 1
+      };
+      if (proxyHosts[host]) {
+        return location.origin + "/?ch_img=" + encodeURIComponent(url);
+      }
+    } catch (_) {}
+    return url;
+  }
+
   function buildTicketUrl(originalUrl) {
     if (!originalUrl || !isSafeHttpUrl(originalUrl)) return "";
     // If tracking is enabled and we have a redirect base, route through it.
@@ -798,7 +823,7 @@
   function renderCard(ev) {
     var performHTML = renderPerformLink(ev);
     var imageHTML = ev.image_url && isSafeHttpUrl(ev.image_url)
-      ? '<img src="' + escapeAttr(ev.image_url) + '" alt="' + escapeAttr(ev.name) + '" loading="lazy" decoding="async" width="640" height="360">'
+      ? '<img src="' + escapeAttr(cardImageUrl(ev.image_url)) + '" alt="' + escapeAttr(ev.name) + '" loading="lazy" decoding="async" width="640" height="360">'
       : '<div class="card-image-placeholder">' +
         '<span class="venue-icon">&#127908;</span>' +
         '<span class="venue-label">' + escapeHTML(ev.venue) + '</span></div>';
