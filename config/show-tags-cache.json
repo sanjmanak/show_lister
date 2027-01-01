@@ -3974,6 +3974,14 @@
       "model": "gpt-5.6-luna",
       "taxonomy": 2,
       "classified_at": "2026-12-29"
+    },
+    "alyce chan": {
+      "tags": [
+        "black-comedy"
+      ],
+      "model": "gpt-5.6-luna",
+      "taxonomy": 2,
+      "classified_at": "2027-01-01"
     }
   }
 }

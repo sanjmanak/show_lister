@@ -1,14 +1,11 @@
 {
   "_readme": "Prices recovered by scripts/fetch-events.js price enrichment (API detail endpoint or ticket-page JSON-LD), keyed by event id. source:'page' prices include fees. Safe to delete — it will be rebuilt over the next runs.",
-  "last_updated": "2026-12-31T20:32:29.947Z",
+  "last_updated": "2027-01-01T04:05:31.034Z",
   "entries": {
     "aa178567b293fed8": {
       "missed_at": "2026-12-28T19:00:07.543Z"
     },
     "3d63e0b820e12577": {
-      "missed_at": "2026-12-28T19:00:07.543Z"
-    },
-    "32e6de2572dd88f1": {
       "missed_at": "2026-12-28T19:00:07.543Z"
     },
     "745ab4e42c0a9743": {
@@ -551,9 +548,6 @@
     "5f3943be65c6a58d": {
       "missed_at": "2026-12-28T19:00:07.543Z"
     },
-    "e2763e61250afedd": {
-      "missed_at": "2026-12-28T19:00:07.543Z"
-    },
     "dbf85ca711190b76": {
       "missed_at": "2026-12-28T19:00:07.543Z"
     },
@@ -778,6 +772,9 @@
     },
     "9c958114b1bc03e0": {
       "missed_at": "2026-12-28T19:00:07.543Z"
+    },
+    "76f271e3ccb1803c": {
+      "missed_at": "2027-01-01T04:05:31.033Z"
     }
   }
 }

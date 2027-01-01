@@ -2118,67 +2118,6 @@
         "performer": []
       }
     },
-    "https://www.riotconroe.com/events/the-riot-comedy-club-presents-thursday-night-standup-comedy-show-live-in-conroe-2026-12-31200000": {
-      "lastmod": "2026-12-31T11:07:00-06:00",
-      "node": {
-        "@context": "https://schema.org",
-        "@type": "ComedyEvent",
-        "name": "The Riot Comedy Club presents Thursday Night Standup Comedy Show LIVE IN CONROE!",
-        "startDate": "2026-12-31T20:00:00-06:00",
-        "location": {
-          "@type": "Place",
-          "name": "The Riot Conroe",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "219 Simonton Street",
-            "addressLocality": "Conroe",
-            "postalCode": "77301",
-            "addressRegion": "TX",
-            "addressCountry": "US"
-          }
-        },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.riotconroe.com/events/the-riot-comedy-club-presents-thursday-night-standup-comedy-show-live-in-conroe-2026-12-31200000",
-          "priceCurrency": "USD",
-          "price": "20.00",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-09-21T14:47:31-05:00"
-        },
-        "url": "https://www.riotconroe.com/events/the-riot-comedy-club-presents-thursday-night-standup-comedy-show-live-in-conroe-2026-12-31200000",
-        "image": "/img/shows/Showcase-Templates-24-31200d5d-large-thumb.png",
-        "description": "Don&rsquo;t miss your chance to catch the best live standup in Downtown Conroe at the city&rsquo;s newest comedy hotspot! Featuring some of the funniest comedians from across Texas and the country.Welcome to Riot Comedy Conroe - Your New Weekend Destination for Laughter!Get ready for an unforgettable night of standup at GuadalaHARRY&rsquo;s Bar &amp; Grill, where Riot Comedy brings top-tier comedians, delicious food, cold drinks, and a vibrant atmosphere to the heart of Downtown Conroe. Enjoy a relaxed, energetic setting perfect for comedy fans, couples, groups, and anyone looking for a great night out.---Our Comedy Showcases feature 4-5 of the funniest comedians from Houston, Conroe, and across Texas, plus surprise drop-ins from national touring acts. You never know who might jump on stage, but you can count on big laughs all night long.Whether you&#39;re planning a date night, meeting up with friends, or discovering a new spot in Downtown Conroe, this is the place to be. Come early for food and drinks at GuadalaHARRY&rsquo;s and stay late for the full Riot Comedy experience.Come for the comedy, stay for the night.✨---ALL SHOWS ARE AGES 21 &amp; UP. TWO(2) DRINK MINIMUM INCLUSIVE OF NON-ALCOHOLIC DRINKS",
-        "organizer": {
-          "@type": "Organization",
-          "name": "The Riot Conroe",
-          "url": "https://www.riotconroe.com"
-        },
-        "performer": [
-          {
-            "@type": "Person",
-            "name": "Blake Jones"
-          },
-          {
-            "@type": "Person",
-            "name": "Will Loden"
-          },
-          {
-            "@type": "Person",
-            "name": "A.D. Hodge"
-          },
-          {
-            "@type": "Person",
-            "name": "George Brito"
-          },
-          {
-            "@type": "Person",
-            "name": "Cody Walker"
-          }
-        ]
-      }
-    },
     "https://www.theriothtx.com/events/comedian-cristina-mariani-kill-tony-comedy-mothership-headlines-the-riot-comedy-club": {
       "lastmod": "2026-12-10T02:22:00-06:00",
       "node": {
@@ -10860,59 +10799,6 @@
         "performer": []
       }
     },
-    "https://www.theriothtx.com/events/new-years-eve-with-comedian-chinedu-hulu-fox-headlines-the-riot-comedy-club": {
-      "lastmod": "2026-12-31T01:09:00-06:00",
-      "node": {
-        "@context": "https://schema.org",
-        "@type": "ComedyEvent",
-        "name": "New Years Eve with Comedian Chinedu (Hulu, FOX) Headlines The Riot Comedy Club",
-        "startDate": "2026-12-31T21:00:00-06:00",
-        "location": {
-          "@type": "Place",
-          "name": "The Riot Houston",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "1925 Washington Ave",
-            "addressLocality": "Houston",
-            "postalCode": "77007",
-            "addressRegion": "TX",
-            "addressCountry": "US"
-          }
-        },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.theriothtx.com/events/new-years-eve-with-comedian-chinedu-hulu-fox-headlines-the-riot-comedy-club",
-          "priceCurrency": "USD",
-          "price": "0.00",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-12-14T12:08:57-06:00"
-        },
-        "url": "https://www.theriothtx.com/events/new-years-eve-with-comedian-chinedu-hulu-fox-headlines-the-riot-comedy-club",
-        "image": "/img/events/IMG-0500-7d7a0775-large-thumb.png",
-        "description": "ing in the New Year with Houston&#39;s own Chinedu Ogu, live at The Riot on New Year&#39;s Eve at 9 PM!Chinedu comes home to headline The Riot Comedy Club with his signature mix of sharp observations, hilarious storytelling and viral comedy. He&#39;s a rising star with millions of views online and appearances on Hulu, CBS, FOX and CNN, and he&#39;s built a national following with comedy that connects across generations and cultures. Whether he&#39;s talking about family, relationships, growing up Nigerian-American or the absurdity of everyday life, Chinedu delivers a smart, high-energy set that keeps the room laughing from start to finish.Your night, your way. Stick around after the show&nbsp;and&nbsp;count down to midnight with us for a New Year&#39;s toast, or&nbsp;catch the show and get home before the fireworks. Either&nbsp;way, you&#39;ll start 2027 laughing.The show is at our new home at&nbsp;1925 Washington Ave, a&nbsp;150-seat showroom built just for comedy, with&nbsp;craft cocktails, cold draught beer and food from our kitchen served right to your table.It&#39;s Chinedu&#39;s hometown show on the biggest night of the year, and&nbsp;tickets are limited and expected to sell out. Grab yours now!All shows Ages 21 &amp; Up. Photo ID Required for Entry. Complimentary Valet Parking--Looking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 6000 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
-        "organizer": {
-          "@type": "Organization",
-          "name": "The Riot Houston",
-          "url": "https://www.theriothtx.com"
-        },
-        "performer": [
-          {
-            "@type": "Person",
-            "name": "Chinedu Ogu"
-          },
-          {
-            "@type": "Person",
-            "name": "Lotto Marie"
-          },
-          {
-            "@type": "Person",
-            "name": "Canice Nnanna"
-          }
-        ]
-      }
-    },
     "https://www.theriothtx.com/events/lace-larrabee-america-s-got-talent-sirius-xm-headlines-the-riot-comedy-club": {
       "lastmod": "2026-12-26T05:08:00-06:00",
       "node": {
@@ -11166,71 +11052,6 @@
           "url": "https://www.theriothtx.com"
         },
         "performer": []
-      }
-    },
-    "https://www.theriothtx.com/events/the-riot-presents-thursday-s-new-year-s-eve-countdown-comedy-showcase": {
-      "lastmod": "2026-12-31T01:10:00-06:00",
-      "node": {
-        "@context": "https://schema.org",
-        "@type": "ComedyEvent",
-        "name": "The Riot Presents Thursday's New Year's Eve Countdown Comedy Showcase!",
-        "startDate": "2026-12-31T19:00:00-06:00",
-        "location": {
-          "@type": "Place",
-          "name": "The Riot Houston",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "1925 Washington Ave",
-            "addressLocality": "Houston",
-            "postalCode": "77007",
-            "addressRegion": "TX",
-            "addressCountry": "US"
-          }
-        },
-        "eventStatus": "https://schema.org/EventScheduled",
-        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.theriothtx.com/events/the-riot-presents-thursday-s-new-year-s-eve-countdown-comedy-showcase",
-          "priceCurrency": "USD",
-          "price": "15.00",
-          "availability": "https://schema.org/InStock",
-          "validFrom": "2026-08-08T12:10:53-05:00"
-        },
-        "url": "https://www.theriothtx.com/events/the-riot-presents-thursday-s-new-year-s-eve-countdown-comedy-showcase",
-        "image": "/img/shows/CTX-Thursday-Showcase-2-48800df6-large-thumb.png",
-        "description": "Start your New Year&#39;s Eve with a laugh. Houston&#39;s best comics send off the year in style, so you&#39;re done by the time you head to the party. Dress up, toast with friends, and kick off the night right at The Riot.Located at the Riot on Washington Ave this event promises a cozy and intimate atmosphere that&#39;ll make you feel right at home. With its friendly staff and great drinks, The Riot is the perfect venue to enjoy a night of comedy. So come on down and be part of the fun!Tickets are limited, so make sure to secure yours in advance. Don&#39;t miss out on this incredible opportunity to see some of the best talent in the city live on stage. Get ready for a night filled with laughter, good vibes, and unforgettable memories. We can&#39;t wait to see you there!All shows Ages 21 &amp; Up. Photo ID Required for Entry. Complimentary ValetLooking for the fun thing to do in Houston? Whether you&rsquo;re planning a fun date night, a night out with friends, or just want to meet new people, Riot Comedy Club is the perfect destination!Top-Tier Comedy ShowsExperience hilarious stand-up performances featuring the funniest comedians you&rsquo;ve seen on Netflix, HBO, Comedy Central, and at iconic venues like the Comedy Store and Comedy Cellar. with 4.9 Star rating on Google with over 5500 Google reivews!Delicious Food &amp; DrinksEnjoy tasty food, draught beer, wine, and handcrafted cocktails&mdash;all served in our intimate and casual setting.A Unique Night OutSkip the usual bars and movies! Laugh, connect, and make memories at Houston&rsquo;s best comedy club.Join us for an unforgettable evening filled with laughter, great vibes, and the best live comedy Houston has to offer.Book your tickets now!#FunThingToDoInHouston #HoustonComedyClub #DateNightHouston #HoustonNightlife #StandupComedyHouston",
-        "organizer": {
-          "@type": "Organization",
-          "name": "The Riot Houston",
-          "url": "https://www.theriothtx.com"
-        },
-        "performer": [
-          {
-            "@type": "Person",
-            "name": "Joshua Jordan"
-          },
-          {
-            "@type": "Person",
-            "name": "Stacy Anderson"
-          },
-          {
-            "@type": "Person",
-            "name": "Matt B.C."
-          },
-          {
-            "@type": "Person",
-            "name": "Mason James"
-          },
-          {
-            "@type": "Person",
-            "name": "Christian Alexander"
-          },
-          {
-            "@type": "Person",
-            "name": "Keisha Hunt"
-          }
-        ]
       }
     },
     "https://www.theriothtx.com/events/lukas-mccrary-headlines-the-riot-comedy-festival-in-houston": {
