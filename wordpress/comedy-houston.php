@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Comedy Houston Shows
  * Description: Displays Houston comedy event listings with configurable theme and affiliate click tracking.
- * Version: 2.20.4
+ * Version: 2.20.5
  * Author: Comedy Houston
  *
  * INSTALLATION:
@@ -19,7 +19,7 @@ if (!defined('ABSPATH')) {
 
 class Comedy_Houston_Plugin {
 
-    const VERSION      = '2.20.4';
+    const VERSION      = '2.20.5';
     const SHORTCODE    = 'comedy_houston';
     const OPTION_KEY   = 'comedy_houston_settings';
     const REDIRECT_VAR = 'ch_go';
@@ -1198,7 +1198,7 @@ class Comedy_Houston_Plugin {
     // Popup Maker, Subscribers, if they came from the popup).
     //
     // GA4 events: email_signup_prompt, email_signup (params: placement,
-    // interest, page_path). Mark email_signup as a key event in GA4.
+    // interest, copy, page_path). Mark email_signup as a key event in GA4.
     // =========================================================================
 
     const SIGNUP_MIN_TOKEN_AGE = 3;
@@ -1274,6 +1274,7 @@ class Comedy_Houston_Plugin {
         $placement = mb_substr(sanitize_key((string) $request->get_param('placement')), 0, 40);
         $interest  = mb_substr(sanitize_text_field((string) $request->get_param('interest')), 0, 80);
         $page      = mb_substr(sanitize_text_field((string) $request->get_param('page')), 0, 200);
+        $copy      = mb_substr(sanitize_key((string) $request->get_param('copy')), 0, 40);
 
         $post_id = $this->find_subscriber_post($email);
         $is_new  = !$post_id;
@@ -1284,11 +1285,12 @@ class Comedy_Houston_Plugin {
                 'Email:     ' . $email,
                 'Placement: ' . ($placement !== '' ? $placement : '-'),
                 'Page:      ' . ($page !== '' ? $page : '-'),
+                'Wording:   ' . ($copy !== '' ? $copy : '-'),
                 'Wants:     ' . ($interest !== '' ? 'alert for ' . $interest : 'the Thursday list'),
                 'Consent:   typed their address into the signup form, ' . gmdate('Y-m-d H:i') . ' UTC',
             ];
             $post_id = $this->store_lead('subscriber', 'Subscriber: ' . $email, implode("\n", $lines), [
-                'email' => $email, 'placement' => $placement, 'page' => $page,
+                'email' => $email, 'placement' => $placement, 'page' => $page, 'copy' => $copy,
             ]);
             if (!$post_id) {
                 // The address was NOT saved. Say so: the form shows this
@@ -1334,6 +1336,7 @@ class Comedy_Houston_Plugin {
             $out[$email] = [
                 'email'     => $email,
                 'source'    => (string) get_post_meta($id, '_ch_lead_placement', true),
+                'copy'      => (string) get_post_meta($id, '_ch_lead_copy', true),
                 'since'     => get_post_time('Y-m-d', true, $id),
                 'interests' => array_values(array_filter((array) get_post_meta($id, '_ch_lead_interest'))),
                 'post_id'   => (int) $id,
@@ -1350,6 +1353,7 @@ class Comedy_Houston_Plugin {
                 $out[$email] = [
                     'email'     => $email,
                     'source'    => 'popup',
+                    'copy'      => '',
                     'since'     => substr((string) $row->created, 0, 10),
                     'interests' => [],
                     'post_id'   => 0,
@@ -1409,12 +1413,12 @@ class Comedy_Houston_Plugin {
         }
 
         echo '<h2>Everyone</h2>';
-        echo '<table class="widefat striped" style="max-width:900px"><thead><tr><th>Email</th><th>Signed up via</th><th>Since</th></tr></thead><tbody>';
+        echo '<table class="widefat striped" style="max-width:900px"><thead><tr><th>Email</th><th>Signed up via</th><th>Wording</th><th>Since</th></tr></thead><tbody>';
         foreach ($emails as $email) {
             $s = $subs[$email];
-            echo '<tr><td>' . esc_html($email) . '</td><td>' . esc_html($s['source'] !== '' ? $s['source'] : 'site form') . '</td><td>' . esc_html($s['since']) . '</td></tr>';
+            echo '<tr><td>' . esc_html($email) . '</td><td>' . esc_html($s['source'] !== '' ? $s['source'] : 'site form') . '</td><td>' . esc_html($s['copy'] !== '' ? $s['copy'] : '-') . '</td><td>' . esc_html($s['since']) . '</td></tr>';
         }
-        if (!$emails) echo '<tr><td colspan="3">No subscribers yet.</td></tr>';
+        if (!$emails) echo '<tr><td colspan="4">No subscribers yet.</td></tr>';
         echo '</tbody></table>';
         echo '<p>To remove someone: trash their entry under Leads, or delete them under Popup Maker, Subscribers if they signed up via the popup.</p></div>';
     }
@@ -1454,12 +1458,17 @@ class Comedy_Houston_Plugin {
      */
     private function render_signup_block($placement, $interest = '', $variant = 'list') {
         $this->needs_signup_ui = true;
+        // $copy names the wording. It is saved with each signup (and sent to
+        // GA4 as "copy"), so give it a NEW name whenever the words below
+        // change; that is how one headline is compared with the next.
         if ($interest !== '') {
+            $copy   = 'comedian-alert';
             $kicker = 'No Houston dates yet';
             $head   = 'Want to know when ' . esc_html($interest) . ' is back?';
             $body   = 'We will email you when a Houston date goes on sale. You also get our Thursday list of the 5 shows worth leaving the house for.';
             $button = 'Tell me';
         } elseif ($variant === 'after_click') {
+            $copy   = 'free-tickets';
             $kicker = 'Your tickets opened in a new tab';
             // Free tickets are promised only for weeks a club hands us some
             // ("When they hand us..."); the weekly 5 is what always arrives.
@@ -1467,6 +1476,7 @@ class Comedy_Houston_Plugin {
             $body   = 'Clubs would rather fill a seat than leave it empty. When they hand us free tickets, they go out in our Thursday email with the week\'s 5 best shows.';
             $button = 'Put me on the list';
         } else {
+            $copy   = 'best-5';
             $kicker = 'Houston comedy, sorted';
             $head   = 'Dozens of shows this week. Which ones are good?';
             $body   = 'Every Thursday we email you the 5 worth leaving the house for.';
@@ -1474,7 +1484,7 @@ class Comedy_Houston_Plugin {
         }
         $privacy = function_exists('get_privacy_policy_url') ? get_privacy_policy_url() : '';
         $id = 'ch-su-' . wp_unique_id();
-        return '<div class="ch-signup" data-placement="' . esc_attr($placement) . '" data-interest="' . esc_attr($interest) . '">'
+        return '<div class="ch-signup" data-placement="' . esc_attr($placement) . '" data-interest="' . esc_attr($interest) . '" data-copy="' . esc_attr($copy) . '">'
             . '<p class="ch-signup-k">' . esc_html($kicker) . '</p>'
             . '<p class="ch-signup-h">' . $head . '</p>'
             . '<p class="ch-signup-p">' . esc_html($body) . '</p>'
@@ -1575,7 +1585,7 @@ class Comedy_Houston_Plugin {
     });
   });
   function track(name,box){
-    var p={placement:box.getAttribute('data-placement')||'',interest:box.getAttribute('data-interest')||'',page_path:location.pathname};
+    var p={placement:box.getAttribute('data-placement')||'',interest:box.getAttribute('data-interest')||'',copy:box.getAttribute('data-copy')||'',page_path:location.pathname};
     if(typeof gtag==='function')gtag('event',name,p);
     if(name==='email_signup'&&typeof fbq==='function')fbq('trackCustom','EmailSignup',{placement:p.placement});
   }
@@ -1638,7 +1648,7 @@ class Comedy_Houston_Plugin {
     }).then(function(t){
       return fetch(API+'subscribe',{method:'POST',credentials:'omit',headers:{'Content-Type':'application/json'},body:JSON.stringify({
         email:email,website:form.querySelector('[name=website]').value,ch_token:t,
-        placement:box.getAttribute('data-placement')||'',interest:box.getAttribute('data-interest')||'',page:location.pathname})});
+        placement:box.getAttribute('data-placement')||'',interest:box.getAttribute('data-interest')||'',copy:box.getAttribute('data-copy')||'',page:location.pathname})});
     }).then(function(r){return r.json().then(function(d){return {ok:r.ok,d:d};});}).then(function(res){
       if(!res.ok)throw new Error(res.d&&res.d.message||'');
       box.classList.add('is-done');
