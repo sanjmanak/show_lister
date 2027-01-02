@@ -157,9 +157,23 @@ after midnight.
 
 The site now collects email addresses in more places than the homepage popup. It does not send email to the list. The owner mails it by hand for now and will move it to an email service later.
 
-- **Where people sign up:** a block under every listing and comedian page, a small prompt after someone clicks Get Tickets, and "tell me when this comedian is back" on comedian pages with no dates. Place it anywhere else with `[comedy_houston_signup]`. The Popup Maker popup is unchanged.
+- **Where people sign up:** a block after the first day of shows on listing pages, a compact block above the shows on venue pages, a block on comedian pages, a small prompt after someone clicks Get Tickets, and "tell me when this comedian is back" on comedian pages with no dates. Place it anywhere else with `[comedy_houston_signup]`. The timed Popup Maker popup (popup 555) makes the same offer; its words live in WordPress, not in this repo.
+- **Wording history:** see "Signup wording history" below. Add a row every time the words or the placement change, including popup edits made in WordPress.
 - **Where the addresses are:** WordPress admin, Leads, Email subscribers. One screen with every address (these forms plus the Popup Maker list), ready to copy into a BCC line or import into Mailchimp, and a table of who asked about which comedian and whether that comedian has dates on sale.
 - **Removing someone:** trash their entry under Leads, or delete them in Popup Maker, Subscribers if they came from the popup.
+
+### Signup wording history
+
+Plugin boxes save a wording label with each signup (and send it to GA4 as `copy`). Popup signups carry no label, so compare them by date.
+
+| Date | Where | Label | Headline | Change |
+|---|---|---|---|---|
+| 2026-12-30 | Listing pages | `best-5` | Dozens of shows this week. Which ones are good? | Box moved from under all shows to after the first day (2.20.2). |
+| 2026-12-31 | After a ticket click | `free-tickets` | Want free tickets to last-minute comedy shows? | New wording on the slide-up prompt (2.20.4). Labels added (2.20.5). |
+| 2027-01-01 | Venue pages | `free-tickets-venue` | Want free last-minute tickets to Houston's major comedy venues? | New compact box above the shows; the `best-5` box no longer shows on venue pages (2.20.7). |
+| 2027-01-01 | Timed popup 555 | none | Want free last-minute tickets to Houston comedy shows? | Edited in WordPress. Was: kicker "Houston comedy, sorted", headline "Dozens of shows this week. Which ones are good?", body "Every Thursday we email you the 5 worth leaving the house for.", button "Send me the 5". Now: kicker "Free seats, last minute", body "When a club has seats to fill, it calls us. Free tickets go out Thursday with the week's 5 best shows.", button "Put me on the list". |
+| unchanged | Comedian pages with no dates | `comedian-alert` | Want to know when (name) is back? | |
+
 - **The Thursday draft:** `npm run email:preview` picks five acts for Thursday to Sunday from `events.json` and writes `blog/weekly-email/preview.html` and `preview.txt`. No model call, nothing sent. Open the HTML in a browser, copy all, paste into a Gmail draft.
 - **Steering an issue:** optional `config/weekly-email.json` with `{"issue": "YYYY-MM-DD", "note": "...", "pin": ["name"], "skip": ["title"]}`. It only applies to the issue date it names.
 - **Tracking:** GA4 events `email_signup_prompt` and `email_signup` (with `placement`). Ticket links in the draft go through `?ch_go=` so they land in the click log.
