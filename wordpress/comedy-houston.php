@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Comedy Houston Shows
  * Description: Displays Houston comedy event listings with configurable theme and affiliate click tracking.
- * Version: 2.20.7
+ * Version: 2.20.8
  * Author: Comedy Houston
  *
  * INSTALLATION:
@@ -21,7 +21,7 @@ require_once __DIR__ . '/ch-seo.php';
 
 class Comedy_Houston_Plugin {
 
-    const VERSION      = '2.20.7';
+    const VERSION      = '2.20.8';
     const SHORTCODE    = 'comedy_houston';
     const OPTION_KEY   = 'comedy_houston_settings';
     const REDIRECT_VAR = 'ch_go';
@@ -273,6 +273,22 @@ class Comedy_Houston_Plugin {
     // SHORTCODE
     // =========================================================================
 
+    /**
+     * 2.20.8: compact "Follow us for weekly picks" row with Instagram and
+     * Facebook buttons. Styles live at the end of comedy-houston.css.
+     */
+    private function follow_row_html() {
+        $ig_icon = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.16c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92-.06-1.27-.07-1.64-.07-4.85s.01-3.58.07-4.85C2.38 3.92 3.9 2.38 7.15 2.23 8.42 2.17 8.8 2.16 12 2.16zm0 3.68a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zm0 10.16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.85a1.44 1.44 0 1 0 0 2.88 1.44 1.44 0 0 0 0-2.88z"/></svg>';
+        $fb_icon = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M24 12.07C24 5.4 18.63 0 12 0S0 5.4 0 12.07C0 18.1 4.39 23.09 10.13 24v-8.44H7.08v-3.49h3.05V9.41c0-3.02 1.79-4.7 4.53-4.7 1.31 0 2.68.24 2.68.24v2.97h-1.51c-1.49 0-1.96.93-1.96 1.89v2.26h3.33l-.53 3.49h-2.8V24C19.61 23.09 24 18.1 24 12.07z"/></svg>';
+        return '<div class="ch-follow" role="navigation" aria-label="Follow Comedy Houston on social media">'
+            . '<span class="ch-follow-label">Follow us for weekly picks</span>'
+            . '<a class="ch-follow-btn ch-follow-ig" href="https://www.instagram.com/comedyhoustontx/" target="_blank" rel="noopener" aria-label="Comedy Houston on Instagram (opens in a new tab)">'
+            . $ig_icon . '<span>Instagram</span></a>'
+            . '<a class="ch-follow-btn ch-follow-fb" href="https://www.facebook.com/comedyHouston" target="_blank" rel="noopener" aria-label="Comedy Houston on Facebook (opens in a new tab)">'
+            . $fb_icon . '<span>Facebook</span></a>'
+            . '</div>';
+    }
+
     public function render_shortcode($atts) {
         $opts = $this->get_options();
 
@@ -451,6 +467,12 @@ class Comedy_Houston_Plugin {
         }
 
         ob_start();
+        // 2.20.8: "Follow us for weekly picks" row with Instagram and Facebook
+        // buttons, printed above the listings (and above the weekend summary).
+        // Skipped on venue pages, where the listings sit far below the article.
+        if (trim((string) $atts['venue']) === '') {
+            echo $this->follow_row_html();
+        }
         echo $ch_before_app;
         // 2.20.7: a venue page gets a compact box above its shows, straight
         // under the "Upcoming shows at ..." heading, with the free-tickets

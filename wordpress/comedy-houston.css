@@ -959,3 +959,22 @@ body.ch-perf-lock {
   max-width: 100%;
   height: auto;
 }
+
+/* ================================================================
+   FOLLOW ROW (2.20.8): Instagram + Facebook above the listings
+   ================================================================ */
+.ch-follow{box-sizing:border-box;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;margin:0 auto 18px;padding:0 16px;font-family:'Inter',inherit;line-height:1}
+.ch-follow *{box-sizing:border-box}
+/* Astra's block layout puts margin:auto on children of top-level blocks on the homepage; keep the row grouped. */
+.ch-follow > *{margin-left:0!important;margin-right:0!important}
+.ch-follow > .ch-follow-label{margin-right:2px!important}
+.ch-follow .ch-follow-label{font-size:14px;font-weight:600;color:#555566;margin-right:2px}
+.ch-follow a.ch-follow-btn{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:6px 14px 6px 11px;border-radius:20px;border:1px solid #dddde4;background:#fff;color:#1a1a2e;font-size:13.5px;font-weight:600;text-decoration:none;line-height:1;transition:border-color .15s,box-shadow .15s}
+.ch-follow a.ch-follow-btn:hover,.ch-follow a.ch-follow-btn:focus-visible{border-color:#c0c0cc;box-shadow:0 2px 8px rgba(0,0,0,.08);text-decoration:none}
+.ch-follow a.ch-follow-btn:focus-visible{outline:3px solid #1a1a2e;outline-offset:2px}
+.ch-follow .ch-follow-ig svg{color:#d62976}
+.ch-follow .ch-follow-fb svg{color:#1877f2}
+.ch-follow svg{display:block;flex:0 0 auto}
+/* Homepage: pull up into the gap under the hero subtitle */
+.home .ch-follow{margin-top:-18px;margin-bottom:16px}
+@media (max-width:480px){.ch-follow{gap:8px;margin-bottom:12px}.ch-follow .ch-follow-label{flex-basis:100%;text-align:center;font-size:13px;margin:0 0 2px}.home .ch-follow{margin-top:-20px}}
