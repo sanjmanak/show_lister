@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:52:51.159Z",
+ "updated": "2027-01-02T03:43:50.486Z",
  "announcements": [
   {
    "id": "e436f420d332ecf4",
@@ -190,7 +190,7 @@
    "source": "standuptix",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 2d out (min 14)",
+   "notable_reason": "only 1d out (min 14)",
    "first_seen": "2026-12-01T03:55:14.019Z"
   },
   {
@@ -206,7 +206,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 6d out (min 14)",
+   "notable_reason": "only 5d out (min 14)",
    "first_seen": "2026-12-01T03:55:14.019Z"
   },
   {
@@ -222,7 +222,7 @@
    "source": "standuptix",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 12d out (min 14)",
+   "notable_reason": "only 11d out (min 14)",
    "first_seen": "2026-12-01T03:55:14.019Z"
   },
   {
@@ -238,7 +238,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 13d out (min 14)",
+   "notable_reason": "only 12d out (min 14)",
    "first_seen": "2026-12-01T03:55:14.019Z"
   },
   {
@@ -350,7 +350,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "small room",
+   "notable_reason": "only 13d out (min 14)",
    "first_seen": "2026-12-05T04:48:17.599Z"
   },
   {
@@ -510,7 +510,7 @@
    "source": "standuptix",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 6d out (min 14)",
+   "notable_reason": "only 5d out (min 14)",
    "first_seen": "2026-12-08T03:03:13.157Z"
   },
   {
@@ -606,7 +606,7 @@
    "source": "ticketmaster",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 6d out (min 14)",
+   "notable_reason": "only 5d out (min 14)",
    "first_seen": "2026-12-10T04:12:26.521Z"
   },
   {
@@ -620,9 +620,9 @@
    "image_url": "https://s1.ticketm.net/dam/a/5cc/4c227195-7b94-4072-b9f5-9d3e9d1535cc_SOURCE",
    "ticket_url": "https://www.ticketweb.com/event/godfrey-houston-improv-tickets/15103703?REFERRAL_ID=tmfeed",
    "source": "ticketmaster",
-   "notable": true,
-   "tier": "headliner_room",
-   "notable_reason": "headliner room",
+   "notable": false,
+   "tier": null,
+   "notable_reason": "only 13d out (min 14)",
    "first_seen": "2026-12-10T04:12:26.521Z"
   },
   {
@@ -1038,7 +1038,7 @@
    "source": "eventbrite",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 12d out (min 14)",
+   "notable_reason": "only 11d out (min 14)",
    "first_seen": "2026-12-14T11:04:09.258Z"
   },
   {
@@ -1406,7 +1406,7 @@
    "source": "standuptix",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 7d out (min 14)",
+   "notable_reason": "only 6d out (min 14)",
    "first_seen": "2026-12-20T17:50:37.575Z"
   },
   {
@@ -1534,7 +1534,7 @@
    "source": "standuptix",
    "notable": false,
    "tier": null,
-   "notable_reason": "only 7d out (min 14)",
+   "notable_reason": "only 6d out (min 14)",
    "first_seen": "2026-12-23T03:44:35.721Z"
   },
   {
@@ -1968,6 +1968,38 @@
    "tier": "headliner_room",
    "notable_reason": "headliner room",
    "first_seen": "2027-01-01T04:05:33.169Z"
+  },
+  {
+   "id": "d6016900742e3d55",
+   "name": "Luke Kidgell - Live In The USA",
+   "venue": "Punch Line Houston",
+   "date": "2027-04-01",
+   "time": "7:30 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://s1.ticketm.net/dam/a/ef4/43eff045-db29-49d7-b366-91d33d4ebef4_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "ticket_url": "https://www.ticketmaster.com/luke-kidgell-live-in-the-usa-houston-texas-04-01-2027/event/3A0064C3CC1BD7DC",
+   "source": "ticketmaster",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2027-01-02T03:43:50.486Z"
+  },
+  {
+   "id": "dfc16c50ec4c9319",
+   "name": "Tony Rock",
+   "venue": "Houston Improv",
+   "date": "2027-04-01",
+   "time": "7:30 PM",
+   "price_min": null,
+   "price_max": null,
+   "image_url": "https://s1.ticketm.net/dam/a/b48/08dbf706-15bc-49e0-a136-15660bf15b48_SOURCE",
+   "ticket_url": "https://www.ticketweb.com/event/tony-rock-houston-improv-tickets/15128483?REFERRAL_ID=tmfeed",
+   "source": "ticketmaster",
+   "notable": true,
+   "tier": "headliner_room",
+   "notable_reason": "headliner room",
+   "first_seen": "2027-01-02T03:43:50.486Z"
   }
  ]
 }
