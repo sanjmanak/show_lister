@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Comedy Houston Shows
  * Description: Displays Houston comedy event listings with configurable theme and affiliate click tracking.
- * Version: 2.20.6
+ * Version: 2.20.7
  * Author: Comedy Houston
  *
  * INSTALLATION:
@@ -21,7 +21,7 @@ require_once __DIR__ . '/ch-seo.php';
 
 class Comedy_Houston_Plugin {
 
-    const VERSION      = '2.20.6';
+    const VERSION      = '2.20.7';
     const SHORTCODE    = 'comedy_houston';
     const OPTION_KEY   = 'comedy_houston_settings';
     const REDIRECT_VAR = 'ch_go';
@@ -452,6 +452,11 @@ class Comedy_Houston_Plugin {
 
         ob_start();
         echo $ch_before_app;
+        // 2.20.7: a venue page gets a compact box above its shows, straight
+        // under the "Upcoming shows at ..." heading, with the free-tickets
+        // offer. It stays put (the script only moves listing/month_page).
+        $venue_signup = (!$static_render && trim((string) $atts['venue']) !== '');
+        if ($venue_signup) echo $this->auto_signup_block('venue_page', '', 'venue');
         // Output the theme class on the wrapper so CSS can switch palettes
         echo '<div id="ch-app" class="ch-theme-' . esc_attr($scheme) . ($static_render ? ' ch-static' : '') . '">';
         include plugin_dir_path(__FILE__) . 'comedy-houston-template.php';
@@ -1477,6 +1482,14 @@ class Comedy_Houston_Plugin {
             $head   = 'Want to know when ' . esc_html($interest) . ' is back?';
             $body   = 'We will email you when a Houston date goes on sale. You also get our Thursday list of the 5 shows worth leaving the house for.';
             $button = 'Tell me';
+        } elseif ($variant === 'venue') {
+            $copy   = 'free-tickets-venue';
+            $kicker = 'Free seats, last minute';
+            // Same care as below: free tickets arrive only when a club hands
+            // some over; the Thursday 5 is what always arrives.
+            $head   = 'Want free last-minute tickets to Houston\'s major comedy venues?';
+            $body   = 'When a club has seats to fill, it calls us. You would be surprised who has room, and what is free. It goes out Thursday with the week\'s 5 best shows.';
+            $button = 'Put me on the list';
         } elseif ($variant === 'after_click') {
             $copy   = 'free-tickets';
             $kicker = 'Your tickets opened in a new tab';
@@ -1494,7 +1507,7 @@ class Comedy_Houston_Plugin {
         }
         $privacy = function_exists('get_privacy_policy_url') ? get_privacy_policy_url() : '';
         $id = 'ch-su-' . wp_unique_id();
-        return '<div class="ch-signup" data-placement="' . esc_attr($placement) . '" data-interest="' . esc_attr($interest) . '" data-copy="' . esc_attr($copy) . '">'
+        return '<div class="ch-signup' . ($variant === 'venue' ? ' is-compact' : '') . '" data-placement="' . esc_attr($placement) . '" data-interest="' . esc_attr($interest) . '" data-copy="' . esc_attr($copy) . '">'
             . '<p class="ch-signup-k">' . esc_html($kicker) . '</p>'
             . '<p class="ch-signup-h">' . $head . '</p>'
             . '<p class="ch-signup-p">' . esc_html($body) . '</p>'
@@ -1516,13 +1529,13 @@ class Comedy_Houston_Plugin {
      * booking form (that page has one job). Filter
      * comedy_houston_auto_signup to switch it off anywhere else.
      */
-    private function auto_signup_block($placement, $interest = '') {
+    private function auto_signup_block($placement, $interest = '', $variant = 'list') {
         if ($this->auto_signup_done) return '';
         $post = get_post();
         if ($post && has_shortcode((string) $post->post_content, 'comedy_houston_inquiry')) return '';
         if (!apply_filters('comedy_houston_auto_signup', true, $placement, $post)) return '';
         $this->auto_signup_done = true;
-        return $this->render_signup_block($placement, $interest);
+        return $this->render_signup_block($placement, $interest, $variant);
     }
 
     /** [comedy_houston_signup] for placing the block by hand on any page. */
@@ -1558,7 +1571,11 @@ class Comedy_Houston_Plugin {
 #ch-signup-sheet.is-open{transform:none}
 #ch-signup-sheet .ch-signup{position:relative;margin:0 auto;max-width:460px;pointer-events:auto;box-shadow:0 10px 40px rgba(0,0,0,.35);padding-top:26px}
 .ch-signup-x{position:absolute;top:4px;right:4px;width:44px;height:44px;border:0;background:transparent;color:#3a3a4a;font-size:24px;line-height:1;cursor:pointer;border-radius:8px}
-@media(max-width:480px){.ch-signup .ch-signup-h{font-size:20px}.ch-signup-form button{flex:1 1 100%}}
+.ch-signup.is-compact{margin:0 auto 1.5rem;padding:16px 18px 12px}
+.ch-signup.is-compact .ch-signup-k{margin:0 0 6px}
+.ch-signup.is-compact .ch-signup-h{font-size:20px;margin:0 0 6px}
+.ch-signup.is-compact .ch-signup-p{font-size:15px;margin:0 0 12px}
+@media(max-width:480px){.ch-signup .ch-signup-h{font-size:20px}.ch-signup.is-compact .ch-signup-h{font-size:18px}.ch-signup-form button{flex:1 1 100%}}
 @media(prefers-reduced-motion:reduce){#ch-signup-sheet{transition:none}}
 /* Inside the listing, "#ch-app *" zeroes margin and padding: put them back. */
 #chMain .ch-signup{margin:2rem auto 2.5rem;padding:22px 22px 16px}
